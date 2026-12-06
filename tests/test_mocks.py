@@ -13,7 +13,7 @@ from pydantic import TypeAdapter
 from backend.config import MOCKS_DIR
 from backend.constants import ASPECTS
 from backend.main import app
-from backend.schemas.game import BeginnerGuide, Complaints, GameDetail
+from backend.schemas.game import BeginnerGuide, Complaints, GameAnalysis, GameDetail
 from backend.schemas.review import ReviewItem
 
 client = TestClient(app)
@@ -24,11 +24,12 @@ MOCK_SCHEMAS = {
     "games/*/game.json": GameDetail,
     "games/*/complaints.json": Complaints,
     "games/*/beginner-guide.json": BeginnerGuide,
+    "games/*/analysis.json": GameAnalysis,
     "games/*/reviews.json": list[ReviewItem],
 }
 
 # game.json과 상태를 맞춰야 하는 게임별 mock 파일. 새 API를 만들면 여기에 추가한다.
-GAME_SUB_MOCKS = ["complaints.json", "beginner-guide.json"]
+GAME_SUB_MOCKS = ["complaints.json", "beginner-guide.json", "analysis.json"]
 
 GAME_DIRS = sorted(p.parent for p in MOCKS_DIR.glob("games/*/game.json"))
 
@@ -81,6 +82,7 @@ def test_get_game_ok(app_id: int):
     "/api/games/12345",
     "/api/games/12345/complaints",
     "/api/games/12345/beginner-guide",
+    "/api/games/12345/analysis",
     "/api/games/12345/reviews?aspect_id=tech",
 ])
 def test_not_found_uses_error_format(url: str):
@@ -196,3 +198,56 @@ def test_reviews_invalid_params_are_422_in_error_format(params: dict):
     res = client.get("/api/games/578080/reviews", params=params)
     assert res.status_code == 422
     assert res.json()["error"]["code"] == "INVALID_PARAMETER"
+
+
+# ---------- analysis ----------
+
+def _analysis(app_id: int = 578080) -> dict:
+    res = client.get(f"/api/games/{app_id}/analysis")
+    assert res.status_code == 200
+    return res.json()
+
+
+def test_analysis_bins_cover_all_playtime_without_gaps():
+    """b1은 0분부터, 각 구간의 끝 = 다음 구간의 시작, b4는 상한 없음."""
+    bins = _analysis()["bins"]
+    assert [b["bin_id"] for b in bins] == ["b1", "b2", "b3", "b4"]
+    assert bins[0]["min_minutes"] == 0
+    assert bins[-1]["max_minutes_exclusive"] is None
+    for prev, nxt in zip(bins, bins[1:]):
+        assert prev["max_minutes_exclusive"] == nxt["min_minutes"]
+
+
+def test_analysis_bin_counts_add_up_to_overall():
+    body = _analysis()
+    assert [a["aspect_id"] for a in body["aspects"]] == list(ASPECTS)
+    for a in body["aspects"]:
+        assert [b["bin_id"] for b in a["bins"]] == ["b1", "b2", "b3", "b4"]
+        for key in ("positive_count", "neutral_count", "negative_count", "evaluated_count", "info_count"):
+            assert sum(b[key] for b in a["bins"]) == a["overall"][key], (a["aspect_id"], key)
+
+
+def test_analysis_overall_matches_complaints():
+    overall = {a["aspect_id"]: a["overall"] for a in _analysis()["aspects"]}
+    for t in client.get("/api/games/578080/complaints").json()["top"]:
+        assert overall[t["aspect_id"]]["negative_count"] == t["negative_count"]
+        assert overall[t["aspect_id"]]["evaluated_count"] == t["evaluated_count"]
+
+
+def test_analysis_bins_match_reviews():
+    """명세 3-5: /analysis와 /reviews는 같은 구간 기준을 쓴다."""
+    body = _analysis()
+    ranges = {b["bin_id"]: b for b in body["bins"]}
+    for item in _load(MOCKS_DIR / "games/578080/reviews.json"):
+        b = ranges[item["bin_id"]]
+        assert b["min_minutes"] <= item["playtime_at_review_minutes"]
+        assert b["max_minutes_exclusive"] is None or item["playtime_at_review_minutes"] < b["max_minutes_exclusive"]
+    for a in body["aspects"]:
+        for b in a["bins"]:
+            total = _reviews(aspect_id=a["aspect_id"], bin_ids=b["bin_id"])["total"]
+            assert total == b["evaluated_count"], (a["aspect_id"], b["bin_id"])
+
+
+def test_analysis_overall_only_data_is_null():
+    body = _analysis(1627720)
+    assert body["bins"] is None and body["aspects"] is None

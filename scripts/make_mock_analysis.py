@@ -1,0 +1,43 @@
+"""analysis mock (명세 3-5): 플레이타임 4구간별 속성 건수.
+
+구간은 mock_lib.playtime_bins로 정한다. reviews mock과 같은 함수를 쓰므로 두 API의 구간이 항상 같다.
+실행 순서: make_mock_game_*.py 다음
+"""
+
+from mock_lib import bin_of, count_aspects, load_game_mock, load_rows, playtime_bins, write_mock
+
+for app_id in (578080, 1627720):
+    game = load_game_mock(app_id)
+    status = game["analysis_status"]
+    out = {
+        "app_id": app_id,
+        "analysis_status": status,
+        "last_published_at": game["last_published_at"],
+        "bins": None,
+        "aspects": None,
+    }
+    if status == "ready":
+        rows = load_rows(app_id)
+        bins = playtime_bins(rows)
+        rows_by_bin = {b["bin_id"]: [] for b in bins}
+        for r in rows:
+            rows_by_bin[bin_of(r["author_playtime_at_review"], bins)].append(r)
+
+        out["bins"] = [{**b, "review_count": len(rows_by_bin[b["bin_id"]])} for b in bins]
+
+        overall = count_aspects(rows)  # 15개, 코드표 순서
+        per_bin = {bin_id: count_aspects(bin_rows) for bin_id, bin_rows in rows_by_bin.items()}
+        aspects = []
+        for i, total in enumerate(overall):
+            aspect_id = total.pop("aspect_id")
+            bin_counts = []
+            for bin_id, counts in per_bin.items():
+                c = dict(counts[i])
+                c.pop("aspect_id")
+                bin_counts.append({"bin_id": bin_id, **c})
+            aspects.append({"aspect_id": aspect_id, "overall": total, "bins": bin_counts})
+        out["aspects"] = aspects
+
+    path = write_mock(app_id, "analysis.json", out)
+    print("wrote", path.relative_to(path.parents[3]), status,
+          None if out["bins"] is None else [(b["bin_id"], b["min_minutes"], b["max_minutes_exclusive"], b["review_count"]) for b in out["bins"]])

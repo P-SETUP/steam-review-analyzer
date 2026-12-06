@@ -4,7 +4,7 @@ from datetime import datetime
 
 from pydantic import BaseModel
 
-from backend.schemas.common import AnalysisStatus, AspectCounts, AspectId, Price
+from backend.schemas.common import AnalysisStatus, AspectCounts, AspectId, BinId, Price
 
 
 class Requirements(BaseModel):
@@ -105,3 +105,33 @@ class BeginnerGuide(BaseModel):
     review_count: int | None  # 120분 미만 범위에서 분석이 끝난 리뷰 수 (aspects가 빈 리뷰 포함)
     aspects: list[BeginnerAspect] | None  # 15개 항상 (0건 포함)
     difficulty_tags: None = None  # v0.8에 난이도 태그가 없어 지금은 항상 null (AI 확인)
+
+
+# ---------- GET /api/games/{app_id}/analysis (명세 3-5) ----------
+
+class AnalysisBin(BaseModel):
+    """플레이타임 구간 하나. 구간 이름(label)은 FE가 경계값으로 만든다."""
+
+    bin_id: BinId
+    min_minutes: int  # 포함
+    max_minutes_exclusive: int | None  # 미포함. 마지막 구간(b4)은 null
+    review_count: int  # 이 구간의 분석 완료 리뷰 수 (aspects가 빈 리뷰 포함)
+
+
+class AspectBinCounts(AspectCounts):
+    bin_id: BinId
+
+
+class AnalysisAspect(BaseModel):
+    aspect_id: AspectId
+    overall: AspectCounts  # 게임 전체
+    bins: list[AspectBinCounts]  # b1~b4 항상 4개
+
+
+class GameAnalysis(BaseModel):
+    app_id: int
+    analysis_status: AnalysisStatus
+    last_published_at: datetime | None
+    # 아래는 데이터 필드. overall_only / not_analyzed면 null
+    bins: list[AnalysisBin] | None  # 항상 4개
+    aspects: list[AnalysisAspect] | None  # 15개 항상 (0건 포함)

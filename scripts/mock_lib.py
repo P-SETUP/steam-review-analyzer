@@ -56,15 +56,27 @@ def count_aspects(rows: list[dict]) -> list[dict]:
     return result
 
 
-def playtime_bins(rows: list[dict]) -> list[dict]:
-    """게임별 플레이타임 상대 4구간 (명세 3-5).
+# 구간 경계를 계산할 때만 빼는 이상치: 플레이타임 하위 1% 미만, 상위 1% 초과
+OUTLIER_LOW_PCT = 0.01
+OUTLIER_HIGH_PCT = 0.99
 
-    경계는 정렬한 플레이타임의 1/4, 2/4, 3/4 위치 값. 구간은 [min, max) 이므로
-    같은 플레이타임 값은 항상 한 구간에만 들어간다.
+
+def playtime_bins(rows: list[dict]) -> list[dict]:
+    """게임별 플레이타임 4구간. 시간 범위를 똑같이 4등분한다 (팀 기존 합의안, 방식은 논의 중).
+
+    1. 양 끝 이상치(하위 1%, 상위 1%)를 뺀 범위 [low, high]를 구한다.
+    2. 그 범위를 같은 시간 폭으로 4등분해 경계 3개를 정한다.
+    3. 이상치는 경계 계산에만 빠진다. b1은 0분부터, b4는 상한 없이(null) 두므로
+       모든 리뷰가 자기 플레이타임에 맞는 구간에 들어간다.
+
+    구간은 [min, max) 이므로 같은 플레이타임 값은 항상 한 구간에만 들어간다.
     """
     pts = sorted(r["author_playtime_at_review"] for r in rows)
     n = len(pts)
-    cuts = [0, pts[n // 4], pts[n // 2], pts[3 * n // 4], None]
+    low = pts[int(OUTLIER_LOW_PCT * n)]
+    high = pts[min(int(OUTLIER_HIGH_PCT * n), n - 1)]
+    width = (high - low) / 4
+    cuts = [0] + [round(low + width * k) for k in (1, 2, 3)] + [None]
     return [
         {"bin_id": f"b{i + 1}", "min_minutes": cuts[i], "max_minutes_exclusive": cuts[i + 1]}
         for i in range(4)

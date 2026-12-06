@@ -7,7 +7,7 @@ from fastapi import APIRouter, Query
 from backend import repository
 from backend.errors import AppError
 from backend.schemas.common import AspectId, ErrorResponse, Sentiment
-from backend.schemas.game import BeginnerGuide, Complaints, GameDetail
+from backend.schemas.game import BeginnerGuide, Complaints, GameAnalysis, GameDetail
 from backend.schemas.review import ReviewPage
 from backend.services import reviews as review_service
 
@@ -46,6 +46,12 @@ def get_complaints(app_id: int):
 def get_beginner_guide(app_id: int):
     """입문 가이드: 플레이타임 120분 미만 리뷰 집계 (명세 3-3)."""
     return repository.get_beginner_guide(app_id)
+
+
+@router.get("/{app_id}/analysis", response_model=GameAnalysis, responses=ERRORS)
+def get_analysis(app_id: int):
+    """플레이타임 4구간별 속성 건수 (명세 3-5). 평가 패턴은 FE가 계산한다."""
+    return repository.get_analysis(app_id)
 
 
 @router.get("/{app_id}/reviews", response_model=ReviewPage, responses=ERRORS)

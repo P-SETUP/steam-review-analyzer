@@ -23,6 +23,10 @@ def get_beginner_guide(app_id: int) -> dict:
     return _read_game_mock(app_id, "beginner-guide.json")
 
 
+def get_analysis(app_id: int) -> dict:
+    return _read_game_mock(app_id, "analysis.json")
+
+
 def get_review_items(app_id: int) -> list[dict]:
     """검색 대상 리뷰 항목 전체 (리뷰 1개 × 속성 1개). 필터·정렬·페이지는 services/reviews.py가 한다."""
     return _read_game_mock(app_id, "reviews.json")
