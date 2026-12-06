@@ -1,0 +1,32 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Python virtual environments
+.venv/
+.venv-*/
+venv/
+env//
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local datasets
+backend/data/*
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+
+# Logs
+*.log

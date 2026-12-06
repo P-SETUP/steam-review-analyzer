@@ -1,0 +1,42 @@
+{
+  "app_id": 578080,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-04T18:15:00+09:00",
+  "top": [
+    {
+      "rank": 1,
+      "aspect_id": "ops",
+      "negative_count": 112,
+      "evaluated_count": 117,
+      "topics": null
+    },
+    {
+      "rank": 2,
+      "aspect_id": "tech",
+      "negative_count": 71,
+      "evaluated_count": 77,
+      "topics": null
+    },
+    {
+      "rank": 3,
+      "aspect_id": "content",
+      "negative_count": 9,
+      "evaluated_count": 11,
+      "topics": null
+    },
+    {
+      "rank": 4,
+      "aspect_id": "price",
+      "negative_count": 32,
+      "evaluated_count": 40,
+      "topics": null
+    },
+    {
+      "rank": 5,
+      "aspect_id": "ui",
+      "negative_count": 8,
+      "evaluated_count": 10,
+      "topics": null
+    }
+  ]
+}
