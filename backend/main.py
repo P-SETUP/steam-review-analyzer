@@ -1,9 +1,10 @@
 
 from fastapi import FastAPI
+from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.config import CORS_ORIGINS
-from backend.errors import AppError, app_error_handler
+from backend.errors import AppError, app_error_handler, validation_error_handler
 from backend.routers import games
 
 # FastAPI 서버 생성
@@ -30,6 +31,7 @@ app.add_middleware(
 
 # AppError를 명세 1-9 형식({"error": {...}})으로 응답
 app.add_exception_handler(AppError, app_error_handler)
+app.add_exception_handler(RequestValidationError, validation_error_handler)
 
 # API 라우터 등록
 app.include_router(games.router)

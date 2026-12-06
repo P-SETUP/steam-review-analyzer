@@ -4,7 +4,7 @@ from datetime import datetime
 
 from pydantic import BaseModel
 
-from backend.schemas.common import AnalysisStatus, AspectId, Price
+from backend.schemas.common import AnalysisStatus, AspectCounts, AspectId, Price
 
 
 class Requirements(BaseModel):
@@ -88,3 +88,20 @@ class Complaints(BaseModel):
     last_published_at: datetime | None
     # 부정률 TOP 최대 5개. overall_only / not_analyzed면 null ([]는 "불만 속성 없음")
     top: list[ComplaintItem] | None
+
+
+# ---------- GET /api/games/{app_id}/beginner-guide (명세 3-3) ----------
+
+class BeginnerAspect(AspectCounts):
+    aspect_id: AspectId
+
+
+class BeginnerGuide(BaseModel):
+    app_id: int
+    analysis_status: AnalysisStatus
+    last_published_at: datetime | None
+    max_playtime_exclusive: int  # 120분 미만 리뷰만 본다
+    # 아래는 데이터 필드. overall_only / not_analyzed면 null
+    review_count: int | None  # 120분 미만 범위에서 분석이 끝난 리뷰 수 (aspects가 빈 리뷰 포함)
+    aspects: list[BeginnerAspect] | None  # 15개 항상 (0건 포함)
+    difficulty_tags: None = None  # v0.8에 난이도 태그가 없어 지금은 항상 null (AI 확인)

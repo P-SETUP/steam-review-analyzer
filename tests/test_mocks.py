@@ -8,21 +8,27 @@ from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
+from pydantic import TypeAdapter
 
 from backend.config import MOCKS_DIR
+from backend.constants import ASPECTS
 from backend.main import app
-from backend.schemas.game import Complaints, GameDetail
+from backend.schemas.game import BeginnerGuide, Complaints, GameDetail
+from backend.schemas.review import ReviewItem
 
 client = TestClient(app)
 
-# mock 파일 종류 → 검사할 응답 모델. 새 API의 schema를 만들면 여기에 한 줄씩 추가한다.
+# mock 파일 종류 → 검사할 모양. 새 API의 schema를 만들면 여기에 한 줄씩 추가한다.
+# reviews.json은 응답 하나가 아니라 "검색 대상 항목 목록"이라 list[ReviewItem]
 MOCK_SCHEMAS = {
     "games/*/game.json": GameDetail,
     "games/*/complaints.json": Complaints,
+    "games/*/beginner-guide.json": BeginnerGuide,
+    "games/*/reviews.json": list[ReviewItem],
 }
 
 # game.json과 상태를 맞춰야 하는 게임별 mock 파일. 새 API를 만들면 여기에 추가한다.
-GAME_SUB_MOCKS = ["complaints.json"]
+GAME_SUB_MOCKS = ["complaints.json", "beginner-guide.json"]
 
 GAME_DIRS = sorted(p.parent for p in MOCKS_DIR.glob("games/*/game.json"))
 
@@ -44,7 +50,7 @@ def _load(path: Path) -> dict:
 @pytest.mark.parametrize("path, model", _mock_files())
 def test_mock_matches_schema(path: Path, model):
     """필드 이름, 타입, 허용 값(aspect_id, analysis_status 등)이 명세와 맞는지."""
-    model.model_validate(_load(path))
+    TypeAdapter(model).validate_python(_load(path))  # 모델이든 list[모델]이든 검사
 
 
 @pytest.mark.parametrize("path", sorted(MOCKS_DIR.glob("games/*/game.json")), ids=lambda p: p.parent.name)
@@ -71,7 +77,12 @@ def test_get_game_ok(app_id: int):
     assert res.json()["app_id"] == app_id
 
 
-@pytest.mark.parametrize("url", ["/api/games/12345", "/api/games/12345/complaints"])
+@pytest.mark.parametrize("url", [
+    "/api/games/12345",
+    "/api/games/12345/complaints",
+    "/api/games/12345/beginner-guide",
+    "/api/games/12345/reviews?aspect_id=tech",
+])
 def test_not_found_uses_error_format(url: str):
     res = client.get(url)
     assert res.status_code == 404
@@ -93,3 +104,95 @@ def test_complaints_overall_only_top_is_null():
 
 def test_get_game_non_number_is_422():
     assert client.get("/api/games/abc").status_code == 422
+
+
+# ---------- beginner-guide ----------
+
+def test_beginner_guide_ready_has_all_15_aspects_in_order():
+    body = client.get("/api/games/578080/beginner-guide").json()
+    assert [a["aspect_id"] for a in body["aspects"]] == list(ASPECTS)
+    for a in body["aspects"]:
+        assert a["evaluated_count"] == a["positive_count"] + a["neutral_count"] + a["negative_count"]
+
+
+def test_beginner_guide_overall_only_data_is_null():
+    body = client.get("/api/games/1627720/beginner-guide").json()
+    assert body["review_count"] is None and body["aspects"] is None
+    assert body["max_playtime_exclusive"] == 120
+
+
+# ---------- reviews ----------
+
+def _reviews(**params) -> dict:
+    res = client.get("/api/games/578080/reviews", params=params)
+    assert res.status_code == 200, res.text
+    return res.json()
+
+
+def test_reviews_default_page():
+    body = _reviews(aspect_id="tech")
+    assert body["page"] == 1 and body["page_size"] == 3
+    assert len(body["items"]) == 3
+    assert all(item["aspect_id"] == "tech" for item in body["items"])
+
+
+def test_reviews_sorted_by_helpful_then_review_id():
+    items = _reviews(aspect_id="ops", page_size=50)["items"]
+    keys = [(i["helpful_votes"], int(i["review_id"])) for i in items]
+    assert keys == sorted(keys, reverse=True)
+
+
+def test_reviews_pages_do_not_overlap():
+    """페이지를 넘겨도 같은 항목이 두 번 나오지 않고, 다 모으면 total과 같다."""
+    total = _reviews(aspect_id="tech")["total"]
+    seen = []
+    for page in range(1, total // 10 + 2):
+        seen += [i["review_id"] for i in _reviews(aspect_id="tech", page=page, page_size=10)["items"]]
+    assert len(seen) == len(set(seen)) == total
+
+
+def test_reviews_page_beyond_last_is_empty_not_error():
+    body = _reviews(aspect_id="tech", page=999)
+    assert body["items"] == [] and body["total"] > 0
+
+
+def test_reviews_filters():
+    neg = _reviews(aspect_id="tech", sentiment="negative", page_size=50)
+    assert all(i["sentiment"] == "negative" for i in neg["items"])
+    b13 = _reviews(aspect_id="tech", bin_ids="b1,b3", page_size=50)
+    assert {i["bin_id"] for i in b13["items"]} <= {"b1", "b3"}
+
+
+def test_reviews_total_matches_complaints_counts():
+    """명세 3-6: total은 같은 조건의 집계 건수와 같다."""
+    for t in client.get("/api/games/578080/complaints").json()["top"]:
+        assert _reviews(aspect_id=t["aspect_id"], sentiment="negative")["total"] == t["negative_count"]
+        assert _reviews(aspect_id=t["aspect_id"])["total"] == t["evaluated_count"]
+
+
+def test_reviews_total_matches_beginner_guide_counts():
+    for a in client.get("/api/games/578080/beginner-guide").json()["aspects"]:
+        assert _reviews(aspect_id=a["aspect_id"], max_playtime_exclusive=120)["total"] == a["evaluated_count"]
+
+
+def test_reviews_overall_only_is_empty():
+    res = client.get("/api/games/1627720/reviews", params={"aspect_id": "story"})
+    assert res.json()["total"] == 0 and res.json()["items"] == []
+    assert res.json()["analysis_status"] == "overall_only"
+
+
+@pytest.mark.parametrize("params", [
+    {},                                                    # aspect_id 없음
+    {"aspect_id": "fun"},                                  # 옛 ID
+    {"aspect_id": "other"},                                # 15개 밖
+    {"aspect_id": "tech", "sentiment": "info"},            # info는 목록에 없음
+    {"aspect_id": "tech", "bin_ids": "b5"},
+    {"aspect_id": "tech", "max_playtime_exclusive": 60},
+    {"aspect_id": "tech", "bin_ids": "b1", "max_playtime_exclusive": 120},
+    {"aspect_id": "tech", "page": 0},
+    {"aspect_id": "tech", "page_size": 51},
+], ids=lambda p: ",".join(f"{k}={v}" for k, v in p.items()) or "no-aspect")
+def test_reviews_invalid_params_are_422_in_error_format(params: dict):
+    res = client.get("/api/games/578080/reviews", params=params)
+    assert res.status_code == 422
+    assert res.json()["error"]["code"] == "INVALID_PARAMETER"
