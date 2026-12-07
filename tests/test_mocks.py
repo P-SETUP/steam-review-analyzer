@@ -184,9 +184,10 @@ def test_reviews_default_page():
     assert all(item["aspect_id"] == "tech" for item in body["items"])
 
 
-def test_reviews_sorted_by_helpful_then_review_id():
+def test_reviews_sorted_by_helpful_then_newest_then_review_id():
+    from datetime import datetime
     items = _reviews(aspect_id="ops", page_size=50)["items"]
-    keys = [(i["helpful_votes"], int(i["review_id"])) for i in items]
+    keys = [(i["helpful_votes"], datetime.fromisoformat(i["created_at"]), int(i["review_id"])) for i in items]
     assert keys == sorted(keys, reverse=True)
 
 
@@ -301,6 +302,35 @@ def test_cautions_are_complaints_top3(app_id: int):
     top = client.get(f"/api/games/{app_id}/complaints").json()["top"]
     pick = lambda xs: [(x["aspect_id"], x["negative_count"], x["evaluated_count"]) for x in xs]
     assert pick(cautions) == pick(top[:3])
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_strengths_follow_interim_rule(app_id: int):
+    """장점 = 주의에 없는 속성 중 긍정률 상위 3개, 평가 10건 이상 (v21 3-2 임시 규칙).
+
+    동점은 평가 건수 많은 순 → aspect_id 순. 순서와 건수까지 analysis 전체 집계와 같아야 한다.
+    """
+    game = client.get(f"/api/games/{app_id}").json()
+    excluded = {c["aspect_id"] for c in game["cautions"]}
+    cands = [{"aspect_id": a["aspect_id"], **a["overall"]} for a in _analysis(app_id)["aspects"]
+             if a["overall"]["evaluated_count"] >= 10 and a["aspect_id"] not in excluded]
+    cands.sort(key=lambda a: (-a["positive_count"] / a["evaluated_count"], -a["evaluated_count"], a["aspect_id"]))
+    pick = lambda xs: [(x["aspect_id"], x["positive_count"], x["evaluated_count"]) for x in xs]
+    assert pick(game["strengths"]) == pick(cands[:3])
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_representative_reviews_match_sentiment(app_id: int):
+    """장점의 대표 리뷰는 그 속성에서 긍정, 주의의 대표 리뷰는 부정으로 라벨된 리뷰여야 한다."""
+    items = _load(MOCKS_DIR / "games" / str(app_id) / "reviews.json")
+    labels = {(i["review_id"], i["aspect_id"]): i for i in items}
+    game = client.get(f"/api/games/{app_id}").json()
+    for key, sentiment in (("strengths", "positive"), ("cautions", "negative")):
+        for x in game[key]:
+            rr = x["representative_review"]
+            item = labels[(rr["review_id"], x["aspect_id"])]
+            assert item["sentiment"] == sentiment, (key, x["aspect_id"])
+            assert rr["evidence"] == item["evidence"] and rr["text"] == item["text"]
 
 
 # ---------- recommendations ----------
@@ -558,3 +588,32 @@ def test_recommendations_give_varied_ranks_with_synthetic_games():
     # 싱글플레이 게임은 multiplayer 평가가 0건 → 비선호로 고르면 순위 null
     items = _recommend("story,art", "multiplayer,price")["items"]
     assert next(i for i in items if i["app_id"] == PATTERN_GAME)["rank"] is None
+
+
+# ---------- 리뷰 선정 규칙이 mock에 그대로 적용됐는지 (review_selection) ----------
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_representative_review_is_top_of_review_list(app_id: int):
+    """대표 리뷰 = 같은 속성·감성으로 리뷰 목록을 열었을 때 첫 번째 리뷰 (같은 정렬 규칙).
+
+    사람이 고른 리뷰가 아니라 규칙으로 고른 리뷰인지 확인한다.
+    """
+    game = client.get(f"/api/games/{app_id}").json()
+    for key, sentiment in (("strengths", "positive"), ("cautions", "negative")):
+        for x in game[key]:
+            top = _reviews(app_id, aspect_id=x["aspect_id"], sentiment=sentiment, page_size=1)["items"][0]
+            assert x["representative_review"]["review_id"] == top["review_id"], (key, x["aspect_id"])
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_helpful_reviews_have_most_votes(app_id: int):
+    """가장 유용한 리뷰의 도움됨 수 ≥ 같은 추천 여부의 어떤 라벨 리뷰보다도 많거나 같다."""
+    game = client.get(f"/api/games/{app_id}").json()
+    items = _load(MOCKS_DIR / "games" / str(app_id) / "reviews.json")
+    for key, up in (("recommended", True), ("not_recommended", False)):
+        votes = [i["helpful_votes"] for i in items if i["steam_recommended"] == up]
+        picked = game["helpful_reviews"][key]
+        if picked is None:
+            assert not votes
+        else:
+            assert picked["helpful_votes"] >= max(votes, default=0), key

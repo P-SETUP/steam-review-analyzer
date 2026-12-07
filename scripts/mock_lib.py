@@ -15,6 +15,7 @@ sys.path.insert(0, str(REPO))
 from backend.constants import ASPECTS, KST, LABEL_TO_SENTIMENT  # noqa: E402
 
 import synthetic_games  # noqa: E402  (같은 scripts/ 폴더)
+from backend.services.review_selection import has_label, most_helpful  # noqa: E402
 
 BACKEND = REPO / "backend"
 DATA_FILE = BACKEND / "data" / "reviews_labeled.json"
@@ -91,6 +92,51 @@ def strength_ranking(rows: list[dict], exclude: list[str]) -> list[dict]:
     items = [a for a in count_aspects(rows) if a["evaluated_count"] >= MIN_EVALUATED and a["aspect_id"] not in exclude]
     items.sort(key=lambda a: (-a["positive_count"] / a["evaluated_count"], -a["evaluated_count"], a["aspect_id"]))
     return items
+
+
+SENTIMENT_TO_LABEL = {v: k for k, v in LABEL_TO_SENTIMENT.items()}
+
+
+def representative_review(rows: list[dict], aspect_id: str, sentiment: str) -> dict | None:
+    """장점·주의의 대표 리뷰: 그 속성에 그 감성 라벨이 붙은 리뷰 중 선정 규칙(backend review_selection)으로 1건."""
+    r = most_helpful(rows, has_label(aspect_id, SENTIMENT_TO_LABEL[sentiment]))
+    if r is None:
+        return None
+    a = next(a for a in r["aspects"] if a["code"] == aspect_id and a["label"] == SENTIMENT_TO_LABEL[sentiment])
+    return {"review_id": r["recommendationid"], "text": r["review"], "evidence": a["evidence"],
+            "playtime_at_review_minutes": r["author_playtime_at_review"], "helpful_votes": r["votes_up"]}
+
+
+def helpful_review(rows: list[dict], voted_up: bool) -> dict | None:
+    """가장 유용한 리뷰: 추천(또는 비추천) 리뷰 중 선정 규칙(backend review_selection)으로 1건."""
+    r = most_helpful(rows, lambda r: r["voted_up"] == voted_up)
+    if r is None:
+        return None
+    return {"review_id": r["recommendationid"], "text": r["review"], "helpful_votes": r["votes_up"],
+            "playtime_at_review_minutes": r["author_playtime_at_review"]}
+
+
+def strengths_and_cautions(rows: list[dict], summaries: dict[str, str]) -> tuple[list[dict], list[dict]]:
+    """장점 3·주의 3 (v21 임시 규칙). 속성·건수·대표 리뷰는 모두 규칙으로 정하고, summary 문구만 summaries에서 가져온다.
+
+    summaries에 없는 속성이 뽑히면 멈춘다 (데이터가 바뀌어 순위가 달라졌다는 뜻이므로 문구를 새로 써야 함).
+    """
+    cautions_src = complaint_ranking(rows)[:3]
+    strengths_src = strength_ranking(rows, [a["aspect_id"] for a in cautions_src])[:3]
+    picked = [a["aspect_id"] for a in cautions_src + strengths_src]
+    missing = [code for code in picked if code not in summaries]
+    assert not missing, f"뽑힌 속성 {picked} 중 문구가 없는 속성: {missing}"
+    cautions = [
+        {"aspect_id": a["aspect_id"], "negative_count": a["negative_count"], "evaluated_count": a["evaluated_count"],
+         "summary": summaries[a["aspect_id"]], "representative_review": representative_review(rows, a["aspect_id"], "negative")}
+        for a in cautions_src
+    ]
+    strengths = [
+        {"aspect_id": a["aspect_id"], "positive_count": a["positive_count"], "evaluated_count": a["evaluated_count"],
+         "summary": summaries[a["aspect_id"]], "representative_review": representative_review(rows, a["aspect_id"], "positive")}
+        for a in strengths_src
+    ]
+    return strengths, cautions
 
 
 # 구간 경계를 계산할 때만 빼는 이상치: 플레이타임 하위 1% 미만, 상위 1% 초과

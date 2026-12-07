@@ -2,15 +2,14 @@
 
 실제 게임 mock과 달리 사람이 고르는 부분이 없다. 모두 규칙으로 정한다.
 - 주의 = 불만 순위 앞 3개, 장점 = 주의를 뺀 긍정률 순위 앞 3개 (둘 다 v21 임시 규칙, mock_lib)
-- 대표 리뷰 = 그 속성·감성 리뷰 중 도움됨 수가 가장 많은 것 (reviews 정렬과 같은 규칙)
-- 가장 유용한 리뷰 = 추천·비추천 각각 도움됨 수가 가장 많은 것
+- 대표 리뷰·가장 유용한 리뷰 = backend/services/review_selection.py 규칙 (실제 게임·실데이터와 같은 함수)
 - 게임 소개(headline, description)는 리뷰 평가가 아니라 게임 자체를 소개하는 문장 (v21 3-2)
 
 실행 순서: make_mock_test_games.py 다음, beginner-guide·analysis·reviews·complaints 스크립트 전
 """
 
-from mock_lib import (ASPECTS, LABEL_TO_SENTIMENT, bin_of, complaint_ranking, load_rows, playtime_bins,
-                      strength_ranking, write_mock)  # mock_lib가 import 경로를 잡으므로 먼저
+from mock_lib import (ASPECTS, bin_of, helpful_review, load_rows, playtime_bins, strengths_and_cautions,
+                      write_mock)  # mock_lib가 import 경로를 잡으므로 먼저
 
 import synthetic_games  # noqa: E402
 
@@ -49,26 +48,6 @@ GAMES = {
 assert set(GAMES) == set(synthetic_games.GAMES)
 
 
-def by_helpful(rows: list[dict]) -> list[dict]:
-    """도움됨 수 많은 순 → review_id 큰 순 (services/reviews.py와 같은 정렬)."""
-    return sorted(rows, key=lambda r: (r["votes_up"], int(r["recommendationid"])), reverse=True)
-
-
-def representative(rows: list[dict], code: str, sentiment: str) -> dict:
-    for r in by_helpful(rows):
-        a = next((a for a in r["aspects"] if a["code"] == code and LABEL_TO_SENTIMENT[a["label"]] == sentiment), None)
-        if a:
-            return {"review_id": r["recommendationid"], "text": r["review"], "evidence": a["evidence"],
-                    "playtime_at_review_minutes": r["author_playtime_at_review"], "helpful_votes": r["votes_up"]}
-    raise ValueError((code, sentiment))
-
-
-def helpful(rows: list[dict], voted_up: bool) -> dict | None:
-    r = next((r for r in by_helpful(rows) if r["voted_up"] == voted_up), None)
-    return None if r is None else {"review_id": r["recommendationid"], "text": r["review"],
-                                   "helpful_votes": r["votes_up"], "playtime_at_review_minutes": r["author_playtime_at_review"]}
-
-
 for app_id, info in GAMES.items():
     rows = load_rows(app_id)
 
@@ -78,18 +57,12 @@ for app_id, info in GAMES.items():
     wrong = [r["recommendationid"] for r in rows if bin_of(r["author_playtime_at_review"], bins) != expected[r["recommendationid"]]]
     assert not wrong, f"{app_id}: 의도와 다른 구간에 들어간 리뷰 {len(wrong)}개. SEGMENTS 범위를 조정할 것 {bins}"
 
-    cautions = [
-        {"aspect_id": a["aspect_id"], "negative_count": a["negative_count"], "evaluated_count": a["evaluated_count"],
-         "summary": f"[테스트] {ASPECTS[a['aspect_id']]['name']}에 대한 불만이 많아요.",
-         "representative_review": representative(rows, a["aspect_id"], "negative")}
-        for a in complaint_ranking(rows)[:3]
-    ]
-    strengths = [
-        {"aspect_id": a["aspect_id"], "positive_count": a["positive_count"], "evaluated_count": a["evaluated_count"],
-         "summary": f"[테스트] {ASPECTS[a['aspect_id']]['name']}에 대한 긍정 평가가 많아요.",
-         "representative_review": representative(rows, a["aspect_id"], "positive")}
-        for a in strength_ranking(rows, [c["aspect_id"] for c in cautions])[:3]
-    ]
+    # 문구는 역할(장점/주의)에 따라 다른 틀을 쓴다. 속성·건수·대표 리뷰는 mock_lib 규칙
+    strengths, cautions = strengths_and_cautions(rows, {code: "" for code in ASPECTS})
+    for x in strengths:
+        x["summary"] = f"[테스트] {ASPECTS[x['aspect_id']]['name']}에 대한 긍정 평가가 많아요."
+    for x in cautions:
+        x["summary"] = f"[테스트] {ASPECTS[x['aspect_id']]['name']}에 대한 불만이 많아요."
     game = {
         "app_id": app_id,
         "analysis_status": "ready",
@@ -107,7 +80,7 @@ for app_id, info in GAMES.items():
         "description": info["description"],
         "strengths": strengths,
         "cautions": cautions,
-        "helpful_reviews": {"recommended": helpful(rows, True), "not_recommended": helpful(rows, False)},
+        "helpful_reviews": {"recommended": helpful_review(rows, True), "not_recommended": helpful_review(rows, False)},
     }
     path = write_mock(app_id, "game.json", game)
     print("wrote", path.relative_to(path.parents[3]), len(rows), "reviews",

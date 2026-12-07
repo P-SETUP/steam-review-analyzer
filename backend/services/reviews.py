@@ -3,6 +3,8 @@
 mock이든 실데이터든 repository가 주는 "항목 전체"에 같은 규칙을 적용한다.
 """
 
+from datetime import datetime
+
 from backend import repository
 
 
@@ -35,8 +37,12 @@ def search_reviews(
         and (max_playtime_exclusive is None or item["playtime_at_review_minutes"] < max_playtime_exclusive)
     ]
 
-    # 도움됨 수 내림차순 → review_id 내림차순. 동점 순서를 고정해야 페이지를 넘길 때 중복·누락이 없다.
-    items.sort(key=lambda item: (item["helpful_votes"], int(item["review_id"])), reverse=True)
+    # 도움됨 수 많은 순 → 최신 순 → review_id 큰 순. 대표 리뷰 선정 규칙(review_selection)과 같은 순서다.
+    # 동점 순서를 끝까지 고정해야 페이지를 넘길 때 중복·누락이 없다.
+    items.sort(
+        key=lambda item: (item["helpful_votes"], datetime.fromisoformat(item["created_at"]), int(item["review_id"])),
+        reverse=True,
+    )
 
     start = (page - 1) * page_size
     return {**result, "total": len(items), "items": items[start:start + page_size]}

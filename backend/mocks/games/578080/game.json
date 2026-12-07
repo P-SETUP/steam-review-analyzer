@@ -24,22 +24,52 @@
     "minimum": "Windows 10 64비트 / Intel Core i5-4430 / 8GB RAM / GTX 960 2GB",
     "recommended": "Windows 10 64비트 / Intel Core i5-6600K / 16GB RAM / GTX 1060 3GB"
   },
-  "headline": "현실감 있는 총격전은 인정받지만, 핵·운영 불만이 큰 배틀로얄",
-  "description": "100명이 한 맵에서 끝까지 살아남는 배틀로얄 슈팅 게임이에요. 그래픽과 사실적인 전투는 좋은 평가를 받지만, 핵 대응·운영과 최적화에 대한 불만이 많아요.",
+  "headline": "최대 100명이 한 섬에 떨어져 마지막 생존자를 가리는 배틀로얄 슈팅 게임",
+  "description": "낙하산으로 섬에 내려 무기와 장비를 모으고, 점점 좁아지는 안전 구역 안에서 다른 플레이어와 싸우며 끝까지 살아남는 게임이에요. 혼자 또는 친구들과 팀을 이뤄 플레이할 수 있어요.",
   "strengths": [
     {
       "aspect_id": "art",
       "positive_count": 12,
       "evaluated_count": 16,
-      "summary": "사실적인 그래픽과 총기 표현을 좋게 보는 리뷰가 많아요.",
+      "summary": "사실적인 그래픽과 배경 표현을 좋게 보는 리뷰가 많아요.",
       "representative_review": {
-        "review_id": "233420217",
-        "text": "이 게임은 일단 핵이 많고 고인물이 많아서 힘든데 고퀄리티 총게임 이니 고사양 이 여서 글카 2080이라도 끼면 좋을것 같아요\r\n",
+        "review_id": "235519346",
+        "text": "초보들은 그냥 즐겜해야한다 생각해야 하지만 그래도 재밌어요. 모바일 배그랑은 약간 뭐라하지? 좀 화질 같은거나 그런게 제 스타일이에요. 추천!",
         "evidence": [
-          "고퀄리티 총게임"
+          "좀 화질 같은거나 그런게 제 스타일이에요"
         ],
-        "playtime_at_review_minutes": 1735,
+        "playtime_at_review_minutes": 1670,
         "helpful_votes": 0
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 6,
+      "evaluated_count": 11,
+      "summary": "한 번 죽으면 끝나는 생존 규칙이 주는 긴장감을 좋게 보는 의견이 있어요.",
+      "representative_review": {
+        "review_id": "234753746",
+        "text": "매칭빨리잡히고 가끔 병크로 잘하는 사람만나면 벽느껴지는데, 그 벽 부수고 나면 재밌음.\r\n첨엔 어려워서 잘 안하다가 친구들이랑 하다보니 콜옵이랑 레식느낌나면서도 생존하는 맛이 있어서 즐겁게함.",
+        "evidence": [
+          "생존하는 맛이 있어서 즐겁게함"
+        ],
+        "playtime_at_review_minutes": 8005,
+        "helpful_votes": 1
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "positive_count": 15,
+      "evaluated_count": 34,
+      "summary": "처음엔 어렵지만 익숙해지면 할 만하다는 의견이 있어요.",
+      "representative_review": {
+        "review_id": "234753746",
+        "text": "매칭빨리잡히고 가끔 병크로 잘하는 사람만나면 벽느껴지는데, 그 벽 부수고 나면 재밌음.\r\n첨엔 어려워서 잘 안하다가 친구들이랑 하다보니 콜옵이랑 레식느낌나면서도 생존하는 맛이 있어서 즐겁게함.",
+        "evidence": [
+          "첨엔 어려워서 잘 안하다가"
+        ],
+        "playtime_at_review_minutes": 8005,
+        "helpful_votes": 1
       }
     }
   ],
@@ -50,13 +80,13 @@
       "evaluated_count": 117,
       "summary": "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요.",
       "representative_review": {
-        "review_id": "227369601",
-        "text": "해킹 계정 복구 이후 2번 연속으로 \"비정상적인 행위\",\"부정행위/불법프로그램 이용\" 으로 연속으로 정지 먹은 사람입니다.\n고객지원 문의 해봤자 조사 하는 중이다 기다려라 라는 제스처만 취할 뿐 아무 대응도 없는 게임입니다.\n\n이번 정지도 문의는 넣었으나 별 기대도 안하는 상태입니다.",
+        "review_id": "235525436",
+        "text": "방플 해도 규제안하는 ㅂ^게임 절대 안하겠습니다 토나오네",
         "evidence": [
-          "아무 대응도 없는 게임입니다"
+          "방플 해도 규제안하는"
         ],
-        "playtime_at_review_minutes": 38989,
-        "helpful_votes": 16
+        "playtime_at_review_minutes": 4144,
+        "helpful_votes": 181
       }
     },
     {
@@ -65,13 +95,13 @@
       "evaluated_count": 77,
       "summary": "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요.",
       "representative_review": {
-        "review_id": "209027814",
-        "text": "자꾸 안티치트때문이라 뜨고 지웠다 깔아도 손상된 파일이있다는데 어떻게 해야하나요?",
+        "review_id": "218631677",
+        "text": "이 게임 보다 사양 높은 게임도 잘 돌아가는데 이게임 만 컴이 재부팅 되면 뭐 어쩌자는거냐  그지같은 색히야",
         "evidence": [
-          "자꾸 안티치트때문이라 뜨고"
+          "이게임 만 컴이 재부팅 되면"
         ],
-        "playtime_at_review_minutes": 5177,
-        "helpful_votes": 4
+        "playtime_at_review_minutes": 243,
+        "helpful_votes": 8
       }
     },
     {
@@ -92,16 +122,16 @@
   ],
   "helpful_reviews": {
     "recommended": {
-      "review_id": "230208031",
-      "text": "정말 잘 만든 게임.\r\n가끔씩 해서 그런가 실력이 안늘음.\r\n솔로 사녹은 진짜 공포게임",
-      "helpful_votes": 8,
-      "playtime_at_review_minutes": 14560
+      "review_id": "232310352",
+      "text": "처음 나왔을 때가 고딩이였네요. 용돈 모아서 유료게임 처음으로 사보고, 친구들과 즐겁게 하던 기억이 있습니다.\r\n근데 이 등신들은 아직도 핵을 못잡고 있네요.",
+      "helpful_votes": 33,
+      "playtime_at_review_minutes": 18932
     },
     "not_recommended": {
-      "review_id": "227369601",
-      "text": "해킹 계정 복구 이후 2번 연속으로 \"비정상적인 행위\",\"부정행위/불법프로그램 이용\" 으로 연속으로 정지 먹은 사람입니다.\n고객지원 문의 해봤자 조사 하는 중이다 기다려라 라는 제스처만 취할 뿐 아무 대응도 없는 게임입니다.\n\n이번 정지도 문의는 넣었으나 별 기대도 안하는 상태입니다.",
-      "helpful_votes": 16,
-      "playtime_at_review_minutes": 38989
+      "review_id": "235525436",
+      "text": "방플 해도 규제안하는 ㅂ^게임 절대 안하겠습니다 토나오네",
+      "helpful_votes": 181,
+      "playtime_at_review_minutes": 4144
     }
   }
 }

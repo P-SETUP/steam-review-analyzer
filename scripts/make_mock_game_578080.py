@@ -1,51 +1,35 @@
-import json, collections, sys
-from pathlib import Path
-REPO = Path(__file__).resolve().parent.parent  # scripts/의 상위 = 저장소 최상위
-sys.path.insert(0, str(REPO))
-from backend.constants import LABEL_TO_SENTIMENT as L
-from mock_lib import complaint_ranking  # 같은 scripts/ 폴더
+"""배틀그라운드(578080) game.json. 리뷰는 실제 더미 데이터(reference_v08).
 
-ROOT = REPO / "backend"
-rows = [r for r in json.load(open(f"{ROOT}/data/reviews_labeled.json", encoding="utf-8")) if r["appid"] == 578080]
-by_id = {r["recommendationid"]: r for r in rows}
-cnt = collections.defaultdict(collections.Counter)
-for r in rows:
-    for a in r["aspects"]:
-        cnt[a["code"]][L[a["label"]]] += 1
+사람이 쓰는 것은 게임 기본 정보·게임 소개 문장·장점/주의 summary 문구뿐이다.
+- 장점·주의 속성과 건수: mock_lib.strengths_and_cautions (v21 임시 규칙)
+- 대표 리뷰·가장 유용한 리뷰: backend/services/review_selection.py 규칙 (실데이터와 같은 함수)
+- 게임 소개(headline, description): 리뷰 평가가 아니라 게임 자체를 소개하는 문장 (v21 3-2).
+  실제 서비스에서는 LLM이 미리 생성해 저장한다. 지금은 자리를 채우는 예시 문장이다.
 
-def ev(code):
-    c = cnt[code]; return c["positive"] + c["neutral"] + c["negative"]
+실행 순서: 가장 먼저 (beginner-guide·analysis·reviews·complaints 스크립트 전)
+"""
 
-def rep(rid, code, sentiment=None):
-    """sentiment를 주면 그 감성의 근거를 쓴다 (주의는 negative)."""
-    r = by_id[rid]
-    a = next(a for a in r["aspects"] if a["code"] == code and sentiment in (None, L[a["label"]]))
-    return {"review_id": rid, "text": r["review"], "evidence": a["evidence"],
-            "playtime_at_review_minutes": r["author_playtime_at_review"], "helpful_votes": r["votes_up"]}
+from mock_lib import helpful_review, load_rows, strengths_and_cautions, write_mock
 
-def helpful(rid, up):
-    r = by_id[rid]; assert r["voted_up"] == up, (rid, r["voted_up"])
-    return {"review_id": rid, "text": r["review"], "helpful_votes": r["votes_up"],
-            "playtime_at_review_minutes": r["author_playtime_at_review"]}
+APP = 578080
 
-def caution(code, rid, summary):
-    return {"aspect_id": code, "negative_count": cnt[code]["negative"], "evaluated_count": ev(code),
-            "summary": summary, "representative_review": rep(rid, code, "negative")}
-
-# 주의 = 불만 순위(complaints와 같은 규칙)의 앞 3개. 팀 협의 전 임시 규칙.
-# 어떤 속성이 뽑힐지는 계산으로 정하고, 문구와 대표 리뷰만 사람이 쓴다.
-# 데이터가 바뀌어 TOP 3가 달라지면 아래 assert가 실패하므로 CAUTION_TEXT를 고친다.
-CAUTION_TEXT = {  # aspect_id: (대표 리뷰 id, summary)
-    "ops": ("227369601", "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요."),
-    "tech": ("209027814", "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요."),
-    "content": ("235130506", "아케이드·캐주얼 모드의 판수·시간 제한을 풀어 달라는 의견이 있어요."),
+# summary 문구: 속성별. 뽑히는 속성이 바뀌면 strengths_and_cautions가 멈추므로 그때 추가한다.
+SUMMARIES = {
+    # 주의
+    "ops": "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요.",
+    "tech": "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요.",
+    "content": "아케이드·캐주얼 모드의 판수·시간 제한을 풀어 달라는 의견이 있어요.",
+    # 장점 (최소 긍정률 미적용이라 difficulty는 긍정 44%)
+    "art": "사실적인 그래픽과 배경 표현을 좋게 보는 리뷰가 많아요.",
+    "rules": "한 번 죽으면 끝나는 생존 규칙이 주는 긴장감을 좋게 보는 의견이 있어요.",
+    "difficulty": "처음엔 어렵지만 익숙해지면 할 만하다는 의견이 있어요.",
 }
-top3 = [a["aspect_id"] for a in complaint_ranking(rows)[:3]]
-assert set(top3) == set(CAUTION_TEXT), f"불만 TOP 3가 {top3}로 바뀜. CAUTION_TEXT를 고칠 것"
-cautions = [caution(c, *CAUTION_TEXT[c]) for c in top3]
+
+rows = load_rows(APP)
+strengths, cautions = strengths_and_cautions(rows, SUMMARIES)
 
 game = {
-    "app_id": 578080,
+    "app_id": APP,
     "analysis_status": "ready",
     "last_published_at": "2026-12-04T18:15:00+09:00",
     "name_ko": "배틀그라운드",
@@ -60,20 +44,17 @@ game = {
         "minimum": "Windows 10 64비트 / Intel Core i5-4430 / 8GB RAM / GTX 960 2GB",
         "recommended": "Windows 10 64비트 / Intel Core i5-6600K / 16GB RAM / GTX 1060 3GB",
     },
-    "headline": "현실감 있는 총격전은 인정받지만, 핵·운영 불만이 큰 배틀로얄",
-    "description": "100명이 한 맵에서 끝까지 살아남는 배틀로얄 슈팅 게임이에요. 그래픽과 사실적인 전투는 좋은 평가를 받지만, 핵 대응·운영과 최적화에 대한 불만이 많아요.",
-    "strengths": [{
-        "aspect_id": "art", "positive_count": cnt["art"]["positive"], "evaluated_count": ev("art"),
-        "summary": "사실적인 그래픽과 총기 표현을 좋게 보는 리뷰가 많아요.",
-        "representative_review": rep("233420217", "art"),
-    }],
+    "headline": "최대 100명이 한 섬에 떨어져 마지막 생존자를 가리는 배틀로얄 슈팅 게임",
+    "description": "낙하산으로 섬에 내려 무기와 장비를 모으고, 점점 좁아지는 안전 구역 안에서 다른 플레이어와 싸우며 끝까지 살아남는 게임이에요. 혼자 또는 친구들과 팀을 이뤄 플레이할 수 있어요.",
+    "strengths": strengths,
     "cautions": cautions,
     "helpful_reviews": {
-        "recommended": helpful("230208031", True),
-        "not_recommended": helpful("227369601", False),
+        "recommended": helpful_review(rows, True),
+        "not_recommended": helpful_review(rows, False),
     },
 }
-out = f"{ROOT}/mocks/games/578080/game.json"
-with open(out, "w", encoding="utf-8") as f:
-    json.dump(game, f, ensure_ascii=False, indent=2); f.write("\n")
-print("wrote", out)
+path = write_mock(APP, "game.json", game)
+print("wrote", path.relative_to(path.parents[3]),
+      "strengths", [(s["aspect_id"], s["representative_review"]["review_id"]) for s in strengths],
+      "cautions", [(c["aspect_id"], c["representative_review"]["review_id"]) for c in cautions],
+      "helpful", {k: v and (v["review_id"], v["helpful_votes"]) for k, v in game["helpful_reviews"].items()})
