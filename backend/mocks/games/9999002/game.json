@@ -1,0 +1,30 @@
+{
+  "app_id": 9999002,
+  "analysis_status": "not_analyzed",
+  "last_published_at": null,
+  "name_ko": "[테스트] 아직 분석하지 않은 게임",
+  "name_en": "[TEST] Not Analyzed",
+  "image_url": "https://placehold.co/460x215?text=TEST",
+  "genres": [
+    "테스트"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 10000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "테스트용 최소 사양",
+    "recommended": null
+  },
+  "headline": null,
+  "description": null,
+  "strengths": null,
+  "cautions": null,
+  "helpful_reviews": null
+}

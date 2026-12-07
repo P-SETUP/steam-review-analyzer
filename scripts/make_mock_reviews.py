@@ -6,12 +6,12 @@ reviews는 쿼리(aspect_id, sentiment, bin_ids, page …)에 따라 응답이 �
 - 감성 평가 항목만 넣는다. info(기타)와 other는 목록에 나오지 않는다.
 - overall_only / not_analyzed 게임은 상세 데이터가 없으므로 [].
 
-실행 순서: make_mock_game_*.py 다음
+실행 순서: make_mock_game_*.py, make_mock_test_games.py 다음
 """
 
-from mock_lib import LABEL_TO_SENTIMENT, bin_of, load_game_mock, load_rows, playtime_bins, to_kst, write_mock
+from mock_lib import LABEL_TO_SENTIMENT, bin_of, game_ids, load_game_mock, load_rows, playtime_bins, to_kst, write_mock
 
-for app_id in (578080, 1627720):
+for app_id in game_ids():
     items = []
     if load_game_mock(app_id)["analysis_status"] == "ready":
         rows = load_rows(app_id)

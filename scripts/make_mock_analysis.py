@@ -1,12 +1,12 @@
 """analysis mock (명세 3-5): 플레이타임 4구간별 속성 건수.
 
 구간은 mock_lib.playtime_bins로 정한다. reviews mock과 같은 함수를 쓰므로 두 API의 구간이 항상 같다.
-실행 순서: make_mock_game_*.py 다음
+실행 순서: make_mock_game_*.py, make_mock_test_games.py 다음
 """
 
-from mock_lib import bin_of, count_aspects, load_game_mock, load_rows, playtime_bins, write_mock
+from mock_lib import bin_of, count_aspects, game_ids, load_game_mock, load_rows, playtime_bins, write_mock
 
-for app_id in (578080, 1627720):
+for app_id in game_ids():
     game = load_game_mock(app_id)
     status = game["analysis_status"]
     out = {

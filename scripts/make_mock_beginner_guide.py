@@ -1,13 +1,13 @@
 """beginner-guide mock (명세 3-3): 리뷰 작성 당시 플레이타임 120분 미만 리뷰만 집계.
 
-실행 순서: make_mock_game_*.py 다음 (game.json의 상태와 시각을 가져온다)
+실행 순서: make_mock_game_*.py, make_mock_test_games.py 다음 (game.json의 상태와 시각을 가져온다)
 """
 
-from mock_lib import count_aspects, load_game_mock, load_rows, write_mock
+from mock_lib import count_aspects, game_ids, load_game_mock, load_rows, write_mock
 
 MAX_PLAYTIME_EXCLUSIVE = 120
 
-for app_id in (578080, 1627720):
+for app_id in game_ids():
     game = load_game_mock(app_id)
     status = game["analysis_status"]
     out = {
