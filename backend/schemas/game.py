@@ -60,7 +60,7 @@ class GameDetail(BaseModel):
     genres: list[str]
     play_modes: list[str]
     price: Price
-    korean_supported: bool
+    korean_supported: bool  # Steam 지원 언어에 한국어가 있으면(인터페이스·자막·음성 중 하나라도) true
     gamepad_support: bool
     requirements: Requirements
 

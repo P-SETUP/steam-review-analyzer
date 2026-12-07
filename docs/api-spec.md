@@ -204,6 +204,8 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 - 점수를 낼 수 없으면 `rank`와 `score`가 `null`이다. 정렬은 순위가 있는 게임을 먼저 두고, 순위가 없는 게임을 뒤에 둔다. (제안)
 - 점수 계산식, 결측·최소 건수, 동점 처리는 **협의**다. 정해지기 전에는 v21 3-1의 임시식을 쓴다.
 - 평가 0건인 속성은 점수에 넣지 않는다(v21 3-1). 그다음 처리(가중치 재배분 / 순위 제외)는 **협의**다. 합의 전 임시 구현에서는 `rank`·`score`를 `null`로 둔다.
+- **현재 임시 구현 (mock):** 선택 4속성 중 하나라도 평가 0건이면 `rank`·`score`는 `null`이다. 최소 평가 건수(1-5의 10건)는 아직 점수에 적용하지 않는다. `score`는 소수 첫째 자리로 반올림하고, 순위는 반올림 전 점수로 정한다. 동점이면 `app_id`가 작은 게임이 앞이다(v21 HTML과 같음). `rank`는 1부터 빈 번호 없이 매긴다.
+- `aspects`의 순서는 선호1, 선호2, 비선호1, 비선호2이다.
 - 함께 정해야 할 것: "평가 없음"과 "해당 없음"을 구분할지 여부. 예를 들어 비선호로 `multiplayer`를 고르면 싱글플레이 게임은 평가가 0건이라 순위에서 모두 빠질 수 있다. (v0.8 "남은 결정"의 해당 없음 표시와 같은 문제)
 
 ### 3-2. GET /api/games/{app_id}
@@ -236,11 +238,18 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 }
 ```
 
-- `korean_supported`: 한국어 지원 여부만 준다. 인터페이스·자막·음성을 나눌 수 있는지는 Steam 데이터를 확인한 뒤에 정한다. (FE 확인)
+- `korean_supported`: 한국어 지원 여부(true/false) **하나만** 준다. Steam 상점의 지원 언어에 한국어가 있으면(인터페이스·자막·음성 중 하나라도) `true`다. 인터페이스·자막·음성을 나눈 값은 주지 않는다. v20 HTML도 지원 여부만 보여 준다. (BE 결정)
 - `headline`과 `description`은 LLM으로 미리 생성해 저장한 문장이다. 생성 흐름은 AI와 협의한다.
 - 게임 기본 정보(이름·이미지·가격·장르·플레이 방식·사양·지원 언어)는 **AI 수집 단계에서 전달받는 방향으로 확인 중**이다. 장르 표기(Steam 장르를 그대로 쓸지, 예: "힐링")와 사양 형식도 함께 확인한다. (AI 확인)
 - 장점·주의 선정 기준과 `summary` 문구를 만드는 주체는 **협의**다. 정해지기 전에는 v21 임시 규칙을 쓴다.
+  - **현재 임시 규칙 (mock):** 주의 = complaints 순위의 앞 3개(부정률 순, 평가 10건 이상). 장점 = 주의에 없는 속성 중 긍정률 상위 3개(평가 10건 이상). 동점은 둘 다 평가 건수 많은 순 → `aspect_id` 순이다. 최소 긍정률·부정률은 아직 적용하지 않아서, 긍정률이 50% 미만인 속성도 장점이 될 수 있다(예: 배틀그라운드 `difficulty` 44%).
 - `representative_review`와 `helpful_reviews`의 각 항목은 해당 리뷰가 없으면 `null`이다.
+- **리뷰 선정 규칙 (확정, 사람이 고르지 않음):** `helpful_reviews`(추천·비추천 각 1건)와 `representative_review`(그 속성에 긍정 또는 부정 라벨이 붙은 리뷰 중 1건)는 같은 규칙으로 고른다. mock과 실데이터가 같은 코드(`backend/services/review_selection.py`)를 쓴다.
+  1. Steam 도움됨 수(`votes_up`)가 많은 순
+  2. 명확하게 쓸 수 없는 리뷰만 뺀다: 빈 리뷰(마크업·공백뿐), 중복 리뷰(같은 게임에 같은 내용이면 가장 먼저 쓴 1건만 남김), 링크가 있는 스팸·광고. 삭제된 리뷰는 수집 데이터에 오지 않는다.
+  3. 욕설이 있다는 이유만으로는 빼지 않는다.
+  4. 남은 리뷰 중 도움됨 수가 가장 많은 1건. 동률이면 최신 리뷰, 그래도 같으면 `review_id`가 큰 쪽.
+  - 그래서 대표 리뷰는 같은 속성·감성으로 `/reviews`를 열었을 때의 첫 리뷰와 같다(3-6 정렬과 같은 순서).
 - 분석 상태별 응답은 1-7을 따른다. 없는 게임은 404를 반환한다.
 
 ### 3-3. GET /api/games/{app_id}/beginner-guide
@@ -346,7 +355,7 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 ```
 
 - `total`은 같은 조건의 집계 건수와 같다.
-- 정렬: 도움됨 수 내림차순 → `review_id` 내림차순. 동점 순서를 고정해서 페이지를 넘길 때 같은 리뷰가 두 번 나오지 않게 한다.
+- 정렬: 도움됨 수 내림차순 → 작성 시각 최신순 → `review_id` 내림차순. 동점 순서를 고정해서 페이지를 넘길 때 같은 리뷰가 두 번 나오지 않게 한다. 3-2의 리뷰 선정 규칙과 같은 순서다.
 - 항목 1개 = 리뷰 1개 × 속성 1개이다. `evidence`는 그 속성 항목의 근거 구절 배열이다. 라벨링 가이드 기준으로는 속성 항목 하나당 최대 3개, 30자 이내인데, AI 출력에도 같은 제한이 있는지는 AI 확인이 필요하다.
 - `bin_id`는 플레이타임 결측 리뷰를 구간에서 제외하기로 하면 `null`일 수 있다(결측 처리는 3-5 협의).
 - `text`에는 Steam 마크업(`[h2]`, `[b]`, `[spoiler]`)과 줄바꿈이 원문 그대로 들어 있다. 마크업을 누가 처리할지는 **FE 확인**이다.
@@ -377,13 +386,17 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
     "app_id": 2707930, "name_ko": "팔리아",
     "last_collected_at": "…", "last_published_at": "…",
     "last_new_review_count": 120, "last_run_result": "success",
-    "open_request_count": 2,
+    "open_request_count": 1,
     "recent_runs": [{ "run_at": "…", "result": "success", "new_review_count": 120, "error_summary": null }]
   }]
 }
 ```
 
 - KPI는 검색·필터와 관계없이 전체 기준으로 백엔드가 계산해서 응답에 넣는다. (제안)
+- `q`는 게임 이름(한·영) 일부 또는 `app_id` 전체로 찾는다. 목록은 `app_id` 순이다.
+- `open_request_count`(게임별)는 같은 게임의 미처리 요청을 막기 때문에(3-7) 지금은 0 또는 1이다.
+- `last_collected_at`은 마지막으로 수집에 **성공**한 시각이다. 실행이 실패해도 이전 성공 시각과 `last_published_at`을 유지한다(v21 3-6). 한 번도 실행하지 않은 게임은 `last_collected_at: null`, `last_run_result: null`, `last_new_review_count: 0`, `recent_runs: []`이다.
+- `recent_runs`는 최신순 최대 3건이다. 실패한 실행은 `new_review_count: 0`이고 `error_summary`에 사유가 있다.
 - 수집 시각과 실행 결과(성공·실패)는 AI 수집 단계에서 전달받아야 채울 수 있다. 전달 방식은 **AI 확인**이다. 확인 전까지는 백엔드가 데이터를 반영한 기록만 보여 준다.
 
 **GET /api/admin/update-requests** (`q`, `status=pending|progress|done`, `page`, `page_size`)
@@ -395,6 +408,8 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 ```
 
 - `requester_type`: 사용자 로그인이 없으므로 현재 값은 `anonymous` 하나다.
+- 정렬은 요청 시각 최신순이다. `page_size` 기본값은 10이다(1-8의 기본값 3과 다름).
+- **mock 동작:** POST로 만든 요청은 서버 메모리에만 저장되므로 서버를 다시 켜면 처음 목록으로 돌아간다.
 - 인증: 개발 단계에서는 인증 없이 열어 두고, 공개 배포 전에 관리자 API 자체에서 권한을 검사한다. (협의)
 
 ---
