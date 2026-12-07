@@ -71,11 +71,54 @@ def test_sub_mock_consistent_with_game(game_dir: Path, filename: str):
 
 # ---------- API 응답 검사 ----------
 
-@pytest.mark.parametrize("app_id", [578080, 1627720])
+READY_GAMES = [578080, 1627720]  # 실데이터 기반 게임
+OVERALL_ONLY_GAME = 9999001  # 상태 테스트용 가짜 게임
+NOT_ANALYZED_GAME = 9999002  # 상태 테스트용 가짜 게임
+NOT_READY_GAMES = [OVERALL_ONLY_GAME, NOT_ANALYZED_GAME]
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES + NOT_READY_GAMES)
 def test_get_game_ok(app_id: int):
     res = client.get(f"/api/games/{app_id}")
     assert res.status_code == 200
     assert res.json()["app_id"] == app_id
+
+
+def test_overall_only_game_has_full_detail():
+    """명세 1-7: overall_only여도 games는 전체 필드를 준다."""
+    body = client.get(f"/api/games/{OVERALL_ONLY_GAME}").json()
+    assert body["analysis_status"] == "overall_only"
+    assert body["strengths"] and body["cautions"] and body["helpful_reviews"]
+    assert body["last_published_at"] is not None
+
+
+def test_not_analyzed_game_has_basic_info_only():
+    """명세 1-7: not_analyzed면 기본 정보만, 분석 필드는 null."""
+    body = client.get(f"/api/games/{NOT_ANALYZED_GAME}").json()
+    assert body["analysis_status"] == "not_analyzed"
+    assert body["name_ko"] and body["price"]
+    for key in ("strengths", "cautions", "helpful_reviews", "last_published_at", "headline", "description"):
+        assert body[key] is None, key
+
+
+@pytest.mark.parametrize("app_id", NOT_READY_GAMES)
+@pytest.mark.parametrize("path, null_fields", [
+    ("complaints", ["top"]),
+    ("beginner-guide", ["review_count", "aspects"]),
+    ("analysis", ["bins", "aspects"]),
+])
+def test_not_ready_game_data_fields_are_null(app_id: int, path: str, null_fields: list[str]):
+    """명세 1-7: overall_only / not_analyzed면 데이터 필드는 []가 아니라 null."""
+    res = client.get(f"/api/games/{app_id}/{path}")
+    assert res.status_code == 200
+    for key in null_fields:
+        assert res.json()[key] is None, key
+
+
+@pytest.mark.parametrize("app_id", NOT_READY_GAMES)
+def test_not_ready_game_reviews_are_empty(app_id: int):
+    body = client.get(f"/api/games/{app_id}/reviews", params={"aspect_id": "art"}).json()
+    assert body["total"] == 0 and body["items"] == []
 
 
 @pytest.mark.parametrize("url", [
@@ -91,17 +134,11 @@ def test_not_found_uses_error_format(url: str):
     assert res.json() == {"error": {"code": "GAME_NOT_FOUND", "message": "게임을 찾을 수 없어요."}}
 
 
-def test_complaints_ready_has_top():
-    top = client.get("/api/games/578080/complaints").json()["top"]
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_complaints_ready_has_top(app_id: int):
+    top = client.get(f"/api/games/{app_id}/complaints").json()["top"]
     assert [t["rank"] for t in top] == list(range(1, len(top) + 1))
     assert len(top) <= 5
-
-
-def test_complaints_overall_only_top_is_null():
-    """overall_only면 top은 []가 아니라 null (명세 1-7)."""
-    res = client.get("/api/games/1627720/complaints")
-    assert res.status_code == 200
-    assert res.json()["top"] is None
 
 
 def test_get_game_non_number_is_422():
@@ -110,23 +147,24 @@ def test_get_game_non_number_is_422():
 
 # ---------- beginner-guide ----------
 
-def test_beginner_guide_ready_has_all_15_aspects_in_order():
-    body = client.get("/api/games/578080/beginner-guide").json()
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_beginner_guide_ready_has_all_15_aspects_in_order(app_id: int):
+    body = client.get(f"/api/games/{app_id}/beginner-guide").json()
     assert [a["aspect_id"] for a in body["aspects"]] == list(ASPECTS)
     for a in body["aspects"]:
         assert a["evaluated_count"] == a["positive_count"] + a["neutral_count"] + a["negative_count"]
 
 
-def test_beginner_guide_overall_only_data_is_null():
-    body = client.get("/api/games/1627720/beginner-guide").json()
-    assert body["review_count"] is None and body["aspects"] is None
+def test_beginner_guide_keeps_query_condition_when_not_ready():
+    """max_playtime_exclusive는 데이터가 아니라 조회 조건이라 null로 두지 않는다."""
+    body = client.get(f"/api/games/{OVERALL_ONLY_GAME}/beginner-guide").json()
     assert body["max_playtime_exclusive"] == 120
 
 
 # ---------- reviews ----------
 
-def _reviews(**params) -> dict:
-    res = client.get("/api/games/578080/reviews", params=params)
+def _reviews(app_id: int = 578080, **params) -> dict:
+    res = client.get(f"/api/games/{app_id}/reviews", params=params)
     assert res.status_code == 200, res.text
     return res.json()
 
@@ -165,22 +203,18 @@ def test_reviews_filters():
     assert {i["bin_id"] for i in b13["items"]} <= {"b1", "b3"}
 
 
-def test_reviews_total_matches_complaints_counts():
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_reviews_total_matches_complaints_counts(app_id: int):
     """명세 3-6: total은 같은 조건의 집계 건수와 같다."""
-    for t in client.get("/api/games/578080/complaints").json()["top"]:
-        assert _reviews(aspect_id=t["aspect_id"], sentiment="negative")["total"] == t["negative_count"]
-        assert _reviews(aspect_id=t["aspect_id"])["total"] == t["evaluated_count"]
+    for t in client.get(f"/api/games/{app_id}/complaints").json()["top"]:
+        assert _reviews(app_id, aspect_id=t["aspect_id"], sentiment="negative")["total"] == t["negative_count"]
+        assert _reviews(app_id, aspect_id=t["aspect_id"])["total"] == t["evaluated_count"]
 
 
-def test_reviews_total_matches_beginner_guide_counts():
-    for a in client.get("/api/games/578080/beginner-guide").json()["aspects"]:
-        assert _reviews(aspect_id=a["aspect_id"], max_playtime_exclusive=120)["total"] == a["evaluated_count"]
-
-
-def test_reviews_overall_only_is_empty():
-    res = client.get("/api/games/1627720/reviews", params={"aspect_id": "story"})
-    assert res.json()["total"] == 0 and res.json()["items"] == []
-    assert res.json()["analysis_status"] == "overall_only"
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_reviews_total_matches_beginner_guide_counts(app_id: int):
+    for a in client.get(f"/api/games/{app_id}/beginner-guide").json()["aspects"]:
+        assert _reviews(app_id, aspect_id=a["aspect_id"], max_playtime_exclusive=120)["total"] == a["evaluated_count"]
 
 
 @pytest.mark.parametrize("params", [
@@ -202,15 +236,16 @@ def test_reviews_invalid_params_are_422_in_error_format(params: dict):
 
 # ---------- analysis ----------
 
-def _analysis(app_id: int = 578080) -> dict:
+def _analysis(app_id: int) -> dict:
     res = client.get(f"/api/games/{app_id}/analysis")
     assert res.status_code == 200
     return res.json()
 
 
-def test_analysis_bins_cover_all_playtime_without_gaps():
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_analysis_bins_cover_all_playtime_without_gaps(app_id: int):
     """b1은 0분부터, 각 구간의 끝 = 다음 구간의 시작, b4는 상한 없음."""
-    bins = _analysis()["bins"]
+    bins = _analysis(app_id)["bins"]
     assert [b["bin_id"] for b in bins] == ["b1", "b2", "b3", "b4"]
     assert bins[0]["min_minutes"] == 0
     assert bins[-1]["max_minutes_exclusive"] is None
@@ -218,8 +253,9 @@ def test_analysis_bins_cover_all_playtime_without_gaps():
         assert prev["max_minutes_exclusive"] == nxt["min_minutes"]
 
 
-def test_analysis_bin_counts_add_up_to_overall():
-    body = _analysis()
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_analysis_bin_counts_add_up_to_overall(app_id: int):
+    body = _analysis(app_id)
     assert [a["aspect_id"] for a in body["aspects"]] == list(ASPECTS)
     for a in body["aspects"]:
         assert [b["bin_id"] for b in a["bins"]] == ["b1", "b2", "b3", "b4"]
@@ -227,27 +263,33 @@ def test_analysis_bin_counts_add_up_to_overall():
             assert sum(b[key] for b in a["bins"]) == a["overall"][key], (a["aspect_id"], key)
 
 
-def test_analysis_overall_matches_complaints():
-    overall = {a["aspect_id"]: a["overall"] for a in _analysis()["aspects"]}
-    for t in client.get("/api/games/578080/complaints").json()["top"]:
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_analysis_overall_matches_complaints(app_id: int):
+    overall = {a["aspect_id"]: a["overall"] for a in _analysis(app_id)["aspects"]}
+    for t in client.get(f"/api/games/{app_id}/complaints").json()["top"]:
         assert overall[t["aspect_id"]]["negative_count"] == t["negative_count"]
         assert overall[t["aspect_id"]]["evaluated_count"] == t["evaluated_count"]
 
 
-def test_analysis_bins_match_reviews():
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_analysis_bins_match_reviews(app_id: int):
     """명세 3-5: /analysis와 /reviews는 같은 구간 기준을 쓴다."""
-    body = _analysis()
+    body = _analysis(app_id)
     ranges = {b["bin_id"]: b for b in body["bins"]}
-    for item in _load(MOCKS_DIR / "games/578080/reviews.json"):
+    for item in _load(MOCKS_DIR / "games" / str(app_id) / "reviews.json"):
         b = ranges[item["bin_id"]]
         assert b["min_minutes"] <= item["playtime_at_review_minutes"]
         assert b["max_minutes_exclusive"] is None or item["playtime_at_review_minutes"] < b["max_minutes_exclusive"]
     for a in body["aspects"]:
         for b in a["bins"]:
-            total = _reviews(aspect_id=a["aspect_id"], bin_ids=b["bin_id"])["total"]
+            total = _reviews(app_id, aspect_id=a["aspect_id"], bin_ids=b["bin_id"])["total"]
             assert total == b["evaluated_count"], (a["aspect_id"], b["bin_id"])
 
 
-def test_analysis_overall_only_data_is_null():
-    body = _analysis(1627720)
-    assert body["bins"] is None and body["aspects"] is None
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_cautions_are_complaints_top3(app_id: int):
+    """주의(cautions) = 불만 TOP 5의 앞 3개 (팀 협의 전 임시 규칙). 순서와 건수까지 같아야 한다."""
+    cautions = client.get(f"/api/games/{app_id}").json()["cautions"]
+    top = client.get(f"/api/games/{app_id}/complaints").json()["top"]
+    pick = lambda xs: [(x["aspect_id"], x["negative_count"], x["evaluated_count"]) for x in xs]
+    assert pick(cautions) == pick(top[:3])

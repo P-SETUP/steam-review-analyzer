@@ -1,6 +1,6 @@
 {
   "app_id": 1627720,
-  "analysis_status": "overall_only",
+  "analysis_status": "ready",
   "last_published_at": "2026-12-03T10:30:00+09:00",
   "name_ko": "P의 거짓",
   "name_en": "Lies of P",
@@ -24,8 +24,8 @@
     "minimum": "Windows 10 64비트 / Intel Core i3-6300 / 8GB RAM / GTX 960 4GB",
     "recommended": "Windows 10 64비트 / Intel Core i5-11500 / 16GB RAM / RTX 2060"
   },
-  "headline": "스토리와 분위기는 호평, 맵 구성과 높은 난도는 호불호",
-  "description": "피노키오를 재해석한 세계에서 펼쳐지는 소울라이크 액션 RPG예요. 스토리와 사운드는 좋은 평가를 받지만, 맵 구성과 최적화, 가격에 대한 불만도 있어요.",
+  "headline": "스토리와 사운드는 호평, 후반 진행과 조작은 호불호",
+  "description": "피노키오를 재해석한 세계에서 펼쳐지는 소울라이크 액션 RPG예요. 스토리와 사운드는 좋은 평가를 받지만, 후반 진행 방식과 조작감, 가격에 대한 불만도 있어요.",
   "strengths": [
     {
       "aspect_id": "story",
@@ -61,35 +61,18 @@
   ],
   "cautions": [
     {
-      "aspect_id": "world",
-      "negative_count": 46,
-      "evaluated_count": 71,
-      "summary": "함정과 낙사 구간이 많은 맵 구성에 대한 불만이 있어요.",
-      "representative_review": {
-        "review_id": "177840391",
-        "text": "성프란시스코 성당인가 거기 맵이 너무 짜증나요. 싸우다 죽는 거도 아니고 낙상으로 20번은 넘게 죽은듯. 처음부터 이딴 식으로 설계했으면 그냥 환불했을텐데 중간에 이러니까 환불도 못하고 열받네요. 맵 설계를 왜 이따구로 해서 사람을 화나게 하는건지",
-        "evidence": [
-          "성프란시스코 성당인가 거기 맵이 너무 짜증나요",
-          "맵 설계를 왜 이따구로 해서"
-        ],
-        "playtime_at_review_minutes": 997,
-        "helpful_votes": 3
-      }
-    },
-    {
-      "aspect_id": "tech",
+      "aspect_id": "progression",
       "negative_count": 18,
-      "evaluated_count": 27,
-      "summary": "일부 그래픽카드에서 프레임 저하와 스터터링을 겪었다는 리뷰가 있어요.",
+      "evaluated_count": 18,
+      "summary": "후반부가 플레이 시간을 억지로 늘린 느낌이고, 성장·회차 구조가 불편하다는 의견이 있어요.",
       "representative_review": {
-        "review_id": "216170465",
-        "text": "5000번대 글카 최적화 문제 있음\r\n작년부터 계속 언급된건데 안고쳐주는중..\r\n저는 5090쓰는데 프레임 유지 안되고 스터터링 계속 생김",
+        "review_id": "147516730",
+        "text": "입문자도 생각하면서 만들었다는게 사실인가요\n\n소울류 뉴비들은 그냥 닼3이나 엘든링을 사도록 하자\n\n엘리트 뇌절에 10장 11장은 그냥 억지플탐늘리기라고밖엔 안느껴집니다...",
         "evidence": [
-          "5000번대 글카 최적화 문제 있음",
-          "스터터링 계속 생김"
+          "10장 11장은 그냥 억지플탐늘리기라고밖엔"
         ],
-        "playtime_at_review_minutes": 217,
-        "helpful_votes": 1
+        "playtime_at_review_minutes": 2399,
+        "helpful_votes": 4
       }
     },
     {
@@ -105,6 +88,21 @@
         ],
         "playtime_at_review_minutes": 1304,
         "helpful_votes": 1
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "negative_count": 13,
+      "evaluated_count": 18,
+      "summary": "키보드·마우스 조작 배치가 불편하고 조작 설명이 부족하다는 의견이 있어요.",
+      "representative_review": {
+        "review_id": "229670888",
+        "text": "JOAT 조작감\n컨트롤러 기준의 조작법을 만들어 놓고, 왜 키마 유저들이 그 조작법을 강제로 따라야하나?\n키마용 컨트롤러용 조작법 선택권을 주는 게 그리 어렵나?",
+        "evidence": [
+          "키마용 컨트롤러용 조작법 선택권을 주는 게"
+        ],
+        "playtime_at_review_minutes": 368,
+        "helpful_votes": 0
       }
     }
   ],

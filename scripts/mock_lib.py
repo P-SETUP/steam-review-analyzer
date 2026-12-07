@@ -26,12 +26,18 @@ def load_rows(app_id: int) -> list[dict]:
     return [r for r in rows if r["appid"] == app_id]
 
 
+def game_ids() -> list[int]:
+    """mocks/games/ 아래 game.json이 있는 게임 전부 (실제 게임 + 상태 테스트용 가짜 게임)."""
+    return sorted(int(p.parent.name) for p in MOCKS_GAMES.glob("*/game.json"))
+
+
 def load_game_mock(app_id: int) -> dict:
     return json.loads((MOCKS_GAMES / str(app_id) / "game.json").read_text(encoding="utf-8"))
 
 
 def write_mock(app_id: int, filename: str, data) -> Path:
     path = MOCKS_GAMES / str(app_id) / filename
+    path.parent.mkdir(parents=True, exist_ok=True)  # 새 게임이면 폴더부터 만든다
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return path
 
@@ -54,6 +60,22 @@ def count_aspects(rows: list[dict]) -> list[dict]:
             "info_count": c["info"],
         })
     return result
+
+
+# 불만 순위에서 빼는 표본 부족 기준. v21 임시값 (api-spec "표본 부족 기준값"이 정해지기 전까지)
+MIN_EVALUATED = 10
+
+
+def complaint_ranking(rows: list[dict]) -> list[dict]:
+    """불만 순위 (명세 3-4). complaints TOP 5와 game.json의 cautions(앞 3개)가 같이 쓴다.
+
+    - 평가 건수 MIN_EVALUATED 미만 제외
+    - 부정률(부정 / 평가 건수) 내림차순
+    - 동점: 평가 건수 많은 순 → aspect_id 순
+    """
+    items = [a for a in count_aspects(rows) if a["evaluated_count"] >= MIN_EVALUATED]
+    items.sort(key=lambda a: (-a["negative_count"] / a["evaluated_count"], -a["evaluated_count"], a["aspect_id"]))
+    return items
 
 
 # 구간 경계를 계산할 때만 빼는 이상치: 플레이타임 하위 1% 미만, 상위 1% 초과

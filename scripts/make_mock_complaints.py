@@ -1,41 +1,25 @@
-"""명세 3-4 규칙으로 complaints mock을 만든다.
-- 부정률 = 부정 / 평가 건수, 내림차순
-- 평가 건수 10건 미만 제외 (v21 임시값)
-- 동점: 평가 건수 많은 순 → aspect_id 순
+"""complaints mock (명세 3-4).
+
+- 순위 규칙은 mock_lib.complaint_ranking (game.json의 cautions도 같은 순위의 앞 3개를 쓴다)
 - overall_only / not_analyzed면 top = null
+
+실행 순서: make_mock_game_*.py, make_mock_test_games.py 다음
 """
-import json, collections, sys
-from pathlib import Path
-REPO = Path(__file__).resolve().parent.parent  # scripts/의 상위 = 저장소 최상위
-sys.path.insert(0, str(REPO))
-from backend.constants import ASPECTS, LABEL_TO_SENTIMENT as L
 
-ROOT = REPO / "backend"
-MIN_EVALUATED = 10
-data = json.load(open(f"{ROOT}/data/reviews_labeled.json", encoding="utf-8"))
+from mock_lib import complaint_ranking, game_ids, load_game_mock, load_rows, write_mock
 
-for app_id in (578080, 1627720):
-    game = json.load(open(f"{ROOT}/mocks/games/{app_id}/game.json", encoding="utf-8"))
+for app_id in game_ids():
+    game = load_game_mock(app_id)
     status = game["analysis_status"]
     top = None
     if status == "ready":
-        cnt = collections.defaultdict(collections.Counter)
-        for r in data:
-            if r["appid"] == app_id:
-                for a in r["aspects"]:
-                    cnt[a["code"]][L[a["label"]]] += 1
-        items = []
-        for code in ASPECTS:  # other 제외
-            c = cnt[code]
-            ev = c["positive"] + c["neutral"] + c["negative"]
-            if ev >= MIN_EVALUATED:
-                items.append((code, c["negative"], ev))
-        items.sort(key=lambda t: (-t[1] / t[2], -t[2], t[0]))
-        top = [{"rank": i + 1, "aspect_id": code, "negative_count": neg, "evaluated_count": ev, "topics": None}
-               for i, (code, neg, ev) in enumerate(items[:5])]
-    out = {"app_id": app_id, "analysis_status": status,
-           "last_published_at": game["last_published_at"], "top": top}
-    path = f"{ROOT}/mocks/games/{app_id}/complaints.json"
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2); f.write("\n")
-    print(app_id, status, None if top is None else [(t["rank"], t["aspect_id"], t["negative_count"], t["evaluated_count"]) for t in top])
+        items = complaint_ranking(load_rows(app_id))
+        top = [
+            {"rank": i + 1, "aspect_id": a["aspect_id"], "negative_count": a["negative_count"],
+             "evaluated_count": a["evaluated_count"], "topics": None}
+            for i, a in enumerate(items[:5])
+        ]
+    out = {"app_id": app_id, "analysis_status": status, "last_published_at": game["last_published_at"], "top": top}
+    path = write_mock(app_id, "complaints.json", out)
+    print("wrote", path.relative_to(path.parents[3]), status,
+          None if top is None else [(t["rank"], t["aspect_id"], t["negative_count"], t["evaluated_count"]) for t in top])

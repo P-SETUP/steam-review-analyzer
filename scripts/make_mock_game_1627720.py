@@ -3,6 +3,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent  # scripts/의 상위 = 저장소 최상위
 sys.path.insert(0, str(REPO))
 from backend.constants import LABEL_TO_SENTIMENT as L
+from mock_lib import complaint_ranking  # 같은 scripts/ 폴더
 
 ROOT = REPO / "backend"
 APP = 1627720
@@ -30,9 +31,21 @@ strength = lambda c, rid, s: {"aspect_id": c, "positive_count": cnt[c]["positive
 caution = lambda c, rid, s: {"aspect_id": c, "negative_count": cnt[c]["negative"], "evaluated_count": ev(c),
                              "summary": s, "representative_review": rep(rid, c, "부정")}
 
+# 주의 = 불만 순위(complaints와 같은 규칙)의 앞 3개. 팀 협의 전 임시 규칙.
+# 어떤 속성이 뽑힐지는 계산으로 정하고, 문구와 대표 리뷰만 사람이 쓴다.
+# 데이터가 바뀌어 TOP 3가 달라지면 아래 assert가 실패하므로 CAUTION_TEXT를 고친다.
+CAUTION_TEXT = {  # aspect_id: (대표 리뷰 id, summary)
+    "progression": ("147516730", "후반부가 플레이 시간을 억지로 늘린 느낌이고, 성장·회차 구조가 불편하다는 의견이 있어요."),
+    "price": ("147911560", "정가는 부담스럽고 할인할 때 사라는 의견이 있어요."),
+    "ui": ("229670888", "키보드·마우스 조작 배치가 불편하고 조작 설명이 부족하다는 의견이 있어요."),
+}
+top3 = [a["aspect_id"] for a in complaint_ranking(rows)[:3]]
+assert set(top3) == set(CAUTION_TEXT), f"불만 TOP 3가 {top3}로 바뀜. CAUTION_TEXT를 고칠 것"
+cautions = [caution(c, *CAUTION_TEXT[c]) for c in top3]
+
 game = {
     "app_id": APP,
-    "analysis_status": "overall_only",
+    "analysis_status": "ready",
     "last_published_at": "2026-12-03T10:30:00+09:00",
     "name_ko": "P의 거짓",
     "name_en": "Lies of P",
@@ -46,17 +59,13 @@ game = {
         "minimum": "Windows 10 64비트 / Intel Core i3-6300 / 8GB RAM / GTX 960 4GB",
         "recommended": "Windows 10 64비트 / Intel Core i5-11500 / 16GB RAM / RTX 2060",
     },
-    "headline": "스토리와 분위기는 호평, 맵 구성과 높은 난도는 호불호",
-    "description": "피노키오를 재해석한 세계에서 펼쳐지는 소울라이크 액션 RPG예요. 스토리와 사운드는 좋은 평가를 받지만, 맵 구성과 최적화, 가격에 대한 불만도 있어요.",
+    "headline": "스토리와 사운드는 호평, 후반 진행과 조작은 호불호",
+    "description": "피노키오를 재해석한 세계에서 펼쳐지는 소울라이크 액션 RPG예요. 스토리와 사운드는 좋은 평가를 받지만, 후반 진행 방식과 조작감, 가격에 대한 불만도 있어요.",
     "strengths": [
         strength("story", "237364365", "스토리가 이해하기 쉽고 세계관이 매력적이라는 평가가 많아요."),
         strength("sound", "179233859", "음악과 분위기가 게임에 잘 어울린다는 평가가 많아요."),
     ],
-    "cautions": [
-        caution("world", "177840391", "함정과 낙사 구간이 많은 맵 구성에 대한 불만이 있어요."),
-        caution("tech", "216170465", "일부 그래픽카드에서 프레임 저하와 스터터링을 겪었다는 리뷰가 있어요."),
-        caution("price", "147911560", "정가는 부담스럽고 할인할 때 사라는 의견이 있어요."),
-    ],
+    "cautions": cautions,
     "helpful_reviews": {
         "recommended": helpful("195732361", True),
         "not_recommended": helpful("146541735", False),

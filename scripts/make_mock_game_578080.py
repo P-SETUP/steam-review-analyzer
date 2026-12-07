@@ -3,6 +3,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent  # scripts/의 상위 = 저장소 최상위
 sys.path.insert(0, str(REPO))
 from backend.constants import LABEL_TO_SENTIMENT as L
+from mock_lib import complaint_ranking  # 같은 scripts/ 폴더
 
 ROOT = REPO / "backend"
 rows = [r for r in json.load(open(f"{ROOT}/data/reviews_labeled.json", encoding="utf-8")) if r["appid"] == 578080]
@@ -15,9 +16,10 @@ for r in rows:
 def ev(code):
     c = cnt[code]; return c["positive"] + c["neutral"] + c["negative"]
 
-def rep(rid, code):
+def rep(rid, code, sentiment=None):
+    """sentiment를 주면 그 감성의 근거를 쓴다 (주의는 negative)."""
     r = by_id[rid]
-    a = next(a for a in r["aspects"] if a["code"] == code)
+    a = next(a for a in r["aspects"] if a["code"] == code and sentiment in (None, L[a["label"]]))
     return {"review_id": rid, "text": r["review"], "evidence": a["evidence"],
             "playtime_at_review_minutes": r["author_playtime_at_review"], "helpful_votes": r["votes_up"]}
 
@@ -28,7 +30,19 @@ def helpful(rid, up):
 
 def caution(code, rid, summary):
     return {"aspect_id": code, "negative_count": cnt[code]["negative"], "evaluated_count": ev(code),
-            "summary": summary, "representative_review": rep(rid, code)}
+            "summary": summary, "representative_review": rep(rid, code, "negative")}
+
+# 주의 = 불만 순위(complaints와 같은 규칙)의 앞 3개. 팀 협의 전 임시 규칙.
+# 어떤 속성이 뽑힐지는 계산으로 정하고, 문구와 대표 리뷰만 사람이 쓴다.
+# 데이터가 바뀌어 TOP 3가 달라지면 아래 assert가 실패하므로 CAUTION_TEXT를 고친다.
+CAUTION_TEXT = {  # aspect_id: (대표 리뷰 id, summary)
+    "ops": ("227369601", "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요."),
+    "tech": ("209027814", "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요."),
+    "content": ("235130506", "아케이드·캐주얼 모드의 판수·시간 제한을 풀어 달라는 의견이 있어요."),
+}
+top3 = [a["aspect_id"] for a in complaint_ranking(rows)[:3]]
+assert set(top3) == set(CAUTION_TEXT), f"불만 TOP 3가 {top3}로 바뀜. CAUTION_TEXT를 고칠 것"
+cautions = [caution(c, *CAUTION_TEXT[c]) for c in top3]
 
 game = {
     "app_id": 578080,
@@ -53,11 +67,7 @@ game = {
         "summary": "사실적인 그래픽과 총기 표현을 좋게 보는 리뷰가 많아요.",
         "representative_review": rep("233420217", "art"),
     }],
-    "cautions": [
-        caution("ops", "227369601", "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요."),
-        caution("tech", "209027814", "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요."),
-        caution("multiplayer", "234836400", "숙련자가 많아 초보가 실력 차이를 크게 느낀다는 의견이 많아요."),
-    ],
+    "cautions": cautions,
     "helpful_reviews": {
         "recommended": helpful("230208031", True),
         "not_recommended": helpful("227369601", False),
