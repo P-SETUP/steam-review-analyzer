@@ -6,18 +6,17 @@ analysis와 reviews는 같은 플레이타임 구간을 써야 하므로(명세 
 import collections
 import json
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-from backend.constants import ASPECTS, LABEL_TO_SENTIMENT  # noqa: E402
+from backend.constants import ASPECTS, KST, LABEL_TO_SENTIMENT  # noqa: E402
 
 BACKEND = REPO / "backend"
 DATA_FILE = BACKEND / "data" / "reviews_labeled.json"
 MOCKS_GAMES = BACKEND / "mocks" / "games"
-KST = timezone(timedelta(hours=9))
 
 
 def load_rows(app_id: int) -> list[dict]:

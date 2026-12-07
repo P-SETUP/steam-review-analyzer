@@ -5,7 +5,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from backend.config import CORS_ORIGINS
 from backend.errors import AppError, app_error_handler, validation_error_handler
-from backend.routers import games
+from backend.routers import admin, games, recommendations, update_requests
 
 # FastAPI 서버 생성
 app = FastAPI(
@@ -34,7 +34,10 @@ app.add_exception_handler(AppError, app_error_handler)
 app.add_exception_handler(RequestValidationError, validation_error_handler)
 
 # API 라우터 등록
+app.include_router(recommendations.router)
 app.include_router(games.router)
+app.include_router(update_requests.router)
+app.include_router(admin.router)
 
 
 # 기본 접속 테스트

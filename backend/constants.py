@@ -1,4 +1,9 @@
-"""바뀌지 않는 약속값 (API 명세 1-3, 1-4 / 감성분석 기준 v0.8)."""
+"""바뀌지 않는 약속값 (API 명세 1-3, 1-4, 1-6 / 감성분석 기준 v0.8)."""
+
+from datetime import timedelta, timezone
+
+# 응답 시각은 모두 KST (명세 1-6)
+KST = timezone(timedelta(hours=9))
 
 # 범주: category_id → 표시 이름
 CATEGORIES = {

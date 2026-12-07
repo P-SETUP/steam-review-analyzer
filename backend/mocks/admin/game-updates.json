@@ -1,0 +1,75 @@
+[
+  {
+    "app_id": 578080,
+    "last_collected_at": "2026-12-04T17:45:00+09:00",
+    "last_new_review_count": 120,
+    "last_run_result": "success",
+    "recent_runs": [
+      {
+        "run_at": "2026-12-04T17:30:00+09:00",
+        "result": "success",
+        "new_review_count": 120,
+        "error_summary": null
+      },
+      {
+        "run_at": "2026-11-27T17:30:00+09:00",
+        "result": "success",
+        "new_review_count": 85,
+        "error_summary": null
+      },
+      {
+        "run_at": "2026-11-20T17:30:00+09:00",
+        "result": "success",
+        "new_review_count": 64,
+        "error_summary": null
+      }
+    ]
+  },
+  {
+    "app_id": 1627720,
+    "last_collected_at": "2026-12-03T10:10:00+09:00",
+    "last_new_review_count": 42,
+    "last_run_result": "failed",
+    "recent_runs": [
+      {
+        "run_at": "2026-12-06T03:00:00+09:00",
+        "result": "failed",
+        "new_review_count": 0,
+        "error_summary": "Steam 리뷰 수집 응답 시간 초과"
+      },
+      {
+        "run_at": "2026-12-03T10:00:00+09:00",
+        "result": "success",
+        "new_review_count": 42,
+        "error_summary": null
+      },
+      {
+        "run_at": "2026-11-26T10:00:00+09:00",
+        "result": "success",
+        "new_review_count": 37,
+        "error_summary": null
+      }
+    ]
+  },
+  {
+    "app_id": 9999001,
+    "last_collected_at": "2026-12-05T08:40:00+09:00",
+    "last_new_review_count": 30,
+    "last_run_result": "success",
+    "recent_runs": [
+      {
+        "run_at": "2026-12-05T08:30:00+09:00",
+        "result": "success",
+        "new_review_count": 30,
+        "error_summary": null
+      }
+    ]
+  },
+  {
+    "app_id": 9999002,
+    "last_collected_at": null,
+    "last_new_review_count": 0,
+    "last_run_result": null,
+    "recent_runs": []
+  }
+]

@@ -10,10 +10,13 @@ import pytest
 from fastapi.testclient import TestClient
 from pydantic import TypeAdapter
 
+from backend import repository
 from backend.config import MOCKS_DIR
 from backend.constants import ASPECTS
 from backend.main import app
+from backend.schemas.admin import GameUpdateRecord, UpdateRequest
 from backend.schemas.game import BeginnerGuide, Complaints, GameAnalysis, GameDetail
+from backend.schemas.recommendation import RecommendationCandidate
 from backend.schemas.review import ReviewItem
 
 client = TestClient(app)
@@ -26,6 +29,9 @@ MOCK_SCHEMAS = {
     "games/*/beginner-guide.json": BeginnerGuide,
     "games/*/analysis.json": GameAnalysis,
     "games/*/reviews.json": list[ReviewItem],
+    "recommendations.json": list[RecommendationCandidate],
+    "admin/game-updates.json": list[GameUpdateRecord],
+    "admin/update-requests.json": list[UpdateRequest],
 }
 
 # game.json과 상태를 맞춰야 하는 게임별 mock 파일. 새 API를 만들면 여기에 추가한다.
@@ -293,3 +299,181 @@ def test_cautions_are_complaints_top3(app_id: int):
     top = client.get(f"/api/games/{app_id}/complaints").json()["top"]
     pick = lambda xs: [(x["aspect_id"], x["negative_count"], x["evaluated_count"]) for x in xs]
     assert pick(cautions) == pick(top[:3])
+
+
+# ---------- recommendations ----------
+
+def _recommend(positive: str, negative: str) -> dict:
+    res = client.get("/api/recommendations", params={"positive": positive, "negative": negative})
+    assert res.status_code == 200, res.text
+    return res.json()
+
+
+def _expected_score(aspects: list[dict]) -> float:
+    """v21 3-1 임시 점수식을 테스트 쪽에서 따로 계산한다."""
+    pos1, pos2, neg1, neg2 = aspects
+    pr = lambda a: 100 * a["positive_count"] / a["evaluated_count"]
+    nr = lambda a: 100 * a["negative_count"] / a["evaluated_count"]
+    return 0.3 * pr(pos1) + 0.2 * pr(pos2) + 0.3 * (100 - nr(neg1)) + 0.2 * (100 - nr(neg2))
+
+
+def test_recommendations_candidates_match_game_and_analysis():
+    """추천 카드의 기본 정보·집계 = games 응답·analysis overall (v21 5-2: 같은 전체 집계)."""
+    for c in _load(MOCKS_DIR / "recommendations.json"):
+        game = client.get(f"/api/games/{c['app_id']}").json()
+        for key in ("analysis_status", "last_published_at", "name_ko", "name_en", "image_url", "price", "genres", "play_modes"):
+            assert c[key] == game[key], (c["app_id"], key)
+        if c["analysis_status"] == "ready":
+            overall = {a["aspect_id"]: a["overall"] for a in _analysis(c["app_id"])["aspects"]}
+            for a in c["aspects"]:
+                for key in ("positive_count", "neutral_count", "negative_count", "evaluated_count"):
+                    assert a[key] == overall[a["aspect_id"]][key], (c["app_id"], a["aspect_id"], key)
+        if c["aspects"] is not None:
+            assert [a["aspect_id"] for a in c["aspects"]] == list(ASPECTS)
+
+
+def test_recommendations_overall_only_counts_match_game_strengths_cautions():
+    counts = {a["aspect_id"]: a for a in next(
+        c for c in _load(MOCKS_DIR / "recommendations.json") if c["app_id"] == OVERALL_ONLY_GAME)["aspects"]}
+    game = client.get(f"/api/games/{OVERALL_ONLY_GAME}").json()
+    for s in game["strengths"]:
+        assert (counts[s["aspect_id"]]["positive_count"], counts[s["aspect_id"]]["evaluated_count"]) == (s["positive_count"], s["evaluated_count"])
+    for c in game["cautions"]:
+        assert (counts[c["aspect_id"]]["negative_count"], counts[c["aspect_id"]]["evaluated_count"]) == (c["negative_count"], c["evaluated_count"])
+
+
+@pytest.mark.parametrize("positive, negative", [
+    ("art,content", "tech,price"),
+    ("story,control_combat", "tech,price"),
+    ("difficulty,world", "multiplayer,ops"),
+])
+def test_recommendations_scores_and_ranks(positive: str, negative: str):
+    body = _recommend(positive, negative)
+    items = body["items"]
+    assert body["total"] == len(items)
+    assert NOT_ANALYZED_GAME not in [i["app_id"] for i in items]  # not_analyzed는 추천에서 제외
+
+    selected = positive.split(",") + negative.split(",")
+    ranked = [i for i in items if i["rank"] is not None]
+    unranked = [i for i in items if i["rank"] is None]
+    assert items == ranked + unranked  # 순위 있는 게임이 먼저
+    assert [i["rank"] for i in ranked] == list(range(1, len(ranked) + 1))
+    assert [i["app_id"] for i in unranked] == sorted(i["app_id"] for i in unranked)
+    for i in items:
+        assert [a["aspect_id"] for a in i["aspects"]] == selected  # 선택 순서 그대로 4개
+        has_zero = any(a["evaluated_count"] == 0 for a in i["aspects"])
+        assert (i["score"] is None) == has_zero == (i["rank"] is None)
+        if i["score"] is not None:
+            assert i["score"] == round(_expected_score(i["aspects"]), 1)
+    scores = [(-_expected_score(i["aspects"]), i["app_id"]) for i in ranked]
+    assert scores == sorted(scores)  # 점수 내림차순, 동점이면 app_id 순
+
+
+def test_recommendations_rank_matches_last_published_at_of_game():
+    for i in _recommend("art,content", "tech,price")["items"]:
+        assert i["last_published_at"] == client.get(f"/api/games/{i['app_id']}").json()["last_published_at"]
+
+
+@pytest.mark.parametrize("params", [
+    {"negative": "tech,price"},                           # positive 없음
+    {"positive": "art", "negative": "tech,price"},        # 1개
+    {"positive": "art,content,story", "negative": "tech,price"},
+    {"positive": "art,fun", "negative": "tech,price"},    # 옛 ID
+    {"positive": "art,other", "negative": "tech,price"},  # 15개 밖
+    {"positive": "art,art", "negative": "tech,price"},    # 같은 쪽 중복
+    {"positive": "art,tech", "negative": "tech,price"},   # 양쪽 선택 (협의 중, BE 제안 422)
+], ids=lambda p: "&".join(f"{k}={v}" for k, v in p.items()))
+def test_recommendations_invalid_params_are_422(params: dict):
+    res = client.get("/api/recommendations", params=params)
+    assert res.status_code == 422
+    assert res.json()["error"]["code"] == "INVALID_PARAMETER"
+
+
+# ---------- update-requests · admin ----------
+
+@pytest.fixture
+def fresh_requests():
+    """POST가 메모리의 요청 목록을 바꾸므로, 테스트마다 파일의 시작 상태로 되돌린다."""
+    repository.reset_update_requests()
+    yield
+    repository.reset_update_requests()
+
+
+def _open_request_ids(app_id: int) -> list[str]:
+    return [r["request_id"] for r in _load(MOCKS_DIR / "admin/update-requests.json")
+            if r["app_id"] == app_id and r["status"] in ("pending", "progress")]
+
+
+def test_seed_has_at_most_one_open_request_per_game():
+    """서버가 같은 게임의 미처리 요청 중복을 막으므로, 시작 데이터도 그 규칙을 지켜야 한다."""
+    for app_id in {r["app_id"] for r in _load(MOCKS_DIR / "admin/update-requests.json")}:
+        assert len(_open_request_ids(app_id)) <= 1, app_id
+
+
+def test_post_update_request_creates_new(fresh_requests):
+    assert _open_request_ids(OVERALL_ONLY_GAME) == []  # 이 테스트의 전제
+    before = client.get("/api/admin/game-updates").json()["kpi"]["open_request_count"]
+
+    res = client.post(f"/api/games/{OVERALL_ONLY_GAME}/update-requests")
+    assert res.status_code == 201
+    body = res.json()
+    assert body["is_duplicate"] is False and body["status"] == "pending" and body["request_id"]
+    assert body["requested_at"].endswith("+09:00")
+
+    # 관리자 화면에 바로 보인다
+    listed = client.get("/api/admin/update-requests", params={"q": str(OVERALL_ONLY_GAME), "status": "pending"}).json()
+    assert body["request_id"] in [i["request_id"] for i in listed["items"]]
+    assert client.get("/api/admin/game-updates").json()["kpi"]["open_request_count"] == before + 1
+
+    # 같은 게임에 다시 요청하면 중복
+    again = client.post(f"/api/games/{OVERALL_ONLY_GAME}/update-requests")
+    assert again.status_code == 200 and again.json()["is_duplicate"] is True
+
+
+def test_post_update_request_duplicate_hides_request_id(fresh_requests):
+    assert _open_request_ids(578080)  # 이 테스트의 전제: 미처리 요청이 있음
+    res = client.post("/api/games/578080/update-requests")
+    assert res.status_code == 200
+    body = res.json()
+    assert body["is_duplicate"] is True and body["request_id"] is None
+    assert client.get("/api/admin/update-requests").json()["total"] == len(_load(MOCKS_DIR / "admin/update-requests.json"))
+
+
+def test_post_update_request_unknown_game_is_404(fresh_requests):
+    res = client.post("/api/games/12345/update-requests")
+    assert res.status_code == 404
+    assert res.json()["error"]["code"] == "GAME_NOT_FOUND"
+
+
+def test_admin_game_updates_kpi_ignores_filters(fresh_requests):
+    full = client.get("/api/admin/game-updates").json()
+    filtered = client.get("/api/admin/game-updates", params={"result": "failed", "q": "lies"}).json()
+    assert filtered["kpi"] == full["kpi"]
+    assert full["kpi"]["managed_game_count"] == len(full["items"])
+    assert full["kpi"]["failed_game_count"] == sum(i["last_run_result"] == "failed" for i in full["items"])
+    assert full["kpi"]["open_request_count"] == sum(i["open_request_count"] for i in full["items"])
+    assert [i["app_id"] for i in filtered["items"]] == [1627720]
+
+
+def test_admin_game_updates_match_games(fresh_requests):
+    for i in client.get("/api/admin/game-updates").json()["items"]:
+        game = client.get(f"/api/games/{i['app_id']}").json()
+        assert (i["name_ko"], i["last_published_at"]) == (game["name_ko"], game["last_published_at"])
+        assert len(i["recent_runs"]) <= 3
+        if i["recent_runs"]:
+            assert i["recent_runs"][0]["result"] == i["last_run_result"]
+        else:
+            assert i["last_run_result"] is None
+
+
+def test_admin_update_requests_sorted_paged_filtered(fresh_requests):
+    total = client.get("/api/admin/update-requests").json()["total"]
+    seen = []
+    for page in (1, 2, 3):
+        seen += client.get("/api/admin/update-requests", params={"page": page, "page_size": 3}).json()["items"]
+    assert len(seen) == total == len({i["request_id"] for i in seen})
+    times = [i["requested_at"] for i in seen]
+    assert times == sorted(times, reverse=True)
+    done = client.get("/api/admin/update-requests", params={"status": "done"}).json()["items"]
+    assert done and all(i["status"] == "done" for i in done)
+    assert client.get("/api/admin/update-requests", params={"status": "closed"}).status_code == 422

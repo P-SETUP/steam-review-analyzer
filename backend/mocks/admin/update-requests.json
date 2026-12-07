@@ -1,0 +1,44 @@
+[
+  {
+    "request_id": "2b6f1c3e-8a4d-4f0e-9c71-5d2e8f3a1b04",
+    "app_id": 578080,
+    "requested_at": "2026-12-06T21:10:00+09:00",
+    "requester_type": "anonymous",
+    "status": "pending"
+  },
+  {
+    "request_id": "7d9e2a10-3c5b-4e8f-a1d6-0f4b9c2e7a58",
+    "app_id": 1627720,
+    "requested_at": "2026-12-06T09:20:00+09:00",
+    "requester_type": "anonymous",
+    "status": "progress"
+  },
+  {
+    "request_id": "c41a8e57-6f2d-4b93-8e0a-2d7c5f1b9e36",
+    "app_id": 9999002,
+    "requested_at": "2026-12-07T08:05:00+09:00",
+    "requester_type": "anonymous",
+    "status": "pending"
+  },
+  {
+    "request_id": "e8035b6d-1a7c-4d2e-b9f4-6c3a0e8d5f21",
+    "app_id": 578080,
+    "requested_at": "2026-12-02T14:00:00+09:00",
+    "requester_type": "anonymous",
+    "status": "done"
+  },
+  {
+    "request_id": "4f7c9d2b-0e6a-4185-a3c8-9b1e5d7f2a63",
+    "app_id": 1627720,
+    "requested_at": "2026-12-01T11:30:00+09:00",
+    "requester_type": "anonymous",
+    "status": "done"
+  },
+  {
+    "request_id": "9a2e6b4f-5d1c-4a70-8f3e-1c8b6d0a4e97",
+    "app_id": 9999001,
+    "requested_at": "2026-11-28T16:45:00+09:00",
+    "requester_type": "anonymous",
+    "status": "done"
+  }
+]

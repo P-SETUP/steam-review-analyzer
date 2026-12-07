@@ -27,13 +27,18 @@ Sentiment = Literal["positive", "neutral", "negative"]
 BinId = Literal["b1", "b2", "b3", "b4"]
 
 
-class AspectCounts(BaseModel):
-    """속성 하나의 감성별 건수 (명세 1-5). beginner-guide, analysis가 같이 쓴다."""
+class SentimentCounts(BaseModel):
+    """속성 하나의 감성별 건수 (명세 1-5). recommendations가 쓴다."""
 
     positive_count: int
     neutral_count: int
     negative_count: int
     evaluated_count: int  # positive + neutral + negative
+
+
+class AspectCounts(SentimentCounts):
+    """감성별 건수 + info 건수. beginner-guide, analysis가 같이 쓴다."""
+
     info_count: int  # 분모에서 제외, 따로 센다
 
 
