@@ -1,0 +1,130 @@
+{
+  "app_id": 9999005,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-06T13:00:00+09:00",
+  "max_playtime_exclusive": 120,
+  "review_count": 60,
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "positive_count": 6,
+      "neutral_count": 1,
+      "negative_count": 3,
+      "evaluated_count": 10,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 1,
+      "neutral_count": 1,
+      "negative_count": 0,
+      "evaluated_count": 2,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "difficulty",
+      "positive_count": 6,
+      "neutral_count": 1,
+      "negative_count": 1,
+      "evaluated_count": 8,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "balance",
+      "positive_count": 0,
+      "neutral_count": 1,
+      "negative_count": 0,
+      "evaluated_count": 1,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 2,
+      "neutral_count": 1,
+      "negative_count": 2,
+      "evaluated_count": 5,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "progression",
+      "positive_count": 2,
+      "neutral_count": 1,
+      "negative_count": 1,
+      "evaluated_count": 4,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "world",
+      "positive_count": 4,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "evaluated_count": 5,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 9,
+      "neutral_count": 1,
+      "negative_count": 0,
+      "evaluated_count": 10,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "art",
+      "positive_count": 7,
+      "neutral_count": 1,
+      "negative_count": 0,
+      "evaluated_count": 8,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 5,
+      "neutral_count": 1,
+      "negative_count": 0,
+      "evaluated_count": 6,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "tech",
+      "positive_count": 4,
+      "neutral_count": 0,
+      "negative_count": 1,
+      "evaluated_count": 5,
+      "info_count": 1
+    },
+    {
+      "aspect_id": "ui",
+      "positive_count": 4,
+      "neutral_count": 1,
+      "negative_count": 1,
+      "evaluated_count": 6,
+      "info_count": 2
+    },
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evaluated_count": 0,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "ops",
+      "positive_count": 0,
+      "neutral_count": 0,
+      "negative_count": 0,
+      "evaluated_count": 0,
+      "info_count": 0
+    },
+    {
+      "aspect_id": "price",
+      "positive_count": 3,
+      "neutral_count": 1,
+      "negative_count": 2,
+      "evaluated_count": 6,
+      "info_count": 0
+    }
+  ],
+  "difficulty_tags": null
+}

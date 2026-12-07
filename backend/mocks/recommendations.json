@@ -400,5 +400,387 @@
       "싱글플레이"
     ],
     "aspects": null
+  },
+  {
+    "app_id": 9999003,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-06T12:00:00+09:00",
+    "name_ko": "[테스트] 패턴 확인용 액션 게임",
+    "name_en": "[TEST] Pattern Action",
+    "image_url": "https://placehold.co/460x215?text=TEST",
+    "price": {
+      "is_free": false,
+      "amount": 32000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "RPG"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 114,
+        "neutral_count": 22,
+        "negative_count": 24,
+        "evaluated_count": 160
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 36,
+        "neutral_count": 12,
+        "negative_count": 12,
+        "evaluated_count": 60
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 117,
+        "neutral_count": 40,
+        "negative_count": 43,
+        "evaluated_count": 200
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 24,
+        "neutral_count": 8,
+        "negative_count": 16,
+        "evaluated_count": 48
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 113,
+        "neutral_count": 36,
+        "negative_count": 51,
+        "evaluated_count": 200
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 130,
+        "neutral_count": 26,
+        "negative_count": 44,
+        "evaluated_count": 200
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 56,
+        "neutral_count": 12,
+        "negative_count": 12,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 124,
+        "neutral_count": 34,
+        "negative_count": 42,
+        "evaluated_count": 200
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 170,
+        "neutral_count": 17,
+        "negative_count": 13,
+        "evaluated_count": 200
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 63,
+        "neutral_count": 18,
+        "negative_count": 8,
+        "evaluated_count": 89
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 58,
+        "neutral_count": 19,
+        "negative_count": 123,
+        "evaluated_count": 200
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 80,
+        "neutral_count": 32,
+        "negative_count": 48,
+        "evaluated_count": 160
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 16,
+        "neutral_count": 8,
+        "negative_count": 16,
+        "evaluated_count": 40
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 72,
+        "neutral_count": 34,
+        "negative_count": 14,
+        "evaluated_count": 120
+      }
+    ]
+  },
+  {
+    "app_id": 9999004,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-06T12:30:00+09:00",
+    "name_ko": "[테스트] 협동 생존 게임",
+    "name_en": "[TEST] Co-op Survival",
+    "image_url": "https://placehold.co/460x215?text=TEST",
+    "price": {
+      "is_free": true,
+      "amount": 0,
+      "currency": "KRW"
+    },
+    "genres": [
+      "생존",
+      "오픈 월드"
+    ],
+    "play_modes": [
+      "온라인 협동",
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 84,
+        "neutral_count": 20,
+        "negative_count": 16,
+        "evaluated_count": 120
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 52,
+        "neutral_count": 12,
+        "negative_count": 16,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 48,
+        "neutral_count": 16,
+        "negative_count": 36,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 32,
+        "neutral_count": 12,
+        "negative_count": 36,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 88,
+        "neutral_count": 20,
+        "negative_count": 12,
+        "evaluated_count": 120
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 44,
+        "neutral_count": 16,
+        "negative_count": 40,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 80,
+        "neutral_count": 11,
+        "negative_count": 9,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 8,
+        "neutral_count": 8,
+        "negative_count": 8,
+        "evaluated_count": 24
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 48,
+        "neutral_count": 16,
+        "negative_count": 16,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 40,
+        "neutral_count": 13,
+        "negative_count": 7,
+        "evaluated_count": 60
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 49,
+        "neutral_count": 14,
+        "negative_count": 77,
+        "evaluated_count": 140
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 40,
+        "neutral_count": 16,
+        "negative_count": 24,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 64,
+        "neutral_count": 15,
+        "negative_count": 41,
+        "evaluated_count": 120
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 40,
+        "neutral_count": 12,
+        "negative_count": 48,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 64,
+        "neutral_count": 8,
+        "negative_count": 8,
+        "evaluated_count": 80
+      }
+    ]
+  },
+  {
+    "app_id": 9999005,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-06T13:00:00+09:00",
+    "name_ko": "[테스트] 스토리 어드벤처 게임",
+    "name_en": "[TEST] Story Adventure",
+    "image_url": "https://placehold.co/460x215?text=TEST",
+    "price": {
+      "is_free": false,
+      "amount": 18500,
+      "currency": "KRW"
+    },
+    "genres": [
+      "어드벤처",
+      "인디"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 65,
+        "neutral_count": 19,
+        "negative_count": 36,
+        "evaluated_count": 120
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 20,
+        "neutral_count": 5,
+        "negative_count": 7,
+        "evaluated_count": 32
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 72,
+        "neutral_count": 12,
+        "negative_count": 16,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 8,
+        "neutral_count": 5,
+        "negative_count": 7,
+        "evaluated_count": 20
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 48,
+        "neutral_count": 16,
+        "negative_count": 36,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 48,
+        "neutral_count": 12,
+        "negative_count": 20,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 60,
+        "neutral_count": 8,
+        "negative_count": 12,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 144,
+        "neutral_count": 8,
+        "negative_count": 8,
+        "evaluated_count": 160
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 104,
+        "neutral_count": 9,
+        "negative_count": 7,
+        "evaluated_count": 120
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 84,
+        "neutral_count": 12,
+        "negative_count": 4,
+        "evaluated_count": 100
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 56,
+        "neutral_count": 8,
+        "negative_count": 16,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 52,
+        "neutral_count": 12,
+        "negative_count": 16,
+        "evaluated_count": 80
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 12,
+        "neutral_count": 8,
+        "negative_count": 4,
+        "evaluated_count": 24
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 36,
+        "neutral_count": 12,
+        "negative_count": 32,
+        "evaluated_count": 80
+      }
+    ]
   }
 ]

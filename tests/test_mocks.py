@@ -77,7 +77,9 @@ def test_sub_mock_consistent_with_game(game_dir: Path, filename: str):
 
 # ---------- API 응답 검사 ----------
 
-READY_GAMES = [578080, 1627720]  # 실데이터 기반 게임
+REAL_GAMES = [578080, 1627720]  # 실데이터 기반 게임
+SYNTHETIC_GAMES = [9999003, 9999004, 9999005]  # 화면 확인용 가짜 ready 게임 (scripts/synthetic_games.py)
+READY_GAMES = REAL_GAMES + SYNTHETIC_GAMES
 OVERALL_ONLY_GAME = 9999001  # 상태 테스트용 가짜 게임
 NOT_ANALYZED_GAME = 9999002  # 상태 테스트용 가짜 게임
 NOT_READY_GAMES = [OVERALL_ONLY_GAME, NOT_ANALYZED_GAME]
@@ -477,3 +479,82 @@ def test_admin_update_requests_sorted_paged_filtered(fresh_requests):
     done = client.get("/api/admin/update-requests", params={"status": "done"}).json()["items"]
     assert done and all(i["status"] == "done" for i in done)
     assert client.get("/api/admin/update-requests", params={"status": "closed"}).status_code == 422
+
+
+# ---------- 화면 확인용 가짜 게임이 목적대로 만들어졌는지 ----------
+# 아래 판정 함수는 FE가 계산할 규칙(v21 3-2, 3-5)을 테스트용으로 옮긴 것이다. 서버 코드에는 없다.
+
+PATTERN_GAME = 9999003
+
+
+def _rate(c: dict, key: str) -> float:
+    return 100 * c[key] / c["evaluated_count"]
+
+
+def _pattern(bins: list[dict]) -> str:
+    """v21 3-5 평가 패턴 (임시 기준값, 반올림 전 비율)."""
+    if any(b["evaluated_count"] < 20 for b in bins):
+        return "보류"
+    pos = [_rate(b, "positive_count") for b in bins]
+    neg = [_rate(b, "negative_count") for b in bins]
+    flat = lambda xs: max(xs) - min(xs) <= 15
+    if min(pos) >= 75 and flat(pos):
+        return "1_all_positive"
+    if min(neg) >= 50 and flat(neg):
+        return "2_all_negative"
+    if any(abs(b - a) >= 20 for xs in (pos, neg) for a, b in zip(xs, xs[1:])):
+        return "3_adjacent_gap"
+    if min(pos[0], pos[3]) - max(pos[1], pos[2]) >= 15:
+        return "4_middle_dip"
+    for xs in (pos, neg):
+        diffs = [b - a for a, b in zip(xs, xs[1:])]
+        if (all(d >= 3 for d in diffs) or all(d <= -3 for d in diffs)) and max(xs) - min(xs) >= 15:
+            return "5_trend"
+    return "없음"
+
+
+def test_pattern_game_covers_all_patterns():
+    found = {a["aspect_id"]: _pattern(a["bins"]) for a in _analysis(PATTERN_GAME)["aspects"]}
+    expected = {"art": "1_all_positive", "tech": "2_all_negative", "content": "3_adjacent_gap",
+                "progression": "4_middle_dip", "story": "5_trend", "difficulty": "없음", "sound": "보류"}
+    assert {k: found[k] for k in expected} == expected
+
+
+def _level(c: dict, preferred: bool) -> str:
+    """v21 3-2 입문 한줄평 단계 (예시 기준값)."""
+    if c["evaluated_count"] == 0:
+        return "평가 없음"
+    if c["evaluated_count"] < 10:
+        return "보류"
+    if preferred:
+        r = _rate(c, "positive_count")
+        return "높음" if r >= 70 else "중간" if r >= 50 else "낮음"
+    r = _rate(c, "negative_count")
+    return "높음" if r >= 40 else "중간" if r >= 20 else "낮음"
+
+
+def test_pattern_game_covers_beginner_sentence_levels():
+    a = {x["aspect_id"]: x for x in client.get(f"/api/games/{PATTERN_GAME}/beginner-guide").json()["aspects"]}
+    preferred = {"control_combat": "높음", "art": "높음", "content": "중간", "story": "낮음"}
+    disliked = {"tech": "높음", "ui": "중간", "price": "낮음"}
+    others = {"difficulty": "보류", "progression": "보류", "sound": "평가 없음"}
+    assert {k: _level(a[k], True) for k in preferred} == preferred
+    assert {k: _level(a[k], False) for k in disliked} == disliked
+    assert {k: _level(a[k], True) for k in others} == others
+
+
+@pytest.mark.parametrize("app_id", SYNTHETIC_GAMES)
+def test_synthetic_game_has_info_but_no_other_in_counts(app_id: int):
+    """기타(i)는 info_count로만, other는 어디에도 집계되지 않는다."""
+    body = _analysis(app_id)
+    assert sum(a["overall"]["info_count"] for a in body["aspects"]) > 0
+    assert "other" not in [a["aspect_id"] for a in body["aspects"]]
+
+
+def test_recommendations_give_varied_ranks_with_synthetic_games():
+    """FE가 순위 목록을 확인할 수 있도록, 흔한 선택에서 순위 있는 게임이 여러 개 나온다."""
+    items = _recommend("story,art", "tech,price")["items"]
+    assert len([i for i in items if i["rank"] is not None]) >= 4
+    # 싱글플레이 게임은 multiplayer 평가가 0건 → 비선호로 고르면 순위 null
+    items = _recommend("story,art", "multiplayer,price")["items"]
+    assert next(i for i in items if i["app_id"] == PATTERN_GAME)["rank"] is None

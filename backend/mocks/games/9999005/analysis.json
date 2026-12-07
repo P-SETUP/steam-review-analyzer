@@ -1,0 +1,693 @@
+{
+  "app_id": 9999005,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-06T13:00:00+09:00",
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1494,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1494,
+      "max_minutes_exclusive": 2961,
+      "review_count": 130
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2961,
+      "max_minutes_exclusive": 4428,
+      "review_count": 110
+    },
+    {
+      "bin_id": "b4",
+      "min_minutes": 4428,
+      "max_minutes_exclusive": null,
+      "review_count": 103
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "overall": {
+        "positive_count": 65,
+        "neutral_count": 19,
+        "negative_count": 36,
+        "evaluated_count": 120,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 17,
+          "neutral_count": 4,
+          "negative_count": 9,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 5,
+          "negative_count": 9,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 5,
+          "negative_count": 9,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 16,
+          "neutral_count": 5,
+          "negative_count": 9,
+          "evaluated_count": 30,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "rules",
+      "overall": {
+        "positive_count": 20,
+        "neutral_count": 5,
+        "negative_count": 7,
+        "evaluated_count": 32,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "difficulty",
+      "overall": {
+        "positive_count": 72,
+        "neutral_count": 12,
+        "negative_count": 16,
+        "evaluated_count": 100,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 18,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 18,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 25,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "balance",
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 5,
+        "negative_count": 7,
+        "evaluated_count": 20,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "content",
+      "overall": {
+        "positive_count": 48,
+        "neutral_count": 16,
+        "negative_count": 36,
+        "evaluated_count": 100,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 9,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 9,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 9,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 9,
+          "evaluated_count": 25,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "progression",
+      "overall": {
+        "positive_count": 48,
+        "neutral_count": 12,
+        "negative_count": 20,
+        "evaluated_count": 80,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 12,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "world",
+      "overall": {
+        "positive_count": 60,
+        "neutral_count": 8,
+        "negative_count": 12,
+        "evaluated_count": 80,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 15,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 15,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 15,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "story",
+      "overall": {
+        "positive_count": 144,
+        "neutral_count": 8,
+        "negative_count": 8,
+        "evaluated_count": 160,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 36,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 36,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 36,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 36,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "art",
+      "overall": {
+        "positive_count": 104,
+        "neutral_count": 9,
+        "negative_count": 7,
+        "evaluated_count": 120,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 26,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 26,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 26,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 26,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 30,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "sound",
+      "overall": {
+        "positive_count": 84,
+        "neutral_count": 12,
+        "negative_count": 4,
+        "evaluated_count": 100,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 21,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 21,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 21,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 21,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 25,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "tech",
+      "overall": {
+        "positive_count": 56,
+        "neutral_count": 8,
+        "negative_count": 16,
+        "evaluated_count": 80,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 14,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 1
+        }
+      ]
+    },
+    {
+      "aspect_id": "ui",
+      "overall": {
+        "positive_count": 52,
+        "neutral_count": 12,
+        "negative_count": 16,
+        "evaluated_count": 80,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 13,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 20,
+          "info_count": 2
+        }
+      ]
+    },
+    {
+      "aspect_id": "multiplayer",
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "ops",
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 8,
+        "negative_count": 4,
+        "evaluated_count": 24,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ]
+    },
+    {
+      "aspect_id": "price",
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 12,
+        "negative_count": 32,
+        "evaluated_count": 80,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 8,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 8,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 8,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b4",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 8,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ]
+    }
+  ]
+}

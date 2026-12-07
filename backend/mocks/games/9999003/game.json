@@ -1,0 +1,136 @@
+{
+  "app_id": 9999003,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-06T12:00:00+09:00",
+  "name_ko": "[테스트] 패턴 확인용 액션 게임",
+  "name_en": "[TEST] Pattern Action",
+  "image_url": "https://placehold.co/460x215?text=TEST",
+  "genres": [
+    "액션",
+    "RPG"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 32000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "테스트용 최소 사양",
+    "recommended": "테스트용 권장 사양"
+  },
+  "headline": "[테스트] 무너진 성채를 탐험하며 강해지는 액션 RPG",
+  "description": "[테스트] 화면 확인용 가상 게임이에요. 성채 곳곳을 탐험하고 장비를 모아 강력한 보스에 도전해요.",
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 170,
+      "evaluated_count": 200,
+      "summary": "[테스트] 그래픽·아트에 대한 긍정 평가가 많아요.",
+      "representative_review": {
+        "review_id": "999900300035",
+        "text": "중반부터 진행이 늘어져요. 월드가 살아 있는 느낌이에요. 그래픽 옵션을 중간으로 낮추면 쾌적해요. 사이드 퀘스트도 알차요. 아트 스타일이 독특해요. 추천해요.",
+        "evidence": [
+          "아트 스타일이 독특해요"
+        ],
+        "playtime_at_review_minutes": 43,
+        "helpful_votes": 113
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "positive_count": 114,
+      "evaluated_count": 160,
+      "summary": "[테스트] 조작·전투에 대한 긍정 평가가 많아요.",
+      "representative_review": {
+        "review_id": "999900300388",
+        "text": "월드가 살아 있는 느낌이에요. 캐릭터가 매력이 없어요. 조작이 손에 잘 붙어요. 어떤 직업을 해도 할 만해요. 글씨가 너무 작아요. 효과음이 실감 나요. 그래픽이 정말 예뻐요. 참고하세요.",
+        "evidence": [
+          "조작이 손에 잘 붙어요"
+        ],
+        "playtime_at_review_minutes": 3524,
+        "helpful_votes": 68
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 63,
+      "evaluated_count": 89,
+      "summary": "[테스트] 사운드·분위기에 대한 긍정 평가가 많아요.",
+      "representative_review": {
+        "review_id": "999900300388",
+        "text": "월드가 살아 있는 느낌이에요. 캐릭터가 매력이 없어요. 조작이 손에 잘 붙어요. 어떤 직업을 해도 할 만해요. 글씨가 너무 작아요. 효과음이 실감 나요. 그래픽이 정말 예뻐요. 참고하세요.",
+        "evidence": [
+          "효과음이 실감 나요"
+        ],
+        "playtime_at_review_minutes": 3524,
+        "helpful_votes": 68
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 123,
+      "evaluated_count": 200,
+      "summary": "[테스트] 최적화·버그·서버에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "999900300070",
+        "text": "서버 접속이 자주 끊겨요. 버그를 계속 방치해요.",
+        "evidence": [
+          "서버 접속이 자주 끊겨요"
+        ],
+        "playtime_at_review_minutes": 1017,
+        "helpful_votes": 21
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "negative_count": 16,
+      "evaluated_count": 40,
+      "summary": "[테스트] 업데이트·운영에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "999900300070",
+        "text": "서버 접속이 자주 끊겨요. 버그를 계속 방치해요.",
+        "evidence": [
+          "버그를 계속 방치해요"
+        ],
+        "playtime_at_review_minutes": 1017,
+        "helpful_votes": 21
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "negative_count": 16,
+      "evaluated_count": 48,
+      "summary": "[테스트] 밸런스·운에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "999900300039",
+        "text": "그래픽은 평범해요. 중반부터 진행이 늘어져요. 확률이 너무 짜요. 월드가 살아 있는 느낌이에요. 가격은 적당해요. UI가 깔끔하고 편해요. 조작이 손에 잘 붙어요.",
+        "evidence": [
+          "확률이 너무 짜요"
+        ],
+        "playtime_at_review_minutes": 109,
+        "helpful_votes": 13
+      }
+    }
+  ],
+  "helpful_reviews": {
+    "recommended": {
+      "review_id": "999900300248",
+      "text": "가끔 끊기지만 할 만해요. 제 생각은 그래요.",
+      "helpful_votes": 300,
+      "playtime_at_review_minutes": 2178
+    },
+    "not_recommended": {
+      "review_id": "999900300196",
+      "text": "캐릭터가 매력이 없어요. 참고하세요.",
+      "helpful_votes": 140,
+      "playtime_at_review_minutes": 1066
+    }
+  }
+}

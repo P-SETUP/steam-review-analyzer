@@ -63,6 +63,17 @@ GAME_UPDATES = [
         "last_run_result": None,
         "recent_runs": [],
     },
+    # 화면 확인용 가짜 ready 게임 (synthetic_games.py). 첫 실행에서 리뷰 543개를 반영한 것으로 둔다
+    *[
+        {
+            "app_id": app_id,
+            "last_collected_at": f"2026-12-06T{hour}:20:00+09:00",
+            "last_new_review_count": 543,
+            "last_run_result": "success",
+            "recent_runs": [run(f"2026-12-06T{hour}:00:00+09:00", "success", 543)],
+        }
+        for app_id, hour in ((9999003, "11"), (9999004, "12"), (9999005, "12"))
+    ],
 ]
 
 # 요청 목록. 같은 게임에 미처리(pending·progress) 요청은 최대 1개 (서버가 중복을 막으므로)

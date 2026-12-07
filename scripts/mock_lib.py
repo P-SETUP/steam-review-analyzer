@@ -14,13 +14,17 @@ sys.path.insert(0, str(REPO))
 
 from backend.constants import ASPECTS, KST, LABEL_TO_SENTIMENT  # noqa: E402
 
+import synthetic_games  # noqa: E402  (같은 scripts/ 폴더)
+
 BACKEND = REPO / "backend"
 DATA_FILE = BACKEND / "data" / "reviews_labeled.json"
 MOCKS_GAMES = BACKEND / "mocks" / "games"
 
 
 def load_rows(app_id: int) -> list[dict]:
-    """실데이터에서 한 게임의 리뷰 레코드만."""
+    """한 게임의 리뷰 레코드. 가짜 ready 게임(synthetic_games.GAMES)이면 생성한 리뷰, 아니면 실데이터."""
+    if app_id in synthetic_games.GAMES:
+        return synthetic_games.rows(app_id)
     rows = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     return [r for r in rows if r["appid"] == app_id]
 
@@ -74,6 +78,18 @@ def complaint_ranking(rows: list[dict]) -> list[dict]:
     """
     items = [a for a in count_aspects(rows) if a["evaluated_count"] >= MIN_EVALUATED]
     items.sort(key=lambda a: (-a["negative_count"] / a["evaluated_count"], -a["evaluated_count"], a["aspect_id"]))
+    return items
+
+
+def strength_ranking(rows: list[dict], exclude: list[str]) -> list[dict]:
+    """장점 순위 (v21 3-2 임시 규칙): 주의(exclude)에 없는 속성 중 긍정률 높은 순.
+
+    - 평가 건수 MIN_EVALUATED 미만 제외
+    - 동점: 평가 건수 많은 순 → aspect_id 순 (불만 순위와 같은 방식)
+    - 최소 긍정률은 협의 중이라 아직 적용하지 않는다
+    """
+    items = [a for a in count_aspects(rows) if a["evaluated_count"] >= MIN_EVALUATED and a["aspect_id"] not in exclude]
+    items.sort(key=lambda a: (-a["positive_count"] / a["evaluated_count"], -a["evaluated_count"], a["aspect_id"]))
     return items
 
 

@@ -1,0 +1,137 @@
+{
+  "app_id": 9999004,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-06T12:30:00+09:00",
+  "name_ko": "[테스트] 협동 생존 게임",
+  "name_en": "[TEST] Co-op Survival",
+  "image_url": "https://placehold.co/460x215?text=TEST",
+  "genres": [
+    "생존",
+    "오픈 월드"
+  ],
+  "play_modes": [
+    "온라인 협동",
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": true,
+    "amount": 0,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "테스트용 최소 사양",
+    "recommended": "테스트용 권장 사양"
+  },
+  "headline": "[테스트] 친구들과 함께 거친 섬에서 살아남는 생존 게임",
+  "description": "[테스트] 화면 확인용 가상 게임이에요. 자원을 모아 기지를 짓고, 밤마다 몰려오는 위협을 함께 막아 내요.",
+  "strengths": [
+    {
+      "aspect_id": "world",
+      "positive_count": 80,
+      "evaluated_count": 100,
+      "summary": "[테스트] 맵·월드에 대한 긍정 평가가 많아요.",
+      "representative_review": {
+        "review_id": "999900400527",
+        "text": "튕김이 너무 잦아요. 규칙 설명 없이 복잡하기만 해요. 맵 구석구석 탐험하는 재미가 있어요. 아트 스타일이 독특해요. 손맛이 좋고 타격감이 확실해요. 매칭이 너무 오래 걸려요.",
+        "evidence": [
+          "맵 구석구석 탐험하는 재미가 있어요"
+        ],
+        "playtime_at_review_minutes": 5036,
+        "helpful_votes": 113
+      }
+    },
+    {
+      "aspect_id": "price",
+      "positive_count": 64,
+      "evaluated_count": 80,
+      "summary": "[테스트] 가격·과금에 대한 긍정 평가가 많아요.",
+      "representative_review": {
+        "review_id": "999900400216",
+        "text": "그래픽은 평범해요. 멀티는 평범해요. 이 가격이면 혜자예요. 반복 콘텐츠뿐이에요. 프레임이 자주 떨어져요.",
+        "evidence": [
+          "이 가격이면 혜자예요"
+        ],
+        "playtime_at_review_minutes": 1794,
+        "helpful_votes": 34
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 88,
+      "evaluated_count": 120,
+      "summary": "[테스트] 콘텐츠에 대한 긍정 평가가 많아요.",
+      "representative_review": {
+        "review_id": "999900400288",
+        "text": "조작감은 그럭저럭이에요. 초반부터 벽이 너무 높아요. UI는 그럭저럭이에요. 할 거리가 정말 많아요.",
+        "evidence": [
+          "할 거리가 정말 많아요"
+        ],
+        "playtime_at_review_minutes": 2516,
+        "helpful_votes": 54
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 77,
+      "evaluated_count": 140,
+      "summary": "[테스트] 최적화·버그·서버에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "999900400471",
+        "text": "가격은 적당해요. 성우 연기가 훌륭해요. 프레임이 자주 떨어져요. 어렵지만 깼을 때 쾌감이 커요. UI는 그럭저럭이에요. 스토리가 정말 몰입돼요. ㅎㅎ",
+        "evidence": [
+          "프레임이 자주 떨어져요"
+        ],
+        "playtime_at_review_minutes": 5897,
+        "helpful_votes": 150
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "negative_count": 48,
+      "evaluated_count": 100,
+      "summary": "[테스트] 업데이트·운영에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "999900400429",
+        "text": "버그를 계속 방치해요.",
+        "evidence": [
+          "버그를 계속 방치해요"
+        ],
+        "playtime_at_review_minutes": 3392,
+        "helpful_votes": 296
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "negative_count": 36,
+      "evaluated_count": 80,
+      "summary": "[테스트] 밸런스·운에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "999900400327",
+        "text": "특정 무기만 너무 세요. 매칭이 빨라요. 버그 없이 쾌적해요. 참고하세요.",
+        "evidence": [
+          "특정 무기만 너무 세요"
+        ],
+        "playtime_at_review_minutes": 2631,
+        "helpful_votes": 13
+      }
+    }
+  ],
+  "helpful_reviews": {
+    "recommended": {
+      "review_id": "999900400471",
+      "text": "가격은 적당해요. 성우 연기가 훌륭해요. 프레임이 자주 떨어져요. 어렵지만 깼을 때 쾌감이 커요. UI는 그럭저럭이에요. 스토리가 정말 몰입돼요. ㅎㅎ",
+      "helpful_votes": 150,
+      "playtime_at_review_minutes": 5897
+    },
+    "not_recommended": {
+      "review_id": "999900400429",
+      "text": "버그를 계속 방치해요.",
+      "helpful_votes": 296,
+      "playtime_at_review_minutes": 3392
+    }
+  }
+}

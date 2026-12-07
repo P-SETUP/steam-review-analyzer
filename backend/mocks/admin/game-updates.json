@@ -71,5 +71,47 @@
     "last_new_review_count": 0,
     "last_run_result": null,
     "recent_runs": []
+  },
+  {
+    "app_id": 9999003,
+    "last_collected_at": "2026-12-06T11:20:00+09:00",
+    "last_new_review_count": 543,
+    "last_run_result": "success",
+    "recent_runs": [
+      {
+        "run_at": "2026-12-06T11:00:00+09:00",
+        "result": "success",
+        "new_review_count": 543,
+        "error_summary": null
+      }
+    ]
+  },
+  {
+    "app_id": 9999004,
+    "last_collected_at": "2026-12-06T12:20:00+09:00",
+    "last_new_review_count": 543,
+    "last_run_result": "success",
+    "recent_runs": [
+      {
+        "run_at": "2026-12-06T12:00:00+09:00",
+        "result": "success",
+        "new_review_count": 543,
+        "error_summary": null
+      }
+    ]
+  },
+  {
+    "app_id": 9999005,
+    "last_collected_at": "2026-12-06T12:20:00+09:00",
+    "last_new_review_count": 543,
+    "last_run_result": "success",
+    "recent_runs": [
+      {
+        "run_at": "2026-12-06T12:00:00+09:00",
+        "result": "success",
+        "new_review_count": 543,
+        "error_summary": null
+      }
+    ]
   }
 ]

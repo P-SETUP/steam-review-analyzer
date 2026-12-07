@@ -1,0 +1,42 @@
+{
+  "app_id": 9999005,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-06T13:00:00+09:00",
+  "top": [
+    {
+      "rank": 1,
+      "aspect_id": "price",
+      "negative_count": 32,
+      "evaluated_count": 80,
+      "topics": null
+    },
+    {
+      "rank": 2,
+      "aspect_id": "content",
+      "negative_count": 36,
+      "evaluated_count": 100,
+      "topics": null
+    },
+    {
+      "rank": 3,
+      "aspect_id": "balance",
+      "negative_count": 7,
+      "evaluated_count": 20,
+      "topics": null
+    },
+    {
+      "rank": 4,
+      "aspect_id": "control_combat",
+      "negative_count": 36,
+      "evaluated_count": 120,
+      "topics": null
+    },
+    {
+      "rank": 5,
+      "aspect_id": "progression",
+      "negative_count": 20,
+      "evaluated_count": 80,
+      "topics": null
+    }
+  ]
+}
