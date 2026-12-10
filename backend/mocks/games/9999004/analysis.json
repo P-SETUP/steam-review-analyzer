@@ -2,35 +2,37 @@
   "app_id": 9999004,
   "analysis_status": "ready",
   "last_published_at": "2026-12-06T12:30:00+09:00",
+  "playtime_median_minutes": 2999,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 1489,
-      "review_count": 200
+      "max_minutes_exclusive": 1599,
+      "review_count": 130
     },
     {
       "bin_id": "b2",
-      "min_minutes": 1489,
-      "max_minutes_exclusive": 2954,
+      "min_minutes": 1599,
+      "max_minutes_exclusive": 2999,
       "review_count": 130
     },
     {
       "bin_id": "b3",
-      "min_minutes": 2954,
-      "max_minutes_exclusive": 4419,
-      "review_count": 110
+      "min_minutes": 2999,
+      "max_minutes_exclusive": 4320,
+      "review_count": 130
     },
     {
       "bin_id": "b4",
-      "min_minutes": 4419,
+      "min_minutes": 4320,
       "max_minutes_exclusive": null,
-      "review_count": 103
+      "review_count": 130
     }
   ],
   "aspects": [
     {
       "aspect_id": "control_combat",
+      "playtime_median_minutes": 3008,
       "overall": {
         "positive_count": 84,
         "neutral_count": 20,
@@ -75,6 +77,7 @@
     },
     {
       "aspect_id": "rules",
+      "playtime_median_minutes": 3022,
       "overall": {
         "positive_count": 52,
         "neutral_count": 12,
@@ -119,6 +122,7 @@
     },
     {
       "aspect_id": "difficulty",
+      "playtime_median_minutes": 3005,
       "overall": {
         "positive_count": 48,
         "neutral_count": 16,
@@ -163,6 +167,7 @@
     },
     {
       "aspect_id": "balance",
+      "playtime_median_minutes": 2999,
       "overall": {
         "positive_count": 32,
         "neutral_count": 12,
@@ -207,6 +212,7 @@
     },
     {
       "aspect_id": "content",
+      "playtime_median_minutes": 2997,
       "overall": {
         "positive_count": 88,
         "neutral_count": 20,
@@ -251,6 +257,7 @@
     },
     {
       "aspect_id": "progression",
+      "playtime_median_minutes": 3014,
       "overall": {
         "positive_count": 44,
         "neutral_count": 16,
@@ -295,6 +302,7 @@
     },
     {
       "aspect_id": "world",
+      "playtime_median_minutes": 2997,
       "overall": {
         "positive_count": 80,
         "neutral_count": 11,
@@ -339,6 +347,7 @@
     },
     {
       "aspect_id": "story",
+      "playtime_median_minutes": 2952,
       "overall": {
         "positive_count": 8,
         "neutral_count": 8,
@@ -383,6 +392,7 @@
     },
     {
       "aspect_id": "art",
+      "playtime_median_minutes": 2979,
       "overall": {
         "positive_count": 48,
         "neutral_count": 16,
@@ -427,6 +437,7 @@
     },
     {
       "aspect_id": "sound",
+      "playtime_median_minutes": 3013,
       "overall": {
         "positive_count": 40,
         "neutral_count": 13,
@@ -471,6 +482,7 @@
     },
     {
       "aspect_id": "tech",
+      "playtime_median_minutes": 3007,
       "overall": {
         "positive_count": 49,
         "neutral_count": 14,
@@ -515,6 +527,7 @@
     },
     {
       "aspect_id": "ui",
+      "playtime_median_minutes": 3008,
       "overall": {
         "positive_count": 40,
         "neutral_count": 16,
@@ -559,6 +572,7 @@
     },
     {
       "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2999,
       "overall": {
         "positive_count": 64,
         "neutral_count": 15,
@@ -603,6 +617,7 @@
     },
     {
       "aspect_id": "ops",
+      "playtime_median_minutes": 2953,
       "overall": {
         "positive_count": 40,
         "neutral_count": 12,
@@ -647,6 +662,7 @@
     },
     {
       "aspect_id": "price",
+      "playtime_median_minutes": 3005,
       "overall": {
         "positive_count": 64,
         "neutral_count": 8,

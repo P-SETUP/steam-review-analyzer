@@ -30,45 +30,48 @@
       "aspect_id": "art",
       "positive_count": 170,
       "evaluated_count": 200,
+      "playtime_median_minutes": 3022,
       "summary": "[테스트] 그래픽·아트에 대한 긍정 평가가 많아요.",
       "representative_review": {
-        "review_id": "999900300035",
-        "text": "중반부터 진행이 늘어져요. 월드가 살아 있는 느낌이에요. 그래픽 옵션을 중간으로 낮추면 쾌적해요. 사이드 퀘스트도 알차요. 아트 스타일이 독특해요. 추천해요.",
+        "review_id": "999900300311",
+        "text": "UI는 그럭저럭이에요. 난이도는 무난해요. 그래픽이 정말 예뻐요. 버그 없이 쾌적해요. 조작감은 그럭저럭이에요. 참고하세요.",
         "evidence": [
-          "아트 스타일이 독특해요"
+          "그래픽이 정말 예뻐요"
         ],
-        "playtime_at_review_minutes": 43,
-        "helpful_votes": 113
+        "playtime_at_review_minutes": 3333,
+        "helpful_votes": 140
       }
     },
     {
       "aspect_id": "control_combat",
       "positive_count": 114,
       "evaluated_count": 160,
+      "playtime_median_minutes": 2993,
       "summary": "[테스트] 조작·전투에 대한 긍정 평가가 많아요.",
       "representative_review": {
-        "review_id": "999900300388",
-        "text": "월드가 살아 있는 느낌이에요. 캐릭터가 매력이 없어요. 조작이 손에 잘 붙어요. 어떤 직업을 해도 할 만해요. 글씨가 너무 작아요. 효과음이 실감 나요. 그래픽이 정말 예뻐요. 참고하세요.",
+        "review_id": "999900300215",
+        "text": "튕김이 너무 잦아요. 조작이 손에 잘 붙어요. 중반부터 진행이 늘어져요. 월드가 살아 있는 느낌이에요. 초반부터 벽이 너무 높아요. 이야기는 평범한 편이에요.",
         "evidence": [
           "조작이 손에 잘 붙어요"
         ],
-        "playtime_at_review_minutes": 3524,
-        "helpful_votes": 68
+        "playtime_at_review_minutes": 1862,
+        "helpful_votes": 13
       }
     },
     {
       "aspect_id": "sound",
       "positive_count": 63,
       "evaluated_count": 89,
+      "playtime_median_minutes": 2395,
       "summary": "[테스트] 사운드·분위기에 대한 긍정 평가가 많아요.",
       "representative_review": {
-        "review_id": "999900300388",
-        "text": "월드가 살아 있는 느낌이에요. 캐릭터가 매력이 없어요. 조작이 손에 잘 붙어요. 어떤 직업을 해도 할 만해요. 글씨가 너무 작아요. 효과음이 실감 나요. 그래픽이 정말 예뻐요. 참고하세요.",
+        "review_id": "999900300139",
+        "text": "가끔 끊기지만 할 만해요. 배경음악이 정말 좋아요. 가성비가 좋아요. UI가 깔끔하고 편해요. 사이드 퀘스트도 알차요. 개발진 소통이 좋아요. 난이도가 너무 불친절해요. 풍경이 감탄 나와요.",
         "evidence": [
-          "효과음이 실감 나요"
+          "배경음악이 정말 좋아요"
         ],
-        "playtime_at_review_minutes": 3524,
-        "helpful_votes": 68
+        "playtime_at_review_minutes": 1826,
+        "helpful_votes": 12
       }
     }
   ],
@@ -77,60 +80,65 @@
       "aspect_id": "tech",
       "negative_count": 123,
       "evaluated_count": 200,
+      "playtime_median_minutes": 2995,
       "summary": "[테스트] 최적화·버그·서버에 대한 불만이 많아요.",
       "representative_review": {
-        "review_id": "999900300070",
-        "text": "서버 접속이 자주 끊겨요. 버그를 계속 방치해요.",
+        "review_id": "999900300345",
+        "text": "스토리가 정말 몰입돼요. 서버 접속이 자주 끊겨요. UI가 깔끔하고 편해요. 초보도 따라가기 좋은 난이도예요. 사이드 퀘스트도 알차요. 참고하세요.",
         "evidence": [
           "서버 접속이 자주 끊겨요"
         ],
-        "playtime_at_review_minutes": 1017,
-        "helpful_votes": 21
+        "playtime_at_review_minutes": 3486,
+        "helpful_votes": 26
       }
     },
     {
       "aspect_id": "ops",
       "negative_count": 16,
       "evaluated_count": 40,
+      "playtime_median_minutes": 2862,
       "summary": "[테스트] 업데이트·운영에 대한 불만이 많아요.",
       "representative_review": {
-        "review_id": "999900300070",
-        "text": "서버 접속이 자주 끊겨요. 버그를 계속 방치해요.",
+        "review_id": "999900300127",
+        "text": "맵 크기는 적당해요. 업데이트가 너무 느려요. 가격은 적당해요. 성장 속도는 평범해요.",
         "evidence": [
-          "버그를 계속 방치해요"
+          "업데이트가 너무 느려요"
         ],
-        "playtime_at_review_minutes": 1017,
-        "helpful_votes": 21
+        "playtime_at_review_minutes": 447,
+        "helpful_votes": 76
       }
     },
     {
       "aspect_id": "balance",
       "negative_count": 16,
       "evaluated_count": 48,
+      "playtime_median_minutes": 3040,
       "summary": "[테스트] 밸런스·운에 대한 불만이 많아요.",
       "representative_review": {
-        "review_id": "999900300039",
-        "text": "그래픽은 평범해요. 중반부터 진행이 늘어져요. 확률이 너무 짜요. 월드가 살아 있는 느낌이에요. 가격은 적당해요. UI가 깔끔하고 편해요. 조작이 손에 잘 붙어요.",
+        "review_id": "999900300045",
+        "text": "특정 무기만 너무 세요. 글씨가 너무 작아요. 프레임이 자주 떨어져요. 추천해요.",
         "evidence": [
-          "확률이 너무 짜요"
+          "특정 무기만 너무 세요"
         ],
-        "playtime_at_review_minutes": 109,
-        "helpful_votes": 13
+        "playtime_at_review_minutes": 67,
+        "helpful_votes": 4
       }
     }
   ],
   "helpful_reviews": {
     "recommended": {
-      "review_id": "999900300248",
-      "text": "가끔 끊기지만 할 만해요. 제 생각은 그래요.",
-      "helpful_votes": 300,
-      "playtime_at_review_minutes": 2178
+      "review_id": "999900300311",
+      "text": "UI는 그럭저럭이에요. 난이도는 무난해요. 그래픽이 정말 예뻐요. 버그 없이 쾌적해요. 조작감은 그럭저럭이에요. 참고하세요.",
+      "helpful_votes": 140,
+      "playtime_at_review_minutes": 3333,
+      "created_at": "2026-07-23T03:34:27+09:00"
     },
     "not_recommended": {
-      "review_id": "999900300196",
-      "text": "캐릭터가 매력이 없어요. 참고하세요.",
+      "review_id": "999900300163",
+      "text": "어렵지만 깼을 때 쾌감이 커요. 안내가 부족해서 헤맸어요. 중반부터 진행이 늘어져요. 콘텐츠 양은 보통이에요. 가격은 적당해요. 추천해요.",
       "helpful_votes": 140,
-      "playtime_at_review_minutes": 1066
+      "playtime_at_review_minutes": 2039,
+      "created_at": "2026-10-21T19:23:24+09:00"
     }
   }
 }

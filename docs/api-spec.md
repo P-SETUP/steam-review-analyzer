@@ -1,6 +1,13 @@
-# SETUP API 명세 초안 v0.1
+# SETUP API 명세 초안 v0.2
 
-백엔드 → 프론트엔드·AI | 2026-12-06 | 기준: 감성분석 기준 v0.8, FE API 요구사항 v21
+백엔드 → 프론트엔드·AI | 2026-12-06 (v0.2: 2026-12-10) | 기준: 감성분석 기준 v0.8, FE API 요구사항 v21, 화면 개편안(`개편된 화면.md`)
+
+### 변경 이력
+
+| 버전 | 날짜 | 변경 |
+|---|---|---|
+| v0.2 | 2026-12-10 | 화면 개편 반영 1차. ① 플레이타임 구간을 **리뷰 수 4등분(사분위)**으로 변경, 이상치 규칙 삭제 (3-5) ② `/analysis`에 전체·속성별 플레이타임 중앙값 추가 (3-5) ③ 장점·주의에 평가자 플레이타임 중앙값 추가, 가장 유용한 리뷰에 작성일 추가 (3-2) ④ `/reviews`에 `sort=latest`(최신순) 추가 (3-6). 모두 필드·값 추가라서 기존 요청과 응답 필드는 그대로 동작한다 (구간 경계 값만 바뀐다) |
+| v0.1 | 2026-12-06 | 최초 작성 |
 
 ## 0. 문서 정보
 
@@ -93,6 +100,7 @@
 ### 1-6. 단위와 형식
 
 - 플레이타임: 분 단위 정수. 구간은 `min_minutes` 포함, `max_minutes_exclusive` 미포함. 마지막 구간의 상한은 `null`.
+- 플레이타임 중앙값·사분위수: 일반적인 중앙값(값이 짝수 개면 가운데 두 값의 평균)과 사분위수(아래 3-5)를 구한 뒤, **분 단위 정수로 반올림**(0.5는 올림)한다. 대상이 0건이면 `null`이다. (제안)
 - 날짜·시각: ISO 8601, KST(`2026-12-06T18:15:00+09:00`). 원본 Unix 초를 백엔드가 변환한다.
 - 건수 필드는 `_count`로 끝나며 항상 숫자(0 포함)다.
 - 목록 필드는 결과가 없어도 `[]`이다. 필드 값이 `null`이면 "아직 분석하지 않음" 또는 "해당 값 없음"이다.
@@ -223,6 +231,7 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
   "requirements": { "minimum": "…", "recommended": "…" },
   "strengths": [{
     "aspect_id": "art", "positive_count": 610, "evaluated_count": 700,
+    "playtime_median_minutes": 2040,
     "summary": "…",
     "representative_review": {
       "review_id": "1234567890", "text": "…", "evidence": ["…"],
@@ -230,13 +239,18 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
     }
   }],
   "cautions": [{ "aspect_id": "ui", "negative_count": 424, "evaluated_count": 700,
+                 "playtime_median_minutes": 2700,
                  "summary": "…", "representative_review": { "…": "…" } }],
   "helpful_reviews": {
-    "recommended": { "review_id": "…", "text": "…", "helpful_votes": 120, "playtime_at_review_minutes": 600 },
+    "recommended": { "review_id": "…", "text": "…", "helpful_votes": 120, "playtime_at_review_minutes": 600,
+                     "created_at": "2026-11-20T21:03:00+09:00" },
     "not_recommended": null
   }
 }
 ```
+
+- `playtime_median_minutes` (v0.2): 그 속성을 **평가한 리뷰 전체**(긍정·보통·부정, `info` 제외)의 작성 당시 플레이타임 중앙값. 장점이라도 긍정 평가자만 세지 않는다. 값은 3-5 `/analysis`의 같은 속성 `playtime_median_minutes`와 같다. (결정 2026-12-10)
+- `helpful_reviews`의 `created_at` (v0.2): 리뷰 작성 시각(Steam `timestamp_created`). 화면의 작성일·패치 이전 표시에 쓴다.
 
 - `korean_supported`: 한국어 지원 여부(true/false) **하나만** 준다. Steam 상점의 지원 언어에 한국어가 있으면(인터페이스·자막·음성 중 하나라도) `true`다. 인터페이스·자막·음성을 나눈 값은 주지 않는다. v20 HTML도 지원 여부만 보여 준다. (BE 결정)
 - `headline`과 `description`은 LLM으로 미리 생성해 저장한 문장이다. 생성 흐름은 AI와 협의한다.
@@ -295,34 +309,48 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 ```json
 {
   "app_id": 2707930, "analysis_status": "ready", "last_published_at": "…",
+  "playtime_median_minutes": 1500,
   "bins": [
-    { "bin_id": "b1", "min_minutes": 0, "max_minutes_exclusive": 480, "review_count": 500 },
-    { "bin_id": "b2", "min_minutes": 480, "max_minutes_exclusive": 1500, "review_count": 498 },
-    { "bin_id": "b3", "min_minutes": 1500, "max_minutes_exclusive": 4200, "review_count": 502 },
-    { "bin_id": "b4", "min_minutes": 4200, "max_minutes_exclusive": null, "review_count": 500 }
+    { "bin_id": "b1", "min_minutes": 0, "max_minutes_exclusive": 480, "review_count": 150 },
+    { "bin_id": "b2", "min_minutes": 480, "max_minutes_exclusive": 1500, "review_count": 150 },
+    { "bin_id": "b3", "min_minutes": 1500, "max_minutes_exclusive": 4200, "review_count": 150 },
+    { "bin_id": "b4", "min_minutes": 4200, "max_minutes_exclusive": null, "review_count": 150 }
   ],
   "aspects": [{
     "aspect_id": "tech",
-    "overall": { "positive_count": 600, "neutral_count": 205, "negative_count": 595,
-                 "evaluated_count": 1400, "info_count": 12 },
+    "playtime_median_minutes": 1620,
+    "overall": { "positive_count": 60, "neutral_count": 20, "negative_count": 59,
+                 "evaluated_count": 139, "info_count": 2 },
     "bins": [
-      { "bin_id": "b1", "positive_count": 165, "neutral_count": 60,
-        "negative_count": 75, "evaluated_count": 300, "info_count": 3 }
+      { "bin_id": "b1", "positive_count": 17, "neutral_count": 6,
+        "negative_count": 8, "evaluated_count": 31, "info_count": 0 }
     ]
   }]
 }
 ```
 
 - 구간은 항상 4개를 보낸다. 구간 이름(label)은 FE가 경계값으로 만들므로 응답에 넣지 않는다(v21 3-5).
-- 구간은 게임별로 정하며, **현재 임시 방식은 시간 범위 4등분**이다. (팀 기존 합의안. 리뷰 수 4등분(사분위)과 비교해 **협의 중**)
-  1. 플레이타임 하위 1%·상위 1%(이상치)를 뺀 범위를 구한다.
-  2. 그 범위를 같은 시간 폭으로 4등분해 경계 3개를 정한다.
-  3. 이상치는 **경계 계산에서만** 빠진다. `b1`은 0분부터, `b4`는 상한 없이(`null`) 두므로 모든 리뷰가 자기 플레이타임에 맞는 구간에 들어간다.
-- 플레이타임 분포가 한쪽으로 크게 치우쳐 있어서, 이 방식에서는 구간마다 리뷰 수가 크게 다르다. 예: 더미 데이터 배틀그라운드 b1~b4 리뷰 수 = 308 / 33 / 7 / 8 (속성 라벨이 있는 리뷰 기준). 리뷰가 없는 구간도 0건으로 보낸다.
+- **구간 방식: 리뷰 수 4등분(사분위).** (결정 2026-12-10. v0.1의 시간 범위 4등분과 이상치 1% 규칙은 없앴다)
+  1. 대상: 게임별 **통계용 표본**(최근 1년 리뷰 중 무작위 600건)의 리뷰 전체. 속성 라벨이 없는 리뷰(`aspects: []`)도 포함한다. 1-6의 `review_count`와 같은 집단이다.
+  2. 작성 당시 플레이타임의 1·2·3사분위수 Q1·Q2·Q3을 구해 분 단위로 반올림한다. 계산식은 Excel `QUARTILE.INC`, numpy 기본값과 같은 방식(Python `statistics.quantiles(method="inclusive")`)이다.
+  3. 구간: `b1` = [0, Q1), `b2` = [Q1, Q2), `b3` = [Q2, Q3), `b4` = [Q3, 상한 없음).
+- 그래서 구간마다 리뷰 수가 거의 같다. 같은 플레이타임 값이 경계에 몰려 있으면 조금 달라질 수 있다. 값이 많이 겹치면 경계가 같아져서(`min_minutes == max_minutes_exclusive`) 빈 구간이 생길 수 있다. 그래도 구간은 항상 4개를 보낸다.
+- **Q2는 전체 중앙값(`playtime_median_minutes`)과 같다.** 그래서 `b1+b2`는 "중앙값 미만", `b3+b4`는 "중앙값 이상" 집단이다. 상세 분석의 "중앙값 기준 두 집단 비교"는 이 두 묶음의 건수를 더해 FE가 계산한다(새 API 없음).
 - 같은 플레이타임 값은 한 구간에만 들어간다(구간은 `[min, max)`).
 - 구간 경계는 분석을 반영할 때 확정하고 리뷰마다 `bin_id`를 저장한다. 그래서 `/analysis`와 `/reviews`는 항상 같은 구간 기준을 쓴다.
-- **협의(BE+AI):** 구간 방식(시간 4등분 / 리뷰 수 4등분), 이상치 기준(현재 임시 양 끝 1%), 산정에 쓰는 리뷰 집단(수집 전체 / 분석 완료), 플레이타임 결측 처리, 수집·보관 기간.
+- **mock 주의:** 지금 mock의 실제 게임(578080·1627720)은 600건 표본이 아니라 더미 데이터 전체(480·408건, 플레이타임×추천 여부로 층화 추출한 샘플)를 표본으로 보고 계산한다. 그래서 경계 값은 실제 서비스와 다르다. 구조와 계산 방식만 같다.
+- **협의(BE+AI):** 600건 표본을 뽑는 방법과 시점(AI 수집 단계), 플레이타임 결측 처리, 수집·보관 기간.
 - 평가 패턴은 FE가 계산한다(v21 제안을 받음).
+
+**플레이타임 중앙값 (v0.2)**
+
+| 필드 | 대상 | 0건이면 |
+|---|---|---|
+| `playtime_median_minutes` (최상위) | 표본의 리뷰 전체 (구간 산정과 같은 집단) | `null` (`ready`이면 실제로는 생기지 않음) |
+| `aspects[].playtime_median_minutes` | 그 속성을 **평가한 리뷰 전체**: 긍정·보통·부정. `info`만 있는 리뷰는 넣지 않는다 (결정 2026-12-10) | `null` |
+
+- 속성별 값은 같은 속성의 `/reviews` 항목 전체(`sentiment` 없이 조회)의 `playtime_at_review_minutes` 중앙값과 같다.
+- `overall_only` / `not_analyzed`이면 `bins`·`aspects`처럼 `playtime_median_minutes`도 `null`이다.
 
 ### 3-6. GET /api/games/{app_id}/reviews
 
@@ -336,7 +364,7 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 | `max_playtime_exclusive` | 선택 | 입문 범위 조회용으로 `120`만 허용한다. `bin_ids`와 같이 보내면 422 |
 | `topic_id` | 선택 | P1 |
 | `page`, `page_size` | 선택 | 기본 1, 3 |
-| `sort` | 선택 | `helpful`(기본) |
+| `sort` | 선택 | `helpful`(기본, 도움됨순) / `latest`(최신순, v0.2) |
 
 **응답**
 
@@ -355,7 +383,11 @@ beginner-guide·complaints·analysis·reviews 응답에도 `analysis_status`를 
 ```
 
 - `total`은 같은 조건의 집계 건수와 같다.
-- 정렬: 도움됨 수 내림차순 → 작성 시각 최신순 → `review_id` 내림차순. 동점 순서를 고정해서 페이지를 넘길 때 같은 리뷰가 두 번 나오지 않게 한다. 3-2의 리뷰 선정 규칙과 같은 순서다.
+- 정렬: 동점 순서까지 고정해서 페이지를 넘길 때 같은 리뷰가 두 번 나오거나 빠지지 않게 한다.
+  - `helpful`(기본): 도움됨 수 내림차순 → 작성 시각 최신순 → `review_id` 내림차순. 3-2의 리뷰 선정 규칙과 같은 순서다.
+  - `latest` (v0.2): 작성 시각 최신순 → `review_id` 내림차순. 게임 홈의 리뷰 패널은 이 정렬을 기본으로 쓴다(결정 2026-12-10). 패치 이전 구분선은 이 정렬일 때만 의미가 있다.
+  - API의 기본값을 `helpful`로 둔 이유: "대표 리뷰 = 같은 조건 `/reviews`의 첫 항목" 규칙(3-2)과 기존 화면이 기본값에 기대고 있다. 최신순이 필요한 화면은 `sort=latest`를 보낸다.
+- 정렬에 쓰는 작성 시각은 지금처럼 Steam `timestamp_created`(처음 쓴 시각, 응답의 `created_at`)이다. 패치 이전 판정에 수정 시각(`timestamp_updated`)을 쓸지는 기준 업데이트 날짜와 함께 **협의**한다.
 - 항목 1개 = 리뷰 1개 × 속성 1개이다. `evidence`는 그 속성 항목의 근거 구절 배열이다. 라벨링 가이드 기준으로는 속성 항목 하나당 최대 3개, 30자 이내인데, AI 출력에도 같은 제한이 있는지는 AI 확인이 필요하다.
 - `bin_id`는 플레이타임 결측 리뷰를 구간에서 제외하기로 하면 `null`일 수 있다(결측 처리는 3-5 협의).
 - `text`에는 Steam 마크업(`[h2]`, `[b]`, `[spoiler]`)과 줄바꿈이 원문 그대로 들어 있다. 마크업을 누가 처리할지는 **FE 확인**이다.

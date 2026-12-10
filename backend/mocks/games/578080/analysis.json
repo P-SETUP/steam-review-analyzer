@@ -2,35 +2,37 @@
   "app_id": 578080,
   "analysis_status": "ready",
   "last_published_at": "2026-12-04T18:15:00+09:00",
+  "playtime_median_minutes": 9798,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 61800,
-      "review_count": 421
+      "max_minutes_exclusive": 2416,
+      "review_count": 120
     },
     {
       "bin_id": "b2",
-      "min_minutes": 61800,
-      "max_minutes_exclusive": 123530,
-      "review_count": 42
+      "min_minutes": 2416,
+      "max_minutes_exclusive": 9798,
+      "review_count": 120
     },
     {
       "bin_id": "b3",
-      "min_minutes": 123530,
-      "max_minutes_exclusive": 185260,
-      "review_count": 8
+      "min_minutes": 9798,
+      "max_minutes_exclusive": 32502,
+      "review_count": 120
     },
     {
       "bin_id": "b4",
-      "min_minutes": 185260,
+      "min_minutes": 32502,
       "max_minutes_exclusive": null,
-      "review_count": 9
+      "review_count": 120
     }
   ],
   "aspects": [
     {
       "aspect_id": "control_combat",
+      "playtime_median_minutes": 2700,
       "overall": {
         "positive_count": 6,
         "neutral_count": 1,
@@ -41,40 +43,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 6,
+          "positive_count": 2,
           "neutral_count": 1,
-          "negative_count": 7,
-          "evaluated_count": 14,
+          "negative_count": 3,
+          "evaluated_count": 6,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b4",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "rules",
+      "playtime_median_minutes": 8005,
       "overall": {
         "positive_count": 6,
         "neutral_count": 0,
@@ -85,40 +88,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 6,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 10,
-          "info_count": 1
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "difficulty",
+      "playtime_median_minutes": 13361,
       "overall": {
         "positive_count": 15,
         "neutral_count": 2,
@@ -129,40 +133,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 15,
-          "neutral_count": 2,
-          "negative_count": 15,
-          "evaluated_count": 32,
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 9,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 6,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "positive_count": 7,
+          "neutral_count": 2,
+          "negative_count": 5,
+          "evaluated_count": 14,
           "info_count": 0
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "balance",
+      "playtime_median_minutes": 13532,
       "overall": {
         "positive_count": 1,
         "neutral_count": 0,
@@ -175,12 +180,20 @@
           "bin_id": "b1",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 7,
-          "evaluated_count": 8,
+          "negative_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
           "negative_count": 1,
@@ -188,25 +201,18 @@
           "info_count": 0
         },
         {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
           "bin_id": "b4",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "content",
+      "playtime_median_minutes": 24223,
       "overall": {
         "positive_count": 2,
         "neutral_count": 0,
@@ -217,40 +223,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 1,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 9,
-          "evaluated_count": 10,
+          "negative_count": 2,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "progression",
+      "playtime_median_minutes": null,
       "overall": {
         "positive_count": 0,
         "neutral_count": 0,
@@ -295,6 +302,7 @@
     },
     {
       "aspect_id": "world",
+      "playtime_median_minutes": 994,
       "overall": {
         "positive_count": 2,
         "neutral_count": 0,
@@ -339,6 +347,7 @@
     },
     {
       "aspect_id": "story",
+      "playtime_median_minutes": null,
       "overall": {
         "positive_count": 0,
         "neutral_count": 0,
@@ -383,6 +392,7 @@
     },
     {
       "aspect_id": "art",
+      "playtime_median_minutes": 5495,
       "overall": {
         "positive_count": 12,
         "neutral_count": 0,
@@ -393,40 +403,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 12,
+          "positive_count": 5,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 16,
+          "negative_count": 2,
+          "evaluated_count": 7,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
           "negative_count": 0,
-          "evaluated_count": 0,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 4,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
           "info_count": 0
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "sound",
+      "playtime_median_minutes": 9028,
       "overall": {
         "positive_count": 0,
         "neutral_count": 2,
@@ -438,25 +449,25 @@
         {
           "bin_id": "b1",
           "positive_count": 0,
-          "neutral_count": 2,
-          "negative_count": 2,
-          "evaluated_count": 4,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 1,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
           "info_count": 0
         },
         {
           "bin_id": "b3",
           "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
@@ -471,6 +482,7 @@
     },
     {
       "aspect_id": "tech",
+      "playtime_median_minutes": 10470,
       "overall": {
         "positive_count": 6,
         "neutral_count": 0,
@@ -481,40 +493,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 5,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 62,
-          "evaluated_count": 67,
+          "negative_count": 19,
+          "evaluated_count": 20,
           "info_count": 1
         },
         {
           "bin_id": "b2",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 7,
-          "evaluated_count": 8,
+          "negative_count": 16,
+          "evaluated_count": 17,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 21,
           "info_count": 0
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 2,
+          "negative_count": 17,
+          "evaluated_count": 19,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "ui",
+      "playtime_median_minutes": 7733,
       "overall": {
         "positive_count": 2,
         "neutral_count": 0,
@@ -525,40 +538,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 1,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 6,
-          "evaluated_count": 7,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 2,
+          "negative_count": 3,
           "evaluated_count": 3,
           "info_count": 0
         },
         {
-          "bin_id": "b3",
+          "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "multiplayer",
+      "playtime_median_minutes": 11690,
       "overall": {
         "positive_count": 23,
         "neutral_count": 5,
@@ -569,40 +583,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 20,
-          "neutral_count": 5,
-          "negative_count": 72,
-          "evaluated_count": 97,
-          "info_count": 1
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 21,
+          "evaluated_count": 29,
+          "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 9,
-          "evaluated_count": 11,
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 16,
+          "evaluated_count": 23,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
-          "info_count": 0
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 22,
+          "evaluated_count": 26,
+          "info_count": 1
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 4,
+          "positive_count": 7,
+          "neutral_count": 2,
+          "negative_count": 28,
+          "evaluated_count": 37,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "ops",
+      "playtime_median_minutes": 15061,
       "overall": {
         "positive_count": 4,
         "neutral_count": 1,
@@ -613,40 +628,41 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
-          "neutral_count": 1,
-          "negative_count": 93,
-          "evaluated_count": 96,
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 20,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 11,
-          "evaluated_count": 12,
+          "negative_count": 25,
+          "evaluated_count": 26,
           "info_count": 0
         },
         {
           "bin_id": "b3",
           "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 4,
+          "neutral_count": 1,
+          "negative_count": 33,
+          "evaluated_count": 34,
           "info_count": 0
         },
         {
           "bin_id": "b4",
-          "positive_count": 1,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 5,
+          "negative_count": 35,
+          "evaluated_count": 37,
           "info_count": 0
         }
       ]
     },
     {
       "aspect_id": "price",
+      "playtime_median_minutes": 18259,
       "overall": {
         "positive_count": 7,
         "neutral_count": 1,
@@ -657,34 +673,34 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 7,
-          "neutral_count": 1,
-          "negative_count": 26,
-          "evaluated_count": 34,
-          "info_count": 3
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 5,
+          "negative_count": 4,
           "evaluated_count": 5,
           "info_count": 0
         },
         {
-          "bin_id": "b3",
-          "positive_count": 0,
+          "bin_id": "b2",
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
+          "negative_count": 10,
+          "evaluated_count": 13,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 8,
+          "info_count": 1
         },
         {
           "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 14,
           "info_count": 0
         }
       ]

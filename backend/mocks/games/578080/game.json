@@ -31,6 +31,7 @@
       "aspect_id": "art",
       "positive_count": 12,
       "evaluated_count": 16,
+      "playtime_median_minutes": 5495,
       "summary": "사실적인 그래픽과 배경 표현을 좋게 보는 리뷰가 많아요.",
       "representative_review": {
         "review_id": "235519346",
@@ -46,6 +47,7 @@
       "aspect_id": "rules",
       "positive_count": 6,
       "evaluated_count": 11,
+      "playtime_median_minutes": 8005,
       "summary": "한 번 죽으면 끝나는 생존 규칙이 주는 긴장감을 좋게 보는 의견이 있어요.",
       "representative_review": {
         "review_id": "234753746",
@@ -61,6 +63,7 @@
       "aspect_id": "difficulty",
       "positive_count": 15,
       "evaluated_count": 34,
+      "playtime_median_minutes": 13361,
       "summary": "처음엔 어렵지만 익숙해지면 할 만하다는 의견이 있어요.",
       "representative_review": {
         "review_id": "234753746",
@@ -78,6 +81,7 @@
       "aspect_id": "ops",
       "negative_count": 112,
       "evaluated_count": 117,
+      "playtime_median_minutes": 15061,
       "summary": "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요.",
       "representative_review": {
         "review_id": "235525436",
@@ -93,6 +97,7 @@
       "aspect_id": "tech",
       "negative_count": 71,
       "evaluated_count": 77,
+      "playtime_median_minutes": 10470,
       "summary": "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요.",
       "representative_review": {
         "review_id": "218631677",
@@ -108,6 +113,7 @@
       "aspect_id": "content",
       "negative_count": 9,
       "evaluated_count": 11,
+      "playtime_median_minutes": 24223,
       "summary": "아케이드·캐주얼 모드의 판수·시간 제한을 풀어 달라는 의견이 있어요.",
       "representative_review": {
         "review_id": "235130506",
@@ -125,13 +131,15 @@
       "review_id": "232310352",
       "text": "처음 나왔을 때가 고딩이였네요. 용돈 모아서 유료게임 처음으로 사보고, 친구들과 즐겁게 하던 기억이 있습니다.\r\n근데 이 등신들은 아직도 핵을 못잡고 있네요.",
       "helpful_votes": 33,
-      "playtime_at_review_minutes": 18932
+      "playtime_at_review_minutes": 18932,
+      "created_at": "2026-08-08T10:01:03+09:00"
     },
     "not_recommended": {
       "review_id": "235525436",
       "text": "방플 해도 규제안하는 ㅂ^게임 절대 안하겠습니다 토나오네",
       "helpful_votes": 181,
-      "playtime_at_review_minutes": 4144
+      "playtime_at_review_minutes": 4144,
+      "created_at": "2026-09-18T19:55:55+09:00"
     }
   }
 }

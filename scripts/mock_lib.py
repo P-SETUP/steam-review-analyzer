@@ -5,6 +5,8 @@ analysis와 reviews는 같은 플레이타임 구간을 써야 하므로(명세 
 
 import collections
 import json
+import math
+import statistics
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -113,7 +115,7 @@ def helpful_review(rows: list[dict], voted_up: bool) -> dict | None:
     if r is None:
         return None
     return {"review_id": r["recommendationid"], "text": r["review"], "helpful_votes": r["votes_up"],
-            "playtime_at_review_minutes": r["author_playtime_at_review"]}
+            "playtime_at_review_minutes": r["author_playtime_at_review"], "created_at": to_kst(r["timestamp_created"])}
 
 
 def strengths_and_cautions(rows: list[dict], summaries: dict[str, str]) -> tuple[list[dict], list[dict]]:
@@ -126,44 +128,72 @@ def strengths_and_cautions(rows: list[dict], summaries: dict[str, str]) -> tuple
     picked = [a["aspect_id"] for a in cautions_src + strengths_src]
     missing = [code for code in picked if code not in summaries]
     assert not missing, f"뽑힌 속성 {picked} 중 문구가 없는 속성: {missing}"
+    medians = aspect_playtime_medians(rows)  # /analysis와 같은 함수 → 두 API의 값이 항상 같다
     cautions = [
         {"aspect_id": a["aspect_id"], "negative_count": a["negative_count"], "evaluated_count": a["evaluated_count"],
+         "playtime_median_minutes": medians[a["aspect_id"]],
          "summary": summaries[a["aspect_id"]], "representative_review": representative_review(rows, a["aspect_id"], "negative")}
         for a in cautions_src
     ]
     strengths = [
         {"aspect_id": a["aspect_id"], "positive_count": a["positive_count"], "evaluated_count": a["evaluated_count"],
+         "playtime_median_minutes": medians[a["aspect_id"]],
          "summary": summaries[a["aspect_id"]], "representative_review": representative_review(rows, a["aspect_id"], "positive")}
         for a in strengths_src
     ]
     return strengths, cautions
 
 
-# 구간 경계를 계산할 때만 빼는 이상치: 플레이타임 하위 1% 미만, 상위 1% 초과
-OUTLIER_LOW_PCT = 0.01
-OUTLIER_HIGH_PCT = 0.99
+def round_minutes(value: float) -> int:
+    """분 단위 정수로 반올림 (0.5는 올림). 파이썬 round()는 0.5를 짝수 쪽으로 보내서(round(2.5) == 2) 쓰지 않는다."""
+    return math.floor(value + 0.5)
+
+
+def median_minutes(playtimes: list[int]) -> int | None:
+    """플레이타임 중앙값(분, 반올림). 짝수 개면 가운데 두 값의 평균. 0건이면 None (명세 1-6)."""
+    if not playtimes:
+        return None
+    return round_minutes(statistics.median(playtimes))
 
 
 def playtime_bins(rows: list[dict]) -> list[dict]:
-    """게임별 플레이타임 4구간. 시간 범위를 똑같이 4등분한다 (팀 기존 합의안, 방식은 논의 중).
+    """게임별 플레이타임 4구간: 리뷰 수 4등분(사분위). 명세 3-5 (2026-12-10 결정).
 
-    1. 양 끝 이상치(하위 1%, 상위 1%)를 뺀 범위 [low, high]를 구한다.
-    2. 그 범위를 같은 시간 폭으로 4등분해 경계 3개를 정한다.
-    3. 이상치는 경계 계산에만 빠진다. b1은 0분부터, b4는 상한 없이(null) 두므로
-       모든 리뷰가 자기 플레이타임에 맞는 구간에 들어간다.
+    rows = 통계용 표본의 리뷰 전체 (속성 라벨이 없는 리뷰 포함). mock에서는 더미 데이터 전체를 표본으로 본다.
+
+    1. 작성 당시 플레이타임의 사분위수 Q1·Q2·Q3을 구한다.
+       statistics.quantiles(method="inclusive") = Excel QUARTILE.INC = numpy 기본값.
+    2. 분 단위로 반올림한다. Q2는 median_minutes(전체)와 같은 값이 된다 (두 계산 모두 가운데 값 → 같은 반올림).
+    3. b1 = [0, Q1), b2 = [Q1, Q2), b3 = [Q2, Q3), b4 = [Q3, 상한 없음)
 
     구간은 [min, max) 이므로 같은 플레이타임 값은 항상 한 구간에만 들어간다.
+    같은 값이 경계에 몰리면 구간별 리뷰 수가 조금 달라지고, 경계가 겹치면 빈 구간이 생길 수 있다.
     """
     pts = sorted(r["author_playtime_at_review"] for r in rows)
-    n = len(pts)
-    low = pts[int(OUTLIER_LOW_PCT * n)]
-    high = pts[min(int(OUTLIER_HIGH_PCT * n), n - 1)]
-    width = (high - low) / 4
-    cuts = [0] + [round(low + width * k) for k in (1, 2, 3)] + [None]
+    if len(pts) < 2:  # quantiles는 2개 이상 필요. ready 게임에서는 생기지 않지만 방어
+        q = [pts[0] if pts else 0] * 3
+    else:
+        q = statistics.quantiles(pts, n=4, method="inclusive")
+    cuts = [0] + [round_minutes(x) for x in q] + [None]
     return [
         {"bin_id": f"b{i + 1}", "min_minutes": cuts[i], "max_minutes_exclusive": cuts[i + 1]}
         for i in range(4)
     ]
+
+
+def aspect_playtime_medians(rows: list[dict]) -> dict[str, int | None]:
+    """속성 15개 → 그 속성을 평가한 리뷰 전체(긍정·보통·부정)의 플레이타임 중앙값. 2026-12-10 결정.
+
+    - info(기타)만 붙은 리뷰는 평가자가 아니므로 넣지 않는다 (평가 건수 분모와 같은 기준)
+    - 한 리뷰에서 같은 속성의 감성 항목은 1개뿐이라 리뷰가 두 번 세지지 않는다
+    - other는 15개 속성이 아니므로 결과에 없다. 평가 0건이면 None
+    """
+    playtimes: dict[str, list[int]] = {code: [] for code in ASPECTS}
+    for r in rows:
+        for a in r["aspects"]:
+            if a["code"] in playtimes and LABEL_TO_SENTIMENT[a["label"]] != "info":
+                playtimes[a["code"]].append(r["author_playtime_at_review"])
+    return {code: median_minutes(values) for code, values in playtimes.items()}
 
 
 def bin_of(playtime: int, bins: list[dict]) -> str:

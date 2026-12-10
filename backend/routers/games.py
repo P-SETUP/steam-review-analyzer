@@ -63,7 +63,7 @@ def get_reviews(
     max_playtime_exclusive: Annotated[int | None, Query(description="입문 범위 조회용. 120만 허용")] = None,
     page: Annotated[int, Query(ge=1)] = 1,
     page_size: Annotated[int, Query(ge=1, le=50)] = 3,
-    sort: Annotated[Literal["helpful"], Query()] = "helpful",
+    sort: Annotated[Literal["helpful", "latest"], Query(description="helpful: 도움됨순(기본) / latest: 최신순")] = "helpful",
 ):
     """속성별 리뷰 목록 (명세 3-6). 항목 1개 = 리뷰 1개 × 속성 1개."""
     bin_list = None
@@ -77,5 +77,5 @@ def get_reviews(
         raise AppError(422, "INVALID_PARAMETER", "bin_ids와 max_playtime_exclusive는 같이 쓸 수 없어요.")
 
     return review_service.search_reviews(
-        app_id, aspect_id, sentiment, bin_list, max_playtime_exclusive, page, page_size
+        app_id, aspect_id, sentiment, bin_list, max_playtime_exclusive, page, page_size, sort
     )
