@@ -191,6 +191,24 @@ def test_reviews_sorted_by_helpful_then_newest_then_review_id():
     assert keys == sorted(keys, reverse=True)
 
 
+def test_reviews_sorted_latest_by_newest_then_review_id():
+    """명세 3-6 v0.2: sort=latest는 작성 시각 최신순 → review_id 큰 순."""
+    from datetime import datetime
+    body = _reviews(aspect_id="ops", sort="latest", page_size=50)
+    keys = [(datetime.fromisoformat(i["created_at"]), int(i["review_id"])) for i in body["items"]]
+    assert keys == sorted(keys, reverse=True)
+    # 정렬만 다르고 대상은 같다
+    assert body["total"] == _reviews(aspect_id="ops")["total"]
+
+
+def test_reviews_latest_pages_do_not_overlap():
+    total = _reviews(aspect_id="tech", sort="latest")["total"]
+    seen = []
+    for page in range(1, total // 10 + 2):
+        seen += [i["review_id"] for i in _reviews(aspect_id="tech", sort="latest", page=page, page_size=10)["items"]]
+    assert len(seen) == len(set(seen)) == total
+
+
 def test_reviews_pages_do_not_overlap():
     """페이지를 넘겨도 같은 항목이 두 번 나오지 않고, 다 모으면 total과 같다."""
     total = _reviews(aspect_id="tech")["total"]
@@ -236,6 +254,7 @@ def test_reviews_total_matches_beginner_guide_counts(app_id: int):
     {"aspect_id": "tech", "bin_ids": "b1", "max_playtime_exclusive": 120},
     {"aspect_id": "tech", "page": 0},
     {"aspect_id": "tech", "page_size": 51},
+    {"aspect_id": "tech", "sort": "oldest"},               # 없는 정렬
 ], ids=lambda p: ",".join(f"{k}={v}" for k, v in p.items()) or "no-aspect")
 def test_reviews_invalid_params_are_422_in_error_format(params: dict):
     res = client.get("/api/games/578080/reviews", params=params)
@@ -260,6 +279,47 @@ def test_analysis_bins_cover_all_playtime_without_gaps(app_id: int):
     assert bins[-1]["max_minutes_exclusive"] is None
     for prev, nxt in zip(bins, bins[1:]):
         assert prev["max_minutes_exclusive"] == nxt["min_minutes"]
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_analysis_bins_split_reviews_into_quarters(app_id: int):
+    """명세 3-5 v0.2: 리뷰 수 4등분(사분위). 구간별 리뷰 수가 거의 같고, b2/b3 경계(Q2) = 전체 중앙값.
+
+    같은 플레이타임 값이 경계에 몰리면 조금 달라질 수 있어서 전체의 2%까지 차이를 허용한다.
+    """
+    body = _analysis(app_id)
+    counts = [b["review_count"] for b in body["bins"]]
+    assert max(counts) - min(counts) <= max(1, sum(counts) * 0.02), counts
+    assert body["bins"][1]["max_minutes_exclusive"] == body["playtime_median_minutes"]
+
+
+def _median_minutes(values: list[int]) -> int | None:
+    """명세 1-6의 중앙값 규칙을 테스트에서 따로 계산 (가운데 값, 0.5는 올림)."""
+    import math
+    import statistics
+    return math.floor(statistics.median(values) + 0.5) if values else None
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_analysis_aspect_median_matches_reviews(app_id: int):
+    """속성별 중앙값 = 그 속성을 평가한 리뷰 전체(긍정·보통·부정) = 같은 속성 /reviews 항목 전체의 플레이타임 중앙값.
+
+    info만 있는 리뷰는 /reviews에 나오지 않으므로, 이 비교로 info 제외까지 함께 확인된다.
+    """
+    items = _load(MOCKS_DIR / "games" / str(app_id) / "reviews.json")
+    for a in _analysis(app_id)["aspects"]:
+        playtimes = [i["playtime_at_review_minutes"] for i in items if i["aspect_id"] == a["aspect_id"]]
+        assert len(playtimes) == a["overall"]["evaluated_count"], a["aspect_id"]  # 평가자 수 = 평가 건수
+        assert a["playtime_median_minutes"] == _median_minutes(playtimes), a["aspect_id"]
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_strengths_and_cautions_median_matches_analysis(app_id: int):
+    """홈의 장점·주의 중앙값은 /analysis의 같은 속성 값과 같다 (같은 함수로 계산)."""
+    medians = {a["aspect_id"]: a["playtime_median_minutes"] for a in _analysis(app_id)["aspects"]}
+    game = client.get(f"/api/games/{app_id}").json()
+    for x in game["strengths"] + game["cautions"]:
+        assert x["playtime_median_minutes"] == medians[x["aspect_id"]], x["aspect_id"]
 
 
 @pytest.mark.parametrize("app_id", READY_GAMES)
@@ -617,3 +677,13 @@ def test_helpful_reviews_have_most_votes(app_id: int):
             assert not votes
         else:
             assert picked["helpful_votes"] >= max(votes, default=0), key
+
+
+@pytest.mark.parametrize("app_id", READY_GAMES)
+def test_helpful_reviews_created_at_matches_review_list(app_id: int):
+    """명세 3-2 v0.2: 가장 유용한 리뷰의 작성일은 같은 리뷰의 /reviews 작성일과 같다 (라벨이 있는 리뷰일 때)."""
+    game = client.get(f"/api/games/{app_id}").json()
+    created = {i["review_id"]: i["created_at"] for i in _load(MOCKS_DIR / "games" / str(app_id) / "reviews.json")}
+    for key, picked in game["helpful_reviews"].items():
+        if picked is not None and picked["review_id"] in created:
+            assert picked["created_at"] == created[picked["review_id"]], key

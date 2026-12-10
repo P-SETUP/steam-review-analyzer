@@ -24,6 +24,8 @@ class Strength(BaseModel):
     aspect_id: AspectId
     positive_count: int
     evaluated_count: int
+    # 이 속성을 평가한 리뷰 전체(긍정·보통·부정)의 플레이타임 중앙값(분). /analysis의 같은 속성 값과 같다
+    playtime_median_minutes: int | None
     summary: str
     representative_review: RepresentativeReview | None
 
@@ -32,6 +34,7 @@ class Caution(BaseModel):
     aspect_id: AspectId
     negative_count: int
     evaluated_count: int
+    playtime_median_minutes: int | None  # Strength와 같은 기준
     summary: str
     representative_review: RepresentativeReview | None
 
@@ -41,6 +44,7 @@ class HelpfulReview(BaseModel):
     text: str
     helpful_votes: int
     playtime_at_review_minutes: int
+    created_at: datetime  # 작성 시각 (Steam timestamp_created)
 
 
 class HelpfulReviews(BaseModel):
@@ -124,6 +128,8 @@ class AspectBinCounts(AspectCounts):
 
 class AnalysisAspect(BaseModel):
     aspect_id: AspectId
+    # 이 속성을 평가한 리뷰 전체(긍정·보통·부정, info 제외)의 플레이타임 중앙값(분). 평가 0건이면 null
+    playtime_median_minutes: int | None
     overall: AspectCounts  # 게임 전체
     bins: list[AspectBinCounts]  # b1~b4 항상 4개
 
@@ -133,5 +139,7 @@ class GameAnalysis(BaseModel):
     analysis_status: AnalysisStatus
     last_published_at: datetime | None
     # 아래는 데이터 필드. overall_only / not_analyzed면 null
-    bins: list[AnalysisBin] | None  # 항상 4개
+    # 표본 리뷰 전체의 플레이타임 중앙값(분). 구간 b2와 b3의 경계(Q2)와 같다
+    playtime_median_minutes: int | None
+    bins: list[AnalysisBin] | None  # 항상 4개. 리뷰 수 4등분(사분위)
     aspects: list[AnalysisAspect] | None  # 15개 항상 (0건 포함)

@@ -35,17 +35,18 @@ overall_only = {
     "headline": "[테스트] 상세 분석 전, 전체 집계만 있는 상태",
     "description": "analysis_status = overall_only 화면 확인용 가짜 게임이에요. 장점·주의는 있지만 입문·불만·플레이타임 분석·리뷰 목록은 비어 있어요.",
     "strengths": [{
-        "aspect_id": "art", "positive_count": 40, "evaluated_count": 50,
+        "aspect_id": "art", "positive_count": 40, "evaluated_count": 50, "playtime_median_minutes": 900,
         "summary": "[테스트] 그래픽 평가가 좋아요.",
         "representative_review": fake_review("9999001001", "[테스트 리뷰] 그래픽이 예뻐요.", ["그래픽이 예뻐요"]),
     }],
     "cautions": [{
-        "aspect_id": "tech", "negative_count": 30, "evaluated_count": 45,
+        "aspect_id": "tech", "negative_count": 30, "evaluated_count": 45, "playtime_median_minutes": 1500,
         "summary": "[테스트] 최적화 불만이 있어요.",
         "representative_review": fake_review("9999001002", "[테스트 리뷰] 프레임이 자주 떨어져요.", ["프레임이 자주 떨어져요"]),
     }],
     "helpful_reviews": {
-        "recommended": {"review_id": "9999001003", "text": "[테스트 리뷰] 추천해요.", "helpful_votes": 10, "playtime_at_review_minutes": 1200},
+        "recommended": {"review_id": "9999001003", "text": "[테스트 리뷰] 추천해요.", "helpful_votes": 10, "playtime_at_review_minutes": 1200,
+                        "created_at": "2026-11-01T12:00:00+09:00"},
         "not_recommended": None,  # 해당 리뷰가 없을 때 null 처리 확인용
     },
 }

@@ -7,6 +7,14 @@ from datetime import datetime
 
 from backend import repository
 
+# 정렬 기준 (모두 큰 값이 먼저, reverse=True)
+SORT_KEYS = {
+    # 도움됨 수 많은 순 → 최신 순 → review_id 큰 순. 대표 리뷰 선정 규칙(review_selection)과 같은 순서다.
+    "helpful": lambda item: (item["helpful_votes"], datetime.fromisoformat(item["created_at"]), int(item["review_id"])),
+    # 최신 순 → review_id 큰 순. 게임 홈 리뷰 패널의 기본 정렬 (명세 3-6, v0.2)
+    "latest": lambda item: (datetime.fromisoformat(item["created_at"]), int(item["review_id"])),
+}
+
 
 def search_reviews(
     app_id: int,
@@ -16,6 +24,7 @@ def search_reviews(
     max_playtime_exclusive: int | None,
     page: int,
     page_size: int,
+    sort: str = "helpful",
 ) -> dict:
     game = repository.get_game(app_id)  # 없는 게임이면 여기서 404
     result = {
@@ -37,12 +46,8 @@ def search_reviews(
         and (max_playtime_exclusive is None or item["playtime_at_review_minutes"] < max_playtime_exclusive)
     ]
 
-    # 도움됨 수 많은 순 → 최신 순 → review_id 큰 순. 대표 리뷰 선정 규칙(review_selection)과 같은 순서다.
     # 동점 순서를 끝까지 고정해야 페이지를 넘길 때 중복·누락이 없다.
-    items.sort(
-        key=lambda item: (item["helpful_votes"], datetime.fromisoformat(item["created_at"]), int(item["review_id"])),
-        reverse=True,
-    )
+    items.sort(key=SORT_KEYS[sort], reverse=True)
 
     start = (page - 1) * page_size
     return {**result, "total": len(items), "items": items[start:start + page_size]}
