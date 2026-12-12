@@ -2,31 +2,26 @@
   "app_id": 1627720,
   "analysis_status": "ready",
   "last_published_at": "2026-12-03T10:30:00+09:00",
+  "review_count": 408,
   "playtime_median_minutes": 1828,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 938,
-      "review_count": 102
+      "max_minutes_exclusive": 1261,
+      "review_count": 136
     },
     {
       "bin_id": "b2",
-      "min_minutes": 938,
-      "max_minutes_exclusive": 1828,
-      "review_count": 102
+      "min_minutes": 1261,
+      "max_minutes_exclusive": 2624,
+      "review_count": 136
     },
     {
       "bin_id": "b3",
-      "min_minutes": 1828,
-      "max_minutes_exclusive": 3323,
-      "review_count": 102
-    },
-    {
-      "bin_id": "b4",
-      "min_minutes": 3323,
+      "min_minutes": 2624,
       "max_minutes_exclusive": null,
-      "review_count": 102
+      "review_count": 136
     }
   ],
   "aspects": [
@@ -43,37 +38,40 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 6,
+          "positive_count": 10,
           "neutral_count": 1,
-          "negative_count": 16,
-          "evaluated_count": 23,
-          "info_count": 0
+          "negative_count": 22,
+          "evaluated_count": 33,
+          "info_count": 1
         },
         {
           "bin_id": "b2",
           "positive_count": 12,
-          "neutral_count": 0,
-          "negative_count": 18,
-          "evaluated_count": 30,
-          "info_count": 1
+          "neutral_count": 2,
+          "negative_count": 24,
+          "evaluated_count": 38,
+          "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 6,
-          "neutral_count": 2,
-          "negative_count": 20,
-          "evaluated_count": 28,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 21,
+          "positive_count": 23,
           "neutral_count": 0,
-          "negative_count": 11,
-          "evaluated_count": 32,
+          "negative_count": 19,
+          "evaluated_count": 42,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "퍼펙트 가드의 손맛과 묵직한 타격감이 호평받지만, 구르기 판정은 아쉽다는 의견이 있어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#손맛"
+        ],
+        "negative": [
+          "#회피판정",
+          "#조작불편"
+        ]
+      }
     },
     {
       "aspect_id": "rules",
@@ -88,37 +86,31 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 5,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
           "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 6,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 4,
-          "neutral_count": 0,
-          "negative_count": 4,
+          "negative_count": 5,
           "evaluated_count": 8,
           "info_count": 0
         },
         {
-          "bin_id": "b4",
+          "bin_id": "b2",
           "positive_count": 4,
           "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
           "negative_count": 3,
-          "evaluated_count": 7,
+          "evaluated_count": 9,
           "info_count": 1
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "difficulty",
@@ -133,37 +125,40 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 17,
-          "neutral_count": 2,
-          "negative_count": 15,
-          "evaluated_count": 34,
-          "info_count": 1
+          "positive_count": 22,
+          "neutral_count": 3,
+          "negative_count": 20,
+          "evaluated_count": 45,
+          "info_count": 2
         },
         {
           "bin_id": "b2",
-          "positive_count": 18,
-          "neutral_count": 1,
-          "negative_count": 13,
-          "evaluated_count": 32,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 17,
+          "positive_count": 23,
           "neutral_count": 0,
-          "negative_count": 13,
-          "evaluated_count": 30,
+          "negative_count": 16,
+          "evaluated_count": 39,
           "info_count": 3
         },
         {
-          "bin_id": "b4",
-          "positive_count": 15,
+          "bin_id": "b3",
+          "positive_count": 22,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 19,
+          "negative_count": 9,
+          "evaluated_count": 31,
           "info_count": 1
         }
-      ]
+      ],
+      "summary": "보스가 어렵지만 공략하는 재미가 있다는 의견과 난이도가 불친절하다는 의견이 함께 있어요.",
+      "tags": {
+        "positive": [
+          "#도전욕구",
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#불친절한난이도",
+          "#초반벽"
+        ]
+      }
     },
     {
       "aspect_id": "balance",
@@ -194,21 +189,15 @@
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 4,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "content",
@@ -223,37 +212,31 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 3,
+          "negative_count": 2,
+          "evaluated_count": 5,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 4,
-          "info_count": 0
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 1
         },
         {
           "bin_id": "b3",
-          "positive_count": 5,
+          "positive_count": 11,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 8,
-          "info_count": 2
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 9,
-          "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 12,
-          "info_count": 0
+          "negative_count": 4,
+          "evaluated_count": 15,
+          "info_count": 1
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "progression",
@@ -270,16 +253,16 @@
           "bin_id": "b1",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 4,
+          "negative_count": 5,
+          "evaluated_count": 5,
           "info_count": 0
         },
         {
@@ -289,16 +272,10 @@
           "negative_count": 10,
           "evaluated_count": 10,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 4,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "world",
@@ -313,37 +290,40 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 5,
-          "neutral_count": 1,
-          "negative_count": 17,
-          "evaluated_count": 23,
+          "positive_count": 6,
+          "neutral_count": 3,
+          "negative_count": 23,
+          "evaluated_count": 32,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 6,
-          "neutral_count": 3,
-          "negative_count": 13,
-          "evaluated_count": 22,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 17,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 2,
-          "neutral_count": 1,
-          "negative_count": 11,
-          "evaluated_count": 14,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 5,
-          "neutral_count": 2,
-          "negative_count": 5,
-          "evaluated_count": 12,
+          "positive_count": 6,
+          "neutral_count": 3,
+          "negative_count": 13,
+          "evaluated_count": 22,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "도시 크라트의 분위기는 좋지만, 맵 구조가 복잡하고 길 찾기가 어렵다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#탐험",
+          "#살아있는월드"
+        ],
+        "negative": [
+          "#빈맵",
+          "#길찾기"
+        ]
+      }
     },
     {
       "aspect_id": "story",
@@ -358,37 +338,40 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 6,
+          "positive_count": 10,
           "neutral_count": 0,
           "negative_count": 0,
-          "evaluated_count": 6,
+          "evaluated_count": 10,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 10,
-          "neutral_count": 1,
-          "negative_count": 1,
-          "evaluated_count": 12,
+          "positive_count": 15,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 19,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 16,
-          "neutral_count": 1,
-          "negative_count": 1,
-          "evaluated_count": 18,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 23,
+          "positive_count": 30,
           "neutral_count": 1,
           "negative_count": 2,
-          "evaluated_count": 26,
+          "evaluated_count": 33,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "스토리가 이해하기 쉽고 세계관이 매력적이라는 평가가 많아요.",
+      "tags": {
+        "positive": [
+          "#몰입감",
+          "#매력적인캐릭터"
+        ],
+        "negative": [
+          "#뻔한전개",
+          "#개연성"
+        ]
+      }
     },
     {
       "aspect_id": "art",
@@ -403,37 +386,31 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 3,
+          "positive_count": 7,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 4,
+          "evaluated_count": 8,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 4,
+          "positive_count": 5,
           "neutral_count": 0,
           "negative_count": 0,
-          "evaluated_count": 4,
+          "evaluated_count": 5,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 7,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 7,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
+          "positive_count": 4,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 3,
+          "evaluated_count": 5,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "sound",
@@ -448,37 +425,31 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
           "negative_count": 0,
-          "evaluated_count": 0,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 5,
-          "neutral_count": 0,
+          "positive_count": 8,
+          "neutral_count": 1,
           "negative_count": 1,
-          "evaluated_count": 6,
+          "evaluated_count": 10,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 7,
-          "neutral_count": 1,
-          "negative_count": 0,
-          "evaluated_count": 8,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 12,
+          "positive_count": 14,
           "neutral_count": 0,
           "negative_count": 2,
-          "evaluated_count": 14,
+          "evaluated_count": 16,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "tech",
@@ -493,37 +464,31 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 6,
+          "negative_count": 5,
+          "evaluated_count": 8,
           "info_count": 1
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 5,
+          "negative_count": 7,
+          "evaluated_count": 10,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 4,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 8,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
+          "positive_count": 3,
           "neutral_count": 0,
           "negative_count": 6,
-          "evaluated_count": 8,
+          "evaluated_count": 9,
           "info_count": 1
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "ui",
@@ -540,35 +505,29 @@
           "bin_id": "b1",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 4,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 4,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 2,
+          "positive_count": 4,
           "neutral_count": 0,
           "negative_count": 6,
-          "evaluated_count": 8,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 5,
+          "evaluated_count": 10,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "multiplayer",
@@ -604,16 +563,10 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "ops",
@@ -628,17 +581,17 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 1,
+          "positive_count": 2,
           "neutral_count": 0,
           "negative_count": 2,
-          "evaluated_count": 3,
+          "evaluated_count": 4,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 1,
+          "negative_count": 2,
           "evaluated_count": 2,
           "info_count": 0
         },
@@ -649,16 +602,10 @@
           "negative_count": 1,
           "evaluated_count": 1,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "price",
@@ -675,35 +622,29 @@
           "bin_id": "b1",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
           "negative_count": 8,
           "evaluated_count": 8,
           "info_count": 1
         },
         {
-          "bin_id": "b3",
+          "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 3,
+          "negative_count": 6,
+          "evaluated_count": 6,
           "info_count": 0
         },
         {
-          "bin_id": "b4",
+          "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
           "negative_count": 1,
           "evaluated_count": 1,
           "info_count": 1
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     }
   ]
 }

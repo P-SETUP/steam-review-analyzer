@@ -10,7 +10,7 @@ FE가 확인할 수 있게 넣은 경우
 - 578080: 미처리 요청이 있음 → 이 게임에 POST하면 중복 응답(200, is_duplicate: true)
 - 9999001: 미처리 요청이 없음 → POST하면 새 요청(201)
 
-실행 순서: make_mock_game_*.py, make_mock_test_games.py 다음 (게임 목록을 확인한다)
+실행 순서: make_mocks.py가 마지막에 이 스크립트를 실행한다 (게임 목록을 확인한다)
 """
 
 import json

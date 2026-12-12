@@ -2,317 +2,327 @@
   "app_id": 9999003,
   "analysis_status": "ready",
   "last_published_at": "2026-12-06T12:00:00+09:00",
-  "playtime_median_minutes": 3009,
+  "review_count": 543,
+  "playtime_median_minutes": 2659,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 1614,
-      "review_count": 130
+      "max_minutes_exclusive": 1578,
+      "review_count": 180
     },
     {
       "bin_id": "b2",
-      "min_minutes": 1614,
-      "max_minutes_exclusive": 3009,
-      "review_count": 130
+      "min_minutes": 1578,
+      "max_minutes_exclusive": 3950,
+      "review_count": 180
     },
     {
       "bin_id": "b3",
-      "min_minutes": 3009,
-      "max_minutes_exclusive": 4325,
-      "review_count": 130
-    },
-    {
-      "bin_id": "b4",
-      "min_minutes": 4325,
+      "min_minutes": 3950,
       "max_minutes_exclusive": null,
-      "review_count": 130
+      "review_count": 180
     }
   ],
   "aspects": [
     {
       "aspect_id": "control_combat",
-      "playtime_median_minutes": 2993,
+      "playtime_median_minutes": 2638,
       "overall": {
-        "positive_count": 114,
-        "neutral_count": 22,
-        "negative_count": 24,
-        "evaluated_count": 160,
+        "positive_count": 107,
+        "neutral_count": 20,
+        "negative_count": 23,
+        "evaluated_count": 150,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 30,
-          "neutral_count": 5,
-          "negative_count": 5,
-          "evaluated_count": 40,
+          "positive_count": 38,
+          "neutral_count": 6,
+          "negative_count": 6,
+          "evaluated_count": 50,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 28,
-          "neutral_count": 6,
-          "negative_count": 6,
-          "evaluated_count": 40,
+          "positive_count": 35,
+          "neutral_count": 7,
+          "negative_count": 8,
+          "evaluated_count": 50,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 29,
-          "neutral_count": 5,
-          "negative_count": 6,
-          "evaluated_count": 40,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 27,
-          "neutral_count": 6,
-          "negative_count": 7,
-          "evaluated_count": 40,
+          "positive_count": 34,
+          "neutral_count": 7,
+          "negative_count": 9,
+          "evaluated_count": 50,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 조작·전투에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#손맛"
+        ],
+        "negative": [
+          "#회피판정",
+          "#조작불편"
+        ]
+      }
     },
     {
       "aspect_id": "rules",
-      "playtime_median_minutes": 3031,
+      "playtime_median_minutes": 2764,
       "overall": {
-        "positive_count": 36,
-        "neutral_count": 12,
+        "positive_count": 27,
+        "neutral_count": 9,
+        "negative_count": 9,
+        "evaluated_count": 45,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 0
+        }
+      ],
+      "summary": "[테스트] 규칙·전략에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#빌드연구",
+          "#전략성"
+        ],
+        "negative": [
+          "#단순한시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2581,
+      "overall": {
+        "positive_count": 107,
+        "neutral_count": 36,
+        "negative_count": 37,
+        "evaluated_count": 180,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 36,
+          "neutral_count": 12,
+          "negative_count": 12,
+          "evaluated_count": 60,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 34,
+          "neutral_count": 12,
+          "negative_count": 14,
+          "evaluated_count": 60,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 37,
+          "neutral_count": 12,
+          "negative_count": 11,
+          "evaluated_count": 60,
+          "info_count": 0
+        }
+      ],
+      "summary": "[테스트] 난이도에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#도전욕구",
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#불친절한난이도",
+          "#초반벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2426,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 6,
         "negative_count": 12,
+        "evaluated_count": 36,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 12,
+          "info_count": 0
+        }
+      ],
+      "summary": "[테스트] 밸런스·운에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#무기밸런스"
+        ],
+        "negative": [
+          "#사기무기",
+          "#확률"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2726,
+      "overall": {
+        "positive_count": 109,
+        "neutral_count": 32,
+        "negative_count": 39,
+        "evaluated_count": 180,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 42,
+          "neutral_count": 10,
+          "negative_count": 8,
+          "evaluated_count": 60,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 43,
+          "neutral_count": 10,
+          "negative_count": 7,
+          "evaluated_count": 60,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 24,
+          "neutral_count": 12,
+          "negative_count": 24,
+          "evaluated_count": 60,
+          "info_count": 0
+        }
+      ],
+      "summary": "[테스트] 콘텐츠에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#할거리많음",
+          "#사이드퀘스트"
+        ],
+        "negative": [
+          "#콘텐츠부족",
+          "#반복"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2702,
+      "overall": {
+        "positive_count": 118,
+        "neutral_count": 26,
+        "negative_count": 36,
+        "evaluated_count": 180,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 44,
+          "neutral_count": 8,
+          "negative_count": 8,
+          "evaluated_count": 60,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 30,
+          "neutral_count": 10,
+          "negative_count": 20,
+          "evaluated_count": 60,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 44,
+          "neutral_count": 8,
+          "negative_count": 8,
+          "evaluated_count": 60,
+          "info_count": 0
+        }
+      ],
+      "summary": "[테스트] 성장·진행 속도에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#성장하는맛"
+        ],
+        "negative": [
+          "#노가다",
+          "#늘어지는중반"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2474,
+      "overall": {
+        "positive_count": 42,
+        "neutral_count": 9,
+        "negative_count": 9,
         "evaluated_count": 60,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 9,
-          "neutral_count": 3,
-          "negative_count": 3,
-          "evaluated_count": 15,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 9,
-          "neutral_count": 3,
-          "negative_count": 3,
-          "evaluated_count": 15,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 9,
-          "neutral_count": 3,
-          "negative_count": 3,
-          "evaluated_count": 15,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 9,
-          "neutral_count": 3,
-          "negative_count": 3,
-          "evaluated_count": 15,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "difficulty",
-      "playtime_median_minutes": 3006,
-      "overall": {
-        "positive_count": 117,
-        "neutral_count": 40,
-        "negative_count": 43,
-        "evaluated_count": 200,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 30,
-          "neutral_count": 10,
-          "negative_count": 10,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 27,
-          "neutral_count": 10,
-          "negative_count": 13,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 31,
-          "neutral_count": 10,
-          "negative_count": 9,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 29,
-          "neutral_count": 10,
-          "negative_count": 11,
-          "evaluated_count": 50,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "balance",
-      "playtime_median_minutes": 3040,
-      "overall": {
-        "positive_count": 24,
-        "neutral_count": 8,
-        "negative_count": 16,
-        "evaluated_count": 48,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 6,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 12,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 6,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 12,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 6,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 12,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 6,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 12,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "content",
-      "playtime_median_minutes": 3012,
-      "overall": {
-        "positive_count": 113,
-        "neutral_count": 36,
-        "negative_count": 51,
-        "evaluated_count": 200,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 35,
-          "neutral_count": 8,
-          "negative_count": 7,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 36,
-          "neutral_count": 8,
-          "negative_count": 6,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 20,
-          "neutral_count": 10,
-          "negative_count": 20,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 22,
-          "neutral_count": 10,
-          "negative_count": 18,
-          "evaluated_count": 50,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "progression",
-      "playtime_median_minutes": 3046,
-      "overall": {
-        "positive_count": 130,
-        "neutral_count": 26,
-        "negative_count": 44,
-        "evaluated_count": 200,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 37,
-          "neutral_count": 6,
-          "negative_count": 7,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 28,
-          "neutral_count": 7,
-          "negative_count": 15,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 28,
-          "neutral_count": 7,
-          "negative_count": 15,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 37,
-          "neutral_count": 6,
-          "negative_count": 7,
-          "evaluated_count": 50,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "world",
-      "playtime_median_minutes": 3006,
-      "overall": {
-        "positive_count": 56,
-        "neutral_count": 12,
-        "negative_count": 12,
-        "evaluated_count": 80,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
           "positive_count": 14,
           "neutral_count": 3,
           "negative_count": 3,
@@ -334,206 +344,218 @@
           "negative_count": 3,
           "evaluated_count": 20,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 14,
-          "neutral_count": 3,
-          "negative_count": 3,
-          "evaluated_count": 20,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 맵·월드에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#탐험",
+          "#살아있는월드"
+        ],
+        "negative": [
+          "#빈맵",
+          "#길찾기"
+        ]
+      }
     },
     {
       "aspect_id": "story",
-      "playtime_median_minutes": 3009,
+      "playtime_median_minutes": 2664,
       "overall": {
-        "positive_count": 124,
-        "neutral_count": 34,
-        "negative_count": 42,
-        "evaluated_count": 200,
+        "positive_count": 112,
+        "neutral_count": 31,
+        "negative_count": 38,
+        "evaluated_count": 181,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 25,
-          "neutral_count": 10,
-          "negative_count": 15,
-          "evaluated_count": 50,
+          "positive_count": 29,
+          "neutral_count": 13,
+          "negative_count": 18,
+          "evaluated_count": 60,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 29,
-          "neutral_count": 9,
-          "negative_count": 12,
-          "evaluated_count": 50,
+          "positive_count": 37,
+          "neutral_count": 10,
+          "negative_count": 13,
+          "evaluated_count": 60,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 33,
-          "neutral_count": 8,
-          "negative_count": 9,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 37,
+          "positive_count": 46,
           "neutral_count": 7,
-          "negative_count": 6,
-          "evaluated_count": 50,
+          "negative_count": 7,
+          "evaluated_count": 60,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 스토리·세계관·캐릭터에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#몰입감",
+          "#매력적인캐릭터"
+        ],
+        "negative": [
+          "#뻔한전개",
+          "#개연성"
+        ]
+      }
     },
     {
       "aspect_id": "art",
-      "playtime_median_minutes": 3022,
+      "playtime_median_minutes": 2726,
       "overall": {
-        "positive_count": 170,
-        "neutral_count": 17,
-        "negative_count": 13,
-        "evaluated_count": 200,
+        "positive_count": 155,
+        "neutral_count": 15,
+        "negative_count": 11,
+        "evaluated_count": 181,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 43,
+          "positive_count": 52,
           "neutral_count": 4,
-          "negative_count": 3,
-          "evaluated_count": 50,
+          "negative_count": 4,
+          "evaluated_count": 60,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 41,
-          "neutral_count": 5,
-          "negative_count": 4,
-          "evaluated_count": 50,
+          "positive_count": 49,
+          "neutral_count": 6,
+          "negative_count": 5,
+          "evaluated_count": 60,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 44,
-          "neutral_count": 4,
+          "positive_count": 53,
+          "neutral_count": 5,
           "negative_count": 2,
-          "evaluated_count": 50,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 42,
-          "neutral_count": 4,
-          "negative_count": 4,
-          "evaluated_count": 50,
+          "evaluated_count": 60,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 그래픽·아트에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#그래픽",
+          "#아트스타일"
+        ],
+        "negative": [
+          "#낡은그래픽"
+        ]
+      }
     },
     {
       "aspect_id": "sound",
-      "playtime_median_minutes": 2395,
+      "playtime_median_minutes": 2264,
       "overall": {
-        "positive_count": 63,
-        "neutral_count": 18,
-        "negative_count": 8,
-        "evaluated_count": 89,
+        "positive_count": 23,
+        "neutral_count": 6,
+        "negative_count": 3,
+        "evaluated_count": 32,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 21,
-          "neutral_count": 6,
-          "negative_count": 3,
-          "evaluated_count": 30,
+          "positive_count": 10,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 14,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 18,
-          "neutral_count": 5,
-          "negative_count": 2,
-          "evaluated_count": 25,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 15,
-          "neutral_count": 5,
-          "negative_count": 2,
-          "evaluated_count": 22,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
           "positive_count": 9,
           "neutral_count": 2,
           "negative_count": 1,
           "evaluated_count": 12,
           "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 사운드·분위기에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#배경음악",
+          "#성우연기"
+        ],
+        "negative": [
+          "#단조로운음악"
+        ]
+      }
     },
     {
       "aspect_id": "tech",
-      "playtime_median_minutes": 2995,
+      "playtime_median_minutes": 2721,
       "overall": {
-        "positive_count": 58,
-        "neutral_count": 19,
-        "negative_count": 123,
-        "evaluated_count": 200,
-        "info_count": 5
+        "positive_count": 51,
+        "neutral_count": 16,
+        "negative_count": 114,
+        "evaluated_count": 181,
+        "info_count": 4
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 15,
-          "neutral_count": 5,
-          "negative_count": 30,
-          "evaluated_count": 50,
+          "positive_count": 18,
+          "neutral_count": 6,
+          "negative_count": 36,
+          "evaluated_count": 60,
           "info_count": 2
         },
         {
           "bin_id": "b2",
-          "positive_count": 14,
-          "neutral_count": 5,
-          "negative_count": 31,
-          "evaluated_count": 50,
+          "positive_count": 17,
+          "neutral_count": 6,
+          "negative_count": 37,
+          "evaluated_count": 60,
           "info_count": 1
         },
         {
           "bin_id": "b3",
           "positive_count": 16,
-          "neutral_count": 5,
-          "negative_count": 29,
-          "evaluated_count": 50,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 13,
           "neutral_count": 4,
-          "negative_count": 33,
-          "evaluated_count": 50,
+          "negative_count": 40,
+          "evaluated_count": 60,
           "info_count": 1
         }
-      ]
+      ],
+      "summary": "[테스트] 최적화·버그·서버에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#튕김"
+        ]
+      }
     },
     {
       "aspect_id": "ui",
-      "playtime_median_minutes": 3035,
+      "playtime_median_minutes": 2506,
       "overall": {
-        "positive_count": 80,
-        "neutral_count": 32,
-        "negative_count": 48,
-        "evaluated_count": 160,
-        "info_count": 10
+        "positive_count": 60,
+        "neutral_count": 24,
+        "negative_count": 36,
+        "evaluated_count": 120,
+        "info_count": 8
       },
       "bins": [
         {
@@ -559,16 +581,19 @@
           "negative_count": 11,
           "evaluated_count": 40,
           "info_count": 2
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 20,
-          "neutral_count": 8,
-          "negative_count": 12,
-          "evaluated_count": 40,
-          "info_count": 2
         }
-      ]
+      ],
+      "summary": "[테스트] UI·편의·안내에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#깔끔한UI",
+          "#친절한튜토리얼"
+        ],
+        "negative": [
+          "#불편한메뉴",
+          "#안내부족"
+        ]
+      }
     },
     {
       "aspect_id": "multiplayer",
@@ -604,106 +629,88 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "ops",
-      "playtime_median_minutes": 2862,
+      "playtime_median_minutes": 2660,
       "overall": {
-        "positive_count": 16,
-        "neutral_count": 8,
-        "negative_count": 16,
-        "evaluated_count": 40,
+        "positive_count": 3,
+        "neutral_count": 3,
+        "negative_count": 3,
+        "evaluated_count": 9,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 4,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 10,
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 4,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 10,
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 4,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 10,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 4,
-          "neutral_count": 2,
-          "negative_count": 4,
-          "evaluated_count": 10,
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "price",
-      "playtime_median_minutes": 2999,
+      "playtime_median_minutes": 2291,
       "overall": {
-        "positive_count": 72,
-        "neutral_count": 34,
-        "negative_count": 14,
-        "evaluated_count": 120,
+        "positive_count": 12,
+        "neutral_count": 5,
+        "negative_count": 3,
+        "evaluated_count": 20,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 18,
-          "neutral_count": 8,
-          "negative_count": 4,
-          "evaluated_count": 30,
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 8,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 17,
-          "neutral_count": 9,
-          "negative_count": 4,
-          "evaluated_count": 30,
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 6,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 18,
-          "neutral_count": 9,
-          "negative_count": 3,
-          "evaluated_count": 30,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 19,
-          "neutral_count": 8,
-          "negative_count": 3,
-          "evaluated_count": 30,
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 6,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     }
   ]
 }

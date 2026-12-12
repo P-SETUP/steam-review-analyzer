@@ -21,7 +21,7 @@ def get_recommendations(
     """선호도로 계산한 추천 순위. 점수를 낼 수 없는 게임은 rank·score가 null이고 목록 뒤에 온다."""
     pos, neg = _parse(positive, "positive"), _parse(negative, "negative")
     if len(set(pos + neg)) != 4:
-        # 같은 속성을 두 번 고르는 경우 (양쪽 선택 포함). 협의 중이며 BE 제안은 422
+        # 같은 속성을 두 번 고르는 경우 (양쪽 선택 포함). 확정: FE가 화면에서 막고 API는 422
         raise AppError(422, "INVALID_PARAMETER", "같은 속성을 두 번 고를 수 없어요.")
     return recommendation_service.recommend(pos, neg)
 

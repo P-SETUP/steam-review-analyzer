@@ -37,9 +37,9 @@ class RecommendationCandidate(GameSummary):
 
 
 class RecommendationItem(GameSummary):
-    rank: int | None  # 점수를 낼 수 없으면 null (명세 3-1)
+    rank: int | None  # 점수를 낼 수 없거나 분석 전 게임이면 null (명세 3-1)
     score: float | None  # 0~100, 소수 첫째 자리
-    aspects: list[RecommendationAspect]  # 선택한 4개: 선호1, 선호2, 비선호1, 비선호2 순서
+    aspects: list[RecommendationAspect] | None  # 선택한 4개: 선호1, 선호2, 비선호1, 비선호2 순서. 분석 전 게임은 null
 
 
 class Recommendations(BaseModel):

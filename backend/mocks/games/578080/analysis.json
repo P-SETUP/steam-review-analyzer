@@ -2,31 +2,26 @@
   "app_id": 578080,
   "analysis_status": "ready",
   "last_published_at": "2026-12-04T18:15:00+09:00",
+  "review_count": 480,
   "playtime_median_minutes": 9798,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 2416,
-      "review_count": 120
+      "max_minutes_exclusive": 4558,
+      "review_count": 160
     },
     {
       "bin_id": "b2",
-      "min_minutes": 2416,
-      "max_minutes_exclusive": 9798,
-      "review_count": 120
+      "min_minutes": 4558,
+      "max_minutes_exclusive": 21948,
+      "review_count": 160
     },
     {
       "bin_id": "b3",
-      "min_minutes": 9798,
-      "max_minutes_exclusive": 32502,
-      "review_count": 120
-    },
-    {
-      "bin_id": "b4",
-      "min_minutes": 32502,
+      "min_minutes": 21948,
       "max_minutes_exclusive": null,
-      "review_count": 120
+      "review_count": 160
     }
   ],
   "aspects": [
@@ -43,37 +38,31 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
+          "positive_count": 3,
           "neutral_count": 1,
-          "negative_count": 3,
-          "evaluated_count": 6,
+          "negative_count": 5,
+          "evaluated_count": 9,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 5,
+          "negative_count": 2,
+          "evaluated_count": 4,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 2,
+          "positive_count": 1,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "rules",
@@ -90,20 +79,12 @@
           "bin_id": "b1",
           "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 4,
+          "negative_count": 2,
+          "evaluated_count": 5,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
           "positive_count": 1,
           "neutral_count": 0,
           "negative_count": 1,
@@ -111,14 +92,16 @@
           "info_count": 1
         },
         {
-          "bin_id": "b4",
-          "positive_count": 1,
+          "bin_id": "b3",
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 4,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "difficulty",
@@ -133,37 +116,40 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 5,
+          "positive_count": 6,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 9,
+          "negative_count": 7,
+          "evaluated_count": 13,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 6,
+          "positive_count": 4,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 7,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 7,
-          "neutral_count": 2,
-          "negative_count": 5,
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 9,
           "evaluated_count": 14,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 5,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "처음엔 어렵지만 익숙해지면 할 만하다는 의견이 있어요.",
+      "tags": {
+        "positive": [
+          "#도전욕구",
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#불친절한난이도",
+          "#초반벽"
+        ]
+      }
     },
     {
       "aspect_id": "balance",
@@ -180,8 +166,8 @@
           "bin_id": "b1",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
@@ -196,19 +182,13 @@
           "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
           "negative_count": 4,
           "evaluated_count": 4,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "content",
@@ -225,8 +205,8 @@
           "bin_id": "b1",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
@@ -239,21 +219,15 @@
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 4,
+          "negative_count": 5,
+          "evaluated_count": 6,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "progression",
@@ -289,16 +263,10 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "world",
@@ -334,16 +302,10 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "story",
@@ -379,16 +341,10 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "art",
@@ -411,29 +367,23 @@
         },
         {
           "bin_id": "b2",
-          "positive_count": 2,
+          "positive_count": 5,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 6,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 4,
+          "positive_count": 2,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 5,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 2,
+          "evaluated_count": 3,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "sound",
@@ -457,28 +407,22 @@
         {
           "bin_id": "b2",
           "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
           "neutral_count": 1,
           "negative_count": 1,
           "evaluated_count": 2,
           "info_count": 0
         },
         {
-          "bin_id": "b4",
+          "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "tech",
@@ -495,35 +439,37 @@
           "bin_id": "b1",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 19,
-          "evaluated_count": 20,
+          "negative_count": 22,
+          "evaluated_count": 23,
           "info_count": 1
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 16,
-          "evaluated_count": 17,
+          "negative_count": 29,
+          "evaluated_count": 31,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 2,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 19,
-          "evaluated_count": 21,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 17,
-          "evaluated_count": 19,
+          "negative_count": 20,
+          "evaluated_count": 23,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#튕김"
+        ]
+      }
     },
     {
       "aspect_id": "ui",
@@ -540,20 +486,12 @@
           "bin_id": "b1",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 2,
+          "negative_count": 5,
+          "evaluated_count": 5,
           "info_count": 1
         },
         {
-          "bin_id": "b3",
+          "bin_id": "b2",
           "positive_count": 1,
           "neutral_count": 0,
           "negative_count": 1,
@@ -561,14 +499,16 @@
           "info_count": 0
         },
         {
-          "bin_id": "b4",
+          "bin_id": "b3",
           "positive_count": 1,
           "neutral_count": 0,
           "negative_count": 2,
           "evaluated_count": 3,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "multiplayer",
@@ -583,37 +523,40 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 7,
-          "neutral_count": 1,
-          "negative_count": 21,
-          "evaluated_count": 29,
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 29,
+          "evaluated_count": 39,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 6,
-          "neutral_count": 1,
-          "negative_count": 16,
-          "evaluated_count": 23,
+          "neutral_count": 0,
+          "negative_count": 22,
+          "evaluated_count": 28,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 3,
-          "neutral_count": 1,
-          "negative_count": 22,
-          "evaluated_count": 26,
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 36,
+          "evaluated_count": 48,
           "info_count": 1
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 7,
-          "neutral_count": 2,
-          "negative_count": 28,
-          "evaluated_count": 37,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "핵 사용자와 팀원 매너 문제로 게임 환경이 나빠졌다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#친구랑",
+          "#빠른매칭"
+        ],
+        "negative": [
+          "#매칭대기",
+          "#유저분위기"
+        ]
+      }
     },
     {
       "aspect_id": "ops",
@@ -630,35 +573,38 @@
           "bin_id": "b1",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 19,
-          "evaluated_count": 20,
+          "negative_count": 24,
+          "evaluated_count": 25,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 25,
-          "evaluated_count": 26,
+          "negative_count": 44,
+          "evaluated_count": 45,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 1,
-          "negative_count": 33,
-          "evaluated_count": 34,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
           "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 35,
-          "evaluated_count": 37,
+          "neutral_count": 1,
+          "negative_count": 44,
+          "evaluated_count": 47,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트",
+          "#소통"
+        ],
+        "negative": [
+          "#핵방치",
+          "#느린대응"
+        ]
+      }
     },
     {
       "aspect_id": "price",
@@ -673,37 +619,39 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 1,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 5,
+          "negative_count": 7,
+          "evaluated_count": 9,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 3,
-          "neutral_count": 0,
+          "positive_count": 2,
+          "neutral_count": 1,
           "negative_count": 10,
           "evaluated_count": 13,
           "info_count": 2
         },
         {
           "bin_id": "b3",
-          "positive_count": 1,
-          "neutral_count": 1,
-          "negative_count": 6,
-          "evaluated_count": 8,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 12,
-          "evaluated_count": 14,
-          "info_count": 0
+          "negative_count": 15,
+          "evaluated_count": 18,
+          "info_count": 1
         }
-      ]
+      ],
+      "summary": "무료 전환 뒤 유료 상품 가격이 비싸다는 의견이 있어요.",
+      "tags": {
+        "positive": [
+          "#가성비"
+        ],
+        "negative": [
+          "#비싼가격",
+          "#할인추천"
+        ]
+      }
     }
   ]
 }

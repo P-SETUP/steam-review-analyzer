@@ -423,87 +423,87 @@
     "aspects": [
       {
         "aspect_id": "control_combat",
-        "positive_count": 114,
-        "neutral_count": 22,
-        "negative_count": 24,
-        "evaluated_count": 160
+        "positive_count": 107,
+        "neutral_count": 20,
+        "negative_count": 23,
+        "evaluated_count": 150
       },
       {
         "aspect_id": "rules",
-        "positive_count": 36,
-        "neutral_count": 12,
-        "negative_count": 12,
-        "evaluated_count": 60
+        "positive_count": 27,
+        "neutral_count": 9,
+        "negative_count": 9,
+        "evaluated_count": 45
       },
       {
         "aspect_id": "difficulty",
-        "positive_count": 117,
-        "neutral_count": 40,
-        "negative_count": 43,
-        "evaluated_count": 200
+        "positive_count": 107,
+        "neutral_count": 36,
+        "negative_count": 37,
+        "evaluated_count": 180
       },
       {
         "aspect_id": "balance",
-        "positive_count": 24,
-        "neutral_count": 8,
-        "negative_count": 16,
-        "evaluated_count": 48
+        "positive_count": 18,
+        "neutral_count": 6,
+        "negative_count": 12,
+        "evaluated_count": 36
       },
       {
         "aspect_id": "content",
-        "positive_count": 113,
-        "neutral_count": 36,
-        "negative_count": 51,
-        "evaluated_count": 200
+        "positive_count": 109,
+        "neutral_count": 32,
+        "negative_count": 39,
+        "evaluated_count": 180
       },
       {
         "aspect_id": "progression",
-        "positive_count": 130,
+        "positive_count": 118,
         "neutral_count": 26,
-        "negative_count": 44,
-        "evaluated_count": 200
+        "negative_count": 36,
+        "evaluated_count": 180
       },
       {
         "aspect_id": "world",
-        "positive_count": 56,
-        "neutral_count": 12,
-        "negative_count": 12,
-        "evaluated_count": 80
+        "positive_count": 42,
+        "neutral_count": 9,
+        "negative_count": 9,
+        "evaluated_count": 60
       },
       {
         "aspect_id": "story",
-        "positive_count": 124,
-        "neutral_count": 34,
-        "negative_count": 42,
-        "evaluated_count": 200
+        "positive_count": 112,
+        "neutral_count": 31,
+        "negative_count": 38,
+        "evaluated_count": 181
       },
       {
         "aspect_id": "art",
-        "positive_count": 170,
-        "neutral_count": 17,
-        "negative_count": 13,
-        "evaluated_count": 200
+        "positive_count": 155,
+        "neutral_count": 15,
+        "negative_count": 11,
+        "evaluated_count": 181
       },
       {
         "aspect_id": "sound",
-        "positive_count": 63,
-        "neutral_count": 18,
-        "negative_count": 8,
-        "evaluated_count": 89
+        "positive_count": 23,
+        "neutral_count": 6,
+        "negative_count": 3,
+        "evaluated_count": 32
       },
       {
         "aspect_id": "tech",
-        "positive_count": 58,
-        "neutral_count": 19,
-        "negative_count": 123,
-        "evaluated_count": 200
+        "positive_count": 51,
+        "neutral_count": 16,
+        "negative_count": 114,
+        "evaluated_count": 181
       },
       {
         "aspect_id": "ui",
-        "positive_count": 80,
-        "neutral_count": 32,
-        "negative_count": 48,
-        "evaluated_count": 160
+        "positive_count": 60,
+        "neutral_count": 24,
+        "negative_count": 36,
+        "evaluated_count": 120
       },
       {
         "aspect_id": "multiplayer",
@@ -514,17 +514,17 @@
       },
       {
         "aspect_id": "ops",
-        "positive_count": 16,
-        "neutral_count": 8,
-        "negative_count": 16,
-        "evaluated_count": 40
+        "positive_count": 3,
+        "neutral_count": 3,
+        "negative_count": 3,
+        "evaluated_count": 9
       },
       {
         "aspect_id": "price",
-        "positive_count": 72,
-        "neutral_count": 34,
-        "negative_count": 14,
-        "evaluated_count": 120
+        "positive_count": 12,
+        "neutral_count": 5,
+        "negative_count": 3,
+        "evaluated_count": 20
       }
     ]
   },
@@ -551,108 +551,108 @@
     "aspects": [
       {
         "aspect_id": "control_combat",
-        "positive_count": 84,
-        "neutral_count": 20,
-        "negative_count": 16,
-        "evaluated_count": 120
+        "positive_count": 63,
+        "neutral_count": 15,
+        "negative_count": 12,
+        "evaluated_count": 90
       },
       {
         "aspect_id": "rules",
-        "positive_count": 52,
-        "neutral_count": 12,
-        "negative_count": 16,
-        "evaluated_count": 80
-      },
-      {
-        "aspect_id": "difficulty",
-        "positive_count": 48,
-        "neutral_count": 16,
-        "negative_count": 36,
-        "evaluated_count": 100
-      },
-      {
-        "aspect_id": "balance",
-        "positive_count": 32,
-        "neutral_count": 12,
-        "negative_count": 36,
-        "evaluated_count": 80
-      },
-      {
-        "aspect_id": "content",
-        "positive_count": 88,
-        "neutral_count": 20,
+        "positive_count": 39,
+        "neutral_count": 9,
         "negative_count": 12,
-        "evaluated_count": 120
-      },
-      {
-        "aspect_id": "progression",
-        "positive_count": 44,
-        "neutral_count": 16,
-        "negative_count": 40,
-        "evaluated_count": 100
-      },
-      {
-        "aspect_id": "world",
-        "positive_count": 80,
-        "neutral_count": 11,
-        "negative_count": 9,
-        "evaluated_count": 100
-      },
-      {
-        "aspect_id": "story",
-        "positive_count": 8,
-        "neutral_count": 8,
-        "negative_count": 8,
-        "evaluated_count": 24
-      },
-      {
-        "aspect_id": "art",
-        "positive_count": 48,
-        "neutral_count": 16,
-        "negative_count": 16,
-        "evaluated_count": 80
-      },
-      {
-        "aspect_id": "sound",
-        "positive_count": 40,
-        "neutral_count": 13,
-        "negative_count": 7,
         "evaluated_count": 60
       },
       {
+        "aspect_id": "difficulty",
+        "positive_count": 36,
+        "neutral_count": 12,
+        "negative_count": 27,
+        "evaluated_count": 75
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 24,
+        "neutral_count": 9,
+        "negative_count": 27,
+        "evaluated_count": 60
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 66,
+        "neutral_count": 15,
+        "negative_count": 9,
+        "evaluated_count": 90
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 33,
+        "neutral_count": 12,
+        "negative_count": 30,
+        "evaluated_count": 75
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 60,
+        "neutral_count": 8,
+        "negative_count": 7,
+        "evaluated_count": 75
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 6,
+        "neutral_count": 7,
+        "negative_count": 6,
+        "evaluated_count": 19
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 37,
+        "neutral_count": 12,
+        "negative_count": 12,
+        "evaluated_count": 61
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 30,
+        "neutral_count": 10,
+        "negative_count": 5,
+        "evaluated_count": 45
+      },
+      {
         "aspect_id": "tech",
-        "positive_count": 49,
-        "neutral_count": 14,
-        "negative_count": 77,
-        "evaluated_count": 140
+        "positive_count": 37,
+        "neutral_count": 10,
+        "negative_count": 59,
+        "evaluated_count": 106
       },
       {
         "aspect_id": "ui",
-        "positive_count": 40,
-        "neutral_count": 16,
-        "negative_count": 24,
-        "evaluated_count": 80
+        "positive_count": 30,
+        "neutral_count": 12,
+        "negative_count": 18,
+        "evaluated_count": 60
       },
       {
         "aspect_id": "multiplayer",
-        "positive_count": 64,
-        "neutral_count": 15,
-        "negative_count": 41,
-        "evaluated_count": 120
+        "positive_count": 48,
+        "neutral_count": 11,
+        "negative_count": 31,
+        "evaluated_count": 90
       },
       {
         "aspect_id": "ops",
-        "positive_count": 40,
-        "neutral_count": 12,
-        "negative_count": 48,
-        "evaluated_count": 100
+        "positive_count": 30,
+        "neutral_count": 9,
+        "negative_count": 36,
+        "evaluated_count": 75
       },
       {
         "aspect_id": "price",
-        "positive_count": 64,
-        "neutral_count": 8,
-        "negative_count": 8,
-        "evaluated_count": 80
+        "positive_count": 48,
+        "neutral_count": 6,
+        "negative_count": 6,
+        "evaluated_count": 60
       }
     ]
   },
@@ -678,87 +678,87 @@
     "aspects": [
       {
         "aspect_id": "control_combat",
-        "positive_count": 65,
-        "neutral_count": 19,
-        "negative_count": 36,
-        "evaluated_count": 120
+        "positive_count": 49,
+        "neutral_count": 14,
+        "negative_count": 27,
+        "evaluated_count": 90
       },
       {
         "aspect_id": "rules",
-        "positive_count": 20,
-        "neutral_count": 5,
-        "negative_count": 7,
-        "evaluated_count": 32
+        "positive_count": 15,
+        "neutral_count": 4,
+        "negative_count": 5,
+        "evaluated_count": 24
       },
       {
         "aspect_id": "difficulty",
-        "positive_count": 72,
-        "neutral_count": 12,
-        "negative_count": 16,
-        "evaluated_count": 100
+        "positive_count": 54,
+        "neutral_count": 9,
+        "negative_count": 12,
+        "evaluated_count": 75
       },
       {
         "aspect_id": "balance",
-        "positive_count": 8,
-        "neutral_count": 5,
-        "negative_count": 7,
-        "evaluated_count": 20
+        "positive_count": 6,
+        "neutral_count": 4,
+        "negative_count": 5,
+        "evaluated_count": 15
       },
       {
         "aspect_id": "content",
-        "positive_count": 48,
-        "neutral_count": 16,
+        "positive_count": 27,
+        "neutral_count": 12,
         "negative_count": 36,
-        "evaluated_count": 100
+        "evaluated_count": 75
       },
       {
         "aspect_id": "progression",
-        "positive_count": 48,
-        "neutral_count": 12,
-        "negative_count": 20,
-        "evaluated_count": 80
+        "positive_count": 36,
+        "neutral_count": 9,
+        "negative_count": 15,
+        "evaluated_count": 60
       },
       {
         "aspect_id": "world",
-        "positive_count": 60,
-        "neutral_count": 8,
-        "negative_count": 12,
-        "evaluated_count": 80
+        "positive_count": 45,
+        "neutral_count": 6,
+        "negative_count": 9,
+        "evaluated_count": 60
       },
       {
         "aspect_id": "story",
-        "positive_count": 144,
-        "neutral_count": 8,
-        "negative_count": 8,
-        "evaluated_count": 160
+        "positive_count": 108,
+        "neutral_count": 7,
+        "negative_count": 6,
+        "evaluated_count": 121
       },
       {
         "aspect_id": "art",
-        "positive_count": 104,
-        "neutral_count": 9,
-        "negative_count": 7,
-        "evaluated_count": 120
+        "positive_count": 79,
+        "neutral_count": 7,
+        "negative_count": 5,
+        "evaluated_count": 91
       },
       {
         "aspect_id": "sound",
-        "positive_count": 84,
-        "neutral_count": 12,
-        "negative_count": 4,
-        "evaluated_count": 100
+        "positive_count": 63,
+        "neutral_count": 9,
+        "negative_count": 3,
+        "evaluated_count": 75
       },
       {
         "aspect_id": "tech",
-        "positive_count": 56,
-        "neutral_count": 8,
-        "negative_count": 16,
-        "evaluated_count": 80
+        "positive_count": 42,
+        "neutral_count": 6,
+        "negative_count": 13,
+        "evaluated_count": 61
       },
       {
         "aspect_id": "ui",
-        "positive_count": 52,
-        "neutral_count": 12,
-        "negative_count": 16,
-        "evaluated_count": 80
+        "positive_count": 39,
+        "neutral_count": 9,
+        "negative_count": 12,
+        "evaluated_count": 60
       },
       {
         "aspect_id": "multiplayer",
@@ -769,17 +769,17 @@
       },
       {
         "aspect_id": "ops",
-        "positive_count": 12,
-        "neutral_count": 8,
-        "negative_count": 4,
-        "evaluated_count": 24
+        "positive_count": 9,
+        "neutral_count": 6,
+        "negative_count": 3,
+        "evaluated_count": 18
       },
       {
         "aspect_id": "price",
-        "positive_count": 36,
-        "neutral_count": 12,
-        "negative_count": 32,
-        "evaluated_count": 80
+        "positive_count": 24,
+        "neutral_count": 9,
+        "negative_count": 27,
+        "evaluated_count": 60
       }
     ]
   }

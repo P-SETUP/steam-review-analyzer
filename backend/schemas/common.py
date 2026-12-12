@@ -20,11 +20,19 @@ AspectId = Annotated[str, AfterValidator(_check_aspect_id)]
 AnalysisStatus = Literal["ready", "overall_only", "not_analyzed"]
 
 
-# 리뷰 목록에서 고를 수 있는 감성 (info는 목록에 나오지 않음, 명세 3-6)
-Sentiment = Literal["positive", "neutral", "negative"]
+# 감성 값 (명세 1-4). info(기타)는 평가 건수에서 빠지고 info_count로 따로 센다
+Sentiment = Literal["positive", "neutral", "negative", "info"]
 
-# 플레이타임 구간 ID (명세 3-5). 항상 4개
-BinId = Literal["b1", "b2", "b3", "b4"]
+# 플레이타임 구간 ID (명세 3-3). 항상 3개 (리뷰 수 3등분)
+BinId = Literal["b1", "b2", "b3"]
+
+
+class EvidenceSpan(BaseModel):
+    """근거 구절 (명세 1-10). review.text.slice(start, end) == text. 원문에서 못 찾으면 start·end가 null."""
+
+    text: str
+    start: int | None  # JS 문자열 인덱스(UTF-16 코드 단위)
+    end: int | None  # 미포함
 
 
 class SentimentCounts(BaseModel):
@@ -37,7 +45,7 @@ class SentimentCounts(BaseModel):
 
 
 class AspectCounts(SentimentCounts):
-    """감성별 건수 + info 건수. beginner-guide, analysis가 같이 쓴다."""
+    """감성별 건수 + info 건수. analysis가 쓴다."""
 
     info_count: int  # 분모에서 제외, 따로 센다
 

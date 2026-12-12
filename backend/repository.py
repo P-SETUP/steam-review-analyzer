@@ -15,16 +15,12 @@ def get_game(app_id: int) -> dict:
     return _read_game_mock(app_id, "game.json")
 
 
-def get_complaints(app_id: int) -> dict:
-    return _read_game_mock(app_id, "complaints.json")
-
-
-def get_beginner_guide(app_id: int) -> dict:
-    return _read_game_mock(app_id, "beginner-guide.json")
-
-
 def get_analysis(app_id: int) -> dict:
     return _read_game_mock(app_id, "analysis.json")
+
+
+def get_situations(app_id: int) -> dict:
+    return _read_game_mock(app_id, "situations.json")
 
 
 def get_review_items(app_id: int) -> list[dict]:

@@ -1,15 +1,15 @@
-"""FE 화면 확인용 가짜 ready 게임의 리뷰 데이터 (실데이터가 아니다).
+"""FE 화면 확인용 가짜 ready 게임의 리뷰 데이터 (실데이터가 아니다). v0.3: 3구간.
 
-더미 실데이터(888건)는 표본이 작아서 입문 한줄평·평가 패턴이 모두 "판단 보류"로만 나온다.
+더미 실데이터(888건)는 표본이 작아서 구간별 비율·요약이 거의 다 표본 부족으로 나온다.
 그래서 건수를 넉넉하게 정해 둔 가짜 리뷰를 만들어, FE가 정상 화면을 확인할 수 있게 한다.
 
-- 형식은 reference_v08의 서비스 레코드와 같다 (recommendationid, review, aspects …).
+- 형식은 AI 서비스 레코드와 같다 (recommendationid, review, aspects …). 속성 코드는 15개(v0.9.7, other 없음).
 - 시드를 고정한 난수라서 몇 번을 실행해도 같은 리뷰가 나온다. 그래서 파일로 저장하지 않고 필요할 때 만든다.
-- mock_lib.load_rows가 이 모듈을 부르므로, 나머지 make_mock_*.py는 실제 게임과 똑같이 처리한다.
 
 게임
-- 9999003 패턴 확인용: 평가 패턴 5종 + 패턴 없음 + 보류, 입문 한줄평의 단계별 사례 (아래 PATTERN_GAME 주석)
-- 9999004, 9999005: 추천 순위가 갈리도록 성향이 다른 게임 (속성별 비율이 구간마다 거의 같음)
+- 9999003 패턴 확인용: 구간별 변화 유형, 표본 부족 단계(10건 미만, 10~29건), 주의가 1개뿐인 경우
+- 9999004 협동 생존(무료): 환불 묶음이 비는 경우, 기준 업데이트 날짜가 없는 경우
+- 9999005 스토리 어드벤처: 추천 순위 비교용
 """
 
 import random
@@ -18,18 +18,19 @@ from datetime import datetime
 from backend.constants import ASPECTS, KST
 
 # 구간: (리뷰 수, 플레이타임 최소, 최대 미만, 들어가야 할 bin_id)
-# 경계는 mock_lib.playtime_bins(리뷰 수 4등분, 사분위)가 데이터로 계산한다.
-# 그래서 구간마다 리뷰 수를 130건으로 같게 맞추고, 구간 사이 플레이타임에 빈틈(1300~1700분 등)을 두어
-# 사분위 경계가 항상 그 빈틈 안에 떨어지게 했다. make_mock_synthetic_games.py가 실제로 맞는지 확인한다.
+# 경계는 publish가 데이터로 계산한다(리뷰 수 3등분). 그래서 구간마다 리뷰 수를 180건으로 같게 맞추고,
+# 구간 사이 플레이타임에 빈틈(1300~1700분, 3600~4700분)을 두어 경계가 항상 빈틈 안에 떨어지게 했다.
+# make_mocks.py가 실제로 맞는지 확인한다.
 SEGMENTS = {
-    "beginner": (60, 10, 120, "b1"),      # 입문 범위 (b1의 일부)
-    "b1": (70, 120, 1300, "b1"),          # b1 중 120분 이상. 입문 60 + 70 = 130
-    "b2": (130, 1700, 2800, "b2"),
-    "b3": (130, 3200, 4200, "b3"),
-    "b4": (127, 4700, 5900, "b4"),
-    "long": (3, 12000, 30000, "b4"),      # 아주 오래 플레이한 리뷰 (장시간 플레이 화면 확인용). b4 = 127 + 3 = 130
+    "beginner": (60, 10, 120, "b1"),      # 입문자 범위 (b1의 일부)
+    "b1": (120, 120, 1300, "b1"),         # b1 중 120분 이상. 입문 60 + 120 = 180
+    "b2": (180, 1700, 3600, "b2"),
+    "b3": (177, 4700, 5900, "b3"),
+    "long": (3, 12000, 30000, "b3"),      # 아주 오래 플레이한 리뷰. b3 = 177 + 3 = 180
+    "unknown": (3, None, None, None),     # 작성 당시 플레이타임이 없는 리뷰 (bin_id null 확인용)
 }
-BINS = ("b1", "b2", "b3", "b4")
+# 플레이타임 없는 리뷰에 붙일 라벨 (구간에는 안 들어가고 게임 전체 건수에만 들어간다)
+UNKNOWN_LABELS = [("art", "긍정"), ("tech", "부정"), ("story", "보통")]
 
 
 def _counts(n: int, pos: int, neg: int) -> tuple[int, int, int]:
@@ -39,10 +40,9 @@ def _counts(n: int, pos: int, neg: int) -> tuple[int, int, int]:
     return p, n - p - q, q
 
 
-def _explicit(beginner, b1, b2, b3, b4) -> dict:
+def _explicit(beginner, b1, b2, b3) -> dict:
     """각 인자 = (평가 건수, 긍정률, 부정률). b1은 입문을 포함한 b1 전체 값이다."""
-    return {"beginner": _counts(*beginner), "b1_total": _counts(*b1),
-            "b2": _counts(*b2), "b3": _counts(*b3), "b4": _counts(*b4)}
+    return {"beginner": _counts(*beginner), "b1_total": _counts(*b1), "b2": _counts(*b2), "b3": _counts(*b3)}
 
 
 def _flat(pos: int, neg: int, per_bin: int, beginner: int) -> dict:
@@ -50,38 +50,36 @@ def _flat(pos: int, neg: int, per_bin: int, beginner: int) -> dict:
     b = _counts(beginner, pos, neg)
     rest = _counts(per_bin - beginner, pos, neg)
     return {"beginner": b, "b1_total": tuple(x + y for x, y in zip(b, rest)),
-            "b2": _counts(per_bin, pos, neg), "b3": _counts(per_bin, pos, neg), "b4": _counts(per_bin, pos, neg)}
+            "b2": _counts(per_bin, pos, neg), "b3": _counts(per_bin, pos, neg)}
 
 
-# 9999003: 구간당 50건이면 비율이 2% 단위라 반올림 여부와 관계없이 판정이 같다.
-# 평가 패턴 (v21 3-5, 구간 b1~b4 긍정률/부정률)
-#   art         1 모든 구간 긍정      긍정 86/82/88/84
-#   tech        2 모든 구간 부정 높음  부정 60/62/58/66
-#   content     3 인접 구간 차이 큼    긍정 70/72/40/44 (b2→b3 32%p)
-#   progression 4 중간 구간 긍정 낮음  긍정 74/56/56/74
-#   story       5 일정한 방향         긍정 50/58/66/74
-#   difficulty  패턴 없음             긍정 60/54/62/58
-#   sound       보류 (b4 12건 < 20)
-# 입문 한줄평 (v21 3-2, 120분 미만)
-#   선호 기준 긍정률: control_combat·art 80% 높음, content 60% 중간, story 40% 낮음
-#   비선호 기준 부정률: tech 45% 높음, ui 30% 중간, price 8% 낮음
-#   판단 보류(10건 미만): difficulty 6, progression 8 / 평가 없음: sound, ops, multiplayer
+# 9999003: 구간별 변화 유형 (b1/b2/b3 긍정률)
+#   art         모든 구간 긍정            86/82/88
+#   tech        모든 구간 부정 높음        부정 60/62/66  → 주의 후보는 tech 하나뿐 (주의 1개)
+#   content     마지막 구간에서 크게 하락   70/72/40
+#   progression 가운데 구간만 낮음         74/50/74
+#   story       갈수록 좋아짐             48/62/76
+#   difficulty  변화 없음                60/56/62
+#   sound       전체 32건(요약 있음), b3만 6건 → b3 비율 숨김
+#   price       전체 20건 → 비율은 보이고 요약은 null (10~29건)
+#   ops         전체 9건 → 비율도 숨김 (10건 미만)
+#   multiplayer 0건 (싱글플레이) → 추천에서 multiplayer를 고르면 순위 null
 PATTERN_GAME = {
-    "control_combat": _explicit((20, 80, 10), (40, 75, 12), (40, 70, 15), (40, 72, 15), (40, 68, 18)),
+    "control_combat": _explicit((20, 80, 10), (50, 75, 12), (50, 70, 15), (50, 68, 18)),
     "rules": _flat(60, 20, 15, 3),
-    "difficulty": _explicit((6, 50, 33), (50, 60, 20), (50, 54, 26), (50, 62, 18), (50, 58, 22)),
+    "difficulty": _explicit((6, 50, 33), (60, 60, 20), (60, 56, 24), (60, 62, 18)),
     "balance": _flat(50, 30, 12, 2),
-    "content": _explicit((15, 60, 20), (50, 70, 14), (50, 72, 12), (50, 40, 40), (50, 44, 36)),
-    "progression": _explicit((8, 50, 25), (50, 74, 14), (50, 56, 30), (50, 56, 30), (50, 74, 14)),
+    "content": _explicit((15, 60, 20), (60, 70, 14), (60, 72, 12), (60, 40, 40)),
+    "progression": _explicit((8, 50, 25), (60, 74, 14), (60, 50, 34), (60, 74, 14)),
     "world": _flat(70, 15, 20, 4),
-    "story": _explicit((10, 40, 30), (50, 50, 30), (50, 58, 24), (50, 66, 18), (50, 74, 12)),
-    "art": _explicit((20, 80, 5), (50, 86, 6), (50, 82, 8), (50, 88, 4), (50, 84, 8)),
-    "sound": _explicit((0, 0, 0), (30, 70, 10), (25, 72, 8), (22, 68, 9), (12, 75, 8)),
-    "tech": _explicit((20, 30, 45), (50, 30, 60), (50, 28, 62), (50, 32, 58), (50, 26, 66)),
-    "ui": _explicit((20, 50, 30), (40, 50, 30), (40, 48, 32), (40, 52, 28), (40, 50, 30)),
-    "multiplayer": _flat(0, 0, 0, 0),  # 싱글플레이 게임 → 이 속성을 고르면 추천 순위 null
-    "ops": _flat(40, 40, 10, 0),
-    "price": _explicit((12, 60, 10), (30, 60, 13), (30, 57, 13), (30, 60, 10), (30, 63, 10)),
+    "story": _explicit((10, 40, 30), (60, 48, 30), (60, 62, 22), (60, 76, 12)),
+    "art": _explicit((20, 80, 5), (60, 86, 6), (60, 82, 8), (60, 88, 4)),
+    "sound": _explicit((0, 0, 0), (14, 70, 10), (12, 72, 8), (6, 68, 17)),
+    "tech": _explicit((20, 30, 45), (60, 30, 60), (60, 28, 62), (60, 26, 66)),
+    "ui": _explicit((20, 50, 30), (40, 50, 30), (40, 48, 32), (40, 52, 28)),
+    "multiplayer": _flat(0, 0, 0, 0),
+    "ops": _flat(40, 40, 3, 0),
+    "price": _explicit((3, 60, 13), (8, 60, 13), (6, 67, 17), (6, 50, 17)),
 }
 
 # 9999004: 협동 생존. 콘텐츠·월드·가격은 좋고, 최적화·운영·밸런스 불만이 많음
@@ -96,18 +94,40 @@ COOP_GAME = {
 # 9999005: 스토리 어드벤처. 스토리·그래픽·사운드는 매우 좋고, 가격·콘텐츠 양은 아쉬움
 STORY_GAME = {
     "control_combat": _flat(55, 30, 30, 10), "rules": _flat(60, 20, 8, 2), "difficulty": _flat(70, 15, 25, 8),
-    "balance": _flat(50, 30, 5, 1), "content": _flat(50, 35, 25, 5), "progression": _flat(60, 25, 20, 4),
+    "balance": _flat(50, 30, 5, 1), "content": _flat(35, 50, 25, 5), "progression": _flat(60, 25, 20, 4),
     "world": _flat(75, 15, 20, 5), "story": _flat(90, 5, 40, 10), "art": _flat(88, 6, 30, 8),
     "sound": _flat(85, 5, 25, 6), "tech": _flat(70, 20, 20, 5), "ui": _flat(65, 20, 20, 6),
-    "multiplayer": _flat(0, 0, 0, 0), "ops": _flat(50, 20, 6, 0), "price": _flat(45, 40, 20, 6),
+    "multiplayer": _flat(0, 0, 0, 0), "ops": _flat(50, 20, 6, 0), "price": _flat(40, 45, 20, 6),
 }
 
 GAMES = {9999003: PATTERN_GAME, 9999004: COOP_GAME, 9999005: STORY_GAME}
 
-# 기타(i) 라벨: 구간마다 몇 건씩. info_count 확인용 (분모에는 안 들어감)
+# 환불 리뷰 수: (입문 구간에서, 그 밖에서). 9999004는 무료 게임이라 환불이 없다
+REFUNDED = {9999003: (8, 4), 9999004: (0, 0), 9999005: (10, 3)}
+
+# 기타(info) 라벨: 구간마다 몇 건씩. info_count, sentiment=info 확인용 (분모에는 안 들어감)
 INFO_PER_SEGMENT = {"ui": 2, "tech": 1}
-# 그 외 요소(other): 집계에서 빠지는지 확인용
-OTHER_PER_GAME = 3
+
+# 근거 구절을 원문에서 못 찾는 경우 (start·end가 null, 명세 1-10). 9999003에서 이 문장으로 바꿔치기한다
+MISSING_EVIDENCE = "원문에 없는 근거 구절 예시예요"
+
+
+# 가짜 Steam 공지. 기준 업데이트 규칙(reference_update.py)을 실제 게임과 똑같이 적용한다.
+# 표본 리뷰는 2026-06-01 ~ 11-30에 고르게 퍼져 있다. 숨김 사유를 경우마다 하나씩 확인할 수 있게 정했다.
+#   9999003: 주요 업데이트가 표본 끝(11-25)에 있어 이후 리뷰가 30건 미만 → too_few_after
+#   9999004: 주요 업데이트 분류가 없음 → no_major_update
+#   9999005: 주요 업데이트가 표본 기간보다 앞(2024-03) → before_sample_period
+def _event(title: str, type_: int, y: int, m: int, d: int) -> dict:
+    return {"gid": f"{y}{m:02d}{d:02d}{type_}", "title": title, "type": type_,
+            "date": int(datetime(y, m, d, 18, tzinfo=KST).timestamp())}
+
+
+EVENTS = {
+    9999003: [_event("[TEST] Winter Expansion Announced", 14, 2026, 11, 25), _event("[TEST] Patch Notes 1.2.0", 12, 2026, 9, 10),
+              _event("[TEST] Major Update 1.0", 14, 2026, 3, 1)],
+    9999004: [_event("[TEST] December Store Update", 28, 2026, 11, 1), _event("[TEST] Patch Notes 1.1", 12, 2026, 9, 1)],
+    9999005: [_event("[TEST] Launch Update", 14, 2024, 3, 1), _event("[TEST] Patch Notes 1.3", 12, 2026, 10, 15)],
+}
 
 # 근거 문장 후보: 속성 → (긍정, 보통, 부정). 리뷰 원문에 그대로 들어가므로 원문의 부분 문자열이 된다.
 PHRASES = {
@@ -161,24 +181,24 @@ INFO_PHRASES = {
     "ui": ["설정에서 자막 크기를 바꿀 수 있어요", "키 설정은 옵션 메뉴에 있어요"],
     "tech": ["그래픽 옵션을 중간으로 낮추면 쾌적해요"],
 }
-OTHER_PHRASES = ["사진 모드가 있어서 좋아요", "도전 과제가 많아요", "낚시 미니게임이 아쉬워요"]
 NO_ASPECT_TEXTS = ["갓겜", "ㅋㅋㅋㅋ", "그냥 해보세요", "노잼", "인생 게임", "추천합니다", "음..."]
 ENDINGS = ["", "", " 추천해요.", " 참고하세요.", " 제 생각은 그래요.", " ㅎㅎ"]
 
 LABELS = ("긍정", "보통", "부정")
 CREATED_FROM = int(datetime(2026, 6, 1, tzinfo=KST).timestamp())
 CREATED_TO = int(datetime(2026, 11, 30, tzinfo=KST).timestamp())
+COLLECTED_AT = int(datetime(2026, 12, 6, 11, tzinfo=KST).timestamp())
 
 
 def segment_counts(spec: dict) -> dict:
     """속성 spec → 구간별 (긍정, 보통, 부정). b1 = b1 전체 − 입문."""
     b1 = tuple(t - b for t, b in zip(spec["b1_total"], spec["beginner"]))
     assert min(b1) >= 0, spec
-    return {"beginner": spec["beginner"], "b1": b1, "b2": spec["b2"], "b3": spec["b3"], "b4": spec["b4"]}
+    return {"beginner": spec["beginner"], "b1": b1, "b2": spec["b2"], "b3": spec["b3"]}
 
 
 def rows(app_id: int) -> list[dict]:
-    """가짜 게임 한 개의 서비스 레코드 목록. 같은 app_id면 항상 같은 결과."""
+    """가짜 게임 한 개의 서비스 레코드 목록 (통계 표본). 같은 app_id면 항상 같은 결과."""
     rng = random.Random(app_id)
     spec = GAMES[app_id]
 
@@ -189,7 +209,8 @@ def rows(app_id: int) -> list[dict]:
         reviews[seg] = []
         for _ in range(n):
             seq += 1
-            reviews[seg].append({"id": f"{app_id}{seq:05d}", "playtime": rng.randrange(lo, hi), "aspects": []})
+            playtime = None if lo is None else rng.randrange(lo, hi)
+            reviews[seg].append({"id": f"{app_id}{seq:05d}", "playtime": playtime, "aspects": [], "refunded": False})
 
     # 2) 속성별로 정해 둔 건수만큼 리뷰를 골라 라벨을 붙인다
     for code in ASPECTS:
@@ -199,23 +220,26 @@ def rows(app_id: int) -> list[dict]:
             for review, label in zip(picked, labels):
                 review["aspects"].append((code, label))
     for code, k in INFO_PER_SEGMENT.items():
-        for seg in ("beginner", "b1", "b2", "b3", "b4"):
+        for seg in ("beginner", "b1", "b2", "b3"):
             for review in rng.sample([r for r in reviews[seg] if code not in {c for c, _ in r["aspects"]}], k):
                 review["aspects"].append((code, "기타"))
-    for review in rng.sample(reviews["b2"], OTHER_PER_GAME):
-        review["aspects"].append(("other", "긍정"))
+    for review, label in zip(reviews["unknown"], UNKNOWN_LABELS):
+        review["aspects"].append(label)
 
-    # 3) 라벨에 맞는 근거 문장으로 원문을 만든다
-    order = list(ASPECTS) + ["other"]
+    # 3) 환불 표시
+    in_beginner, elsewhere = REFUNDED[app_id]
+    for review in rng.sample(reviews["beginner"], in_beginner) + rng.sample(reviews["b1"] + reviews["b2"], elsewhere):
+        review["refunded"] = True
+
+    # 4) 라벨에 맞는 근거 문장으로 원문을 만든다
+    order = list(ASPECTS)
     out = []
     for seg_reviews in reviews.values():
         for r in seg_reviews:
             items = sorted(r["aspects"], key=lambda a: (order.index(a[0]), a[1] == "기타"))
             aspects = []
             for code, label in items:
-                if code == "other":
-                    phrase = rng.choice(OTHER_PHRASES)
-                elif label == "기타":
+                if label == "기타":
                     phrase = rng.choice(INFO_PHRASES[code])
                 else:
                     phrase = rng.choice(PHRASES[code][LABELS.index(label)])
@@ -226,9 +250,12 @@ def rows(app_id: int) -> list[dict]:
                 text = ". ".join(sentences) + "." + rng.choice(ENDINGS)
             else:
                 text = rng.choice(NO_ASPECT_TEXTS)
+            if app_id == 9999003 and r["id"] == f"{app_id}{SEGMENTS['beginner'][0] + SEGMENTS['b1'][0] + 1:05d}" and aspects:
+                aspects[0]["evidence"] = [MISSING_EVIDENCE]  # b2 구간 첫 리뷰
             balance = sum(a["label"] == "긍정" for a in aspects) - sum(a["label"] == "부정" for a in aspects)
             voted_up = balance > 0 or (balance == 0 and rng.random() < 0.6)
             created = rng.randrange(CREATED_FROM, CREATED_TO)
+            playtime = r["playtime"]
             out.append({
                 "recommendationid": r["id"],
                 "appid": app_id,
@@ -236,8 +263,8 @@ def rows(app_id: int) -> list[dict]:
                 "voted_up": voted_up,
                 "timestamp_created": created,
                 "timestamp_updated": created,
-                "author_playtime_at_review": r["playtime"],
-                "author_playtime_forever": r["playtime"] + rng.randrange(0, 3000),
+                "author_playtime_at_review": playtime,
+                "author_playtime_forever": (playtime or 0) + rng.randrange(0, 3000),
                 "author_playtime_last_two_weeks": 0,
                 "author_num_games_owned": rng.randrange(0, 300),
                 "author_num_reviews": rng.randrange(1, 30),
@@ -247,13 +274,13 @@ def rows(app_id: int) -> list[dict]:
                 "weighted_vote_score": 0.5,
                 "steam_purchase": True,
                 "received_for_free": False,
-                "refunded": False,
+                "refunded": r["refunded"],
                 "aspects": aspects,
             })
     return out
 
 
-def expected_bins(app_id: int) -> dict[str, str]:
+def expected_bins(app_id: int) -> dict[str, str | None]:
     """recommendationid → 들어가야 할 bin_id (생성 범위 기준). 경계 계산이 의도대로인지 확인할 때 쓴다."""
     seq, out = 0, {}
     for _, (n, _, _, bin_id) in SEGMENTS.items():

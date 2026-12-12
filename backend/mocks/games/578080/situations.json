@@ -1,0 +1,1279 @@
+{
+  "app_id": 578080,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-04T18:15:00+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 10,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "235383088",
+          "text": "뭐.. 아무것도 안보이고 안들리고 뭔지도 모르는 상태로 전쟁터에 나갔다고 생각하면 쉽습니다.\n\n네. 그냥 그렇게 죽는 겁니다. \n\n그리고 튜토리얼에서 AI가 헤드샷을 하는데 저는 3번을 죽었습니다. 하하.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-09-16T17:28:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼에서 AI가 헤드샷을 하는데",
+                  "start": 77,
+                  "end": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234224075",
+          "text": "게임 시작할때 닉네임 “확인” 버튼이라서 확인이고 다른 여러 게임들처럼 이걸 사용하겠냐고 물어볼줄 알고 눌렀는데 바로 생성이 되버림. 심지어 뒤로버튼도 없고 낙장불입임. 인디게임만도 못한 UI임. 닉네임 변경 팔아먹을려고 그러나봄. 문의했는데 답변도 복붙으로 오길레 게임 삭제함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2026-09-01T19:29:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "인디게임만도 못한 UI임",
+                  "start": 95,
+                  "end": 108
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "답변도 복붙으로 오길레",
+                  "start": 136,
+                  "end": 148
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "닉네임 변경 팔아먹을려고 그러나봄",
+                  "start": 110,
+                  "end": 128
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233899687",
+          "text": "용량이 부족하긴하지만 그래도 재밌으니",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-08-28T21:45:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "용량이 부족하긴하지만",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230524897",
+          "text": "현질이 좀 많음\n총기 반동 ㄱㅊ\n총평 친구들이랑 듀오하셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-07-15T20:21:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "총기 반동 ㄱㅊ",
+                  "start": 9,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들이랑 듀오하셈",
+                  "start": 21,
+                  "end": 31
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "현질이 좀 많음",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229153374",
+          "text": "최적화도 지랄같이해서 권장사양에서도 튕기는 개 쳐 병신같은 좆망겜 JOAT 그냥\n씨;발련들 최적화좀 잘해라제발 라이젠7에 RTZ2070쓰고 최저사양에 가로720 저화질로 쳐 해도 알수없는충돌이니 씹새끼들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-06-29T22:49:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화도 지랄같이해서 권장사양에서도 튕기는",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "알수없는충돌이니",
+                  "start": 100,
+                  "end": 108
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226534743",
+          "text": "갑자기 정지당했습니다 이게 무슨일 일까요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2026-05-27T17:08:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "갑자기 정지당했습니다",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224770507",
+          "text": "이거 할 바엔 옵치하자 최적화도 엉망이네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-05-05T02:03:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화도 엉망이네",
+                  "start": 13,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223694233",
+          "text": "배그를 킬려고 하니까 안티치트를 끄고 다시 실행하라는데 구라 제거기나 뭐 보이는 안티치트는 다 끄고 지웠는데 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-04-20T19:48:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "안티치트를 끄고 다시 실행하라는데",
+                  "start": 12,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218694373",
+          "text": "반응속도가 중요한 게임인데 렉이 너무 많이걸리네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-02-19T21:51:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉이 너무 많이걸리네요",
+                  "start": 15,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214547075",
+          "text": "다른건 모르겠고 제발좀 줫잼민이 같은 콜라보나 스킨들 좀 안 만들었으면 좋겠다.\n뭔 총게임에 핑크색 가방을 쳐 넣질 않나,날개달린 스킨을 내놓지않나\n가끔 하다보면 이게 캐릭 꾸미는 게임인가 싶음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2025-12-29T23:38:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핑크색 가방을 쳐 넣질 않나",
+                  "start": 52,
+                  "end": 67
+                },
+                {
+                  "text": "날개달린 스킨을 내놓지않나",
+                  "start": 68,
+                  "end": 82
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 5,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": 229534,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "233821261",
+          "text": "수년째 서비스 중이지만 ESP, 에임봇, 하드웨어 핵(DMA)은 여전히 판을 침.\n무료화 이후 계정 정지를 먹여도 새 계정으로 바로 복귀하니 제재의 실효성이 전혀 없고, 신고 누적 시스템 탓에 정작 실력 좋은 일반 유저가 무고 밴을 당하고, 진짜 핵 유저는 유유히 빠져나가는 운영이 크리티컬 임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 400495,
+          "created_at": "2026-08-27T22:34:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하드웨어 핵(DMA)은 여전히 판을 침",
+                  "start": 23,
+                  "end": 44
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제재의 실효성이 전혀 없고",
+                  "start": 79,
+                  "end": 93
+                },
+                {
+                  "text": "무고 밴을 당하고",
+                  "start": 124,
+                  "end": 133
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228321473",
+          "text": "쓰레기 게임과 쓰레기 개발사, 추첨 확률이 새 플레이어에게 지나치게 편향되어 있습니다. 게임 시간이 긴 베테랑 플레이어의 추첨에서 금화를 뽑을 확률은 매우 매우 낮습니다. 총피스 리턴에 하나도 뽑히지 않아 2000 토큰으로 하나를 교환해야 하는데, 전혀 재미를 느낄 수 없습니다. 새 플레이어들에게 입문하지 않기를 권합니다. 게임 회사가 빨리 문을 닫았으면 좋겠습니다. 너무 화가 납니다!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 396083,
+          "created_at": "2026-06-19T19:41:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "추첨 확률이 새 플레이어에게 지나치게 편향되어",
+                  "start": 17,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226779076",
+          "text": "핵이 너무 많아여 ... 카카오 배그 하세여",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 260054,
+          "created_at": "2026-05-30T22:33:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵이 너무 많아여",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216842935",
+          "text": "개 ㅈ 병신같은 게임 시발 친구 살리러가는데 부활칩 송신기에 처끼는 버그는 왜 아직도 안고치냐 ? 이 시발 병신같은 개 ㅈ창년 기집애 새끼들아 ? ㅈ같네 진 짜 게임좀 제대로 패치해 씨\n발\n련\n들\n아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 246989,
+          "created_at": "2026-01-26T20:41:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "부활칩 송신기에 처끼는 버그",
+                  "start": 25,
+                  "end": 40
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그는 왜 아직도 안고치냐",
+                  "start": 38,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215873490",
+          "text": "핵 안잡음\n최적화 안함\n유저 의견 신경안씀",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 247994,
+          "created_at": "2026-01-13T14:15:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 안함",
+                  "start": 6,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵 안잡음",
+                  "start": 0,
+                  "end": 5
+                },
+                {
+                  "text": "유저 의견 신경안씀",
+                  "start": 13,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 10
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "235547593",
+          "text": "베트남 그라운드ㅋㅋ 이제 다시는 할 일 없을듯\n?? : 부정행위 안했지?\n??? : 네.\n?? : 그래, 잘하자.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 245,
+          "created_at": "2026-09-19T02:17:32+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "베트남 그라운드ㅋㅋ",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235525436",
+          "text": "방플 해도 규제안하는 ㅂ^게임 절대 안하겠습니다 토나오네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4144,
+          "created_at": "2026-09-18T19:55:55+09:00",
+          "helpful_votes": 181,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "방플 해도 규제안하는",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235519346",
+          "text": "초보들은 그냥 즐겜해야한다 생각해야 하지만 그래도 재밌어요. 모바일 배그랑은 약간 뭐라하지? 좀 화질 같은거나 그런게 제 스타일이에요. 추천!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1670,
+          "created_at": "2026-09-18T17:17:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좀 화질 같은거나 그런게 제 스타일이에요",
+                  "start": 52,
+                  "end": 74
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235512281",
+          "text": "핵만 잘잡으면 LMG 조금더 너프 하고  아주 좋은 게임이오다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60825,
+          "created_at": "2026-09-18T13:46:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "LMG 조금더 너프 하고",
+                  "start": 8,
+                  "end": 21
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵만 잘잡으면",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235473822",
+          "text": "적보다 무서운건 스턴건을 든 팀원이다\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27795,
+          "created_at": "2026-09-18T01:06:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "적보다 무서운건 스턴건을 든 팀원이다",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235455835",
+          "text": "tq 님들 피방가서 스팀게임 했으면 꼭 로그아웃 하고 가세요 저처럼 해킹 당해서 영정 먹지 마시고 ㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂㅅㅂ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22001,
+          "created_at": "2026-09-17T19:34:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235383088",
+          "text": "뭐.. 아무것도 안보이고 안들리고 뭔지도 모르는 상태로 전쟁터에 나갔다고 생각하면 쉽습니다.\n\n네. 그냥 그렇게 죽는 겁니다. \n\n그리고 튜토리얼에서 AI가 헤드샷을 하는데 저는 3번을 죽었습니다. 하하.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-09-16T17:28:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼에서 AI가 헤드샷을 하는데",
+                  "start": 77,
+                  "end": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235381862",
+          "text": "dsaaaaaaaaaaaaaaaaaaa",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2626,
+          "created_at": "2026-09-16T16:52:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235379079",
+          "text": "jothagyeom 클랜 많은 관심 부탁드립니다\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37716,
+          "created_at": "2026-09-16T15:28:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235358261",
+          "text": "일단 장점은 게임을 너무 잘만들었고 재미있습니다 단점은 진짜 무고밴이 너무심합니다 벌써3~4번째입니다.. 얼른 렙80찍어서 경쟁전하고싶어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1472,
+          "created_at": "2026-09-16T06:37:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무고밴이 너무심합니다",
+                  "start": 34,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235347074",
+          "text": "랜듀나 랜쿼드 돌리면 별의 별 사람들이 살고 있음을 다시 한번 깨닫게 해줌.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40632,
+          "created_at": "2026-09-16T03:22:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "별의 별 사람들이 살고 있음을",
+                  "start": 12,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235327401",
+          "text": "오류존나많ㄴ음근데진짜그정도재밌지도않고",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 225,
+          "created_at": "2026-09-15T21:51:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오류존나많ㄴ음",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235321530",
+          "text": "뭔 말이 필요하나요 김블루가 하면 그게 갓겜이지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 324,
+          "created_at": "2026-09-15T19:39:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235254229",
+          "text": "배틀그라운드 정말 재미있는 게임일뻔 했어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1961,
+          "created_at": "2026-09-14T19:06:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235195895",
+          "text": "♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥♥",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42326,
+          "created_at": "2026-09-14T00:29:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235186228",
+          "text": "에스파 예뻐요. 에스파 없는 사람 ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30058,
+          "created_at": "2026-09-13T22:23:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "에스파 예뻐요",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235164394",
+          "text": "이거 겁나 추천함 펍지 노벨 게임 상 줘야 함 시간 때울 때 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7331,
+          "created_at": "2026-09-13T16:00:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235156961",
+          "text": "솔직하게 게임 자체는 재미있고 배틀이라 더 좋은데 핵이 너무많아요 핵좀 잡아주시죠!!!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42542,
+          "created_at": "2026-09-13T13:26:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵이 너무많아요",
+                  "start": 28,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵좀 잡아주시죠",
+                  "start": 37,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235130506",
+          "text": "예전에는 유저도 많고 다들 실력이 비슷비슷했는데 이제 너무 고인물 게임이 되어버린거같음ㅠㅠㅠ 배린이 살려줘\n그리고 얼굴 좀 이쁘게 좀 바꿔줘라.... 아케이드 모드 제한 풀어라...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42064,
+          "created_at": "2026-09-13T05:24:28+09:00",
+          "helpful_votes": 11,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아케이드 모드 제한 풀어라",
+                  "start": 84,
+                  "end": 98
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "얼굴 좀 이쁘게 좀 바꿔줘라",
+                  "start": 64,
+                  "end": 79
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 고인물 게임이 되어버린거같음",
+                  "start": 30,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235101786",
+          "text": "일단 무근본 패치를 너무 많이 하고요\r\n그리고 씹덕들이 돈이 되는건 맞지만 너무 그런거랑 콜라보를 하지 않았으면 좋을거 같아요\r\n그돈으로 서버 관리랑 핵쟁이들을 잡아주셨으면 좋겠습니다!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12292,
+          "created_at": "2026-09-12T23:24:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무근본 패치를 너무 많이 하고요",
+                  "start": 3,
+                  "end": 20
+                },
+                {
+                  "text": "콜라보를 하지 않았으면 좋을거 같아요",
+                  "start": 50,
+                  "end": 70
+                },
+                {
+                  "text": "서버 관리랑 핵쟁이들을 잡아주셨으면",
+                  "start": 77,
+                  "end": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235086105",
+          "text": "역대 FPS 게임중 현실적이면서 업데이트도 꾸준한 게임입니다.\r\n추천해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 218538,
+          "created_at": "2026-09-12T19:22:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "업데이트도 꾸준한 게임입니다",
+                  "start": 18,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235071201",
+          "text": "이 게임에 장점은 재미는 있습니다. 단점은 PC방에서 플레이하다가 부정행위/불법프로그램으로 정지를 당했습니다.저는 부정행위/불법프로그램을 사용한 적이 없는데 정지를 당해 1년 넘도록 게임을 플레이 하지 못하고있습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6682,
+          "created_at": "2026-09-12T14:33:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "부정행위/불법프로그램으로 정지를 당했습니다",
+                  "start": 37,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235070321",
+          "text": "스쿠나 베릴 뽑고 하루도 안지나서 갑자기 접속이 안되네요. 지웠다 깔아도 안되고 공식 카페에 있는 방법도 시도해 봤는데 안됩니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4623,
+          "created_at": "2026-09-12T14:16:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "갑자기 접속이 안되네요",
+                  "start": 19,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235066443",
+          "text": "업데이트가 빠르고 저장 공간도 많이 필요 없고 단점이 거의 없는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1442,
+          "created_at": "2026-09-12T12:57:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "저장 공간도 많이 필요 없고",
+                  "start": 10,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "업데이트가 빠르고",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235065594",
+          "text": "시간을 갈아 넣어도 나의 실력은 그대로... 왜 업뎃은 매주하는지 모르것다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18798,
+          "created_at": "2026-09-12T12:40:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왜 업뎃은 매주하는지 모르것다",
+                  "start": 25,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235057472",
+          "text": "갓겜 고인물들 많긴한데 진입장벽 그리 높지 않고 남녀노소 누구나 할수있음 하지만 버그나 이런것만 빼면 진짜 재밌음 강추",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2268,
+          "created_at": "2026-09-12T10:07:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진입장벽 그리 높지 않고",
+                  "start": 13,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그나 이런것만 빼면",
+                  "start": 45,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고인물들 많긴한데",
+                  "start": 3,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235031298",
+          "text": "계정이 해킹 당해서 게임을 못하고있습니다ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9659,
+          "created_at": "2026-09-12T03:23:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235013112",
+          "text": "잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다잼있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1649,
+          "created_at": "2026-09-11T23:19:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234998560",
+          "text": "좋나 재미있음 1순위 추천;;;; ㄹㅈㄷ 게임 진짜 12년해도 안질림 ㅋㅋ\r\n\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9003,
+          "created_at": "2026-09-11T19:10:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234983107",
+          "text": "하지마셈 걍. 문제 생겨서 문의 넣어도 48시간 지나서 다시 문의 넣으라길래 넣으니깐. 바로 문의 종료 시키네. 계정 잃어버려도 해줄 수 있는게 없는 개망겜\r\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6532,
+          "created_at": "2026-09-11T13:17:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바로 문의 종료 시키네",
+                  "start": 49,
+                  "end": 61
+                },
+                {
+                  "text": "계정 잃어버려도 해줄 수 있는게 없는",
+                  "start": 63,
+                  "end": 83
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

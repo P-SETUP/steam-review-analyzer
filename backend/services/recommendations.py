@@ -14,11 +14,14 @@ def recommend(positive: list[str], negative: list[str]) -> dict:
     """positive, negative는 각 2개, 순서 = 선택 순위. 값 검사는 router가 끝낸 상태로 받는다."""
     scored = []
     for game in repository.get_recommendation_candidates():
-        if game["analysis_status"] == "not_analyzed":  # 추천에서 제외 (명세 1-7)
+        item = {key: value for key, value in game.items() if key != "aspects"}
+        if game["aspects"] is None:
+            # 아직 분석하지 않은 게임도 목록에 넣는다. 순위·점수·속성 건수는 null (명세 3-1, v0.3)
+            item["aspects"] = None
+            scored.append((None, item))
             continue
         counts = {a["aspect_id"]: a for a in game["aspects"]}
         selected = [counts[aspect_id] for aspect_id in positive + negative]
-        item = {key: value for key, value in game.items() if key != "aspects"}
         item["aspects"] = selected
         scored.append((_score(selected), item))
 

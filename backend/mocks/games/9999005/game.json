@@ -25,120 +25,138 @@
   },
   "headline": "[테스트] 사라진 동생을 찾아 떠나는 짧고 진한 여행",
   "description": "[테스트] 화면 확인용 가상 게임이에요. 손으로 그린 듯한 마을을 여행하며 사람들의 사연을 듣고 단서를 모아요.",
+  "stats_sample": {
+    "review_count": 543,
+    "population_count": 543,
+    "years_used": 1,
+    "oldest_review_at": "2026-06-01T05:32:21+09:00",
+    "newest_review_at": "2026-11-28T19:02:51+09:00",
+    "collected_at": "2026-12-06T11:00:00+09:00"
+  },
+  "reference_update": {
+    "date": "2024-03-01T18:00:00+09:00",
+    "title": "[TEST] Launch Update",
+    "before_count": 0,
+    "after_count": 543,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 2400,
+      "negative_count": 60,
+      "total_count": 2460,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 41000,
+      "negative_count": 900,
+      "total_count": 41900,
+      "label": "Overwhelmingly Positive"
+    }
+  },
   "strengths": [
     {
       "aspect_id": "story",
-      "positive_count": 144,
-      "evaluated_count": 160,
-      "playtime_median_minutes": 2995,
-      "summary": "[테스트] 스토리·세계관·캐릭터에 대한 긍정 평가가 많아요.",
+      "positive_count": 108,
+      "evaluated_count": 121,
+      "playtime_median_minutes": 2595,
+      "summary": "[테스트] 스토리·세계관·캐릭터에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
       "representative_review": {
-        "review_id": "999900500483",
-        "text": "어렵지만 깼을 때 쾌감이 커요. 성우 연기가 훌륭해요. 결말이 오래 기억에 남아요. 추천해요.",
+        "review_id": "999900500130",
+        "text": "조작이 손에 잘 붙어요. 스토리가 정말 몰입돼요. 성장 속도는 평범해요. 제 생각은 그래요.",
         "evidence": [
-          "결말이 오래 기억에 남아요"
+          {
+            "text": "스토리가 정말 몰입돼요",
+            "start": 14,
+            "end": 26
+          }
         ],
-        "playtime_at_review_minutes": 5737,
-        "helpful_votes": 300
+        "playtime_at_review_minutes": 260,
+        "helpful_votes": 33
       }
     },
     {
       "aspect_id": "art",
-      "positive_count": 104,
-      "evaluated_count": 120,
-      "playtime_median_minutes": 2967,
-      "summary": "[테스트] 그래픽·아트에 대한 긍정 평가가 많아요.",
+      "positive_count": 79,
+      "evaluated_count": 91,
+      "playtime_median_minutes": 2845,
+      "summary": "[테스트] 그래픽·아트에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
       "representative_review": {
-        "review_id": "999900500267",
-        "text": "맵 구석구석 탐험하는 재미가 있어요. 회피 판정이 이상해요. 어렵지만 깼을 때 쾌감이 커요. 아트 스타일이 독특해요. 추천해요.",
+        "review_id": "999900500541",
+        "text": "풍경이 감탄 나와요. 제 생각은 그래요.",
         "evidence": [
-          "아트 스타일이 독특해요"
+          {
+            "text": "풍경이 감탄 나와요",
+            "start": 0,
+            "end": 10
+          }
         ],
-        "playtime_at_review_minutes": 3609,
-        "helpful_votes": 300
+        "playtime_at_review_minutes": null,
+        "helpful_votes": 9
       }
     },
     {
       "aspect_id": "sound",
-      "positive_count": 84,
-      "evaluated_count": 100,
-      "playtime_median_minutes": 3061,
-      "summary": "[테스트] 사운드·분위기에 대한 긍정 평가가 많아요.",
+      "positive_count": 63,
+      "evaluated_count": 75,
+      "playtime_median_minutes": 2754,
+      "summary": "[테스트] 사운드·분위기에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
       "representative_review": {
-        "review_id": "999900500483",
-        "text": "어렵지만 깼을 때 쾌감이 커요. 성우 연기가 훌륭해요. 결말이 오래 기억에 남아요. 추천해요.",
+        "review_id": "999900500344",
+        "text": "버그 없이 쾌적해요. 보스 패턴 읽는 재미가 있어요. 효과음이 실감 나요.",
         "evidence": [
-          "성우 연기가 훌륭해요"
+          {
+            "text": "효과음이 실감 나요",
+            "start": 30,
+            "end": 40
+          }
         ],
-        "playtime_at_review_minutes": 5737,
-        "helpful_votes": 300
+        "playtime_at_review_minutes": 2007,
+        "helpful_votes": 41
       }
     }
   ],
   "cautions": [
     {
-      "aspect_id": "price",
-      "negative_count": 32,
-      "evaluated_count": 80,
-      "playtime_median_minutes": 3011,
-      "summary": "[테스트] 가격·과금에 대한 불만이 많아요.",
-      "representative_review": {
-        "review_id": "999900500498",
-        "text": "할인할 때 사세요. 손맛이 좋고 타격감이 확실해요.",
-        "evidence": [
-          "할인할 때 사세요"
-        ],
-        "playtime_at_review_minutes": 4795,
-        "helpful_votes": 26
-      }
-    },
-    {
       "aspect_id": "content",
       "negative_count": 36,
-      "evaluated_count": 100,
-      "playtime_median_minutes": 3050,
-      "summary": "[테스트] 콘텐츠에 대한 불만이 많아요.",
+      "evaluated_count": 75,
+      "playtime_median_minutes": 2856,
+      "summary": "[테스트] 콘텐츠에 대해 아쉽다는 의견이 호평보다 많아요.",
       "representative_review": {
-        "review_id": "999900500033",
-        "text": "반복 콘텐츠뿐이에요. 성장 속도는 평범해요. 추천해요.",
+        "review_id": "999900500509",
+        "text": "반복 콘텐츠뿐이에요. 가격이 너무 비싸요. 추천해요.",
         "evidence": [
-          "반복 콘텐츠뿐이에요"
+          {
+            "text": "반복 콘텐츠뿐이에요",
+            "start": 0,
+            "end": 10
+          }
         ],
-        "playtime_at_review_minutes": 55,
-        "helpful_votes": 86
+        "playtime_at_review_minutes": 4944,
+        "helpful_votes": 5
       }
     },
     {
-      "aspect_id": "balance",
-      "negative_count": 7,
-      "evaluated_count": 20,
-      "playtime_median_minutes": 3084,
-      "summary": "[테스트] 밸런스·운에 대한 불만이 많아요.",
+      "aspect_id": "price",
+      "negative_count": 27,
+      "evaluated_count": 60,
+      "playtime_median_minutes": 2872,
+      "summary": "[테스트] 가격·과금에 대해 아쉽다는 의견이 호평보다 많아요.",
       "representative_review": {
-        "review_id": "999900500164",
-        "text": "아트 스타일이 독특해요. UI가 깔끔하고 편해요. 콘텐츠 양은 보통이에요. 확률이 너무 짜요. 성우 연기가 훌륭해요.",
+        "review_id": "999900500480",
+        "text": "할인할 때 사세요. 사운드는 무난해요.",
         "evidence": [
-          "확률이 너무 짜요"
+          {
+            "text": "할인할 때 사세요",
+            "start": 0,
+            "end": 9
+          }
         ],
-        "playtime_at_review_minutes": 1732,
-        "helpful_votes": 29
+        "playtime_at_review_minutes": 5151,
+        "helpful_votes": 9
       }
     }
-  ],
-  "helpful_reviews": {
-    "recommended": {
-      "review_id": "999900500267",
-      "text": "맵 구석구석 탐험하는 재미가 있어요. 회피 판정이 이상해요. 어렵지만 깼을 때 쾌감이 커요. 아트 스타일이 독특해요. 추천해요.",
-      "helpful_votes": 300,
-      "playtime_at_review_minutes": 3609,
-      "created_at": "2026-11-14T04:09:33+09:00"
-    },
-    "not_recommended": {
-      "review_id": "999900500015",
-      "text": "가격은 적당해요. 추천해요.",
-      "helpful_votes": 272,
-      "playtime_at_review_minutes": 86,
-      "created_at": "2026-06-25T03:11:59+09:00"
-    }
-  }
+  ]
 }

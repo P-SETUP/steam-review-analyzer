@@ -33,8 +33,20 @@ ASPECTS = {
     "price": {"name": "가격·과금", "category": "environment"},
 }
 
-# 그 외 요소: 15개와 따로 다룬다. 속성별 집계, 추천, TOP 5에는 넣지 않는다.
-OTHER_ASPECT = "other"
+# 라벨링 기준 v0.9.7부터 other(그 외 요소)는 없다. 옛 더미 데이터(v0.8)에 남은 other는 계산에서 무시한다.
+
+# 최소 평가 건수 (명세 1-5, 결정 2026-12-12)
+MIN_COUNT_FOR_RATIO = 10  # 비율·판정 표시. 서버는 판정하지 않고 FE가 쓴다 (참고용)
+MIN_COUNT_FOR_SUMMARY = 30  # 요약·해시태그, 장점·주의. AI의 min_mentions_for_summary와 같다
+
+# 기준 업데이트 이후 리뷰가 이 건수 미만이면 이전·이후 표시와 '업데이트 이후' 묶음을 숨긴다 (명세 3-2, 임시값·FE 협의 중)
+MIN_AFTER_UPDATE_COUNT = 30
+
+# 상황별 리뷰 묶음 (명세 3-5). AI가 고르는 세 묶음. 응답 순서도 이 순서
+SITUATIONS = ("beginner", "top_playtime", "refunded")
+# 네 번째 묶음: 통계 표본에서 기준 업데이트 이후 리뷰를 최신순으로 (백엔드가 만든다, 보여 줄 때만 응답에 들어감)
+AFTER_UPDATE = "after_update"
+SITUATION_MAX_REVIEWS = 30
 
 # 데이터의 한글 라벨 → API 감성 값
 LABEL_TO_SENTIMENT = {
