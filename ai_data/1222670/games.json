@@ -1,0 +1,366 @@
+[
+  {
+    "appid": 1222670,
+    "name": "The Sims™ 4",
+    "headline": "가상 세계에서 심들의 외모와 일상을 설계하고 다채로운 인생을 만들어 나가는 인생 시뮬레이션 게임",
+    "description": "제약 없는 가상 세계에서 심들의 외모와 성격을 꾸미고 집을 건설하며 원하는 삶의 이야기를 써 내려가는 게임이에요. 활기 넘치는 마을을 탐사해 다른 심들과 관계를 맺고 커리어와 인생의 야망을 추구하며 일상의 다양한 사건을 경험해요. 기본 게임을 무료로 즐길 수 있으며, 확장팩을 통해 직업적 가능성 등을 더욱 넓힐 수 있어요.",
+    "collected_at": 1797192005,
+    "steam_score": {
+      "korean": {
+        "positive": 2388,
+        "negative": 382,
+        "total": 2770,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 176375,
+        "negative": 27905,
+        "total": 204280,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "조작이 쉽고 끊김이 없다는 의견도 있지만, 심들이 명령을 듣지 않고 제멋대로 행동하거나 반응이 느려 답답하다는 평가가 우세해요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#심AI",
+            "#명령씹힘"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 8,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "높은 자유도를 바탕으로 심과 집을 꾸미며 원하는 인생을 살아보는 재미에 대한 호평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#높은자유도",
+            "#커스터마이징"
+          ],
+          "negative": [
+            "#단조로운진행",
+            "#가구고장"
+          ]
+        },
+        "n": 65,
+        "counts": {
+          "positive": 57,
+          "neutral": 1,
+          "negative": 7,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "건축과 커스터마이징, 풍부한 모드와 CC템 덕분에 즐길 거리가 다양하다는 호평과 확장팩 없이는 기본 콘텐츠가 부족하다는 아쉬움이 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#모드와CC템",
+            "#건축과꾸미기"
+          ],
+          "negative": [
+            "#기본콘텐츠부족",
+            "#확장팩의존"
+          ]
+        },
+        "n": 98,
+        "counts": {
+          "positive": 49,
+          "neutral": 4,
+          "negative": 45,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "마을 규모가 너무 작고 오픈월드가 아니어서 이동할 때마다 로딩이 발생한다는 아쉬움을 표한 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#작은마을",
+            "#부지이동로딩"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "귀여운 캐릭터와 경치에 대한 호평도 있지만, 시대 대비 떨어지는 그래픽과 CC템이 없을 때의 아쉬운 심 외모를 지적하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#귀여운연출"
+          ],
+          "negative": [
+            "#낡은그래픽",
+            "#기본외모"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 10,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양에서도 쾌적하게 돌아간다는 의견은 극소수이며, 잦은 튕김과 업데이트 후 발생하는 버그, 모드 충돌 문제를 지적하는 목소리가 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#저사양구동"
+          ],
+          "negative": [
+            "#잦은버그와튕김",
+            "#업데이트오류"
+          ]
+        },
+        "n": 74,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 70,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "직관적인 UI와 편리한 모드 적용을 긍정적으로 본 의견이 있는 반면, EA 계정 연동의 불편함과 업데이트 후 모드 재정리 번거로움을 언급한 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#직관적UI",
+            "#편리한모드적용"
+          ],
+          "negative": [
+            "#EA계정연동",
+            "#모드관리번거로움"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 4,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "다른 유저와 소통하며 함께 즐기는 멀티플레이 기능이 지원되지 않는 점을 아쉬워하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "지속적인 사후 지원과 계정 연동을 긍정적으로 본 의견도 있으나, 버그 수정보다 DLC 출시에만 치중하고 업데이트로 기존 모드나 세이브가 망가진다는 비판이 우세해요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#업데이트모드파손",
+            "#버그방치"
+          ]
+        },
+        "n": 19,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 16,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "기본 게임이 무료로 전환되어 부담 없이 즐길 수 있다는 호평도 있지만, 비싼 가격의 DLC를 지나치게 쪼개어 판매하는 과금 구조에 대한 불만이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#본편무료화"
+          ],
+          "negative": [
+            "#DLC쪼개팔기",
+            "#비싼DLC가격"
+          ]
+        },
+        "n": 146,
+        "counts": {
+          "positive": 17,
+          "neutral": 3,
+          "negative": 126,
+          "info": 12
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1703378994,
+      "period_to": 1796984633,
+      "window_from": 1702584005,
+      "window_to": 1797192005,
+      "years_used": 3,
+      "population_count": 800,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 21,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 7,
+        "short": true,
+        "threshold_minutes": 95640
+      },
+      "refunded": {
+        "count": 2,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 6,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 2770,
+      "invalid_short": 747,
+      "invalid_spam": 6,
+      "kept_short_with_keyword": 34,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
