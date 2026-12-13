@@ -1,0 +1,1569 @@
+{
+  "app_id": 427520,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 9,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243478913",
+          "text": "옆자리 동기가 추천해줘서 해봤는데 \n잠깐 튜토리얼만 보고 감만 익혀볼까~ 했는데 1시간이 지나있고 또 그렇게 만든걸 마음에 안 든다고 지형 리셋하고 있는 나를 발견할 수 있었음\n이 게임은 위험한 게임이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-12-10T22:23:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189243293",
+          "text": "오 어려워….너무 어려워….",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2025-03-03T15:19:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "오 어려워….너무 어려워….",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185004254",
+          "text": "너무 복잡함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2025-01-07T17:48:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 복잡함",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184825567",
+          "text": "할인안하는겜\n\n지금이 제일싸다 당장사라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2025-01-05T20:05:10+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "할인안하는겜\n\n지금이 제일싸다",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183303496",
+          "text": "ㅈㄴ 재미없음 ㅋㅋ 돌만 캐다 접음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2024-12-22T02:23:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180309236",
+          "text": "재미있다고 해서 구매함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-11-28T17:14:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "170555068",
+          "text": "일단 찍먹하고 리뷰 남깁니다.\n총 점수: 10/10\n\n팩토리오는 개발자가 할인 절대 안한다고 했어요. 먼저 구매한 플레이어들에 대한 예의라고 합니다. 오히려 가격은 계속 오르고 있어요.\n최대한 빨리 사는게 이득입니다.\n그래도 가격이 좀 비싼 편이니까 셰이프즈먼저 하고 오는거 추천합니다.\n셰이프즈는 팩토리오 라이트 버전인 느낌. 할인해서 천원대라서 맛보기로 즐기다가 저도 팩토리오로 넘어왔어요\n\n확실한건 위 게임보단 100배는 더 재밌고 1000배는 더 어려움...\n튜토리얼을 하고나서도 뭘 해야할지 잘 모르겠음..\n일단 자세한건 더 많이 해봐야할듯\n\n찍먹 후 느낀 게임에 대한 설명을 간단하게 해보자면\n계속해서 에너지를 공급해 기계들을 움직이게 하고, 기계들로 자원을 모아 새로운 기계와 도구를 만들고 점점 강해지는것 같음\n터렛도 계속 박아서 몰려오는 적들을 막아야 함.\n매 순간 멈추면 안됨.\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2024-07-23T22:59:12+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "터렛도 계속 박아서 몰려오는 적들을 막아야 함.",
+                  "start": 406,
+                  "end": 432
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "계속해서 에너지를 공급해 기계들을 움직이게 하고, 기계들로 자원을 모아 새로운 기계와 도구를 만들고 점점 강해지는것 같음",
+                  "start": 338,
+                  "end": 405
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "확실한건 위 게임보단 100배는 더 재밌고 1000배는 더 어려움...",
+                  "start": 221,
+                  "end": 260
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼을 하고나서도 뭘 해야할지 잘 모르겠음..",
+                  "start": 261,
+                  "end": 288
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래도 가격이 좀 비싼 편이니까 셰이프즈먼저 하고 오는거 추천합니다.",
+                  "start": 122,
+                  "end": 160
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "총 점수: 10/10\n\n팩토리오는 개발자가 할인 절대 안한다고 했어요.",
+                  "start": 17,
+                  "end": 56
+                },
+                {
+                  "text": "오히려 가격은 계속 오르고 있어요.",
+                  "start": 84,
+                  "end": 103
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165973161",
+          "text": "머리가 나쁘다면 하지 마세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2024-05-24T23:59:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "머리가 나쁘다면 하지 마세요",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "152489445",
+          "text": "여러분 40,000원이면 할인가 기준 건설, 자동화 게임 평가 압긍짜리 3개를 살 수 있습니다. 구성 1 Satisfactory, Dyson Sphere Program, Mindustry 약 36,000원 / 구성 2 The planet crafter, Cosmoteer, Astroneer 약 45,000원. 번외로 제 PC 게임 Top 3가 레데리2, 디스코 엘리시움, 아우터 와일즈인데 얘네도 할인가 기준 다 합해서 4만원 대일 겁니다. 또한, 험블번들에서 매달 8개 게임을 12달러 이하로 판매하는데요. 다양한 장르의 좋은 게임들 구성 잘해줍니다. 이런 븅신겜 이 가격에 사서 주야장천 잡고 살며 돈, 시간, 뇌 허비하지 마세요. 제가 산 이유는 스팀에서 일정 금액 이상을 정해진 기간 안에 써야 하는 조건이 있었는데 이번 블프 할인 구성들이 매우 별로라 울며 겨자 먹기로 산 겁니다. 언급한 게임 외에도 자동화 게임 다수를 보유 중이기도 하고요. 저와 같은 상황 아니면 이거 살 이유 없습니다. 게임성 거기서 거깁니다. 진짜 뒤ㅡ지게 비싸네요. 돼지 새끼들. 가격 올리지도 않고 내리지도 않겠다며? 뭐 인플레, 환율? 다른 게임 회사들은 다중 우주에 살고 있나? 솔직하게 배금주의라고 하든가 역겨운 핑계는. 아주 욕을 정성스럽게 빚어서 먹어라.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2023-11-29T12:14:02+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "솔직하게 배금주의라고 하든가 역겨운 핑계는.",
+                  "start": 600,
+                  "end": 624
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 뒤ㅡ지게 비싸네요.",
+                  "start": 520,
+                  "end": 533
+                },
+                {
+                  "text": "이런 븅신겜 이 가격에 사서 주야장천 잡고 살며 돈, 시간, 뇌 허비하지 마세요.",
+                  "start": 311,
+                  "end": 356
+                },
+                {
+                  "text": "저와 같은 상황 아니면 이거 살 이유 없습니다.",
+                  "start": 479,
+                  "end": 505
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145124111",
+          "text": "환불했다가 다시 샀어요, 이번에 로켓 못쏘면 난 빡대가리다 로켓 쏘고 와서 수정하겠습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2023-08-27T20:43:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "142334191",
+          "text": "게임가격 싯가",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2023-07-18T23:49:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임가격 싯가",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "139986665",
+          "text": "진심으로 진입장벽이 너무 커서 못하겠음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2023-06-13T18:38:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진심으로 진입장벽이 너무 커서 못하겠음",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "104360897",
+          "text": "자동은 평소에 자동으로 움직이는 것을 좋아했다.\n\n끼릭..끼릭.. 자동이 손대지 않아도 자동으로 움직이는 자동 기계.\n\n자동으로 돌을 캐내는 기계.\n\n자동으로 구리판을 만드는 \n자동 구리판 기계\n\n자동으로 철판을 생산하는 \n자동 철판 기계...\n\n자동은 자동으로 돌아가는\n자동 기계들을 보면서\n삶의 균형이 맞춰지는\n느낌을 받았다\n\n 아\n자동\n\n자동으로 되는 자동 기계\n\n난 자동이 너무 좋아 \n\n다 자동으로 됐으면 좋겠어\n\n자동에 미쳐버린 자동\n\n그는 모든 것을 자동화하기 시작했고\n\n급기야는 자동 스스로를\n자동화기에 이른다\n\n자동\n\n자동으로\n\n작동중\n\n나는 자동이다\n\n자\n\n자z                              i",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2021-11-27T23:52:04+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "92741507",
+          "text": "이 게임 제목 잘못 지었습니다. 이 게임 제목 \"타임머신\"입니다.\n그냥 채집하고 뭐 만들고 하다보면 어느새 눈 뜨면 2시간 지나갑니다. \n아침에 켜고, 몸이 조금 뻐근한데? 느끼면 저녁입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2021-05-29T01:38:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "86788252",
+          "text": "공돌이가 아니라서 튜토부터 어렵네 ㅜㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2021-02-16T19:35:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "공돌이가 아니라서 튜토부터 어렵네 ㅜㅜ",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "80166197",
+          "text": "어렵다 어려워",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2020-11-26T16:18:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어렵다 어려워",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "77762622",
+          "text": "자신이 경영이나 영지물 좋아한다, 혹은 자신의 능지를 막 굴려보고싶다, 하는 분들에게 강력히 추천합니다. \n\n이 겜은 빡대가리라도 클리어할수 있습니다. 다만, '조금만 더 효율적으로' 를 추구하는 순간부터 난이도를 스스로 급상승 시킬수 있습니다.\n\n자신이 현재 시험을 앞두고 있다, 혹은 중요한 일이 있다면 이 게임을 하지 마십시오. 취향에만 맞다면 당신에겐 가히 '문명'급 게임이 될 수 있습니다. 네. 타임머신입니다.\n\n지금 튜토리얼만 잠깐 맛보기로 하고있는데 벌써 2시간이 지났습니다. 고민되면 튜토리얼밖에 없는 데모버전으로 해보세요. \n'튜토리얼만 있으면 겜 무슨 재미로 하냐' 라고 생각된다고요? 저도 그렇게 생각했습니디. 30분 같던 2시간을 하기 전까진.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2020-10-18T23:13:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이 겜은 빡대가리라도 클리어할수 있습니다.",
+                  "start": 61,
+                  "end": 84
+                },
+                {
+                  "text": "다만, '조금만 더 효율적으로' 를 추구하는 순간부터 난이도를 스스로 급상승 시킬수 있습니다.",
+                  "start": 85,
+                  "end": 137
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "75359054",
+          "text": "이제서야 정식버전을 구매해서 합니다. 아 행복하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2020-09-03T13:47:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "74319370",
+          "text": "이거 얼리 액세스 였구나",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2020-08-15T08:50:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "74008038",
+          "text": "누군가 이 게임을 프로그래머나 좋아할 게임이라고 하는걸 들었는데 정말 게임하다보니 코딩하는거 같았음\ndemo로 해보고 뭔가 잠긴건가? 하고 샀다가 환불했습니다\n헤비한 게임 좋아한다면 추천 근데 매우 헤비함 (머리쓰고 공부해야할것 많음)",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2020-08-09T12:47:53+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "누군가 이 게임을 프로그래머나 좋아할 게임이라고 하는걸 들었는데 정말 게임하다보니 코딩하는거 같았음",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "헤비한 게임 좋아한다면 추천 근데 매우 헤비함",
+                  "start": 89,
+                  "end": 114
+                },
+                {
+                  "text": "(머리쓰고 공부해야할것 많음)",
+                  "start": 115,
+                  "end": 131
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "64046116",
+          "text": "조작 헷갈리고 설명도 별로고 짜증나서 못하겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2020-02-24T21:42:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작 헷갈리고 설명도 별로고 짜증나서 못하겠음",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작 헷갈리고 설명도 별로고 짜증나서 못하겠음",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "62018116",
+          "text": "자동화의 끝판왕 \n모드 넣으면 더 복잡해지는 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2020-01-18T17:29:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "자동화의 끝판왕 \n모드 넣으면 더 복잡해지는 갓겜",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "54496422",
+          "text": "진짜 종강 -> 개강 치트키",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2019-08-07T15:23:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "50413306",
+          "text": "잠깐 데모만 했는데 1시간 뚝딱했습니다 이거 정상인가요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2019-05-02T00:57:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "49592196",
+          "text": "갓.겜입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2019-03-16T22:10:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "49278024",
+          "text": "1. 게임성\n\n○매우 훌륭함\n●훌륭함\n○무난함\n○별로임\n\n\n2.난이도\n○쉬움\n○보통\n●어려움\n○극악\n\n\n3.그래픽\n●낮음\n○보통\n○화려함\n○매우 화려함\n\n\n4.가격\n●창렬\n○보통\n○혜자\n\n\n5.개인적인 의견\n: 그래픽대비 가격 창렬\n그러나 게임성은 좋은편\n\n문과생들은 사지마세요. 머리아플거임.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2019-02-28T22:14:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2.난이도\n○쉬움\n○보통\n●어려움",
+                  "start": 33,
+                  "end": 51
+                },
+                {
+                  "text": "머리아플거임.",
+                  "start": 157,
+                  "end": 164
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "○극악\n\n\n3.그래픽\n●낮음\n○보통",
+                  "start": 52,
+                  "end": 71
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4.가격\n●창렬\n○보통\n○혜자",
+                  "start": 87,
+                  "end": 103
+                },
+                {
+                  "text": "5.개인적인 의견\n: 그래픽대비 가격 창렬",
+                  "start": 106,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "48799651",
+          "text": "팩토리오 다,,,다....다시하죠",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2019-02-06T23:09:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "46842853",
+          "text": "공장 시뮬레이션의 정석. 벨트를 정리하는 퍼즐은 조금 고통스럽다.\n기계 팔이 정신없이 움직이며 공급하는 것보다 \n컨베이어가 직접 공급할 수도 있다면 훨씬 좋을 것 같다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2018-11-25T07:40:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "벨트를 정리하는 퍼즐은 조금 고통스럽다.",
+                  "start": 14,
+                  "end": 36
+                },
+                {
+                  "text": "기계 팔이 정신없이 움직이며 공급하는 것보다",
+                  "start": 37,
+                  "end": 61
+                },
+                {
+                  "text": "컨베이어가 직접 공급할 수도 있다면 훨씬 좋을 것 같다.",
+                  "start": 63,
+                  "end": 94
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "46697098",
+          "text": "문명 뺨치는 시간 순삭 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2018-11-24T10:53:31+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "45580497",
+          "text": "3만원",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2018-11-02T20:20:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "3만원",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 9,
+      "is_short": false,
+      "threshold_minutes": 168240,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "230811527",
+          "text": "잠깐 즐기기엔 나쁘지 않은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 213574,
+          "created_at": "2026-07-19T14:37:01+09:00",
+          "helpful_votes": 33,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228079759",
+          "text": "인생게임이다~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 304078,
+          "created_at": "2026-06-16T14:51:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227590009",
+          "text": "보통 사람은 성장에 대한 욕구가 있고 목표를 달성하면 성취감을 느낀다.\n그래서 수많은 게이머들이 노력한대로 보상이 주어지는 원초적인 쾌감을 얻기 위해 RPG를 즐기곤 한다.\n\n얼핏 보면 RPG와 이 게임이 무슨 관계인가 싶지만, 이 게임은 캐릭터, 공장은 물론 플레이어도 함께 성장한다.\n밤새 만든 공정을 부수는 바이터에 대응하기 위해 고심하고, 전력이 부족해 갑자기 멈춰버린 공장들에 당황하며, 당신의 세계는 점차 성장한다.\n\n현질도, 꼼수도 없다. 당신이 게임 내내 한 고민과 그 노력은 온전히 공장에 반영된다.\n보이지 않던 것들이 점점 눈에 띄고, 해야 할 것들은 쌓여간다.\n이 게임에서 당신이 이뤄가는 모든 것들은 당신만의 세계를 점차 변화시킨다.\n\n무엇이든 가능한, 무한한 세상에서 당신이 하고싶은 모든 것을 하다가\n어느 순간 M을 눌러 당신에 의해, 당신을 위해 유기적으로 숨쉬는 거대한 세상을 보면서\n우리에게 주어진 가장 본능적인 행복을 느껴보길 바란다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 168294,
+          "created_at": "2026-06-10T04:55:22+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무엇이든 가능한, 무한한 세상에서 당신이 하고싶은 모든 것을 하다가",
+                  "start": 368,
+                  "end": 405
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "얼핏 보면 RPG와 이 게임이 무슨 관계인가 싶지만, 이 게임은 캐릭터, 공장은 물론 플레이어도 함께 성장한다.",
+                  "start": 98,
+                  "end": 160
+                },
+                {
+                  "text": "당신이 게임 내내 한 고민과 그 노력은 온전히 공장에 반영된다.",
+                  "start": 253,
+                  "end": 288
+                },
+                {
+                  "text": "이 게임에서 당신이 이뤄가는 모든 것들은 당신만의 세계를 점차 변화시킨다.",
+                  "start": 325,
+                  "end": 366
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "현질도, 꼼수도 없다.",
+                  "start": 240,
+                  "end": 252
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223957018",
+          "text": "시간잡아먹는 게임 입니당",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1241793,
+          "created_at": "2026-04-24T13:56:35+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217022563",
+          "text": "조금 해봤는데 재미없네 메이플이나 해야지~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 264276,
+          "created_at": "2026-01-28T23:07:04+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216081920",
+          "text": "두 말 할 것이 없죠. 천천히 느긋하고 급하지 않게 하나하나 개선해 가면서 확장하면 됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 239989,
+          "created_at": "2026-01-16T22:49:43+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "천천히 느긋하고 급하지 않게 하나하나 개선해 가면서 확장하면 됨.",
+                  "start": 13,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208553371",
+          "text": "악마의 게임. 아직도 알아가는 중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 356808,
+          "created_at": "2025-11-06T22:46:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "204445239",
+          "text": "공돌이들의 인생 최고 게임. 엔지니어가 꿈인 사람들은 적성 체크 하는데에 이만한 게임이 없음. 초등학교에 보급해서 공돌이들 육성하는데 써야함.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 226386,
+          "created_at": "2025-09-16T09:37:43+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194523155",
+          "text": "3000시간 했습니다. 설명 끝.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 189880,
+          "created_at": "2025-05-09T17:12:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192978159",
+          "text": "별로 재밌진 않네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 296151,
+          "created_at": "2025-04-18T08:19:04+09:00",
+          "helpful_votes": 45,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "184727608",
+          "text": "아직 뉴비인데 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 401272,
+          "created_at": "2025-01-04T19:53:09+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181490379",
+          "text": "10,000 시간 법칙에 의해서 아직 뉴비인 1인입니다\n\n게임이 어렵다고 생각하기에는 만리장성을 쌓고나서, 가만히 생각하면 쉽게 풀리는 게임입니다\n\n급한일과 중요한일을 잘 선택해서 천천히 하기에 너무 좋은 게임입니다\n\n공정마다 최적화 하는것도 너무 재미있습니다\n\n사람마다 취향이 다르기에 취향별로 어떻게 공정을 하는지 구경하는것도 재미있습니다\n\n하지만 역시 혼자서 내가 원하는 공정 하나 하나 만들어 가는것이 저에게는 너무 재미있습니다\n\n결국 재미있습니다 :)\n\n스스로 문제를 고민하고 해결해 나갈 수 있다는 점에서 교육용으로도 너무 좋은것 같습니다\n\n다만 멀티를 하시는 분들에게 ...\n가장 우월한 시스템이란건 없다고 생각합니다 방향성의 차이가 있다고 생각 하기 때문입니다. - 공간 전기 생산성 등등 \n서로의 의견이 다르다고 생각이 든다면, 대화를 통해 원만한 합의를 이루시기를 바랍니다 \n효율성이 좋은 공정을 바로 알려주는 것도 좋은 방법일겁니다. 하지만, 다른 사람이 원치 않는다면 조심합시다. \n특히, 방장의 방향성이 빠른 시간 업적이 아니라면 서로 상의하여 좋은 방향으로 즐거운 게임 하시길 바랍니다\n\n게임은 재미있습니다.  공장은 재미있습니다 . \n\n그러므로 팩토리오는 두배 재미있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 582957,
+          "created_at": "2024-12-02T20:22:08+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공정마다 최적화 하는것도 너무 재미있습니다",
+                  "start": 122,
+                  "end": 145
+                },
+                {
+                  "text": "사람마다 취향이 다르기에 취향별로 어떻게 공정을 하는지 구경하는것도 재미있습니다",
+                  "start": 147,
+                  "end": 191
+                },
+                {
+                  "text": ":)\n\n스스로 문제를 고민하고 해결해 나갈 수 있다는 점에서 교육용으로도 너무 좋은것 같습니다",
+                  "start": 255,
+                  "end": 307
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "게임이 어렵다고 생각하기에는 만리장성을 쌓고나서, 가만히 생각하면 쉽게 풀리는 게임입니다",
+                  "start": 32,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "- 공간 전기 생산성 등등 \n서로의 의견이 다르다고 생각이 든다면, 대화를 통해 원만한 합의를 이루시기를 바랍니다",
+                  "start": 379,
+                  "end": 442
+                },
+                {
+                  "text": "특히, 방장의 방향성이 빠른 시간 업적이 아니라면 서로 상의하여 좋은 방향으로 즐거운 게임 하시길 바랍니다",
+                  "start": 506,
+                  "end": 565
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "171482280",
+          "text": "튜토리얼 해봤는데 재밋어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 343385,
+          "created_at": "2024-08-05T21:16:04+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "튜토리얼 해봤는데 재밋어요",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167324797",
+          "text": "4천시간 넘개 하였는데도 재미있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 291907,
+          "created_at": "2024-06-14T17:02:34+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156864446",
+          "text": "시간이 너무 빨리 지나가.\n빠져나갈 수 없어",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 294966,
+          "created_at": "2024-01-26T22:15:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "144807658",
+          "text": "라인을 까는법을 좀 이해한 것 같아요. 아마도요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 238266,
+          "created_at": "2023-08-23T03:24:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "134025124",
+          "text": "오늘 처음 해봤는데 재밌네요 ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 186779,
+          "created_at": "2023-03-04T15:29:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "128966742",
+          "text": "시작한 지 얼마 안됐습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 198014,
+          "created_at": "2022-12-21T22:44:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "118193201",
+          "text": "[h1] [b] Factorio [/b] [/h1]\n[list]\n[*] 24,955시간 플레이 아직도 튜토리얼 못 깼습니다.\n[*] Factorio 스팀 세일은 없습니다.\n[*] 샌드박스 게임 좋아하시면 추천!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1497312,
+          "created_at": "2022-07-04T21:50:46+09:00",
+          "helpful_votes": 37,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "[*] Factorio 스팀 세일은 없습니다.",
+                  "start": 70,
+                  "end": 95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "114997127",
+          "text": "아 콘텐츠가 부족하네 할게 없네 망겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 172130,
+          "created_at": "2022-05-06T02:24:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "105501737",
+          "text": "하다보면.. 시간이 지나갈것이다... 이것은 신세계다...하지만...하다보면... 멍때릴때가 많다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 270334,
+          "created_at": "2021-12-09T13:50:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "101295553",
+          "text": "좀 하다 말았는데 그럭저럭 재미는 있네요\n기본 모드로는 대충 4백시간 정도 하면 할거 없구요\n유저들이 만든 다양한 모드들은 대충 2천시간정도면 할거 없어요\n멀티+시나리오+MOD합쳐진거 하면 5천시간정도는 충분히 할수 있을겁니다\n영어채팅되면 외국 멀티서버 방문을 추천합니다\n최대 단점이라면 2D라서 건설이 제한적입니다. 2D라서 좋은점도 있었지만 그래도 아쉽네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 246300,
+          "created_at": "2021-10-19T23:04:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최대 단점이라면 2D라서 건설이 제한적입니다.",
+                  "start": 152,
+                  "end": 177
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "기본 모드로는 대충 4백시간 정도 하면 할거 없구요",
+                  "start": 23,
+                  "end": 51
+                },
+                {
+                  "text": "유저들이 만든 다양한 모드들은 대충 2천시간정도면 할거 없어요",
+                  "start": 52,
+                  "end": 86
+                },
+                {
+                  "text": "멀티+시나리오+MOD합쳐진거 하면 5천시간정도는 충분히 할수 있을겁니다",
+                  "start": 87,
+                  "end": 126
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "영어채팅되면 외국 멀티서버 방문을 추천합니다",
+                  "start": 127,
+                  "end": 151
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "75335906",
+          "text": "나는 로캣을 발사하고싶었다 처음은 2일내내해서 발사를 했다 두번째는 모드를 추가하고 발사하는대 1달뒤에 발사했다 다음모드는 얼마나 걸릴까?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 188948,
+          "created_at": "2020-09-03T02:19:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "75151220",
+          "text": "잠깐 했는데 아직도 뉴비인거 같아요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 659618,
+          "created_at": "2020-08-30T16:09:00+09:00",
+          "helpful_votes": 223,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "71664123",
+          "text": "쉽게 게이하는 방법 물약제조에 초점을 맞추면 빨리 끝낼수 있어요\n\n검색을 생활화 연구에서 검색과 제작에서 검색은 약간 틀림 \n\n몹들이 귀찮으면 평화모드로 유체 조절하는것만 배우고 기관차 자동화가 처음엔 조금 어려웠네요\n\n유튜브로 배웠어요...여러사람꺼 초기버전껄로 보세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 400075,
+          "created_at": "2020-06-30T01:09:09+09:00",
+          "helpful_votes": 39,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "몹들이 귀찮으면 평화모드로 유체 조절하는것만 배우고 기관차 자동화가 처음엔 조금 어려웠네요",
+                  "start": 71,
+                  "end": 121
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "쉽게 게이하는 방법 물약제조에 초점을 맞추면 빨리 끝낼수 있어요",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "검색을 생활화 연구에서 검색과 제작에서 검색은 약간 틀림",
+                  "start": 37,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "66709345",
+          "text": "잠깐 해봤는데 정말 시간가는줄 모르고 했네요\n\n재밌어요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 170045,
+          "created_at": "2020-04-06T08:15:49+09:00",
+          "helpful_votes": 19,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "65621555",
+          "text": "수술하고나서 병상에서 시간 때우려고 시작했는데\n퇴원하는데 까지 큰 도움이 됬어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 197686,
+          "created_at": "2020-03-23T20:25:19+09:00",
+          "helpful_votes": 44,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "61649827",
+          "text": "아 이 게임은... 모두가 뉴비인 게임이고 영원히 뉴비인 게임입니다...\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 202496,
+          "created_at": "2020-01-11T08:03:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "48143770",
+          "text": "팩토리를 열심히 짓다보면 타임머신이 제조되는 마법을 보실수 있습니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1353502,
+          "created_at": "2019-01-06T19:51:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "40324634",
+          "text": "이게 무슨 게임인지는 중요하지 않다.왜냐면, 당신이 누구든간에 당신이 이걸 플레이하든 이게 혼자서 이걸 플레이하든 이게 당신을 플레이하든이 게임은 플레이 될것이기 때문이다.\n\n그리고 나는 이 게임을 아직도 플레이하고 있다,.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 470249,
+          "created_at": "2018-02-23T19:59:09+09:00",
+          "helpful_votes": 152,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 7,
+      "years_used": 8,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "230272962",
+          "text": "지금이 제일 싸대서 샀는데 안해서 환불받음...\n\n다시 구매함 한번 해볼겡\n\n미친중독성이긴하지만 눈빠질거같음ㅜㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 493,
+          "created_at": "2026-07-12T14:52:06+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205535440",
+          "text": "김진관 응가련 ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7777,
+          "created_at": "2025-09-30T20:21:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187750892",
+          "text": "다행히도 2.9시간으로 세이프",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 176,
+          "created_at": "2025-02-12T21:22:24+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "172159891",
+          "text": "데모로 열심히 플레이하고 튜토 깬다음에 정품 사서 이제 겨우 2시간 했는데 짱깨사기꾼해커새끼한테 환불 사기 당해서 게임 날아감.... 게임은 진짜 재밌다 여러분 할거라는 삘이 오면 걍 사서 4시간 박아버리십쇼 흑긓",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131,
+          "created_at": "2024-08-15T17:35:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "142334191",
+          "text": "게임가격 싯가",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2023-07-18T23:49:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임가격 싯가",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "50347408",
+          "text": "노가다 레전드겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5618,
+          "created_at": "2019-04-27T18:01:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "49278024",
+          "text": "1. 게임성\n\n○매우 훌륭함\n●훌륭함\n○무난함\n○별로임\n\n\n2.난이도\n○쉬움\n○보통\n●어려움\n○극악\n\n\n3.그래픽\n●낮음\n○보통\n○화려함\n○매우 화려함\n\n\n4.가격\n●창렬\n○보통\n○혜자\n\n\n5.개인적인 의견\n: 그래픽대비 가격 창렬\n그러나 게임성은 좋은편\n\n문과생들은 사지마세요. 머리아플거임.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2019-02-28T22:14:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2.난이도\n○쉬움\n○보통\n●어려움",
+                  "start": 33,
+                  "end": 51
+                },
+                {
+                  "text": "머리아플거임.",
+                  "start": 157,
+                  "end": 164
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "○극악\n\n\n3.그래픽\n●낮음\n○보통",
+                  "start": 52,
+                  "end": 71
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4.가격\n●창렬\n○보통\n○혜자",
+                  "start": 87,
+                  "end": 103
+                },
+                {
+                  "text": "5.개인적인 의견\n: 그래픽대비 가격 창렬",
+                  "start": 106,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

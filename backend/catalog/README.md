@@ -4,13 +4,18 @@
 
 | 파일 | 내용 | 만드는 법 |
 |---|---|---|
-| `games.json` | 게임별 상점 정보(`store`)와 반영 시각(`published_at`) | Steam 상점(한국)에서 확인해 손으로 추가 |
+| `games.json` | 게임별 상점 정보(`store`)와 반영 시각(`published_at`) | `python scripts/fetch_store_info.py` (Steam 상점 API). 못 가져온 게임만 손으로 추가 |
 | `steam_events/{app_id}.json` | Steam 공지 목록 (기준 업데이트 선택용) | `python scripts/fetch_steam_events.py {app_id}` |
 
 ## 새 게임 추가 순서
 
 1. AI 담당자가 `ai_data/{app_id}/`에 세 파일을 올린다.
-2. `games.json`에 그 app_id 항목을 추가한다 (기존 항목과 같은 모양).
-3. `python scripts/fetch_steam_events.py {app_id}`
-4. 서버를 다시 켠다. 상점 정보가 없거나 파일이 명세와 다르면 그 게임만 빠지고 서버 로그에 `[real]`로 이유가 남는다.
-5. (mock에도 넣으려면) `python scripts/make_mocks.py`
+2. `git pull` 등으로 그 파일을 이 브랜치에 받는다. AI 원본은 고치지 않는다.
+3. `python scripts/fetch_store_info.py`
+   - `ai_data/`에는 있는데 `games.json`에 없는 게임의 상점 정보를 추가한다. 이미 있는 항목은 건드리지 않는다.
+   - 먼저 `--dry-run`으로 결과를 볼 수 있다. 값을 못 채운 게임은 이유와 함께 건너뛴다 → 손으로 추가.
+   - 이름은 한국 상점에 표시되는 그대로다(영어 이름인 게임이 많다). 다듬고 싶으면 `games.json`에서 고친다.
+4. 3번이 마지막에 출력하는 명령을 실행한다: `python scripts/fetch_steam_events.py {app_id …}`
+5. 서버를 다시 켠다. 상점 정보가 없거나 파일이 명세와 다르면 그 게임만 빠지고 서버 로그에 `[real]`로 이유가 남는다.
+6. `python scripts/make_mocks.py` (catalog와 ai_data에 모두 있는 게임은 mock에도 자동으로 들어간다)
+7. `pytest` (`test_all_ai_data_games_are_loaded`가 상점 정보·공지 파일이 빠진 게임을 알려 준다)

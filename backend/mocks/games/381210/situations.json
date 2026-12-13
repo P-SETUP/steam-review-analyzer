@@ -1,0 +1,2360 @@
+{
+  "app_id": 381210,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240631249",
+          "text": "제5인격만 하다가 원조겜 데바데 하니까 조작이 어렵네여\r\n확실히 모바일에 비해 어려움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-11-20T21:54:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "제5인격만 하다가 원조겜 데바데 하니까 조작이 어렵네여",
+                  "start": 0,
+                  "end": 30
+                },
+                {
+                  "text": "확실히 모바일에 비해 어려움",
+                  "start": 32,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240198200",
+          "text": "저 공포게임 개 싫어하느느ㅡㅡㄴ데 친구들이 강요해서 했어요 미치 ㅅ라ㅏ인마 살려주세요 ㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-11-15T01:04:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239592143",
+          "text": "[h1]내가 하긴 싫지만 남이 하는 건 보고 싶은 게임[/h1]\n\n유튜브에 데바데를 하는 스머, 유튜버들을 보면 게임이 재밌어 보이고 흥미진진함\n근데 정작 내가 사서 해본 게임은 내가 봐왔던 영상들이랑 다른 게임이었음\n\n나온지가 10년이 지난 게임인데 너무 다들 상향평준화가 된 게 아닐까..?\n나 같은 뉴비가 유입되기엔 게임이 너무 어려운 거 같고 입문하기가 힘듦",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2026-11-07T18:31:08+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나온지가 10년이 지난 게임인데 너무 다들 상향평준화가 된 게 아닐까..?",
+                  "start": 123,
+                  "end": 164
+                },
+                {
+                  "text": "나 같은 뉴비가 유입되기엔 게임이 너무 어려운 거 같고 입문하기가 힘듦",
+                  "start": 165,
+                  "end": 204
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238899043",
+          "text": "입문자에겐 너무나 안 좋은 게임.. 벽이 너무나 높다.. 노가다성도 너무 높은데 게임도 어렵네 심지어 재미도 덜함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-10-30T17:00:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "벽이 너무나 높다..",
+                  "start": 20,
+                  "end": 31
+                },
+                {
+                  "text": "노가다성도 너무 높은데 게임도 어렵네 심지어 재미도 덜함",
+                  "start": 32,
+                  "end": 63
+                },
+                {
+                  "text": "입문자에겐 너무나 안 좋은 게임..",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노가다성도 너무 높은데 게임도 어렵네 심지어 재미도 덜함",
+                  "start": 32,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238142024",
+          "text": "어려워요...;;싹다 부계같아요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 90,
+          "created_at": "2026-10-20T14:56:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어려워요...;;싹다",
+                  "start": 0,
+                  "end": 11
+                },
+                {
+                  "text": "부계같아요",
+                  "start": 12,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236831987",
+          "text": "다른 사람들 컴퓨터 기준이 다 다르기 때문에 어떤지는 모르겟으나 우리집 컴퓨터는 버벅거림과 끊김이 발생하는것 같다.\n엄청 재미있는 게임이라고 해서 구매했다가 플레이가 힘들 정도의 끊김 현상을 경험하였다.\n\n인터넷 문제거나 컴퓨터 문제거나 하겠지만. 우리집에선 플레이가 불가능 하기에 환불 신청을 해놓았다 DLC 잔뜩 구매했는데 실행하보고 사는건데 멍청한 짓을 해버렸다. 만약 본인집이 인터넷이나 컴퓨터가 애매하다면 반드시 본편만 구매후 돌려보고 DLC를 구매하도록 하자. 환불 신청만 4번이나 했다 뷁......",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-10-04T08:49:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다른 사람들 컴퓨터 기준이 다 다르기 때문에 어떤지는 모르겟으나 우리집 컴퓨터는 버벅거림과 끊김이 발생하는것 같다.",
+                  "start": 0,
+                  "end": 64
+                },
+                {
+                  "text": "엄청 재미있는 게임이라고 해서 구매했다가 플레이가 힘들 정도의 끊김 현상을 경험하였다.",
+                  "start": 65,
+                  "end": 113
+                },
+                {
+                  "text": "우리집에선 플레이가 불가능 하기에 환불 신청을 해놓았다",
+                  "start": 139,
+                  "end": 169
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235779545",
+          "text": "2010년대에 손꼽히는 게임은 맞으나, 109분만에 빠른 판단",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2026-09-22T03:05:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235027556",
+          "text": "친구들이랑 보드게임 할 때 맨날 지는 사람에겐 절대 추천하지 않습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-09-12T02:34:06+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234679557",
+          "text": "무섭다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-09-07T15:59:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "무섭다",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234067870",
+          "text": "게임 처음 하는데, 두판동안 튕기는 사람만 만나고 1시간만에 게임 처음 잡혔는데 불포작하는 인간들 만남 ㅋㅋㅋ\n이게 게임임? 쉽지않다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-08-30T19:50:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 처음 하는데, 두판동안 튕기는 사람만 만나고 1시간만에 게임 처음 잡혔는데 불포작하는 인간들 만남 ㅋㅋㅋ",
+                  "start": 0,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232725564",
+          "text": "개좆노잼 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 하는새끼 없음 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-08-13T21:39:29+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하는새끼 없음",
+                  "start": 49,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228640815",
+          "text": "무료로 했는데 너무 재밌고 사서 하고시ㅍ지만 돈이 없는 관계로 못합니다 다들 한번 해보세요 너무 재밌습니다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-06-23T22:27:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228318280",
+          "text": "살구보고 시작했는데 살구보고 다시 접었어. 이 게임이 그렇게 생각할 게 많은 게임일 줄이야. 해보고 알았네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2026-06-19T18:34:00+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이 게임이 그렇게 생각할 게 많은 게임일 줄이야.",
+                  "start": 24,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227424332",
+          "text": "아니 환불좀,,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-06-08T02:28:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226283853",
+          "text": "3 / 5 취향차이로 하차",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2026-05-24T15:20:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225549084",
+          "text": "군 전역하고 친구들을 모아서 PC가 4대있는  파티룸을 예약했음. 내가 준비한 콘텐츠는 데드바이데드라이트 4인 큐였음. 친구 버리고 탈출한다거나 살인마에게서 구한다거나 어떤 장면들이 펼쳐질지 상상만 해도 즐거웠음. 설치하고 친구들이랑 튜토 돌리고 큐 돌리기 시작했는데 1시간이었나 봇인지 자동사냥 계정만 잡혔음. 그것도 우리를 쫓는 게 아니라 그냥 가만히 서 있기만 하는 봇…. 어떻게든 탠션 올려볼려고 애쓰면서 1시간가량 더 시도했는데 계속 봇만 잡힘. 친구들이랑 멋쩍게 웃다가 파티룸에 있는 플스로 넘어갔었음. 그러고 환불 신청했는데 이유는 모르겠지만, 안 해줌.\n가끔 유튜브에 떠서 지금은 다르려나~ 하며 다시 켜볼까 하다가도 그때 기억이 떠올라서 입맛 한번 쩝 다시고 다른 게임하는 편임. 오랜 기억임.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-05-15T18:24:36+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "설치하고 친구들이랑 튜토 돌리고 큐 돌리기 시작했는데 1시간이었나 봇인지 자동사냥 계정만 잡혔음.",
+                  "start": 120,
+                  "end": 174
+                },
+                {
+                  "text": "그것도 우리를 쫓는 게 아니라 그냥 가만히 서 있기만 하는 봇….",
+                  "start": 175,
+                  "end": 211
+                },
+                {
+                  "text": "어떻게든 탠션 올려볼려고 애쓰면서 1시간가량 더 시도했는데 계속 봇만 잡힘.",
+                  "start": 212,
+                  "end": 254
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222194410",
+          "text": "재미 : ★★\r\n컨텐츠 : ★★★\r\n신박함 : ★★★★★\r\n플레이타임 : X\r\n가성비 : ★★★\r\n총점 : ★★★",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2026-04-01T02:54:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "재미 : ★★\r\n컨텐츠 : ★★★\r\n신박함",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "가성비 : ★★★\r\n총점 : ★★★",
+                  "start": 44,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221735850",
+          "text": "노래뭔데 왜좋은데 뭔뎈ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68,
+          "created_at": "2026-03-26T20:27:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노래뭔데 왜좋은데 뭔뎈ㅋ",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219315366",
+          "text": "매칭 시간도 길고 살인마들이랑 생존자들 밸런스 너무 안맞음 확실히 신규 유입이 없는이유가 있다. 중국인들도 트롤짓 겁나하고ㅡㅡ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-02-27T12:42:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭 시간도 길고 살인마들이랑 생존자들 밸런스 너무 안맞음 확실히 신규 유입이 없는이유가 있다.",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭 시간도 길고 살인마들이랑 생존자들 밸런스 너무 안맞음 확실히 신규 유입이 없는이유가 있다.",
+                  "start": 0,
+                  "end": 53
+                },
+                {
+                  "text": "중국인들도 트롤짓 겁나하고ㅡㅡ",
+                  "start": 54,
+                  "end": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217543992",
+          "text": "내가 너무 쫄보임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2026-02-04T16:32:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217410646",
+          "text": "서로가 서로를 괴롭히는 게임 고인물들만 가득해져서 킬러 하기가 두려움... 하지만 익숙해지고 능숙해지면 이만한 재미가 없다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-02-02T18:11:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "서로가 서로를 괴롭히는 게임 고인물들만 가득해져서 킬러 하기가 두려움...",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217237829",
+          "text": "봐준다며..! 친절하게 알려주겠다며..!! 살살하겠다고 했잖아!!! 어째서ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2026-01-31T18:38:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217147171",
+          "text": "2월3일까지 무료 플레이가 가능하길레 플레이 해봤는데 제휘향이여서 Dead by Daylight: Five Nights at Freddy’s Edition 구매했습니다. 기대가 되는군요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-01-30T16:04:32+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216780536",
+          "text": "우리 야준이랑 서현이가 좋아해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2026-01-26T00:56:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216539887",
+          "text": "일진 4명이 찐따 1명 괴롭히는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-01-22T22:07:05+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일진 4명이 찐따 1명 괴롭히는 게임",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215089754",
+          "text": "무서운 술래잡기",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-01-04T13:29:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "무서운 술래잡기",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214530924",
+          "text": "류주영이 하느 게임 안해",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-12-29T19:37:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214417982",
+          "text": "고인물 가득한 뉴비 사냥 게임, 뉴비들 모아서 하고 싶어요.. 고인물 너무 많아요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2025-12-28T16:23:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고인물 가득한 뉴비 사냥 게임, 뉴비들 모아서 하고 싶어요..",
+                  "start": 0,
+                  "end": 34
+                },
+                {
+                  "text": "고인물 너무 많아요..",
+                  "start": 35,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214128869",
+          "text": "esc 오류 ㅈ같네\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-12-25T15:32:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "esc 오류 ㅈ같네",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213627539",
+          "text": "이걸 어떻게 하는 거임?\n난 탈출하겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2025-12-19T17:46:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": 189000,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242145726",
+          "text": "매튜가 맛있고 게임이 친절해요^^",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 221077,
+          "created_at": "2026-11-27T18:49:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238679665",
+          "text": "게임이 문제가 있어서 튕긴걸 강종했다고 패널티 먹이는 조별과제 이하 수준의 게임\n\n제발 재밌어보인다고 시작하지마라 온갖 수모와 부조리함을 몸소 체험하게 될 것임 ㅇㅇ\n\n그냥 남이 방송으로 고통받는거 보고 낄낄거리는게 이 게임을 가장 잘 즐기는 방법 중 하나임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 207530,
+          "created_at": "2026-10-27T23:13:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 문제가 있어서 튕긴걸 강종했다고 패널티 먹이는 조별과제 이하 수준의 게임",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234807822",
+          "text": "조금 해보니까 어떻게 하는지 알거같아요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 228834,
+          "created_at": "2026-09-09T09:02:20+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232548669",
+          "text": "맨날 병신겜이라 욕하면서도 결국 너만한 게임 없더라 하고 다시 물고빨고하는 그런 애증의 게임\r\nはいクソゲーとぼろっかす言いながらも結局お前しかいねぇわって言いながらまたやってる、愛憎のゲーム",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 587083,
+          "created_at": "2026-08-11T10:49:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230033468",
+          "text": "하 지 마 세 요 !\n\n\n씨~이~발 이게임은 \n\n내가 생존자 하면 살인마가 잘하고 우리팀이 병신인데\n\n내가 살인마 하면 아무도 죽질 않습니다\n\n하지 마라 했다 \n\n\n농담이고\n\n이게임 재미 있습니다 \n\n단 내가 강철 멘탈과 보살같은 마음만 있다면 \n\n진짜 재미있는 게임입니다 \n\n나온지 10년 됐지만 아직 까지 안망하고 있는게 그 이유 입니다 \n\n\n\n플타임과 실력은 비례 하지않습니다 \n\n300시간 했는데 저만큼 잘하는 친구도 있습니다\n\n부캐 포함 6000 시간 했음\n\n저도 맛깔나게 평가를 쓰고 싶은데 \n\n이게임은 1000시간까지가 뉴비 이고 \n\n1000시간 이후로 초보\n\n3000시간 이상되야 고인물 소리 듣는게임입니다  \n\n이게임 재미 있습니다\n \n멘탈이 좋아야 합니다 센스도 좋아야 합니다 \n\n\n뉴비  초보분들은 팁은\n\n동질감 + 데쟈뷰 + 자가치료 + 식물학 이거 들고 게임 하시고 \n\n구급상자 아이템 들고 게임하면\n\n동질감 + 데쟈뷰 + 경량화 + 써보고 싶은   이렇게 드세요\n\n아이템은 싸구려 쓰세요 좋은거 쓰면 당신들은 버리고 나가게 됩니다\n\n공물은 머든좋으니 아무 거나 막 쓰세요 점수 + 해주는거 쓰세요\n\n\n살인마팁은 잘할려고 하지말고 걍 1명만 죽인다는 마인드로 하세요 \n\n\n에잇 평가 졸라 재미없네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 267256,
+          "created_at": "2026-07-09T23:50:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "뉴비  초보분들은 팁은\n\n동질감 + 데쟈뷰 + 자가치료 + 식물학 이거 들고 게임 하시고",
+                  "start": 392,
+                  "end": 441
+                },
+                {
+                  "text": "동질감 + 데쟈뷰 + 경량화 + 써보고 싶은   이렇게 드세요",
+                  "start": 462,
+                  "end": 496
+                },
+                {
+                  "text": "살인마팁은 잘할려고 하지말고 걍 1명만 죽인다는 마인드로 하세요",
+                  "start": 574,
+                  "end": 609
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이게임은 1000시간까지가 뉴비 이고",
+                  "start": 283,
+                  "end": 303
+                },
+                {
+                  "text": "1000시간 이후로 초보\n\n3000시간 이상되야 고인물 소리 듣는게임입니다",
+                  "start": 306,
+                  "end": 347
+                },
+                {
+                  "text": "센스도 좋아야 합니다",
+                  "start": 377,
+                  "end": 388
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228616593",
+          "text": "밸런스가 잣같아요 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 228550,
+          "created_at": "2026-06-23T12:50:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "밸런스가 잣같아요",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228482550",
+          "text": "개똥컴으로도 돌아가는 심리전 GOAT겜\n그러나 이 게임을 하드하게 즐기는거 아니면 매판매판이 어렵기 때문에 가볍게 하려고 게임을 구매하는것은 비추 드려요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 430138,
+          "created_at": "2026-06-21T20:08:40+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "개똥컴으로도 돌아가는 심리전 GOAT겜",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그러나 이 게임을 하드하게 즐기는거 아니면 매판매판이 어렵기 때문에 가볍게 하려고 게임을 구매하는것은 비추 드려요",
+                  "start": 22,
+                  "end": 85
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "개똥컴으로도 돌아가는 심리전 GOAT겜",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228292360",
+          "text": "개 ㅈ노잼이니 절대 구입하지 말것.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 302323,
+          "created_at": "2026-06-19T08:47:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228145904",
+          "text": "매판 다른 재미를 느끼실수 있습니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 333768,
+          "created_at": "2026-06-17T10:42:31+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225753492",
+          "text": "1000시간은 해야지 게임을 이해할 수 있습니다.\r\n2000시간은 해야지 재미를 느낄 수 있습니다.\r\n3000시간은 해야지 도파민 팍팍 느끼면서 즐겁게 게임을 할 수 있으나,\r\n과몰입을 하면 스트레스받는 게임입니다.\r\n\r\n그리고 저는 지금 재미를 보고 있으니 추천드립니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 300297,
+          "created_at": "2026-05-17T21:04:55+09:00",
+          "helpful_votes": 22,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "1000시간은 해야지 게임을 이해할 수 있습니다.",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225318985",
+          "text": "혼플 팀플이 가능하며 스릴생동감있고 간단하게 즐기기 좋으며 현질이 필요없는 장점 \r\n기본안된 플레이어들때문에 스트레스 단점 막말금지 채팅창에 금지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 350723,
+          "created_at": "2026-05-12T13:34:49+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혼플 팀플이 가능하며 스릴생동감있고 간단하게 즐기기 좋으며 현질이 필요없는 장점",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "혼플 팀플이 가능하며 스릴생동감있고 간단하게 즐기기 좋으며 현질이 필요없는 장점",
+                  "start": 0,
+                  "end": 44
+                },
+                {
+                  "text": "기본안된 플레이어들때문에 스트레스 단점 막말금지 채팅창에 금지",
+                  "start": 47,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혼플 팀플이 가능하며 스릴생동감있고 간단하게 즐기기 좋으며 현질이 필요없는 장점",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222180377",
+          "text": "병신들이 만든 병신게임 핵쟁이가 판침 하다못해 점수창 버그로 신고도 못하게함 이새끼들 신고받기 귀찮아서 버그 수정도 안함 이중요한걸 시발 하루빨리 대체겜 나와서 씨발 좆망했으면한다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 253116,
+          "created_at": "2026-03-31T23:34:20+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "병신들이 만든 병신게임 핵쟁이가 판침 하다못해 점수창 버그로 신고도 못하게함",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "병신들이 만든 병신게임 핵쟁이가 판침 하다못해 점수창 버그로 신고도 못하게함",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이새끼들 신고받기 귀찮아서 버그 수정도 안함",
+                  "start": 43,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220961226",
+          "text": "이 게임 재밌어요 쉬워요 님들도해봐용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 193653,
+          "created_at": "2026-03-18T15:38:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "쉬워요 님들도해봐용",
+                  "start": 10,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220486643",
+          "text": "그냥 존잼 매튜 굳",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 201174,
+          "created_at": "2026-03-12T20:59:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215900227",
+          "text": "걍 씹 갓 겜 뭘 하든 다시 돌아오게되네\r\n\r\n근데 전구는 좀 버프 시켜줘라 인간적으로 주 살인마인데 너무 약하다\r\n울고싶다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 265158,
+          "created_at": "2026-01-14T00:55:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 전구는 좀 버프 시켜줘라 인간적으로 주 살인마인데 너무 약하다",
+                  "start": 26,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "211247378",
+          "text": "생존자를 편애하는 운영진 살인마는 장난감임..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 189693,
+          "created_at": "2025-11-28T04:12:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "생존자를 편애하는 운영진 살인마는 장난감임..",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "생존자를 편애하는 운영진 살인마는 장난감임..",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207459311",
+          "text": "게임이옛날에는 재밌었는데 지금쓰레기가 됐네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 313376,
+          "created_at": "2025-10-24T21:46:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205232141",
+          "text": "가끔하면 할만 할 거 같으면서도 걍 짜증나는 게임 ㄹㅇㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 553059,
+          "created_at": "2025-09-26T21:06:58+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203462313",
+          "text": "⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧\n⠀ ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷\n ⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣆\n⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧\n⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇\n⠈⠉⠛⠻⠿⠛⠛⢛⣩⣭⣛⢿⣿⣿⣿⣿⣿⣷⣄\n⠀⣾⣿⣦⠀⠀⠀⠀⠀⠉⠙⢷⣽⣿⣿⣿⣿⡇⢉⡀\n⠀⣿⣿⣿⣷⣄⠀⠀⠀⠀⢀⣼⣿⣿⣿⣿⣿⡇⣾⡇\n⠀⣿⣿⣿⣿⣿⣿⣷💧⣶⣿⣿⣿⣿⣿⣿⠟⣀⣫\n⠀⠿⣿⣿⣿⢿⣿⣿⣿💧⣿⣿⣿⣿⡟⠏⠘⠿⠃\n⠀⠀⠀⠘⢿⣆⢻⣿⣿⣿⣿💧⣿⣿⡇⡀⠀\n⠀⠀⠀⣀⣠⣿⣷⣝⠿⠟⠋⠉⠹⡟⣰⡇\n⢀⣤⣠⣿⣿⣿⣿⣿⣿⣶⣶⠟⠁ ⣿⠁\n⠀⠙⠋⠈⠙⠿⠿⠟⣿⠋⠀⠀⠀⢰⡇\n⠀⠐⠒⠒⠒⠲⣿⡆\n\n다들 잘 가시게나.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 190015,
+          "created_at": "2025-09-04T04:37:08+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203253852",
+          "text": "이딴 게임 누가함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 352957,
+          "created_at": "2025-08-31T22:32:11+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200994362",
+          "text": "아직 많이 안해봐서 잘 모르겠음. 조금만 더 해봐야 겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 299042,
+          "created_at": "2025-07-29T23:46:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199776580",
+          "text": "추천 여부: 애증임. 추천도 비추천도 못 하겠음\n장점 \n잡힐 듯 말 듯 도망칠 때 심장 박살남\n도끼 날아가서 맞을 때 희열 ㄹㅇ 실존함\n친구들이랑 하면 텐션 오지게 터짐\n이상하게 질려도 자꾸 생각남\n\n단점 \n매칭 = 라면 끓이기 딱 좋은 시간\n운영진은 밸런스 붕괴에 진심인 듯\n처음 시작하면 뭐가 뭔지 하나도 모름\n멘탈이 강해질 수밖에 없는 구조\n가끔은 욕 먹으면서도 왜 하고 있는지 모르겠음\n\n 결론\n욕하면서도 계속 켜는 게임\n\"접속은 내가 했는데, 정신은 누가 빠져나갔냐?\"",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 208879,
+          "created_at": "2025-07-14T20:13:56+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "도끼 날아가서 맞을 때 희열 ㄹㅇ 실존함",
+                  "start": 53,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점 \n잡힐 듯 말 듯 도망칠 때 심장 박살남",
+                  "start": 27,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음 시작하면 뭐가 뭔지 하나도 모름",
+                  "start": 155,
+                  "end": 175
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "친구들이랑 하면 텐션 오지게 터짐",
+                  "start": 76,
+                  "end": 94
+                },
+                {
+                  "text": "단점 \n매칭 = 라면 끓이기 딱 좋은 시간",
+                  "start": 112,
+                  "end": 135
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "운영진은 밸런스 붕괴에 진심인 듯",
+                  "start": 136,
+                  "end": 154
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198761033",
+          "text": "숨바꼭질 재밌음 스릴넘치고 이제 안하면 어색한 매일해야하는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 267336,
+          "created_at": "2025-07-03T03:26:24+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "숨바꼭질 재밌음 스릴넘치고 이제 안하면 어색한 매일해야하는 게임",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196974271",
+          "text": "살인마할거면 강캐만하셈\n대인전하려고 하니 패치이후로 판자가 너무많아서 못눕힘\n난전하려고 하니 발전기가 너무빠름\n캠터로 뚫어보려고하면 캠핑게이지 전보다 빨라지고 시계 전보다 길어지고 n칼찌\n살인마 힘든점 설문에는 이 요소들이없고 살인마 캐릭별 밸런스여부 같은 시덥잖은 것만있음\n이겜 누가만듦?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 189008,
+          "created_at": "2025-06-12T00:30:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "대인전하려고 하니 패치이후로 판자가 너무많아서 못눕힘",
+                  "start": 13,
+                  "end": 42
+                },
+                {
+                  "text": "난전하려고 하니 발전기가 너무빠름",
+                  "start": 43,
+                  "end": 61
+                },
+                {
+                  "text": "캠터로 뚫어보려고하면 캠핑게이지 전보다 빨라지고 시계 전보다 길어지고 n칼찌",
+                  "start": 62,
+                  "end": 104
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "살인마 힘든점 설문에는 이 요소들이없고 살인마 캐릭별 밸런스여부 같은 시덥잖은 것만있음",
+                  "start": 105,
+                  "end": 153
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194522204",
+          "text": "1. ESP를 안잡는건지 못 잡는건지 방치\n2. 킬러별 특색이 해마다 사라짐 (인플레)\n3. 메크로 문제\n4. MMR 미스 매칭",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 208609,
+          "created_at": "2025-05-09T16:45:07+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2. 킬러별 특색이 해마다 사라짐 (인플레)",
+                  "start": 24,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3. 메크로 문제\n4. MMR 미스 매칭",
+                  "start": 49,
+                  "end": 71
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1. ESP를 안잡는건지 못 잡는건지 방치",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192649598",
+          "text": "이가격에 이만한 게임 없다 가성비도 좋고 매번 재미난 이벤트, 패치도 자주해주고 아주 갓겜 추천함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 213322,
+          "created_at": "2025-04-13T19:15:35+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가성비도 좋고 매번 재미난 이벤트, 패치도 자주해주고 아주 갓겜 추천함",
+                  "start": 15,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이가격에 이만한 게임 없다",
+                  "start": 0,
+                  "end": 14
+                },
+                {
+                  "text": "가성비도 좋고 매번 재미난 이벤트, 패치도 자주해주고 아주 갓겜 추천함",
+                  "start": 15,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191929867",
+          "text": "개그튼 게임 접을 수가 없다 마성의 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 215578,
+          "created_at": "2025-04-04T13:28:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189921831",
+          "text": "2000시간하면 질리는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 264481,
+          "created_at": "2025-03-11T13:19:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168155959",
+          "text": "의리 개 쩌는 솔큐친구들과 함ㄲ ㅔ발전기 돌리고 나가서 도파민 챙겨보기",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 203482,
+          "created_at": "2024-06-25T19:20:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "의리 개 쩌는 솔큐친구들과 함ㄲ ㅔ발전기 돌리고 나가서 도파민 챙겨보기",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154891376",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ7년째 랭겜도 못만들어 밸런스도 못잡아 핵도 판을 쳐 개발진이 하는건 뭘까?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 256307,
+          "created_at": "2023-12-31T21:23:45+09:00",
+          "helpful_votes": 25,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ7년째 랭겜도 못만들어 밸런스도 못잡아 핵도 판을 쳐 개발진이 하는건 뭘까?",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 8,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 13
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "227213922",
+          "text": "3시간 가량 살인마 하다 화나서 문의넣고 환불받았습니다.\n지들도 문제점 아는지 어렵다니까 환불해주더라고요\n특성을 해금해야 하는 방식부터 기울어진 게임인데\n티어캐는 또 돈주고 사래요 이게 말이 됩니까\n그래요 캐릭팔이좀 할수있어요 근데 기본캐로 게임은 할수있게 해야죠\n예전에 제5인격 했었어서 심리전이 되어도 불쾌한 수준이 하늘을 뚫습니다\n매칭도 1만시간 유저가 드글드글한데 그걸 ^기본캐^ 로 잡으래요 하루종일 티배깅만 당합니다\n몇년만에 게임하다 무기력함으로 샷건치는지 모르겠어요 \n살면서 문의까지 넣어가며 정성스럽게 환불한 게임은 이게 처음입니다 ㅋㅋ..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 162,
+          "created_at": "2026-06-05T15:48:34+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "특성을 해금해야 하는 방식부터 기울어진 게임인데",
+                  "start": 59,
+                  "end": 85
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭도 1만시간 유저가 드글드글한데 그걸 ^기본캐^ 로 잡으래요",
+                  "start": 188,
+                  "end": 223
+                },
+                {
+                  "text": "하루종일 티배깅만 당합니다",
+                  "start": 224,
+                  "end": 238
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "티어캐는 또 돈주고 사래요",
+                  "start": 86,
+                  "end": 100
+                },
+                {
+                  "text": "근데 기본캐로 게임은 할수있게 해야죠",
+                  "start": 127,
+                  "end": 147
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224673018",
+          "text": "발전기 너프좀",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20640,
+          "created_at": "2026-05-03T21:20:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "발전기 너프좀",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219315366",
+          "text": "매칭 시간도 길고 살인마들이랑 생존자들 밸런스 너무 안맞음 확실히 신규 유입이 없는이유가 있다. 중국인들도 트롤짓 겁나하고ㅡㅡ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-02-27T12:42:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭 시간도 길고 살인마들이랑 생존자들 밸런스 너무 안맞음 확실히 신규 유입이 없는이유가 있다.",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭 시간도 길고 살인마들이랑 생존자들 밸런스 너무 안맞음 확실히 신규 유입이 없는이유가 있다.",
+                  "start": 0,
+                  "end": 53
+                },
+                {
+                  "text": "중국인들도 트롤짓 겁나하고ㅡㅡ",
+                  "start": 54,
+                  "end": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217545331",
+          "text": "이 미친 고인물겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 129,
+          "created_at": "2026-02-04T17:11:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 미친 고인물겜",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216539887",
+          "text": "일진 4명이 찐따 1명 괴롭히는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-01-22T22:07:05+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일진 4명이 찐따 1명 괴롭히는 게임",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204694599",
+          "text": "이겜 재밌다고하는 새@기들 병@신임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2025-09-19T22:11:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202251239",
+          "text": "조작감 ㅈㄴ 잣같음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2025-08-16T22:50:03+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 ㅈㄴ 잣같음",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195145005",
+          "text": "어떤 SHIP새가 내가 구매한거  환불하고 그 돈으로 다른 사람한테 선물했냐 야발롬아    2년만에 알았네  쉽알~  ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2025-05-18T21:47:36+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189754771",
+          "text": "병신같은게임 이러니까 뉴비가 없지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6343,
+          "created_at": "2025-03-09T14:52:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177505866",
+          "text": "아는형이 데바데 재밌다 그래서 게임 사서해봤는데 처음엔 마냥 재미있기만 했음,괴물을 피해 탈출해야하는 공포게임.이런게 공겜의 정석아님? 그래서 재밌게 플레이 하다가 점점 게임의 형태가 바뀜,겜에서살인마가 나가면 생존자가 이기는 시스템을 악용하는 사람들이 많아짐,원래 생존자들이 살인마 피해서 발전기 5개 돌리고 문따고 도망치는 겜인데 생존자는 그냥 발전기는 절대 안돌리고 유대감도 없어짐,겜에서 호구살인마 시리즈같은 만만한 애들걸리면 꼬리 존나 살랑살랑 흔들고 싸대기 존나 떄리는겜으로 바뀜 그래서 난 마냥 재밌게 플레이 했음,게임의 문제는 내가볼때 플레이어가 아니라 제작진임 ㅋㅋ 하라는사람들 채팅제제  안시키고 존나 이상한  신규 살인마들 쳐 출시하고 걍 겜이 낭만이 없어짐 이거 할빠에 걍 프롭나이트하지 에휴 진짜 낭만 다빠진겜 삭제하고 걍안할련다 내 22000원 ㅠㅠ 데바데 많이한건 이계정이 아니긴한데 암튼비추요\nBGM 6/10\n게임성 10/10:게임 대체 불가(술래잡기 공겜 많이있는데 이건 대체불가겜이 맞음 반박시 님말이맞아용)\n재미 3/10\n퀄리티 6/10",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 129,
+          "created_at": "2024-10-22T14:56:18+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "BGM 6/10\n게임성 10/10:게임 대체 불가(술래잡기 공겜 많이있는데 이건 대체불가겜이 맞음 반박시 님말이맞아용)",
+                  "start": 460,
+                  "end": 526
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래서 재밌게 플레이 하다가 점점 게임의 형태가 바뀜,겜에서살인마가 나가면 생존자가 이기는 시스템을 악용하는 사람들이 많아짐,원래 생존자들이 살인마 피해서",
+                  "start": 76,
+                  "end": 162
+                },
+                {
+                  "text": "발전기 5개 돌리고 문따고 도망치는 겜인데 생존자는 그냥 발전기는 절대 안돌리고 유대감도 없어짐,겜에서 호구살인마 시리즈같은 만만한 애들걸리면 꼬리 존나 살랑살랑 흔들고 싸대기 존나 떄리는겜으로 바뀜 그래서 난 마냥 재밌게 플레이 했음,게임의 문제는 내가볼때 플레이어가 아니라 제작진임 ㅋㅋ",
+                  "start": 163,
+                  "end": 325
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하라는사람들 채팅제제  안시키고 존나 이상한  신규 살인마들 쳐 출시하고 걍 겜이 낭만이 없어짐 이거 할빠에 걍 프롭나이트하지 에휴 진짜 낭만 다빠진겜 삭제하고 걍안할련다",
+                  "start": 326,
+                  "end": 421
+                },
+                {
+                  "text": "발전기 5개 돌리고 문따고 도망치는 겜인데 생존자는 그냥 발전기는 절대 안돌리고 유대감도 없어짐,겜에서 호구살인마 시리즈같은 만만한 애들걸리면 꼬리 존나 살랑살랑 흔들고 싸대기 존나 떄리는겜으로 바뀜 그래서 난 마냥 재밌게 플레이 했음,게임의 문제는 내가볼때 플레이어가 아니라 제작진임 ㅋㅋ",
+                  "start": 163,
+                  "end": 325
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169207771",
+          "text": "사양충족을 하는데 안돌아가서 환불함.. 게임성 자체는 탑급인듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2024-07-07T14:45:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사양충족을 하는데 안돌아가서 환불함..",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156022435",
+          "text": "으에엥ㅠㅠㅠ 고인물 너무 많아잉ㅠㅠㅠ\n고인물 없이 나랑 같이 ㅈ밥들 끼리 묶었으면 재밌었을텐데 ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2024-01-15T17:23:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고인물 너무 많아잉ㅠㅠㅠ",
+                  "start": 7,
+                  "end": 20
+                },
+                {
+                  "text": "고인물 없이 나랑 같이 ㅈ밥들 끼리 묶었으면 재밌었을텐데 ㅠ",
+                  "start": 21,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "144715212",
+          "text": "리플레이좀 만들어주고 핵좀 잡아라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 495,
+          "created_at": "2023-08-21T22:27:04+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "리플레이좀 만들어주고 핵좀 잡아라",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "리플레이좀 만들어주고 핵좀 잡아라",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "127382908",
+          "text": "인방가서 제발 훈수두고 지랄좀 하지마라 데바데 가뜩이나 유저 없고 뉴비없는데 니네가 그지랄 해서 방송인들이 데바데 안하면 유입도 예전이랑 똑같이 뚝 끊긴다 제발 인방가서 지랄 좀 하지마라 버러지년들아 밸런스 못잡는 게임사랑 인방가서 욕짓거리하는 니들이 게임 망치는거다 좆병신들아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 43565,
+          "created_at": "2022-11-28T22:13:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "인방가서 제발 훈수두고 지랄좀 하지마라 데바데 가뜩이나 유저 없고 뉴비없는데",
+                  "start": 0,
+                  "end": 42
+                },
+                {
+                  "text": "제발 인방가서 지랄 좀 하지마라 버러지년들아 밸런스 못잡는 게임사랑 인방가서 욕짓거리하는 니들이 게임 망치는거다",
+                  "start": 87,
+                  "end": 149
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제발 인방가서 지랄 좀 하지마라 버러지년들아 밸런스 못잡는 게임사랑 인방가서 욕짓거리하는 니들이 게임 망치는거다",
+                  "start": 87,
+                  "end": 149
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "119745160",
+          "text": "메크로가 판치는데 재밌을 수가 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2022-07-30T15:36:46+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "메크로가 판치는데 재밌을 수가 없음",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "119379320",
+          "text": "데바데 매칭안됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2022-07-24T21:08:44+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "데바데 매칭안됨",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112468463",
+          "text": "하지 마세요. 이것은 질병입니다. 재밌는 것을 혼자서 하기 위한 말이 아닙니다.\n수레에 태워져 버려진, 희생제의 산물이 된 기분을 당신은 모를 것입니다.\n물론, 알 필요도 없는 것이 사실이죠.\n그래도 희로애락이 필요하다면 당신을 초대하겠습니다.\n이곳이라면, 당신은 알 수 있습니다. 무엇을 원하고 어떤 것을 버려야 할지.\n\n어째서 망겜인지 생각 해봤는데, 기본적인 구색을 갖췄다는 것은 이미 사야 될 DLC나 그만큼의 플레이 타임을 찍었다는 건데, 어떻게 접을 수 있을까요…\n\n단순하게 보면, 취업 하려면 자격증 필요하데서 취득해놨는데 갑자기 필요가 없데, 그럼 어떡해야 겠어. 자격증이 필요하다는 걸 입증 시키려고 시간 갈아 넣어야지.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47786,
+          "created_at": "2022-03-19T21:03:45+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109757840",
+          "text": "Dbd는 갓겜이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 138,
+          "created_at": "2022-02-08T11:24:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "105686938",
+          "text": "게임을 구매했는데 어느날 하려고 보닌깐 구매가 안돼있다뜨고 게임실행이 안돼요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 163,
+          "created_at": "2021-12-12T15:13:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임을 구매했는데 어느날 하려고 보닌깐 구매가 안돼있다뜨고 게임실행이 안돼요",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "105123067",
+          "text": "저기 옆동네 에X게임즈에서 공짜로 줘서 하는데 역시 공짜라 그런가 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2021-12-03T16:16:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "102022037",
+          "text": "우와 짱짱맨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 176,
+          "created_at": "2021-11-01T19:57:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "100414612",
+          "text": "어흑어흑무서워",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2021-10-03T14:03:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어흑어흑무서워",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "86694252",
+          "text": "꼬접함\n\n구매할 계획인 있는 뉴비들은 신중히 생각 하길",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2021-02-15T16:58:40+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "78981406",
+          "text": "어떤 사람이 계속 뉴비인 저만 집중적으로 토를 하니깐 하기 싫어요..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2020-11-09T14:41:25+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어떤 사람이 계속 뉴비인 저만 집중적으로 토를 하니깐 하기 싫어요..",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "75829622",
+          "text": "게임 정말 재밌어보여서 샀는데 생각보다 요구 사양이 많이 높네요\n전 못할 거 같아서 30분 하고 환불 신청했습니다 ㅋㅋ\n장비 바꾸면 다시 사려고요~\n여전히 이 게임은 좋아하기 때문에 추천 눌러요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2020-09-12T13:06:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 정말 재밌어보여서 샀는데 생각보다 요구 사양이 많이 높네요",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "65576096",
+          "text": "이 게임 갓겜임. 술래가 애들 잡으러 갈때 쓸수 있는 능력이 많음. \nThis game is very good!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 130,
+          "created_at": "2020-03-23T04:39:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "술래가 애들 잡으러 갈때 쓸수 있는 능력이 많음.",
+                  "start": 10,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "48125860",
+          "text": "무섭지 않음.\n긴장감이 없음\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2019-01-06T01:55:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무섭지 않음.",
+                  "start": 0,
+                  "end": 7
+                },
+                {
+                  "text": "긴장감이 없음",
+                  "start": 8,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "48030132",
+          "text": "매칭이 너무 안잡히는데 정상인건가여...?\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 125,
+          "created_at": "2019-01-02T11:59:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭이 너무 안잡히는데 정상인건가여...?",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "47889482",
+          "text": " 컴퓨터 사양이 좋은 사람만 구매하세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2018-12-28T17:39:29+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컴퓨터 사양이 좋은 사람만 구매하세요",
+                  "start": 1,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "47869360",
+          "text": "공방에서 돌아다닐때: 고인물한데 척살당하거나 농략당하는 게임\n친구랑할때: 누가누가 더고였나 내기 or 친구간의 인성테스트",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128,
+          "created_at": "2018-12-28T01:02:54+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "공방에서 돌아다닐때: 고인물한데 척살당하거나 농략당하는 게임",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

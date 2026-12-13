@@ -1,0 +1,691 @@
+{
+  "app_id": 814380,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2504,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1784,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1784,
+      "max_minutes_exclusive": 3434,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 3434,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2624,
+      "overall": {
+        "positive_count": 189,
+        "neutral_count": 5,
+        "negative_count": 25,
+        "evaluated_count": 219,
+        "info_count": 13
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 43,
+          "neutral_count": 2,
+          "negative_count": 17,
+          "evaluated_count": 62,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 77,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 82,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 69,
+          "neutral_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 75,
+          "info_count": 3
+        }
+      ],
+      "summary": "패링과 공방을 주고받는 짜릿한 손맛과 타격감을 극찬하는 의견이 압도적이지만, 불편한 시점 고정과 일부 불쾌한 보스·다대일 전투를 아쉬워하는 시선도 있어요.",
+      "tags": {
+        "positive": [
+          "#패링손맛",
+          "#타격감"
+        ],
+        "negative": [
+          "#시점고정",
+          "#다대일전투"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1517,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "은신과 정면 돌파를 오가는 전략적인 재미나 부활 시스템을 좋게 본 리뷰가 있는 반면, 잦은 반복 구간과 불친절한 부활 판정을 지적하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2421,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 4,
+        "negative_count": 17,
+        "evaluated_count": 49,
+        "info_count": 93
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 17,
+          "info_count": 33
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 16,
+          "info_count": 34
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 16,
+          "info_count": 26
+        }
+      ],
+      "summary": "보스를 파훼하며 실력이 성장하는 성취감과 합리적인 난이도를 호평하는 리뷰가 많지만, 높은 진입 장벽과 매운 난이도로 스트레스를 호소하는 의견도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#성취감",
+          "#실력성장"
+        ],
+        "negative": [
+          "#높은진입장벽",
+          "#보스난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 4460,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3051,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 2,
+        "negative_count": 9,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "다회차 플레이와 다양한 엔딩, 닌자 의수 활용을 긍정적으로 보는 시각이 있으나, 전반적인 플레이 분량이 짧고 주무기가 검 하나로 고정된 점을 아쉬워하는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#다회차엔딩",
+          "#닌자의수"
+        ],
+        "negative": [
+          "#짧은분량",
+          "#단일무기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 3382,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 12,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 2
+        }
+      ],
+      "summary": "캐릭터 스펙이 아닌 플레이어 본인의 실력이 성장하는 구조를 긍정적으로 평가하는 리뷰도 있지만, 보스 처치에 묶인 스탯 성장과 후반 스킬 노가다를 아쉬워하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#실력성장"
+        ],
+        "negative": [
+          "#스킬노가다",
+          "#제한된스탯성장"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2686,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 3,
+        "negative_count": 42,
+        "evaluated_count": 56,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 18,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 14,
+          "evaluated_count": 19,
+          "info_count": 2
+        }
+      ],
+      "summary": "갈고리를 활용한 입체적인 탐험과 밀도 있는 구성을 칭찬하는 의견도 있으나, 미니맵이나 안내 없이 길이 매우 복잡해 헤매게 된다는 불만이 크게 자리 잡고 있어요.",
+      "tags": {
+        "positive": [
+          "#입체적탐험",
+          "#갈고리액션"
+        ],
+        "negative": [
+          "#복잡한길찾기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 3398,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 29,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 1
+        }
+      ],
+      "summary": "기존 소울류보다 직관적이고 여운이 남는 서사와 매력적인 등장인물을 호평하는 의견이 주를 이루며, 일부 서사 이해가 어렵다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#직관적서사",
+          "#매력적인인물"
+        ],
+        "negative": [
+          "#불친절한스토리"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2525,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 29,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "동양풍의 아름다운 배경과 닌자 액션, 보스 연출을 칭찬하는 리뷰가 대부분이며, 일부 구간의 벌레 연출이나 잔인함에 거부감을 보인 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#동양풍배경",
+          "#보스연출"
+        ],
+        "negative": [
+          "#벌레연출"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2261,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 13,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "칼이 부딪치는 금속음과 긴장감 넘치는 배경음악, 서늘한 시대 분위기를 호평하는 의견이 대부분이며, 어두운 분위기를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#패링사운드",
+          "#분위기몰입"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2289,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "낮은 사양에서도 원활하게 구동되는 최적화를 칭찬하는 의견이 있는 반면, 고정 프레임 제한과 화면 갈라짐, 저장 데이터 유실을 지적하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2742,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 15,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "닌자 도구 약점 안내나 잔영을 긍정적으로 본 소수 의견도 있지만, 미니맵 부재와 불친절한 길 안내, 불편한 키 설정 및 PC 포팅 환경을 지적하는 리뷰가 대다수예요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불친절한안내",
+          "#키설정불편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 5425,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 47,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2402,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 11,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "할인 시 뛰어난 가성비는 물론 정가를 주고 사도 돈값이 아깝지 않다는 긍정적인 평가가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#돈값하는가성비",
+          "#할인추천"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

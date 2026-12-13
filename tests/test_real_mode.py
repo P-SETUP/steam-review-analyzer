@@ -13,7 +13,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from backend import real_data, repository
-from backend.config import AI_DATA_DIR, MOCKS_DIR
+from backend.config import AI_DATA_DIR, CATALOG_DIR, MOCKS_DIR
 from backend.constants import ASPECTS
 from backend.main import app
 
@@ -37,7 +37,14 @@ def _mock(app_id: int, name: str):
 
 
 def test_all_ai_data_games_are_loaded():
-    assert REAL_APP_IDS == [730, 1091500, 1627720]
+    """ai_data의 게임은 전부 catalog(상점 정보)와 Steam 공지 파일이 있고, 빠짐없이 읽힌다.
+
+    실패하면 새 게임의 상점 정보를 안 넣은 것: python scripts/fetch_store_info.py → fetch_steam_events.py
+    """
+    assert REAL_APP_IDS
+    assert set(REAL_APP_IDS) <= set(real_data.load_catalog()), "catalog/games.json에 없는 게임"
+    missing_events = [i for i in REAL_APP_IDS if not (CATALOG_DIR / "steam_events" / f"{i}.json").exists()]
+    assert not missing_events, f"steam_events 없음: {missing_events}"
     assert sorted(real_data.games()) == REAL_APP_IDS
 
 
@@ -116,7 +123,7 @@ def test_recommendations_use_only_real_games():
 
 def test_admin_game_updates_from_real_files():
     body = client.get("/api/admin/game-updates").json()
-    assert body["kpi"] == {"managed_game_count": 3, "failed_game_count": 0, "open_request_count": 0}
+    assert body["kpi"] == {"managed_game_count": len(REAL_APP_IDS), "failed_game_count": 0, "open_request_count": 0}
     for item in body["items"]:
         ai_game, _, _ = real_data.load_ai_files(item["app_id"])
         assert item["last_new_review_count"] == ai_game["stats_sample"]["population_count"]

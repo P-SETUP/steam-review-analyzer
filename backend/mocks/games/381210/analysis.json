@@ -1,0 +1,680 @@
+{
+  "app_id": 381210,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 8525,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 3713,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 3713,
+      "max_minutes_exclusive": 17483,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 17483,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 15605,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 12,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "살인마를 따돌리고 어그로를 끄는 수싸움의 쾌감과 능력 설계를 호평하는 반응이 많지만, 투사체 조작의 어려움이나 화면 멀미를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#수싸움쾌감",
+          "#살인마어그로"
+        ],
+        "negative": [
+          "#투사체조작"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 6360,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 6,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": "퍽 조합과 독특한 게임성을 긍정적으로 본 리뷰가 있는 반면, 터널링·지렁이 플레이나 발전기 스킬체크 등의 시스템을 답답해하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 4098,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 8,
+        "info_count": 28
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 10
+        }
+      ],
+      "summary": "맵과 스킬, 퍽 등 익혀야 할 요소가 많아 초보자가 적응하기 어렵다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 14004,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 81,
+        "evaluated_count": 83,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 13,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 35,
+          "evaluated_count": 36,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 33,
+          "evaluated_count": 34,
+          "info_count": 1
+        }
+      ],
+      "summary": "특정 살인마의 과도한 성능과 너프 요구, 생존자 편향 및 솔큐와 다인큐 간 격차 등 밸런스가 무너졌다는 불만이 지배적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#살인마밸런스",
+          "#솔큐다인큐격차"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 18957,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 23,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "2대8 모드와 다양한 호러 콜라보, 캐릭터 스킨 등 즐길 거리에 대한 호평이 많지만, 일부 이벤트의 완성도와 살인마 개성 부족을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#2대8모드",
+          "#호러콜라보"
+        ],
+        "negative": [
+          "#이벤트완성도",
+          "#살인마개성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2979,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "퍽 해금을 위한 블러드포인트 수집과 캐릭터 환생 과정의 반복 노가다가 지나치게 피로하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 8418,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "판자 배치 불균형과 한국 맵의 성의 없는 제작을 비판하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1624,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "개성 있는 살인마와 캐릭터 디자인을 호평하는 리뷰가 있는 한편, 과도한 잔혹성과 일부 캐릭터 모델링을 지적하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1262,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 16,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 12,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 3
+        }
+      ],
+      "summary": "살인마 접근 시 들리는 심장 소리와 긴장감 넘치는 공포 분위기가 쫄깃한 스릴을 준다는 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#심장소리",
+          "#공포스릴"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 12218,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 43,
+        "evaluated_count": 44,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 18,
+          "evaluated_count": 19,
+          "info_count": 0
+        }
+      ],
+      "summary": "패치마다 발생하는 각종 버그와 게임 튕김, 높은 핑과 불안정한 서버 상태에 대한 불만이 매우 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#패치버그",
+          "#게임튕김"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 7274,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 10,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "오라나 출구 위치 안내가 부족해 초보자에게 불친절하고, 인게임 인터페이스 변화와 오역·미번역이 아쉽다는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#뉴비불친절",
+          "#번역오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 8438,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 8,
+        "negative_count": 111,
+        "evaluated_count": 132,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 34,
+          "evaluated_count": 44,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 3,
+          "negative_count": 39,
+          "evaluated_count": 45,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 3,
+          "negative_count": 38,
+          "evaluated_count": 43,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구들과 함께하는 사설방과 다인큐 플레이는 즐겁지만, 핵 유저와 고의 트롤링, 비매너 채팅, 고인물 위주 매칭으로 인한 스트레스가 크다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#친구와사설방",
+          "#협동탈출"
+        ],
+        "negative": [
+          "#핵유저",
+          "#매칭격차"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 17540,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 54,
+        "evaluated_count": 58,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 22,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 27,
+          "evaluated_count": 29,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 업데이트를 긍정적으로 보는 시각도 일부 있으나, 핵·버그 방치와 유저 피드백을 외면하는 운영진의 패치 방향에 대한 비판이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트"
+        ],
+        "negative": [
+          "#핵버그방치",
+          "#소통부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 9574,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 12,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 2
+        }
+      ],
+      "summary": "할인가에 본편만 구매하면 가성비가 좋다는 의견도 있지만, 필수 퍽을 얻기 위해 수많은 유료 DLC와 콜라보 캐릭터를 구매해야 하는 과금 구조가 부담스럽다는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#본편할인가성비"
+        ],
+        "negative": [
+          "#DLC과금유도",
+          "#유료퍽해금"
+        ]
+      }
+    }
+  ]
+}
