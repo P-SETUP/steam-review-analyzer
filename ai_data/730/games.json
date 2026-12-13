@@ -1,0 +1,363 @@
+[
+  {
+    "appid": 730,
+    "name": "Counter-Strike 2",
+    "headline": "목표를 두고 팀끼리 총격전을 벌이는 무료 경쟁 FPS",
+    "description": "1999년 Counter-Strike가 개척한 목표 중심 총격전을 잇는, CS:GO의 무료 업그레이드 버전이에요. Source 2 엔진으로 만든 전장에서 역동적인 연막탄 같은 장비를 활용해 상대 팀과 겨뤄요. 프리미어 모드의 CS 등급과 전 세계·지역 순위표로 실력을 겨룰 수 있고, CS:GO에서 쓰던 아이템도 그대로 이어져요.",
+    "collected_at": 1797085810,
+    "steam_score": {
+      "korean": {
+        "positive": 21050,
+        "negative": 5278,
+        "total": 26328,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 8590746,
+        "negative": 1430389,
+        "total": 10021135,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "헤드샷을 맞출 때의 손맛과 타격감을 좋아하는 반응이 많지만, 탄창·재장전 패치와 스프레이 패턴은 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#총기손맛",
+            "#헤드샷"
+          ],
+          "negative": [
+            "#탄창패치"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 5,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "유틸 활용과 생각하며 하는 전술적인 플레이를 좋게 본 리뷰가 있고, 팀원이 나가도 기다려야 하고 서렌이 자유롭지 않다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#유틸전략"
+          ],
+          "negative": []
+        },
+        "n": 6,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "뉴비의 진입장벽이 높고 실력을 올리기 어렵다는 의견이 있으며, 뉴비도 재미있게 할 수 있다고 본 리뷰도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#뉴비진입장벽"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 5,
+          "info": 16
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "데스매치나 무기 레이스를 가볍게 즐기기 좋고 총기가 다양하다는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#데스매치"
+          ],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "상자 보상과 숫자로 드러나는 프리미어 등급을 좋게 본 리뷰가 있고, 프리미어를 하기 위한 레벨 올리기에 불만을 드러낸 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#상자보상"
+          ],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "현대적으로 바뀐 그래픽과 물 표현, 예쁜 스킨 디자인을 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#스킨디자인",
+            "#현대적그래픽"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "총을 맞췄을 때의 사운드와 게임의 스릴·긴장감을 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#긴장감"
+          ],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "낮은 사양에서도 잘 돌아간다는 반응이 일부 있지만, 불안정한 서버 핑과 튕김, 프레임 저하, 각종 버그를 아쉬워하는 목소리가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양구동"
+          ],
+          "negative": [
+            "#서버불안정",
+            "#게임튕김"
+          ]
+        },
+        "n": 30,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 24,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "리뷰에서 UI·편의·안내에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구와 함께하면 재미있다는 반응도 있지만, 핵 사용자와 봇, 비매너 유저 때문에 제대로 즐기기 어렵다는 불만이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#친구와함께"
+          ],
+          "negative": [
+            "#핵유저",
+            "#비매너유저"
+          ]
+        },
+        "n": 228,
+        "counts": {
+          "positive": 19,
+          "neutral": 5,
+          "negative": 204,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "신고해도 핵 사용자를 제대로 제재하지 않고 방치한다는 비판이 대부분이며, 억울한 정지를 당했다는 불만도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#핵방치",
+            "#무고밴"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 58,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "무료로 즐길 수 있다는 점은 좋게 평가받지만, 비싼 스킨과 프라임 구매 부담을 아쉬워하는 의견도 비슷하게 나와요.",
+        "tags": {
+          "positive": [
+            "#무료플레이"
+          ],
+          "negative": [
+            "#비싼스킨",
+            "#프라임구매"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 6,
+          "info": 7
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765554361,
+      "period_to": 1797084343,
+      "window_from": 1765549810,
+      "window_to": 1797085810,
+      "years_used": 1,
+      "population_count": 765,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 5,
+        "short": false,
+        "threshold_minutes": 197940
+      },
+      "refunded": {
+        "count": 6,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 11,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 22046,
+      "invalid_short": 10233,
+      "invalid_spam": 45,
+      "kept_short_with_keyword": 366,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

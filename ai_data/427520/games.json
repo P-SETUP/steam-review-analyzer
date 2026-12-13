@@ -1,0 +1,363 @@
+[
+  {
+    "appid": 427520,
+    "name": "Factorio",
+    "headline": "자원을 채취하고 기술을 연구해 자동화 공장을 건설하며 외계 생물로부터 기지를 지키는 전략 시뮬레이션 게임",
+    "description": "무한한 2D 행성에서 나무와 광석을 채굴하며 자동화 생산 라인을 구축하고 산업 강국으로 성장시키는 게임이에요. 태양광 발전소, 석유 정제, 건설·물류 로봇 등 기반 시설을 확장하며 공해를 먹고 몰려오는 현지 생물들의 공격을 방어해요. 협동 멀티플레이와 모드 지원, 지도 편집기를 통해 다채로운 방식으로 즐길 수 있어요.",
+    "collected_at": 1797170110,
+    "steam_score": {
+      "korean": {
+        "positive": 4139,
+        "negative": 68,
+        "total": 4207,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 236410,
+        "negative": 6738,
+        "total": 243148,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "공해를 먹고 몰려오는 벌레 등 현지 생물을 디펜스하고 학살하는 맛을 좋게 본 리뷰가 있는 반면, 바쁜 공장 운영 중에 사방에서 쳐들어오는 벌레 퇴치가 귀찮고 이동 수단이 부족하다는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#벌레디펜스"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 5,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "논리적인 회로와 생산 라인을 직접 구상하고 효율을 최적화하며 무한히 확장해 나가는 자동화 설계의 재미를 높이 평가하는 리뷰가 많아요.",
+        "tags": {
+          "positive": [
+            "#자동화설계",
+            "#생산최적화"
+          ],
+          "negative": [
+            "#복잡한공정"
+          ]
+        },
+        "n": 40,
+        "counts": {
+          "positive": 36,
+          "neutral": 0,
+          "negative": 4,
+          "info": 17
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "철도 노선 구축이나 초록물약 이후 단계 진행이 어렵고, 기본 시작 설정이 초보자에게 가혹해 진입장벽이 높다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#높은진입장벽"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 5,
+          "info": 44
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "방대한 기본 볼륨에 더해 스페이스 에이지 DLC와 대형 모드 지원까지 갖춰 수백 시간 이상 끝없이 즐길 수 있다는 반응이 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#스페이스에이지",
+            "#모드지원"
+          ],
+          "negative": []
+        },
+        "n": 35,
+        "counts": {
+          "positive": 34,
+          "neutral": 0,
+          "negative": 1,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "레시피 해금과 기지 확장으로 플레이어 본인의 숙련도까지 함께 성장하는 성취감을 좋게 본 리뷰가 있는 반면, 상위 목표나 확장 동기가 부족하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#기지확장",
+            "#성취감"
+          ],
+          "negative": []
+        },
+        "n": 7,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "단순한 월드가 공장 건설의 도화지 역할을 충실히 한다는 의견이 있는 반면, 자원이 너무 멀리 떨어져 있고 나무나 절벽 등 지형지물이 이동을 가로막아 불편하다는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "도트 그래픽이 괜찮다는 의견도 있지만, 전반적으로 투박한 그래픽이 유일한 진입장벽이라는 아쉬움을 표한 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#투박한그래픽"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양 PC나 맥에서도 버벅임 없이 돌아가고 수많은 아이템과 시뮬레이션을 처리하는 뛰어난 최적화와 모드 호환성을 호평하는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#뛰어난최적화"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "게임 내 사전과 튜토리얼, 직관적인 편의성 패치로 초보자도 시스템을 자연스럽게 익힐 수 있다는 긍정적인 평가가 많지만, 일부 가이드와 UI 설명이 불친절하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#편의성패치",
+            "#튜토리얼"
+          ],
+          "negative": [
+            "#불친절한설명"
+          ]
+        },
+        "n": 14,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구와 협동해 분업하며 공장을 짓는 멀티플레이가 재미있고 개인 세이브 지원이 좋다는 의견이 있는 반면, 함께할 사람을 구하기 어렵다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#협동플레이"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 2,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "개발사의 지속적인 패치와 UI·편의성 개선, 활발한 커뮤니티 소통 및 모드 지원을 긍정적으로 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#꾸준한패치"
+          ],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가가 비싸고 할인을 전혀 하지 않는 정책에 아쉬움을 표하는 시선도 있지만, 압도적인 플레이 타임과 DLC 볼륨 덕분에 충분히 돈값을 한다는 평가가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#DLC볼륨"
+          ],
+          "negative": [
+            "#노할인정책"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 18,
+          "neutral": 1,
+          "negative": 5,
+          "info": 9
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1702738736,
+      "period_to": 1796909018,
+      "window_from": 1702562110,
+      "window_to": 1797170110,
+      "years_used": 3,
+      "population_count": 837,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 9,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 9,
+        "short": false,
+        "threshold_minutes": 168240
+      },
+      "refunded": {
+        "count": 7,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 8,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 4206,
+      "invalid_short": 756,
+      "invalid_spam": 12,
+      "kept_short_with_keyword": 16,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

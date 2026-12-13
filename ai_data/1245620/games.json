@@ -1,0 +1,402 @@
+[
+  {
+    "appid": 1245620,
+    "name": "ELDEN RING",
+    "headline": "다크 판타지 세계 「틈새의 땅」을 탐험하며 위협적인 적들에 맞서는 오픈 월드 액션 RPG",
+    "description": "경계선 없이 이어지는 드넓은 필드와 입체적인 거대 던전을 탐험하며 미지의 요소를 발견하는 게임이에요. 무기와 방어구, 마법을 자유롭게 조합해 나만의 스타일로 캐릭터를 성장시킬 수 있어요. 다른 플레이어와 직접 협력하거나 비동기 요소로 존재감을 느끼는 멀티플레이도 지원해요.",
+    "collected_at": 1797171857,
+    "steam_score": {
+      "korean": {
+        "positive": 25899,
+        "negative": 2387,
+        "total": 28286,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 1093116,
+        "negative": 80787,
+        "total": 1173903,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "점프가 더해진 입체적인 액션과 보스 공략의 손맛을 호평하는 반면, 카메라 시점이나 락온 기능의 불편함과 엇박 패턴을 지적하는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#보스전손맛",
+            "#액션자유도"
+          ],
+          "negative": [
+            "#카메라락온",
+            "#엇박패턴"
+          ]
+        },
+        "n": 76,
+        "counts": {
+          "positive": 28,
+          "neutral": 2,
+          "negative": 46,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "다양한 무기와 장비 조합, 영체 시스템 등 플레이 스타일에 따라 공략법을 선택할 수 있는 높은 자유도를 긍정적으로 평가해요.",
+        "tags": {
+          "positive": [
+            "#다양한빌드",
+            "#영체시스템"
+          ],
+          "negative": []
+        },
+        "n": 13,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "극복했을 때의 높은 성취감과 영체·마술 등을 활용한 자체적인 난이도 조절을 좋게 보지만, 초반 진입 장벽과 후반부 및 DLC의 매운맛 난이도에 피로감을 느끼는 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#클리어성취감",
+            "#유연한난이도"
+          ],
+          "negative": [
+            "#높은진입장벽",
+            "#후반부난이도"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 25,
+          "neutral": 1,
+          "negative": 13,
+          "info": 76
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "무기나 원거리·근거리 전투 방식 및 영체 사용 여부에 따라 체감 난이도가 크게 갈려 밸런스가 아쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#무기빌드격차",
+            "#영체밸런스"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 7,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "방대한 플레이 볼륨과 다채로운 보스, 무기, 탐험 요소를 만족스러워하는 한편, DLC의 완성도나 반복되는 던전 구성을 아쉬워하는 목소리도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#다채로운장비"
+          ],
+          "negative": [
+            "#DLC호불호",
+            "#던전반복성"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 16,
+          "neutral": 1,
+          "negative": 10,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "후반부 진행을 위한 룬 노가다의 부담과 빈약한 보상, 사망 시 재화 손실에 대해 아쉬움을 표하는 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#룬노가다"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 5,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "압도적인 규모의 오픈 월드와 치밀한 레벨 디자인, 탐험의 재미를 크게 호평하지만, 불친절한 길 찾기와 잦은 낙사, 후반부 맵 구성을 불편해하는 의견도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#오픈월드탐험",
+            "#레벨디자인"
+          ],
+          "negative": [
+            "#길찾기난해",
+            "#낙사위험"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 36,
+          "neutral": 2,
+          "negative": 23,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "깊이 있고 장엄한 다크 판타지 세계관과 매력적인 캐릭터를 좋게 평가하지만, 파편화된 서사 구조 탓에 내용을 이해하기 어렵다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한세계관",
+            "#매력적인서사"
+          ],
+          "negative": [
+            "#파편화된스토리"
+          ]
+        },
+        "n": 22,
+        "counts": {
+          "positive": 16,
+          "neutral": 1,
+          "negative": 5,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "웅장하고 아름다운 배경 풍경과 개성 넘치는 보스·맵 아트를 크게 칭찬해요.",
+        "tags": {
+          "positive": [
+            "#아름다운풍경",
+            "#개성있는디자인"
+          ],
+          "negative": []
+        },
+        "n": 24,
+        "counts": {
+          "positive": 22,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "웅장한 OST와 몰입감 있는 특유의 분위기를 호평하는 의견과 어둡고 음침한 분위기가 무섭거나 우울하게 느껴진다는 의견이 함께 있어요.",
+        "tags": {
+          "positive": [
+            "#특유의분위기"
+          ],
+          "negative": [
+            "#음침한공포감"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 5,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "준수한 구동을 언급하는 리뷰도 있으나, 프리징과 튕김 현상, 세이브 파일 손상 및 울트라와이드·고주사율 미지원 등 기술적 결함을 지적하는 반응이 많아요.",
+        "tags": {
+          "positive": [
+            "#원활한구동"
+          ],
+          "negative": [
+            "#튕김프리징",
+            "#세이브손상"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 13,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "퀘스트 진행 방향이나 시스템 설명이 매우 불친절해 공략 없이는 진행이 어렵다는 불만이 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#한국어화"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#공략의존도"
+          ]
+        },
+        "n": 31,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 28,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "지인과의 협동 플레이나 핏자국 등 비동기 요소는 재미있지만, 빈번한 암령 침입과 보스 처치 후 세션이 끊기는 매칭 시스템을 아쉬워하는 의견이 갈려요.",
+        "tags": {
+          "positive": [
+            "#협동플레이"
+          ],
+          "negative": [
+            "#강제침입",
+            "#멀티연결제한"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 5,
+          "neutral": 1,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "핵 유저 대처 미흡과 울트라와이드 해상도 미지원 등 사후 지원에 아쉬움을 드러내는 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#핵대처미흡"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "방대한 분량과 재미 덕분에 정가가 아깝지 않은 만족스러운 가격이라는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#가격대비만족"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 0,
+          "info": 5
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765690527,
+      "period_to": 1797153908,
+      "window_from": 1765635857,
+      "window_to": 1797171857,
+      "years_used": 1,
+      "population_count": 1432,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 2,
+        "short": false,
+        "threshold_minutes": 50160
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 9596,
+      "invalid_short": 2898,
+      "invalid_spam": 46,
+      "kept_short_with_keyword": 81,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

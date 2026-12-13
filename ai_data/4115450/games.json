@@ -1,0 +1,413 @@
+[
+  {
+    "appid": 4115450,
+    "name": "Phantom Blade Zero",
+    "headline": "치명상을 입은 검객이 남은 66일 동안 강호의 음모를 파헤치는 다크 무협 액션 RPG",
+    "description": "살인의 누명을 쓰고 심장에 치명상을 입은 검객이 되어, 죽음의 도주 속에서 무림의 거대한 음모와 진실을 쫓는 게임이에요. 서른여 종의 주무기와 스무여 개의 환영 무기를 조합해 빠른 공격과 회피, 반격이 맞물리는 무협 액션을 펼쳐요. 무협 영화의 클래식 요소와 스팀펑크가 결합된 독특한 '쿵푸펑크' 세계관 속에서 얽히고설킨 비밀을 밝혀내요.",
+    "collected_at": 1797169186,
+    "steam_score": {
+      "korean": {
+        "positive": 1185,
+        "negative": 138,
+        "total": 1323,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 258764,
+        "negative": 10330,
+        "total": 269094,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "화려한 무협 액션과 다양한 무기를 활용한 공방·패링의 재미를 높이 평가하는 의견이 많지만, 가벼운 타격감과 다대일 보스전을 아쉬워하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#무협액션",
+            "#패링공방"
+          ],
+          "negative": [
+            "#타격감",
+            "#다대일보스전"
+          ]
+        },
+        "n": 335,
+        "counts": {
+          "positive": 263,
+          "neutral": 10,
+          "negative": 62,
+          "info": 24
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "사망 패널티가 없고 잡몹이 리스폰되지 않아 탐험 피로도가 적으며 자유로운 무기·장신구 조합이 가능하다는 점이 호평받지만, 긴장감 저하나 조건부 퀘스트 실패 시스템을 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#비리젠시스템",
+            "#사망패널티없음"
+          ],
+          "negative": [
+            "#퀘스트실패조건",
+            "#리스폰부재"
+          ]
+        },
+        "n": 31,
+        "counts": {
+          "positive": 25,
+          "neutral": 0,
+          "negative": 6,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "난이도 선택이 가능하고 패링·회피 판정이 후해 소울류 초보자도 즐길 수 있다는 긍정적 평가와, 후반부 주인공이 지나치게 강해져 보스전 긴장감이 떨어진다는 아쉬움이 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#난이도조절",
+            "#적당한난이도"
+          ],
+          "negative": [
+            "#후반밸런스붕괴",
+            "#초반진입장벽"
+          ]
+        },
+        "n": 49,
+        "counts": {
+          "positive": 28,
+          "neutral": 0,
+          "negative": 21,
+          "info": 51
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "다양한 무기를 두루 활용할 수 있다는 의견도 일부 있으나, 특정 사기 무기와 후반 빌드로 인해 밸런스가 무너지거나 일부 무기의 성능이 떨어진다는 지적이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#무기성능편차",
+            "#후반빌드쏠림"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 9,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "약 50여 종의 고유 모션 무기와 개성 있는 보스전, 긴 플레이타임 등 방대한 볼륨을 만족스러워하는 리뷰가 많지만, 후반부 극장 파트나 반복되는 잡몹 구성을 아쉬워하는 목소리도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#다채로운무기"
+          ],
+          "negative": [
+            "#후반극장파트",
+            "#반복잡몹"
+          ]
+        },
+        "n": 79,
+        "counts": {
+          "positive": 66,
+          "neutral": 0,
+          "negative": 13,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "강화 초기화 비용 부담이 적어 여러 무기를 자유롭게 시험해 볼 수 있다는 점이 좋은 반응을 얻는 반면, 주요 무기 해금이 후반부에 몰려 있고 진행에 따라 놓치는 퀘스트가 생기는 점이 아쉽다는 평도 있어요.",
+        "tags": {
+          "positive": [
+            "#강화초기화",
+            "#성장체감"
+          ],
+          "negative": [
+            "#후반무기해금",
+            "#놓치는퀘스트"
+          ]
+        },
+        "n": 45,
+        "counts": {
+          "positive": 23,
+          "neutral": 3,
+          "negative": 19,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "숨겨진 루트와 보스를 찾는 탐험의 재미를 좋게 보는 시각도 있지만, 복잡하게 꼬인 동선과 불편한 길찾기 때문에 스트레스를 호소하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#숨겨진요소",
+            "#탐험의재미"
+          ],
+          "negative": [
+            "#불편한길찾기",
+            "#복잡한동선"
+          ]
+        },
+        "n": 95,
+        "counts": {
+          "positive": 35,
+          "neutral": 4,
+          "negative": 56,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "무협 특유의 낭만과 후반부 연출에 몰입했다는 반응과, 생소한 무협 용어와 파편화된 스토리텔링 때문에 내용을 이해하기 어렵다는 평가가 팽팽하게 맞서요.",
+        "tags": {
+          "positive": [
+            "#무협낭만",
+            "#후반부연출"
+          ],
+          "negative": [
+            "#파편화된전개",
+            "#난해한용어"
+          ]
+        },
+        "n": 127,
+        "counts": {
+          "positive": 54,
+          "neutral": 18,
+          "negative": 55,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "중국 무협풍 배경과 무기별 처형 모션, 시네마틱 연출을 호평하는 의견이 많지만, 일부 컷신 품질 편차와 캐릭터 디자인·그래픽의 이질감을 지적하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#무협풍배경",
+            "#처형모션"
+          ],
+          "negative": [
+            "#컷신품질편차",
+            "#그래픽이질감"
+          ]
+        },
+        "n": 90,
+        "counts": {
+          "positive": 64,
+          "neutral": 3,
+          "negative": 23,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "전통 악기와 록·일렉을 결합한 OST와 설정 조절 후의 패링·타격 효과음이 몰입감을 높여준다는 평가가 주를 이루며, 일부 구간의 연극 음성이나 초기 타격음을 아쉽게 보는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#퓨전OST",
+            "#패링효과음"
+          ],
+          "negative": [
+            "#초기타격음",
+            "#연극음성"
+          ]
+        },
+        "n": 42,
+        "counts": {
+          "positive": 31,
+          "neutral": 2,
+          "negative": 9,
+          "info": 12
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "패스트레이싱 환경에서도 준수한 최적화를 보여준다는 일부 호평과 달리, 프레임 드랍·스터터링과 지형 끼임·그래픽 버그를 겪었다는 부정적 의견이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#최적화양호"
+          ],
+          "negative": [
+            "#지형끼임버그",
+            "#프레임드랍"
+          ]
+        },
+        "n": 85,
+        "counts": {
+          "positive": 16,
+          "neutral": 6,
+          "negative": 63,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "보스전 페이즈 저장과 화톳불 통합 기능 등 편의 시스템을 칭찬하는 리뷰도 있으나, 높낮이 구분이 어려운 지도와 컷신 스킵 불가, 전투 시 낮은 가독성을 비판하는 의견이 크게 우세해요.",
+        "tags": {
+          "positive": [
+            "#페이즈저장",
+            "#화톳불편의성"
+          ],
+          "negative": [
+            "#불편한지도",
+            "#컷신스킵불가"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 12,
+          "neutral": 2,
+          "negative": 47,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "출시 이후 빠른 패치로 타격음과 최적화를 개선해 나가는 개발사의 피드백 반영을 긍정적으로 본 리뷰와, 일부 버그가 여전히 수정되지 않았다고 지적한 리뷰가 함께 있어요.",
+        "tags": {
+          "positive": [
+            "#빠른패치반영"
+          ],
+          "negative": [
+            "#미수정버그"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "방대한 분량과 액션 퀄리티를 고려할 때 69,800원 정가가 충분히 돈값을 한다는 평가가 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#정가만족",
+            "#높은볼륨대비가성비"
+          ],
+          "negative": [
+            "#정가부담"
+          ]
+        },
+        "n": 33,
+        "counts": {
+          "positive": 29,
+          "neutral": 0,
+          "negative": 4,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1793243257,
+      "period_to": 1797153489,
+      "window_from": 1765633186,
+      "window_to": 1797169186,
+      "years_used": 1,
+      "population_count": 1165,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 11,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": true,
+        "threshold_minutes": 7740
+      },
+      "refunded": {
+        "count": 20,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 1323,
+      "invalid_short": 156,
+      "invalid_spam": 2,
+      "kept_short_with_keyword": 4,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
