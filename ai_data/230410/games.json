@@ -1,0 +1,409 @@
+[
+  {
+    "appid": 230410,
+    "name": "Warframe",
+    "headline": "바이오메탈 수트 워프레임을 입고 성계를 누비는 온라인 3인칭 액션 RPG",
+    "description": "플레이어는 로터스의 안내를 받는 전사 텐노가 되어 성계 곳곳의 적 세력과 맞서 싸워요. 파쿠르와 우주선을 활용해 오픈 월드와 함선전을 탐험하며, 40종 이상의 워프레임과 다양한 무기를 수집하고 꾸며 나만의 스타일을 완성할 수 있어요.",
+    "collected_at": 1797178591,
+    "steam_score": {
+      "korean": {
+        "positive": 10048,
+        "negative": 1330,
+        "total": 11378,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 605563,
+        "negative": 86511,
+        "total": 692074,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "빠른 파쿠르 기동성과 시원하게 적을 쓸어버리는 타격감을 호평하는 의견이 많지만, 붕 뜨는 조작감이나 과도한 속도감을 아쉬워하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#파쿠르기동성",
+            "#시원한액션"
+          ],
+          "negative": [
+            "#과도한속도감",
+            "#조작이질감"
+          ]
+        },
+        "n": 55,
+        "counts": {
+          "positive": 46,
+          "neutral": 0,
+          "negative": 9,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "수백 가지 모드를 조합해 자신만의 무기와 캐릭터 빌드를 연구하는 재미를 높게 평가하는 한편, 방대하고 복잡한 시스템에 입문이 어렵다는 지적도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#모딩빌드연구",
+            "#커스터마이징자유도"
+          ],
+          "negative": [
+            "#복잡한시스템",
+            "#초반입문장벽"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 16,
+          "neutral": 0,
+          "negative": 11,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "적절한 난이도 분포를 좋게 본 리뷰가 있는 반면, 초반 구간의 높은 장벽과 강한 적에 대한 스트레스를 토로하는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#초반난이도장벽",
+            "#적강도스트레스"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 5,
+          "info": 13
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "특정 주류 세팅 외에도 다양한 워프레임과 무기로 미션을 깰 수 있다는 점을 긍정적으로 보지만, 천장 없는 확률 파밍과 딜캡 구조를 비판하는 의견이 조금 더 많아요.",
+        "tags": {
+          "positive": [
+            "#다양한빌드활용"
+          ],
+          "negative": [
+            "#확률파밍구조",
+            "#딜캡밸런스"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "오랜 서비스 기간 동안 누적된 방대한 볼륨과 다양한 무기·모드를 반기는 리뷰가 많으나, 반복적인 숙제와 얕은 깊이를 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#다양한무기캐릭터"
+          ],
+          "negative": [
+            "#반복적인숙제",
+            "#얕은콘텐츠깊이"
+          ]
+        },
+        "n": 93,
+        "counts": {
+          "positive": 60,
+          "neutral": 6,
+          "negative": 27,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "시간을 들여 장비를 모으고 성장하는 성취감을 좋아하는 유저도 있지만, 과도한 파밍 노가다와 긴 아이템 제작 대기 시간에 피로감을 호소하는 의견이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#수집성취감",
+            "#비시즌제성장"
+          ],
+          "negative": [
+            "#과도한노가다",
+            "#긴제작시간"
+          ]
+        },
+        "n": 88,
+        "counts": {
+          "positive": 25,
+          "neutral": 10,
+          "negative": 53,
+          "info": 23
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "외계 행성의 볼거리를 긍정적으로 본 리뷰도 있지만, 복잡한 길찾기와 맵 돌려쓰기를 아쉬워하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#복잡한길찾기"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "독특한 우주 세계관과 강렬한 시네마틱 서사 연출을 호평하는 리뷰가 많지만, 고유명사가 많고 설명이 불친절해 이해하기 어렵다는 불만도 있어요.",
+        "tags": {
+          "positive": [
+            "#시네마틱서사",
+            "#독특한세계관"
+          ],
+          "negative": [
+            "#불친절한전개",
+            "#난해한고유명사"
+          ]
+        },
+        "n": 34,
+        "counts": {
+          "positive": 22,
+          "neutral": 2,
+          "negative": 10,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "개성 넘치는 워프레임·무기 디자인과 훌륭한 그래픽·이펙트를 칭찬하는 의견이 주를 이루며, 일부 기괴한 외형이나 과하게 현란한 화면에 호불호가 갈려요.",
+        "tags": {
+          "positive": [
+            "#개성있는디자인",
+            "#화려한그래픽"
+          ],
+          "negative": [
+            "#외형호불호",
+            "#현란한이펙트"
+          ]
+        },
+        "n": 38,
+        "counts": {
+          "positive": 29,
+          "neutral": 0,
+          "negative": 9,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양에서도 원활하게 돌아가는 뛰어난 최적화를 호평하는 리뷰와 진행 불가 버그 및 해외 호스트 네트워크 지연을 지적하는 리뷰가 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#뛰어난최적화",
+            "#저사양구동"
+          ],
+          "negative": [
+            "#진행불가버그",
+            "#네트워크핑지연"
+          ]
+        },
+        "n": 28,
+        "counts": {
+          "positive": 12,
+          "neutral": 3,
+          "negative": 13,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "최근 편의성 개편을 긍정적으로 본 소수의 의견이 있으나, 불친절한 가이드와 비직관적인 인터페이스 및 불편한 인게임 거래 방식을 지적하는 리뷰가 압도적으로 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#불친절한가이드",
+            "#불편한거래시스템"
+          ]
+        },
+        "n": 58,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 55,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "뉴비를 잘 도와주는 친절한 고인물 문화와 협동 플레이를 좋게 보는 리뷰가 많지만, 국내 유저 부족과 외국 서버 매칭·잠수 유저 문제를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#친절한고인물",
+            "#협동플레이"
+          ],
+          "negative": [
+            "#국내유저부족",
+            "#매칭지연잠수"
+          ]
+        },
+        "n": 31,
+        "counts": {
+          "positive": 18,
+          "neutral": 2,
+          "negative": 11,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "10년 넘게 이어지는 꾸준한 콘텐츠 업데이트와 유저 소통을 긍정적으로 평가하는 의견이 많으나, 계정 제재 운영과 너프 패치 방식에 불만을 드러내는 리뷰도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#꾸준한업데이트",
+            "#유저친화패치"
+          ],
+          "negative": [
+            "#계정제재운영",
+            "#일방적너프패치"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 21,
+          "neutral": 0,
+          "negative": 16,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "무과금으로도 대부분의 장비와 콘텐츠를 즐길 수 있고 유료 재화 거래가 가능한 혜자 구조를 호평하는 리뷰가 대다수이며, 장비 슬롯 구매나 제작 시간 단축 과금을 아쉬워하는 의견이 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#무과금플레이",
+            "#유료재화거래"
+          ],
+          "negative": [
+            "#장비슬롯과금",
+            "#제작시간단축"
+          ]
+        },
+        "n": 52,
+        "counts": {
+          "positive": 43,
+          "neutral": 0,
+          "negative": 9,
+          "info": 15
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1734181702,
+      "period_to": 1797161280,
+      "window_from": 1734106591,
+      "window_to": 1797178591,
+      "years_used": 2,
+      "population_count": 644,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 6,
+        "short": false,
+        "threshold_minutes": 343860
+      },
+      "refunded": {
+        "count": 0,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 11378,
+      "invalid_short": 2728,
+      "invalid_spam": 40,
+      "kept_short_with_keyword": 121,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "appid": 268910,
+    "name": "Cuphead",
+    "headline": "1930년대 카툰풍 애니메이션 감성으로 빚어낸 보스전 중심의 정통파 횡스크롤 액션 게임",
+    "description": "수작업 셀 애니메이션과 수채화 배경, 독자적인 재즈 레코딩을 활용해 고전 애니메이션의 분위기를 구현한 세계로 떠나요. 1인용 또는 2인용 로컬 협동 모드에서 Cuphead나 Mugman이 되어 악마에 대한 복수의 여정을 펼쳐요. 새로운 무기와 강력한 필살기를 획득하고 숨겨진 비밀을 밝혀내며 다채로운 보스들과 맞서 싸워요.",
+    "collected_at": 1797172426,
+    "steam_score": {
+      "korean": {
+        "positive": 3427,
+        "negative": 205,
+        "total": 3632,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 217027,
+        "negative": 8731,
+        "total": 225758,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "개성 있는 보스 패턴을 읽고 파훼하는 재미와 패링 손맛이 뛰어나다는 호평이 많지만, 일부 공중전이나 킹 다이스 보스, 시점 이동 및 판정에 불합리함을 느끼는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#보스패턴",
+            "#패링손맛"
+          ],
+          "negative": [
+            "#공중전",
+            "#억까판정"
+          ]
+        },
+        "n": 50,
+        "counts": {
+          "positive": 32,
+          "neutral": 1,
+          "negative": 17,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "보스전 스테이지가 분리되어 재도전 피로감이 적고 장비 조합이 좋다는 의견이 있으며, 무기 간 차별성이 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "어렵지만 도전하고 클리어했을 때 성취감과 도파민이 크다는 긍정적 평가가 주를 이루지만, 난이도가 너무 높아 초보자가 즐기기 힘들고 난이도 조절이 필요하다는 불만도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#클리어성취감",
+            "#도전정신"
+          ],
+          "negative": [
+            "#과도한난이도",
+            "#난이도조절"
+          ]
+        },
+        "n": 107,
+        "counts": {
+          "positive": 71,
+          "neutral": 5,
+          "negative": 31,
+          "info": 179
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "미스 챌리스 캐릭터의 성능이 지나치게 좋고 발판 생성 등 운 요소가 심하다는 부정적인 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#운빨요소",
+            "#캐릭터밸런스"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 4,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 스테이지와 개성 있는 보스, DLC 구성이 알차다는 의견과 전체적인 플레이 타임과 분량이 짧아 아쉽다는 의견이 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#보스구성",
+            "#DLC분량"
+          ],
+          "negative": [
+            "#짧은분량"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 6,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "스테이지당 플레이 시간이 짧아 불쾌함이 적고 영혼계약서와 상점 구매로 성취감을 느낀다는 의견이 있는 반면, 보스전 패배 시 리셋되는 점을 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "컵헤드 형제 캐릭터와 고전 감성의 스토리 연출을 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 3,
+          "neutral": 1,
+          "negative": 0,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "1930년대 고전 애니메이션을 연상시키는 수려한 카툰풍 아트와 귀여운 캐릭터 디자인에 대한 호평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#고전애니감성",
+            "#캐릭터디자인"
+          ],
+          "negative": []
+        },
+        "n": 115,
+        "counts": {
+          "positive": 113,
+          "neutral": 0,
+          "negative": 2,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "고전 카툰 분위기와 완벽하게 어우러지는 신나는 재즈 사운드트랙과 효과음이 몰입감을 높여준다는 호평이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#재즈OST",
+            "#고전효과음"
+          ],
+          "negative": []
+        },
+        "n": 25,
+        "counts": {
+          "positive": 25,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "일부 맵의 텍스처 탈락 버그와 컨트롤러 인식 및 오버레이 오류를 지적하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#컨트롤러오류"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "진행도 표시와 빠른 재도전 시스템이 좋다는 의견과 전경 오브젝트가 탄막을 가리고 한국어 지원 안내가 불친절하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#시인성저하"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 3,
+          "neutral": 2,
+          "negative": 3,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구와 함께 서로 살려주며 웃고 떠드는 2인 코옵 플레이가 매우 재미있다는 호평이 많지만, 패턴 파악이 어려워지거나 온라인 연동이 불편하다는 아쉬움도 있어요.",
+        "tags": {
+          "positive": [
+            "#2인코옵",
+            "#친구접대용"
+          ],
+          "negative": [
+            "#협동난이도"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 4,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "저렴한 가격과 DLC의 구매 가치가 충분하다는 의견이 있는 반면, 가격이 비싸고 돈이 아깝다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#DLC가치"
+          ],
+          "negative": [
+            "#가격부담"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1703041714,
+      "period_to": 1796997991,
+      "window_from": 1702564426,
+      "window_to": 1797172426,
+      "years_used": 3,
+      "population_count": 685,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 26,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 8,
+        "short": true,
+        "threshold_minutes": 10080
+      },
+      "refunded": {
+        "count": 28,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 10,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 3631,
+      "invalid_short": 659,
+      "invalid_spam": 5,
+      "kept_short_with_keyword": 63,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

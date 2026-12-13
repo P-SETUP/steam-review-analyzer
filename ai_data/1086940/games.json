@@ -1,0 +1,392 @@
+[
+  {
+    "appid": 1086940,
+    "name": "Baldur's Gate 3",
+    "headline": "던전 앤 드래곤 세계관 속에서 마인드 플레이어 기생체와 일행의 운명을 그려 나가는 파티 기반 턴제 RPG",
+    "description": "포가튼 렐름을 배경으로 머릿속에 심어진 기생체의 힘에 저항하거나 타락을 받아들이며 일행과 함께 모험을 떠나요. 12개의 직업과 11개의 종족으로 캐릭터를 만들거나 7명의 오리진 영웅을 선택해 세계를 자유롭게 탐사하고 관계를 맺어요. D&D 5판 규칙 기반의 턴제 전투에서 환경과 상호 작용하며 전략을 펼치고 최대 4명의 온라인 멀티플레이도 함께해요.",
+    "collected_at": 1797176740,
+    "steam_score": {
+      "korean": {
+        "positive": 16547,
+        "negative": 498,
+        "total": 17045,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 849322,
+        "negative": 27996,
+        "total": 877318,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "지형과 원소 상호 작용을 활용하는 다채로운 턴제 전투를 호평하지만, 불편한 시점과 조작감 및 느린 전투 템포를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#턴제전투",
+            "#지형상호작용"
+          ],
+          "negative": [
+            "#불편한시점",
+            "#조작감"
+          ]
+        },
+        "n": 49,
+        "counts": {
+          "positive": 27,
+          "neutral": 1,
+          "negative": 21,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "TRPG 감성을 살린 높은 자유도와 다양한 선택지, 전략 구상의 재미를 크게 호평하며, 방대한 D&D 규칙 이해와 긴 휴식 시스템을 복잡하고 피곤하게 느끼는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#높은자유도",
+            "#선택지다양성"
+          ],
+          "negative": [
+            "#규칙복잡도",
+            "#긴휴식시스템"
+          ]
+        },
+        "n": 57,
+        "counts": {
+          "positive": 45,
+          "neutral": 3,
+          "negative": 9,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "기믹을 활용해 어려운 전투를 돌파하는 성취감과 명예 모드 도전의 재미를 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#명예모드",
+            "#전투성취감"
+          ],
+          "negative": []
+        },
+        "n": 5,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 0,
+          "info": 12
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다회차를 거듭해도 새로운 요소가 나오는 방대한 볼륨과 즐길 거리를 크게 호평하지만, 후반부 막의 수많은 퀘스트와 지루함을 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#다회차요소"
+          ],
+          "negative": [
+            "#후반부퀘스트",
+            "#후반부루즈함"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 43,
+          "neutral": 2,
+          "negative": 16,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "캐릭터 육성과 성장 체감을 긍정적으로 본 리뷰가 있는 반면, 초반 진행 속도가 느리고 성장 구조가 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#캐릭터육성"
+          ],
+          "negative": [
+            "#느린진행속도"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "밀도 높은 필드를 탐험하는 즐거움을 긍정적으로 보는 의견과 복잡한 길찾기 및 이동 동선을 불편해하는 의견이 함께 있어요.",
+        "tags": {
+          "positive": [
+            "#탐험의재미"
+          ],
+          "negative": [
+            "#길찾기불편"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "선택에 따라 달라지는 몰입감 높은 서사와 매력적인 동료 캐릭터들을 크게 호평하지만, 일부 설정이나 선형적인 큰 줄기 및 얽히는 퀘스트 순서를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#몰입감높은서사",
+            "#동료캐릭터"
+          ],
+          "negative": [
+            "#선형적전개",
+            "#퀘스트혼선"
+          ]
+        },
+        "n": 77,
+        "counts": {
+          "positive": 63,
+          "neutral": 0,
+          "negative": 14,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "뛰어난 3D 그래픽 품질과 스토리 몰입을 돕는 풍부한 컷신 연출을 호평하는 반면, 일부 종족과 캐릭터 외모에 거부감을 표하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#컷신연출",
+            "#그래픽품질"
+          ],
+          "negative": [
+            "#캐릭터외모"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 19,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "웅장한 배경음악과 성우들의 실감 나는 더빙 연기, 어두운 분위기를 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#배경음악",
+            "#성우더빙"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "진행을 방해하는 각종 버그와 튕김 현상, 높은 사양 요구 및 긴 로딩을 아쉬워하는 의견이 주를 이루며, 최적화가 준수하다는 소수 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#잦은버그",
+            "#튕김현상"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 2,
+          "neutral": 2,
+          "negative": 20,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "불친절한 튜토리얼과 직관성이 떨어지는 인터페이스, 번거로운 인벤토리 정리를 아쉬워하는 의견이 많으며, 모드 적용이 편리하다는 소수 긍정 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#불친절한튜토리얼",
+            "#불편한UI"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 15,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 함께 예측 불가능한 상황을 만들며 즐기는 온라인 멀티플레이를 크게 호평하며, 대화 진행을 함께 보기 번거롭다는 소수 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#협동멀티플레이"
+          ],
+          "negative": []
+        },
+        "n": 14,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "무료 서브 클래스 추가를 긍정적으로 본 리뷰가 있는 반면, 장기화된 버그와 DLC 미출시를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#DLC미출시"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "방대한 플레이 타임과 콘텐츠 덕분에 정가로 구매해도 돈값이 아깝지 않은 뛰어난 가성비를 갖췄다는 호평이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#돈값하는게임"
+          ],
+          "negative": []
+        },
+        "n": 26,
+        "counts": {
+          "positive": 24,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765703674,
+      "period_to": 1797127023,
+      "window_from": 1765640740,
+      "window_to": 1797176740,
+      "years_used": 1,
+      "population_count": 1389,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": false,
+        "threshold_minutes": 57660
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 10612,
+      "invalid_short": 2535,
+      "invalid_spam": 29,
+      "kept_short_with_keyword": 41,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

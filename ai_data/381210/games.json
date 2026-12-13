@@ -1,0 +1,391 @@
+[
+  {
+    "appid": 381210,
+    "name": "Dead by Daylight",
+    "headline": "살인마 한 명과 생존자 네 명이 맞서는 비대칭 멀티플레이어 공포 액션 게임",
+    "description": "악의 영역에 갇힌 네 명의 생존자가 3인칭 시야로 협력하거나 홀로 움직이며 살인마를 피해 도살장에서 탈출하는 게임이에요. 반대로 1인칭 시야의 살인마가 되어 각자의 독특한 능력으로 생존자를 사냥할 수도 있어요. 매 판 무작위로 생성되는 환경과 차별화된 캐릭터 능력을 활용해 긴장감 넘치는 수싸움을 벌여요.",
+    "collected_at": 1797174559,
+    "steam_score": {
+      "korean": {
+        "positive": 17934,
+        "negative": 6610,
+        "total": 24544,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 748235,
+        "negative": 211868,
+        "total": 960103,
+        "desc": "Mostly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "살인마를 따돌리고 어그로를 끄는 수싸움의 쾌감과 능력 설계를 호평하는 반응이 많지만, 투사체 조작의 어려움이나 화면 멀미를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#수싸움쾌감",
+            "#살인마어그로"
+          ],
+          "negative": [
+            "#투사체조작"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 4,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "퍽 조합과 독특한 게임성을 긍정적으로 본 리뷰가 있는 반면, 터널링·지렁이 플레이나 발전기 스킬체크 등의 시스템을 답답해하는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#터널링지렁이",
+            "#스킬체크"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 4,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "맵과 스킬, 퍽 등 익혀야 할 요소가 많아 초보자가 적응하기 어렵다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#높은진입장벽",
+            "#뉴비적응난이도"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 8,
+          "info": 28
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "특정 살인마의 과도한 성능과 너프 요구, 생존자 편향 및 솔큐와 다인큐 간 격차 등 밸런스가 무너졌다는 불만이 지배적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#살인마밸런스",
+            "#솔큐다인큐격차"
+          ]
+        },
+        "n": 83,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 81,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "2대8 모드와 다양한 호러 콜라보, 캐릭터 스킨 등 즐길 거리에 대한 호평이 많지만, 일부 이벤트의 완성도와 살인마 개성 부족을 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#2대8모드",
+            "#호러콜라보"
+          ],
+          "negative": [
+            "#이벤트완성도",
+            "#살인마개성"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 14,
+          "neutral": 1,
+          "negative": 8,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "퍽 해금을 위한 블러드포인트 수집과 캐릭터 환생 과정의 반복 노가다가 지나치게 피로하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#블러드포인트노가다",
+            "#환생시스템"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 0,
+          "neutral": 1,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "판자 배치 불균형과 한국 맵의 성의 없는 제작을 비판하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#판자배치",
+            "#한국맵퀄리티"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "개성 있는 살인마와 캐릭터 디자인을 호평하는 리뷰가 있는 한편, 과도한 잔혹성과 일부 캐릭터 모델링을 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#캐릭터디자인"
+          ],
+          "negative": [
+            "#과도한잔혹성"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "살인마 접근 시 들리는 심장 소리와 긴장감 넘치는 공포 분위기가 쫄깃한 스릴을 준다는 호평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#심장소리",
+            "#공포스릴"
+          ],
+          "negative": []
+        },
+        "n": 16,
+        "counts": {
+          "positive": 15,
+          "neutral": 0,
+          "negative": 1,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "패치마다 발생하는 각종 버그와 게임 튕김, 높은 핑과 불안정한 서버 상태에 대한 불만이 매우 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#패치버그",
+            "#게임튕김"
+          ]
+        },
+        "n": 44,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 43,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "오라나 출구 위치 안내가 부족해 초보자에게 불친절하고, 인게임 인터페이스 변화와 오역·미번역이 아쉽다는 의견이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#뉴비불친절",
+            "#번역오류"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 10,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 함께하는 사설방과 다인큐 플레이는 즐겁지만, 핵 유저와 고의 트롤링, 비매너 채팅, 고인물 위주 매칭으로 인한 스트레스가 크다는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#친구와사설방",
+            "#협동탈출"
+          ],
+          "negative": [
+            "#핵유저",
+            "#매칭격차"
+          ]
+        },
+        "n": 132,
+        "counts": {
+          "positive": 13,
+          "neutral": 8,
+          "negative": 111,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "꾸준한 업데이트를 긍정적으로 보는 시각도 일부 있으나, 핵·버그 방치와 유저 피드백을 외면하는 운영진의 패치 방향에 대한 비판이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#꾸준한업데이트"
+          ],
+          "negative": [
+            "#핵버그방치",
+            "#소통부재"
+          ]
+        },
+        "n": 58,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 54,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "할인가에 본편만 구매하면 가성비가 좋다는 의견도 있지만, 필수 퍽을 얻기 위해 수많은 유료 DLC와 콜라보 캐릭터를 구매해야 하는 과금 구조가 부담스럽다는 의견이 조금 더 많아요.",
+        "tags": {
+          "positive": [
+            "#본편할인가성비"
+          ],
+          "negative": [
+            "#DLC과금유도",
+            "#유료퍽해금"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 7,
+          "info": 3
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765643694,
+      "period_to": 1797001132,
+      "window_from": 1765638559,
+      "window_to": 1797174559,
+      "years_used": 1,
+      "population_count": 1278,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": false,
+        "threshold_minutes": 189000
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 8,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 19497,
+      "invalid_short": 5320,
+      "invalid_spam": 31,
+      "kept_short_with_keyword": 167,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
