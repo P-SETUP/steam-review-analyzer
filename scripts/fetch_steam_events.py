@@ -1,4 +1,4 @@
-"""Steam 공지(이벤트)를 받아 backend/data/steam_events/{app_id}.json에 저장한다.
+"""Steam 공지(이벤트)를 받아 backend/catalog/steam_events/{app_id}.json에 저장한다 (git에 올려 팀이 같은 스냅샷을 쓴다).
 
 기준 업데이트 날짜(reference_update)를 고르는 재료다. 고르는 규칙은 backend/pipeline/reference_update.py.
 
@@ -25,7 +25,7 @@ try:  # python.org 설치본은 시스템 인증서를 못 찾는 경우가 있�
 except ImportError:
     SSL_CONTEXT = None
 
-OUT_DIR = Path(__file__).resolve().parent.parent / "backend" / "data" / "steam_events"
+OUT_DIR = Path(__file__).resolve().parent.parent / "backend" / "catalog" / "steam_events"
 URL = "https://store.steampowered.com/events/ajaxgetpartnereventspageable/"
 PAGE_SIZE = 100
 MAX_PAGES = 10

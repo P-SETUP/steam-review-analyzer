@@ -24,7 +24,7 @@ from backend.pipeline.stats import count_aspects  # noqa: E402
 
 BACKEND = REPO / "backend"
 DATA_FILE = BACKEND / "data" / "reviews_labeled.json"
-EVENTS_DIR = BACKEND / "data" / "steam_events"
+EVENTS_DIR = BACKEND / "catalog" / "steam_events"
 MOCKS_GAMES = BACKEND / "mocks" / "games"
 YEAR_SECONDS = 365 * 24 * 3600
 

@@ -28,7 +28,12 @@ uvicorn backend.main:app --reload
 
 - 기본 주소: `http://localhost:8000`, API 문서(Swagger): `http://localhost:8000/docs`
 - CORS는 `http://localhost:5173`을 허용해요. 다른 포트는 `CORS_ORIGINS="http://localhost:5173,http://localhost:3000"`처럼 지정해 주세요.
-- 지금은 항상 mock 모드예요(`DATA_MODE=mock`).
+- 기본은 mock 모드예요(`DATA_MODE=mock`): mock 게임 전부(실데이터 3개 + 테스트용 가짜 게임).
+- 실데이터 모드: `DATA_MODE=real uvicorn backend.main:app --reload`
+  - `ai_data/`에 있는 게임만 나와요(지금 1627720, 1091500, 730). 다른 app_id는 404예요.
+  - 응답 모양과 값은 mock 모드의 같은 게임과 똑같아요.
+  - 업데이트 요청은 빈 목록에서 시작하고 `backend/data/update_requests.json`에 저장돼요.
+  - `ai_data/`가 바뀌면 서버를 다시 켜 주세요(`--reload`는 .py 파일만 감시해요).
 
 ## 2. API 목록
 

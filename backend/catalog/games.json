@@ -1,0 +1,80 @@
+{
+  "1627720": {
+    "store": {
+      "name_ko": "P의 거짓",
+      "name_en": "Lies of P",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1627720/header.jpg",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 64800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 8GB RAM / RX 560 4GB, GTX 960 4GB",
+        "recommended": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 16GB RAM / RX 6500 XT 4GB, GTX 1660 6GB"
+      }
+    },
+    "published_at": "2026-12-13T11:00:00+09:00"
+  },
+  "1091500": {
+    "store": {
+      "name_ko": "사이버펑크 2077",
+      "name_en": "Cyberpunk 2077",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+      "genres": [
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 66000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64비트 / Core i7-6700, Ryzen 5 1600 / 12GB RAM / GTX 1060 6GB, RX 580 8GB / SSD 70GB",
+        "recommended": "Windows 10 64비트 / Core i7-12700, Ryzen 7 7800X3D / 16GB RAM / RTX 2060 SUPER, RX 5700 XT / SSD 70GB"
+      }
+    },
+    "published_at": "2026-12-13T11:00:00+09:00"
+  },
+  "730": {
+    "store": {
+      "name_ko": "카운터 스트라이크 2",
+      "name_en": "Counter-Strike 2",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5 750 이상 (4코어) / 8GB RAM / VRAM 1GB 이상, DirectX 11 / 85GB",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-13T11:00:00+09:00"
+  }
+}

@@ -4,7 +4,7 @@
 1. 게임마다 AI가 보내는 세 파일을 준비한다
    - 1627720, 1091500, 730: AI가 보낸 실데이터 파일 그대로 (ai_data/{app_id}, AI_GAMES)
    - 578080: 더미 실데이터(reference_v08)로 같은 모양을 만든다 (mock_lib) / 9999003~5: synthetic_games.py의 가짜 리뷰
-2. 기준 업데이트: Steam 공지 스냅샷(backend/data/steam_events)에서 가장 최근 '주요 업데이트'를 고른다 (가짜 게임은 가짜 공지)
+2. 기준 업데이트: Steam 공지 스냅샷(backend/catalog/steam_events)에서 가장 최근 '주요 업데이트'를 고른다 (가짜 게임은 가짜 공지)
 3. backend/pipeline/publish.py로 응답 파일을 만든다: game, analysis, reviews, situations
 4. 추천 후보(recommendations.json), 관리자 mock(make_mock_admin.py)
 
@@ -24,6 +24,7 @@ from backend.constants import ASPECTS, KST  # noqa: E402
 from backend.pipeline.evidence import locate  # noqa: E402
 from backend.pipeline.publish import build_game, build_not_ready, steam_score  # noqa: E402
 from backend.pipeline.reference_update import pick_major_update  # noqa: E402
+from backend.real_data import AI_DATA_DIR, load_ai_files, load_catalog  # noqa: E402
 from backend.pipeline.stats import bin_of, playtime_bins  # noqa: E402
 
 
@@ -69,65 +70,10 @@ REAL_GAMES = {
 }
 
 # ---------- AI 실데이터 게임 (AI 담당자가 보낸 세 파일 그대로, 2026-12-13 첫 전달) ----------
-# ai_data/{app_id}/ 의 games.json, reviews_stats.json, reviews_situations.json을 읽는다 (AI 담당자가 이 모양으로 올린다).
-# 상점 정보는 Steam 상점(appdetails, 한국 기준)에서 2026-12-13에 확인해 손으로 옮겼다. 정식 수집은 실데이터 모드에서.
+# ai_data/{app_id}/ 의 세 파일과 backend/catalog/games.json의 상점 정보를 읽는다.
+# 실데이터 모드(backend/real_data.py)와 같은 파일, 같은 함수를 쓰므로 두 모드의 응답이 같다.
 
-AI_DATA_DIR = MOCKS_GAMES.parents[2] / "ai_data"
-
-AI_GAMES = {
-    1627720: {
-        "store": {
-            "name_ko": "P의 거짓", "name_en": "Lies of P",
-            "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1627720/header.jpg",
-            "genres": ["액션", "어드벤처", "RPG"], "play_modes": ["싱글플레이"],
-            "price": {"is_free": False, "amount": 64800, "currency": "KRW"},
-            "korean_supported": True, "gamepad_support": True,
-            "requirements": {
-                "minimum": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 8GB RAM / RX 560 4GB, GTX 960 4GB",
-                "recommended": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 16GB RAM / RX 6500 XT 4GB, GTX 1660 6GB",
-            },
-        },
-        "published_at": "2026-12-13T11:00:00+09:00",
-    },
-    1091500: {
-        "store": {
-            "name_ko": "사이버펑크 2077", "name_en": "Cyberpunk 2077",
-            "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
-            "genres": ["RPG"], "play_modes": ["싱글플레이"],
-            "price": {"is_free": False, "amount": 66000, "currency": "KRW"},
-            "korean_supported": True, "gamepad_support": True,
-            "requirements": {
-                "minimum": "Windows 10 64비트 / Core i7-6700, Ryzen 5 1600 / 12GB RAM / GTX 1060 6GB, RX 580 8GB / SSD 70GB",
-                "recommended": "Windows 10 64비트 / Core i7-12700, Ryzen 7 7800X3D / 16GB RAM / RTX 2060 SUPER, RX 5700 XT / SSD 70GB",
-            },
-        },
-        "published_at": "2026-12-13T11:00:00+09:00",
-    },
-    730: {
-        "store": {
-            "name_ko": "카운터 스트라이크 2", "name_en": "Counter-Strike 2",
-            "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
-            "genres": ["액션", "무료 플레이"], "play_modes": ["온라인 멀티"],
-            "price": {"is_free": True, "amount": 0, "currency": "KRW"},
-            "korean_supported": True, "gamepad_support": False,
-            "requirements": {
-                "minimum": "Windows 10 / Intel Core i5 750 이상 (4코어) / 8GB RAM / VRAM 1GB 이상, DirectX 11 / 85GB",
-                "recommended": None,
-            },
-        },
-        "published_at": "2026-12-13T11:00:00+09:00",
-    },
-}
-
-
-def load_ai_files(app_id: int) -> tuple[dict, list[dict], list[dict]]:
-    """AI가 보낸 한 게임분: (games.json의 객체, reviews_stats, reviews_situations)."""
-    base = AI_DATA_DIR / str(app_id)
-
-    def read(name: str):
-        return json.loads((base / name).read_text(encoding="utf-8"))
-
-    return read("games.json")[0], read("reviews_stats.json"), read("reviews_situations.json")
+AI_GAMES = {app_id: info for app_id, info in load_catalog().items() if (AI_DATA_DIR / str(app_id)).is_dir()}
 
 # ---------- 화면 확인용 가짜 게임 (리뷰 = synthetic_games.py) ----------
 
