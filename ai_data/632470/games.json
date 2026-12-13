@@ -1,0 +1,386 @@
+[
+  {
+    "appid": 632470,
+    "name": "Disco Elysium - The Final Cut",
+    "headline": "독특한 스킬 시스템을 갖춘 형사가 되어 도시 레바숄의 사건과 삶의 의미를 파헤치는 오픈 월드 롤플레잉 게임",
+    "description": "도시 레바숄의 거리와 해안을 누비는 형사가 되어 등장인물들을 심문하고 살인 사건과 곁다리 임무를 해결해요. 24개의 스킬과 생각 캐비닛, 의상과 도구를 조합하며 협박과 아첨, 폭력부터 춤과 노래까지 전례 없는 자유도로 나만의 역할극을 펼쳐요. 완전한 영문 성우 음성과 정치 비전 퀘스트를 통해 세계관의 현실을 마주하며 자신만의 행적을 남겨요.",
+    "collected_at": 1797184299,
+    "steam_score": {
+      "korean": {
+        "positive": 1766,
+        "negative": 318,
+        "total": 2084,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 123643,
+        "negative": 9966,
+        "total": 133609,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "전투 없이 마우스로 편하게 즐기는 점을 반기는 리뷰도 있지만, 이동 속도가 느리고 상호작용이 답답하며 조작감이 불편하다는 의견이 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#전투없음"
+          ],
+          "negative": [
+            "#느린이동",
+            "#답답한상호작용"
+          ]
+        },
+        "n": 25,
+        "counts": {
+          "positive": 3,
+          "neutral": 1,
+          "negative": 21,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "내면의 인격과 스킬에 따라 달라지는 대화와 선택지, 주사위 굴림 시스템을 호평하는 리뷰가 많지만, 주요 줄거리와 결말이 정해져 있어 자유도가 아쉽다는 지적도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#다양한선택지",
+            "#내면대화"
+          ],
+          "negative": [
+            "#정해진결말",
+            "#부족한자유도"
+          ]
+        },
+        "n": 104,
+        "counts": {
+          "positive": 72,
+          "neutral": 5,
+          "negative": 27,
+          "info": 32
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 10
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "높은 성공 확률의 주사위 판정이 연달아 실패하거나 필수 진행 구간이 확률에 좌우되어 불합리하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#주사위확률",
+            "#억까판정"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 7,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "소설처럼 방대한 텍스트와 파고들 거리가 많아 즐겁다는 반응도 있으나, 지문이 지나치게 길고 많아 읽는 피로감이 크다는 아쉬움이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#파고들거리",
+            "#방대한볼륨"
+          ],
+          "negative": [
+            "#과도한텍스트",
+            "#읽기피로"
+          ]
+        },
+        "n": 42,
+        "counts": {
+          "positive": 15,
+          "neutral": 0,
+          "negative": 27,
+          "info": 29
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "탐험하며 얻는 경험치와 장비로 캐릭터를 키우는 점이 흥미롭다는 의견도 있지만, 선행 조건이나 스킬 부족으로 진행이 막히고 템포가 느리다는 반응이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#진행막힘",
+            "#느린템포"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 7,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "구석구석 탐방하고 날짜에 따라 열리는 맵 디자인이 좋다는 의견과, 맵이 좁고 이동이 불편해 활용도가 떨어진다는 의견이 함께 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "유려한 필력과 철학적인 주제, 매력적인 세계관과 캐릭터에 깊이 몰입했다는 호평이 압도적이지만, 현학적인 문체와 정치적 내용, 허무한 결말에 피로감을 느낀 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#뛰어난필력",
+            "#매력적인캐릭터"
+          ],
+          "negative": [
+            "#현학적문체",
+            "#허무한결말"
+          ]
+        },
+        "n": 269,
+        "counts": {
+          "positive": 178,
+          "neutral": 17,
+          "negative": 74,
+          "info": 75
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "거칠게 채색된 유화풍의 독창적인 아트워크와 배경 디자인이 훌륭하다는 호평이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#유화풍그래픽",
+            "#독창적아트워크"
+          ],
+          "negative": []
+        },
+        "n": 33,
+        "counts": {
+          "positive": 31,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "레바숄의 황량한 감성을 살리는 배경음악과 전 대사를 아우르는 풀 더빙 연기가 몰입감을 높여준다는 호평이 매우 많아요.",
+        "tags": {
+          "positive": [
+            "#풀더빙",
+            "#감성적OST"
+          ],
+          "negative": [
+            "#우중충한분위기"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 28,
+          "neutral": 0,
+          "negative": 4,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "낮은 사양이나 스팀덱에서도 돌아가지만, 잦은 튕김과 화면 고정·진행 불가 등 각종 버그, 문 이동 시 로딩이 잦다는 불만이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#각종버그",
+            "#잦은로딩"
+          ]
+        },
+        "n": 15,
+        "counts": {
+          "positive": 1,
+          "neutral": 2,
+          "negative": 12,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "한글화 번역팀의 노고와 한영 전환 기능을 고맙게 여기는 의견도 있지만, 제한적인 빠른 이동과 불친절한 안내, 난해한 번역체와 저장 불편을 지적하는 리뷰가 많아요.",
+        "tags": {
+          "positive": [
+            "#한글화",
+            "#한영전환"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#제한적빠른이동"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 23,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "핵심 개발진 해고와 회사 갈등으로 후속작을 기대하기 어렵게 된 개발사 운영을 비판하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#핵심개발진퇴사",
+            "#후속작무산"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 7,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "대폭 할인할 때 매우 저렴한 가격으로 즐길 수 있어 가성비가 뛰어나다는 긍정적인 평가가 많아요.",
+        "tags": {
+          "positive": [
+            "#할인가성비"
+          ],
+          "negative": [
+            "#원가부담"
+          ]
+        },
+        "n": 16,
+        "counts": {
+          "positive": 12,
+          "neutral": 1,
+          "negative": 3,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1702805945,
+      "period_to": 1797130792,
+      "window_from": 1702576299,
+      "window_to": 1797184299,
+      "years_used": 3,
+      "population_count": 623,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 4,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 20,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 7,
+        "short": true,
+        "threshold_minutes": 7620
+      },
+      "refunded": {
+        "count": 12,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 7,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 2084,
+      "invalid_short": 211,
+      "invalid_spam": 3,
+      "kept_short_with_keyword": 2,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

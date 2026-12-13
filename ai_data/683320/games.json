@@ -1,0 +1,393 @@
+[
+  {
+    "appid": 683320,
+    "name": "GRIS",
+    "headline": "슬픔 속에서 빛을 잃은 소녀 Gris가 색채를 되찾으며 성장하는 여정을 그린 플랫포머 어드벤처 게임",
+    "description": "고통스러운 경험으로 자신의 세계에서 길을 잃은 소녀 Gris가 되어 퇴색된 현실을 탐험해요. 위험이나 죽음이 없는 평화로운 세계 속에서 가벼운 퍼즐을 풀며 진행하고, 새로운 능력을 부여하는 옷을 얻어 갈 수 없던 길을 열어가요. 글자 대신 보편적인 아이콘과 정밀한 아트, 오리지널 사운드트랙을 통해 언어에 구애받지 않고 소녀의 정서적 성장을 경험할 수 있어요.",
+    "collected_at": 1797184487,
+    "steam_score": {
+      "korean": {
+        "positive": 1875,
+        "negative": 183,
+        "total": 2058,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 93534,
+        "negative": 3880,
+        "total": 97414,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "간단하고 직관적인 조작감을 좋게 본 리뷰도 있지만, 이동 속도가 느리고 달리기가 없으며 점프 판정이 답답해 단조롭다는 아쉽다는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#직관적조작",
+            "#진동피드백"
+          ],
+          "negative": [
+            "#느린이동속도",
+            "#점프판정"
+          ]
+        },
+        "n": 38,
+        "counts": {
+          "positive": 13,
+          "neutral": 3,
+          "negative": 22,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "색채와 함께 추가되는 다양한 퍼즐 기믹과 레벨 디자인을 호평하는 의견과, 걷기만 반복되며 게임성이 단조롭고 지루하다는 평가가 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#퍼즐기믹",
+            "#레벨디자인"
+          ],
+          "negative": [
+            "#단조로운플레이",
+            "#워킹시뮬레이터"
+          ]
+        },
+        "n": 41,
+        "counts": {
+          "positive": 19,
+          "neutral": 3,
+          "negative": 19,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "죽음이나 좌절 없이 누구나 편안하게 풀 수 있는 적당한 퍼즐 난이도가 힐링에 어울린다는 호평이 많아요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도",
+            "#죽음없는진행"
+          ],
+          "negative": [
+            "#도전요소부족",
+            "#수집난이도"
+          ]
+        },
+        "n": 41,
+        "counts": {
+          "positive": 31,
+          "neutral": 1,
+          "negative": 9,
+          "info": 66
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "부담 없이 짧게 즐기기 좋고 숨겨진 수집 요소를 찾는 재미가 알차다는 반응과, 정가 대비 전체 플레이타임과 볼륨이 너무 짧다는 아쉬움이 비슷하게 나타나고 있어요.",
+        "tags": {
+          "positive": [
+            "#숨겨진수집요소",
+            "#알찬구성"
+          ],
+          "negative": [
+            "#짧은플레이타임",
+            "#볼륨부족"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 15,
+          "neutral": 1,
+          "negative": 16,
+          "info": 47
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "새로운 능력이 해금되며 템포가 살아난다는 의견이 일부 있지만, 전반적인 진행 속도가 지나치게 느리고 원웨이 구조라 지나친 수집품을 놓치기 쉽다는 불만이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#느린진행속도",
+            "#일방통행구조"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 10,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "직관적인 동선 유도와 아름다운 맵 디자인을 칭찬하는 의견도 있으나, 한 번 지나가면 되돌아갈 수 없는 구조와 후반부 길 찾기의 번거로움을 지적하는 목소리가 더 커요.",
+        "tags": {
+          "positive": [
+            "#맵디자인",
+            "#동선유도"
+          ],
+          "negative": [
+            "#되돌아가기불가",
+            "#길찾기불편"
+          ]
+        },
+        "n": 41,
+        "counts": {
+          "positive": 15,
+          "neutral": 0,
+          "negative": 26,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "대사 없이 색감과 연출만으로 상실과 회복의 감동을 전하는 서사를 극찬하는 리뷰가 주를 이루지만, 추상적인 전개 때문에 해석 없이는 내용을 이해하기 어렵다는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#감동적인서사",
+            "#대사없는연출"
+          ],
+          "negative": [
+            "#난해한스토리",
+            "#설명부족"
+          ]
+        },
+        "n": 102,
+        "counts": {
+          "positive": 68,
+          "neutral": 5,
+          "negative": 29,
+          "info": 20
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "한 폭의 수채화 같은 아름다운 색감과 배경 그래픽, 진행에 따라 색채가 더해지는 시각적 연출에 대한 압도적인 찬사가 이어지고 있어요.",
+        "tags": {
+          "positive": [
+            "#수채화풍그래픽",
+            "#아름다운색감"
+          ],
+          "negative": [
+            "#단조로운구성",
+            "#캐릭터외형"
+          ]
+        },
+        "n": 349,
+        "counts": {
+          "positive": 338,
+          "neutral": 4,
+          "negative": 7,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "몽환적이고 웅장한 오리지널 사운드트랙과 차분한 분위기가 그래픽과 완벽하게 어우러져 깊은 여운을 준다는 호평이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#몽환적BGM",
+            "#감성적분위기"
+          ],
+          "negative": []
+        },
+        "n": 225,
+        "counts": {
+          "positive": 221,
+          "neutral": 2,
+          "negative": 2,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "버그 없이 쾌적했다는 소수의 반응도 있으나, 고프레임 환경 등에서 캐릭터가 멈추거나 무한 반복되어 진행이 막히는 버그를 겪었다는 불만이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#진행불가버그",
+            "#프레임버그"
+          ]
+        },
+        "n": 16,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 14,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "언어 장벽 없이 직관적인 안내와 엔딩 후 챕터별 재플레이 기능을 긍정적으로 보기도 하지만, 조작법이나 지형 구분이 불친절하고 컷신 스킵이나 세이브 기능이 부족하다는 비판이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#챕터재플레이",
+            "#직관적안내"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#스킵불가"
+          ]
+        },
+        "n": 47,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 34,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "뛰어난 시청각적 완성도 덕분에 제값을 한다는 평가와 함께 특히 잦고 높은 할인율로 구매할 때 가성비가 매우 뛰어나다는 긍정적인 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#높은할인율",
+            "#가격대비만족"
+          ],
+          "negative": [
+            "#정가부담",
+            "#분량대비가격"
+          ]
+        },
+        "n": 48,
+        "counts": {
+          "positive": 30,
+          "neutral": 7,
+          "negative": 11,
+          "info": 5
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1640070596,
+      "period_to": 1797112812,
+      "window_from": 1639504487,
+      "window_to": 1797184487,
+      "years_used": 5,
+      "population_count": 736,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 20,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 8,
+        "short": true,
+        "threshold_minutes": 1320
+      },
+      "refunded": {
+        "count": 12,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 8,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 2058,
+      "invalid_short": 266,
+      "invalid_spam": 4,
+      "kept_short_with_keyword": 3,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "appid": 4225980,
+    "name": "하늘의 궤적 the 2nd",
+    "headline": "사라진 소년을 찾아 결사의 음모에 맞서는 정통 스토리 RPG",
+    "description": "리벨 왕국의 정유격사가 된 에스텔이 돌연 자취를 감춘 요슈아를 찾아 여행을 떠나며 수수께끼의 결사 《몸을 먹는 뱀》의 음모에 맞서는 게임이에요. 크래프트와 S크래프트, 연계 공격인 브레이브 러시와 확장된 전술 오브먼트의 아츠를 활용해 다채로운 전술을 펼쳐요. 낚시, 카지노, 요리 같은 미니 게임과 전작 데이터 연동 요소도 함께 즐길 수 있어요.",
+    "collected_at": 1797184393,
+    "steam_score": {
+      "korean": {
+        "positive": 197,
+        "negative": 8,
+        "total": 205,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 5256,
+        "negative": 135,
+        "total": 5391,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "실시간과 턴제를 결합한 전투 시스템과 보스 기믹, 다양한 아츠와 크래프트를 활용한 전략적인 전투가 재미있다는 호평이 많지만, 후반부 반복 전투나 보스전의 불합리한 패턴에 피로감을 느끼는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#전투시스템",
+            "#보스전"
+          ],
+          "negative": [
+            "#반복전투",
+            "#보스패턴"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 20,
+          "neutral": 0,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "쿼츠와 장비를 조합해 캐릭터를 세팅하는 재미가 있다는 의견이 있는 반면, 파티 인원 제한과 고정 멤버 구성이 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#쿼츠세팅"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "전작보다 높아진 보스전과 나이트메어 난이도의 긴장감 있는 조절을 반기는 의견과, 급격한 난이도 상승과 후반 보스 패턴이 과하다는 의견이 함께 나타나요.",
+        "tags": {
+          "positive": [
+            "#나이트메어난이도",
+            "#긴장감"
+          ],
+          "negative": [
+            "#난이도밸런스",
+            "#보스패턴"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 4,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "전작보다 전투 밸런스가 정교해졌다는 의견이 있는 반면, 일부 캐릭터 너프나 전투 밸런스가 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#전투밸런스"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "전작의 두 배에 달하는 압도적인 볼륨과 늘어난 플레이어블 캐릭터를 반기는 평가가 많지만, 호위 퀘스트나 반복적인 퀘스트, 엔드 콘텐츠 부재를 아쉬워하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#압도적볼륨",
+            "#플레이어블캐릭터"
+          ],
+          "negative": [
+            "#반복퀘스트"
+          ]
+        },
+        "n": 14,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 4,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "파편과 요리 재료 수급이 개선되고 후반부 성장 쾌감이 좋다는 평가도 있지만, 후반부 강제 도보 이동 같은 플레이 타임 늘리기식 구성과 놓치기 쉬운 유격사 포인트, 부족한 자원에 불만을 표하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#성장곡선"
+          ],
+          "negative": [
+            "#분량늘리기",
+            "#유격사포인트"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "레벨 디자인이 훌륭하다는 의견과 함께, 전작의 미로와 함정 재탕, 후반부 맵 반복 이동이 아쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#맵재탕"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "전작의 떡밥을 회수하는 감동적인 전개와 매력적인 캐릭터, 생동감 있는 NPC 대사가 훌륭하다는 호평이 지배적이지만, 왕도물 특유의 유치함과 악당들의 오글거리는 연출에 호불호가 갈려요.",
+        "tags": {
+          "positive": [
+            "#감동적인스토리",
+            "#매력적인캐릭터"
+          ],
+          "negative": [
+            "#오글거리는연출",
+            "#유치한전개"
+          ]
+        },
+        "n": 51,
+        "counts": {
+          "positive": 36,
+          "neutral": 3,
+          "negative": 12,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "원작을 화려하게 재현한 그래픽과 세밀한 컷신 연출, 스킬 업그레이드 및 의상 반영 디테일이 뛰어나다는 호평이 많지만, 느린 컷신 모션 템포나 몬스터 외형을 아쉬워하는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#컷신연출",
+            "#스킬연출"
+          ],
+          "negative": [
+            "#모션템포"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 20,
+          "neutral": 1,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리메이크된 배경음악과 오프닝, 성우 더빙을 높게 평가하는 의견이 있는 반면, 스토리 진행 중 대사 더빙이 부족하다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#배경음악"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "빠른 로딩과 스팀덱에서의 원활한 구동 등 최적화가 잘 되었다는 평가가 있는 반면, 강제 종료와 재부팅 버그, 프레임 저하 문제를 겪었다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#빠른로딩"
+          ],
+          "negative": [
+            "#강제종료버그"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "배속 기능과 세세한 편의성 개선이 편리하다는 의견과 함께, 인게임 사전 부재나 건물 내부 및 보물상자 확인의 번거로움을 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#배속기능"
+          ],
+          "negative": [
+            "#파티세팅불편"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "분량과 완성도를 고려하면 제값을 한다는 의견도 있지만, 전작 리소스 재활용과 높은 정가에 부담을 느끼는 의견도 함께 있어요.",
+        "tags": {
+          "positive": [
+            "#제값하는분량"
+          ],
+          "negative": [
+            "#높은가격"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 3,
+          "neutral": 1,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 176,
+      "period_from": 1789612470,
+      "period_to": 1797086208,
+      "window_from": 1765648393,
+      "window_to": 1797184393,
+      "years_used": 1,
+      "population_count": 176,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 15,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": true
+      },
+      "top_playtime": {
+        "count": 2,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": true,
+        "threshold_minutes": 10200
+      },
+      "refunded": {
+        "count": 0,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 205,
+      "invalid_short": 29,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 0,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
