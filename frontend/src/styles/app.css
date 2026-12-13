@@ -1,0 +1,336 @@
+/* v4.css에 없는, 앱에서만 필요한 규칙. v4.css 뒤에 불러온다. */
+
+/* 머리줄의 로고와 탭이 링크(<a>)라서 v4의 button 모양을 그대로 입힌다 */
+header a.logo{color:#e3e9ef;font-weight:800;font-size:18px;letter-spacing:.02em;text-decoration:none}
+header a.logo:hover{color:#fff}
+header .tabs a{display:flex;align-items:center;height:100%;padding:0 16px;border-bottom:3px solid transparent;color:#a9b8c8;font-size:15px;font-weight:600;white-space:nowrap;text-decoration:none}
+header .tabs a:hover{color:#e3e9ef}
+header .tabs a.active{border-bottom-color:#7fbcec;color:#fff}
+@media(max-width:650px){header .tabs a{padding:0 12px;font-size:14px}}
+
+/* 선호도 창: v4.css의 .pmodal은 div 기준이라, 브라우저 기본 모달(<dialog>)이 같은 모양으로 보이게 기본 스타일을 지운다 */
+dialog.pmodal{width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;color:inherit}
+dialog.pmodal:not([open]){display:none}
+dialog.pmodal::backdrop{background:transparent}
+/* 아이콘 색은 v4.css의 .rcic 값을 쓴다(.icon의 currentColor보다 뒤에 와야 한다) */
+.pchip .icon.rcic{stroke:#a9b8c8;stroke-width:1.6}
+
+/* 추천 화면 */
+/* v4.css는 body.needpref일 때만 시작 화면(.onb)을 보인다. 앱은 선호도가 없을 때만 그리므로 늘 보이게 한다 */
+.onb{display:block}
+.onbq{font-size:14px;color:#c8d3de;margin:-8px 0 16px}
+/* 첫 방문 소개 화면(2026-12-13 FE 담당자 결정, pages/IntroScreen.tsx). v4.css의 .onb 상자 모양(테두리·배경·안쪽 여백)을 풀고
+   왼쪽에 제목 → 설명 → 버튼, 오른쪽에 게임 표지 묶음을 둔다. 표지 묶음의 폭 460px은 Steam 대표 이미지의 원래 폭이다(늘려서 흐려지지 않게).
+   제목은 두 덩어리(span)로 나눠 덩어리 안에서는 줄이 바뀌지 않는다. 왼쪽 칸이 그 폭보다 좁아지기 전(1020px)에 한 열로 바꾼다 */
+.onb.intro{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:56px;align-items:center;border:0;border-radius:0;background:none;padding:0;margin:28px 0 48px}
+.introtitle{font-size:44px;line-height:1.22;letter-spacing:-.8px;margin:0 0 18px}
+.introtitle span{display:inline-block;white-space:nowrap}
+.introdesc{max-width:470px;font-size:16px;line-height:1.75;color:#a9b8c8;margin:0 0 26px;word-break:keep-all}
+.introdesc span{display:block}
+.onb.intro .onbbtns .papply{padding:13px 28px;font-size:16px}
+.onb.intro .onbq{margin:14px 0 0}
+/* 표지는 예시 그림이다. 누를 수 없으므로 테두리·그림자·마우스 반응을 두지 않는다. 그림이 오기 전과 실패했을 때도 칸 크기는 같다 */
+.introcovers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.introcover{aspect-ratio:460/215;border-radius:12px;overflow:hidden;background:#1a2533}
+.introcover.wide{grid-column:1/-1}
+.introcover img{display:block;width:100%;height:100%;object-fit:cover}
+.introfb{display:grid;place-items:center;width:100%;height:100%;padding:0 12px;text-align:center;font-size:14px;color:#a9b8c8}
+/* 한 열: 제목 → 설명 → 버튼 → 표지 순서 그대로(글의 순서와 같다) */
+@media(max-width:1020px){.onb.intro{grid-template-columns:minmax(0,1fr);gap:30px;margin:14px 0 36px}.introcovers{max-width:460px}}
+@media(max-width:650px){.introtitle{font-size:32px;letter-spacing:-.5px;margin-bottom:14px}.introdesc{font-size:15px;margin-bottom:22px}.onb.intro{gap:26px;margin:6px 0 28px}.introcovers{max-width:none;gap:8px}.introcover{border-radius:10px}}
+@media(max-width:350px){.introtitle{font-size:27px}}
+/* 카드와 장점·주의 항목이 링크(<a>)라서 글자색과 밑줄을 지운다 */
+a.rgame,a.ovit{color:inherit;text-decoration:none}
+/* 아이콘 크기·색은 v4.css 값을 쓴다(.icon의 기본값보다 뒤에 와야 한다) */
+.rchip .icon.rcic{width:30px;height:30px;stroke:#a9b8c8;stroke-width:1.6}
+/* 첫 카드의 큰 이미지(320px)는 v4의 디자인이다. 화면 기준(v3)의 크기로 둔다 */
+@media(min-width:701px){.rres>.rgame:first-child:not(.norank) .rimg{width:250px}}
+#recTitle:focus{outline:none}
+#recTitle:focus-visible{outline:2px solid #7fbcec;outline-offset:4px;border-radius:4px}
+
+/* 게임 요약 */
+.gimgfb{display:grid;place-items:center;background:linear-gradient(135deg,#22364c,#17212d);color:#a9b8c8;font-weight:700;padding:12px;text-align:center}
+.myslot p{margin:6px 0}
+.myslot .retry{margin-top:6px}
+.mylinks{display:flex;flex-wrap:wrap;gap:6px 18px}
+/* 내 기준으로 본 평가(5단계). 카드가 링크(<a>)라서 글자색과 밑줄을 지운다. 모양은 v4.css의 .card.withdonut 값을 쓴다 */
+a.card.withdonut{color:inherit;text-decoration:none}
+.card.withdonut:hover{transform:translateY(-2px);border-color:#3a5068}
+/* 문단은 낱말 단위로 줄을 바꾼다(요소 이름·숫자가 중간에서 끊기지 않게). 띄어쓰기 없는 긴 태그는 넘치지 않게 끊는다 */
+.summary .lead,.summary .summarybody{word-break:keep-all;overflow-wrap:anywhere}
+.summarybody b.pos{color:#6fcf9f}
+.summarybody b.neg{color:#f08f84}
+/* 문단 속 해시태그: 글자일 뿐이다. 단추나 칩 모양을 주지 않는다 */
+.fittag{color:#e3e9ef;font-weight:600}
+.fitnote{margin:-4px 0 0;font-size:13px}
+/* 원 그래프 가운데 글자: 전부 보통일 때 */
+.donut .dn.neu{fill:#a9b8c8;font-size:19px}
+/* 게임 요약 보완(2026-12-13 FE 담당자)
+   1) 영어 제목 옆의 추천 순위. 글자와 마크업은 추천 목록 카드의 순위(.rrank)와 같고, 제목 줄에 맞게 크기만 줄인다.
+      점수 숫자는 여기 두지 않는다(2026-12-13 FE 담당자 결정). 좁으면 순위가 다음 줄로 내려간다 */
+.heroname{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
+.herorank{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px}
+.herorank .rrank{font-size:17px;line-height:1.4}
+.herorank .rrank.none{font-size:13px;font-weight:700;color:#a9b8c8;border:1px solid #3a5068;border-radius:999px;padding:1px 10px}
+/* 2) Steam 추천율(게임 정보 자리). 시안의 모양 그대로 */
+.steamrate{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 2px;font-size:16px;color:#e8eef4}
+.steamrate svg{width:20px;height:20px;fill:none;stroke:#66c0f4;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.steamrate b{font-size:20px;font-weight:800;margin-left:2px}
+.steamrate small{font-size:12px;color:#a9b8c8}
+/* 3) 요소 카드의 원 그래프 오른쪽: 서버 요약과 태그(시안의 .rsum·.rtags). 태그는 글자일 뿐이라 칩 모양을 주지 않는다 */
+.rsum{display:block;min-width:0;text-align:left}
+.rsumtext{display:block;font-size:16px;font-weight:700;line-height:1.65;color:#e8eef4;word-break:keep-all;overflow-wrap:anywhere}
+.rtags{display:block;margin-top:8px;font-size:13px;line-height:1.8}
+/* v4.css에 남아 있는 .rtags span(알약 모양 여백)을 지운다(시안의 .rsum .rtags span과 같음) */
+.rsum .rtags .pos,.rsum .rtags .neg,.csum .rtags .pos,.csum .rtags .neg{display:inline;margin:0 10px 0 0;padding:0;border:0;background:none;white-space:nowrap}
+.rsum .rtags .pos,.csum .rtags .pos{color:#6fcf9f}
+.rsum .rtags .neg,.csum .rtags .neg{color:#f08f84}
+/* 서버 요약이 없을 때의 안내(판정 문장과 건수 아래). 3~9건에서 요약이 보일 때의 비율 안내(.rsum 안)도 같은 모양이다 */
+.csum small.nosum,.rsum small.nosum{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.5;color:#a9b8c8;word-break:keep-all}
+.csum small.nosum svg,.rsum small.nosum svg{flex:none;width:15px;height:15px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.rsum small.nosum{margin-top:8px}
+
+/* 장단점 상세(5단계). 항목이 링크(<a>)다. 모양은 v4.css의 .pcit 값을 쓴다 */
+a.pcit,a.pcit:hover{color:inherit;text-decoration:none}
+.pcempty{margin:6px 10px 10px}
+.ovbasis{margin:14px 0 0}
+.ovempty{margin:8px 0 0}
+
+/* 요소별 평가 */
+.pickhint{margin:-16px 0 24px}
+.statcounts{font-size:15px;color:#c8d3de;margin:0 0 28px}
+.atags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 6px}
+.atag{font-size:13px;line-height:1.4;padding:3px 10px;border-radius:999px;border:1px solid #3a5068;color:#c8d3de}
+.atag.pos{border-color:rgba(111,207,159,.5);color:#6fcf9f}
+.atag.neg{border-color:rgba(240,143,132,.5);color:#f08f84}
+.laternote{margin:8px 0 0}
+/* 리뷰 더 보기: 불러오는 동안 같은 단추를 꺼진 모습으로 둔다(포커스 유지) */
+.morereviews[aria-disabled=true]{opacity:.5;cursor:default}
+
+/* 한 영역 안의 안내(불러오는 중·오류·빈 결과) */
+.areamsg{padding:28px 0;min-height:96px}
+.areamsg .amtitle{margin:0;font-size:17px;font-weight:700}
+.areamsg .amdetail{margin:4px 0 0;color:#a9b8c8;font-size:14px}
+.areamsg .retry{margin-top:12px}
+/* 짧은 요청에서 '불러오는 중'이 깜박이지 않게 0.2초 늦게 보인다 */
+.areamsg.loading{animation:appear-late 0s linear .2s both}
+@keyframes appear-late{from{visibility:hidden}to{visibility:visible}}
+
+/* 로딩·없음·오류 안내 */
+.status{padding:48px 0;text-align:center}
+.status h1{font-size:24px}
+.status p{color:#a9b8c8}
+.status .retry{margin-top:12px}
+.savewarn{background:#3b3115;color:#f3e3b3;font-size:13px;padding:8px 14px;border-radius:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 리뷰 원문의 Steam 마크업 */
+.rt-b{font-weight:700}.rt-i{font-style:italic}.rt-u{text-decoration:underline}.rt-s{text-decoration:line-through}
+.rt-h{font-weight:700;font-size:1.05em}.rt-code{font-family:ui-monospace,monospace;background:#213041;padding:0 4px;border-radius:4px}
+.rt-quote{color:#a9b8c8}
+button.spoiler{padding:0 8px;font-size:13px;border-style:dashed;color:#a9b8c8}
+.spoiler-open{background:#213041;border-radius:4px}
+mark.neutral{background:#3a4656;color:#e3e9ef;border-bottom:1px solid #a9b8c8}
+
+/* 분석 업데이트 요청 */
+.update-request{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap;margin:8px 0 0;font-size:13px;color:#a9b8c8}
+.update-request .update-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:6px 12px}
+.update-request .update-error{color:#f08f84}
+.icon{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* 요소별 평가 막대(2단계 보완 E). 긍정·보통·부정 세 칸을 실제 몫의 너비로 그린다. 칸 사이 틈과 최소 너비는 없다.
+   v4.css(화면 기준의 모양)는 그대로 두고 여기서 덮는다. 0인 칸은 SplitBar가 그리지 않으므로 처음·마지막 칸만 둥글게 한다 */
+#aspectBody .bar.vbar{gap:0}
+#aspectBody .bar.vbar:after{display:none}
+#aspectBody .bar.vbar i,#aspectBody .bar.vbar i.n{flex:none;min-width:0;border-radius:0}
+#aspectBody .bar.vbar i.u{background:#4d6076}
+#aspectBody .bar.vbar i:first-of-type{border-top-left-radius:9px;border-bottom-left-radius:9px}
+#aspectBody .bar.vbar i:last-of-type{border-top-right-radius:9px;border-bottom-right-radius:9px}
+
+/* 분석이 끝나지 않은 게임의 '이 게임 전체로 보면'은 링크가 아니다(2단계 보완 B). 링크처럼 보이지 않게 마우스 강조를 뺀다 */
+div.ovit:hover{background:none}
+/* 장점·주의 한 줄의 건수가 맞지 않을 때 그 자리에 적는 안내(2단계 보완 G) */
+.ovit .ovbad{grid-column:2/4;font-size:14px;color:#a9b8c8}
+/* 상황별 리뷰(6단계): 환불 배지, 모자람 안내, 요소 단추로 이동한 리뷰의 표시 */
+.stag.refund{background:rgba(232,207,140,.16);color:#e8cf8c}
+.situationspage .shortnote{margin-top:-6px}
+.sitreview{border-radius:8px;scroll-margin-top:90px}
+.sitreview:focus{outline:2px solid #7fbcec;outline-offset:4px}
+.sitreview:focus:not(:focus-visible){outline:2px solid rgba(127,188,236,.55)}
+/* 상세 분석(7단계). 모양은 v4.css(v3의 규칙)를 그대로 쓰고, FE 마크업이 v3와 다른 곳만 덮는다.
+   1) 표의 요소 이름은 키보드로 고를 수 있게 단추로 감쌌다. 공통 단추 모양을 빼고 v3처럼 글자로 보인다 */
+table.share td.sname button{border:0;background:none;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;border-radius:4px}
+table.share td.sname button:focus-visible{outline:2px solid #7fbcec;outline-offset:3px}
+/* 2) 정보가 없는 칸(리뷰 0건 구간, 건수가 맞지 않음)의 '—' */
+table.share td.scell.none{color:#8798aa}
+/* 3) 그래프 범례: v3는 색을 인라인으로 줬다. 선 위에 그래프와 같은 모양(긍정 ●, 부정 ■)을 얹어 색만으로 구분하지 않는다 */
+.lclegend i{position:relative}
+.lclegend i.pos{background:#6fcf9f}
+.lclegend i.neg{background:#f08f84}
+.lclegend i::after{content:'';position:absolute;left:6px;top:-3px;width:10px;height:10px}
+.lclegend i.pos::after{border-radius:50%;background:#6fcf9f}
+.lclegend i.neg::after{border-radius:2px;background:#f08f84}
+/* 4) 그래프 구간 단추는 7단계에서 키보드 초점을 받는다. v4.css는 outline:none에 옅은 채움뿐이라(대비 약 1.9:1) 테두리를 밝게 한다(독립 검토) */
+svg.lc .binhit:focus-visible rect{stroke:#7fbcec;stroke-width:2}
+/* 7단계 보완 (2026-12-13 FE 담당자 요청)
+   5) (상세 분석 보완 2에서 뺌: 그래프 위 문장은 한 문장이라 줄 나눔 규칙이 필요 없다) */
+/* 6) 표·그래프 위의 '비율의 분모' 안내 한 줄 */
+.ratiobasis{font-size:13px;line-height:1.5;margin:4px 0 8px}
+/* 7) 고른 구간의 두 비율: 그래프 밖 본문 크기 글자. 숫자는 글자색, 옆의 ●·■가 긍정·부정을 표시(범례와 같은 모양) */
+.binreadout{margin:2px 0 10px;font-size:15px;line-height:1.6;text-align:center;word-break:keep-all}
+.binreadout b{font-weight:700}
+.binreadout .brhead,.binreadout .brbody,.binreadout .brbody small{display:block}
+.binreadout .pos,.binreadout .neg{white-space:nowrap}
+.binreadout .pos::before,.binreadout .neg::before{content:'';display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:1px}
+.binreadout .pos::before{border-radius:50%;background:#6fcf9f}
+.binreadout .neg::before{border-radius:2px;background:#f08f84}
+.binreadout strong{font-size:18px;margin:0 1px 0 4px}
+.binreadout small{font-size:13px;color:#a9b8c8}
+/* 8) 가까운 두 점(예: 37%·39%)이 겹쳐도 경계가 보이게 카드 배경색 테두리. 점 위치는 그대로 */
+svg.lc .pt{stroke:#1a2533;stroke-width:2}
+/* 9) 390px: 그래프가 약 0.5배로 줄어 글자가 8~9px이 된다. 그래프 안 글자만 키운다(점·선 위치는 그대로).
+      글자와 점, 줄 사이 간격은 TrendChart에서 em으로 줬으므로 글자 크기를 따라 넓어진다 */
+/* 상세 분석 보완 2 (2026-12-13 FE 담당자 결정)
+   10) 그래프 축: 첫 줄 '짧은·중간·긴 구간'(.xl 그대로), 둘째 줄 시간 범위(.xr), 셋째 줄 평가 건수(.xn). 한 <text> 안의 tspan이라 굵기를 되돌린다 */
+svg.lc .xr{font-size:12.5px;font-weight:400;fill:#a9b8c8}
+svg.lc .xn{font-weight:400}
+/* 11) 표 머리줄에도 같은 이름을 시간 범위 위에 둔다 */
+table.share th .binrole{display:block;font-size:14px;font-weight:700;color:#e3e9ef}
+/* 12) 그래프의 분모 안내는 범례 바로 아래 가운데에 둔다(표의 안내는 왼쪽 그대로) */
+.trendmain .ratiobasis{text-align:center}
+@media(max-width:650px){
+ /* 고른 구간 상세: 가운뎃점을 숨기고 항목 단위로 줄을 바꾼다. 평가 건수(분모)는 한 줄을 따로 쓴다 */
+ .binreadout .brbody{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:0 14px}
+ .binreadout .brsep{display:none}
+ .binreadout .brn,.binreadout .brbody small{flex-basis:100%}
+ /* 390px 축에는 시간 범위를 두지 않는다: 표 머리줄과 고른 구간 상세에서 본다. 건수 줄이 em 간격으로 따라 올라온다 */
+ svg.lc .xr{display:none}
+ table.share th .binrole{font-size:13px}
+ .trendsay{font-size:17px}
+ svg.lc{margin-bottom:16px}
+ svg.lc .pv{font-size:24px}
+ svg.lc .xl{font-size:22px}
+ svg.lc .xn{font-size:21px}
+ svg.lc .yl{font-size:20px}
+ svg.lc .binhit rect{height:100px}
+}
+
+/* 관리자 화면(/admin, 2026-12-13). 구성은 v22 관리자 부분, 색·글자·틀은 지금 SETUP 화면(v4.css)에 맞춘다 */
+.adminhead .in{gap:12px}
+.adminhead .adminmark{font-size:11px;font-weight:700;letter-spacing:.12em;color:#7fbcec;border:1px solid #2f4a63;border-radius:999px;padding:1px 9px;line-height:1.6}
+.adminhead .gnav{margin-left:auto}
+.adminhead a.adminback{color:#c8d3de;font-size:14px;text-decoration:none}
+.adminhead a.adminback:hover{color:#fff;text-decoration:underline}
+main.admin h1{font-size:32px;margin:4px 0 6px}
+.adminnote{margin:16px 0 24px;padding:10px 14px;border:1px solid #2f4a63;border-radius:8px;background:#172433;color:#c8d3de;font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 28px}
+.kpi{background:#1a2533;border:1px solid #2a3b4f;border-radius:12px;padding:18px 20px;min-width:0}
+.kpi small{font-size:13px;color:#a9b8c8}
+.kpi strong{display:block;font-size:30px;line-height:1.35;font-variant-numeric:tabular-nums}
+.kpi strong span{font-size:14px;color:#a9b8c8;font-weight:500;margin-left:4px}
+.kpi p{margin:0;font-size:12px;color:#8b9bb0}
+.kpi.warn strong{color:#f08f84}
+nav.admintabs{display:flex;gap:4px;border-bottom:1px solid #2a3b4f;margin:0 0 20px;padding:0}
+.admintabs button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;padding:10px 14px 12px;font-weight:600;color:#a9b8c8}
+.admintabs button:hover{background:none;color:#e3e9ef}
+.admintabs button[aria-pressed="true"]{color:#fff;border-bottom-color:#7fbcec}
+.adminpanel{background:#1a2533;border:1px solid #2a3b4f;border-radius:12px;padding:20px 22px}
+.apanelhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px 16px;flex-wrap:wrap;margin-bottom:16px}
+.apanelhead h2{font-size:20px;margin:0}
+.apanelhead p{margin:4px 0 0}
+.atools{display:flex;gap:8px;flex-wrap:wrap}
+.atools input,.atools select{font:inherit;font-size:14px;color:#e3e9ef;background:#141c26;border:1px solid #3a5068;border-radius:8px;padding:8px 11px;min-width:0}
+.atools input{width:220px}
+.atools input:focus,.atools select:focus{outline:2px solid #7fbcec;outline-offset:1px}
+.admintable{width:100%;border-collapse:collapse;font-size:14px}
+.admintable th{text-align:left;background:#172231;color:#a9b8c8;font-size:12px;font-weight:600;padding:10px;white-space:nowrap;border-bottom:1px solid #2a3b4f}
+.admintable td{padding:12px 10px;border-bottom:1px solid #243446;vertical-align:middle}
+.admintable tbody tr:last-child td{border-bottom:0}
+.admintable[aria-busy="true"] tbody{opacity:.55;transition:opacity .2s}
+.admintable .aname{font-weight:700}
+.admintable .aname small{display:block;font-size:12px;font-weight:400;color:#8b9bb0}
+.admintable .atime{white-space:nowrap;font-variant-numeric:tabular-nums;font-size:13px}
+.admintable tr.mine td{background:#1d2f42}
+.astate{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;background:#24344a;color:#c8d3de}
+.astate.ok{background:#1d3a2e;color:#6fcf9f}
+.astate.fail{background:#43262a;color:#f08f84}
+.astate.progress{background:#1d3550;color:#7fbcec}
+.ahist{font-size:13px;padding:6px 10px;white-space:nowrap;color:#7fbcec}
+.arunsrow td{background:#16202c}
+.aruns h3{font-size:14px;margin:2px 0 8px}
+.arun{display:grid;grid-template-columns:1.2fr 1.4fr .8fr;gap:8px 14px;padding:8px 0;border-top:1px solid #243446;font-size:13px;align-items:start}
+.arun small{display:block;font-size:11px;color:#8b9bb0}
+.arun strong{font-weight:600;font-variant-numeric:tabular-nums}
+.arun .aerr{display:block;margin-top:4px;color:#f08f84;font-size:12px}
+.admintable td.aempty{text-align:center;color:#a9b8c8;padding:28px 10px}
+.afoot{margin:14px 0 0;color:#a9b8c8;font-size:12px}
+.afoot p{margin:0 0 2px}
+.arange{margin:14px 0 0}
+.apagerow{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;margin-top:14px}
+.apagerow .arange{margin:0}
+nav.apager{display:flex;align-items:center;gap:10px;border:0;padding:0;margin:0;font-size:13px;color:#a9b8c8}
+nav.apager button{padding:6px 12px;font-size:13px}
+nav.apager button:disabled{opacity:.45;cursor:default}
+nav.apager button:disabled:hover{background:transparent;border-color:#3a5068}
+.foot .adminlink{margin-left:10px;color:#a9b8c8}
+/* 게임 요약 맨 위의 업데이트 요청 줄(v22 위치). 왼쪽 정렬, 시각 → 단추, 접수 안내는 다음 줄 */
+.hero .update-request{justify-content:flex-start;gap:6px 12px;margin:10px 0 0}
+.update-request .update-time{display:inline-flex;align-items:center;gap:6px;color:#a9b8c8;font-size:13px;font-variant-numeric:tabular-nums}
+.update-request .update-time .icon{width:14px;height:14px}
+.hero .update-request .update-btn{border-radius:999px;color:#7fbcec;padding:4px 12px}
+.update-request .update-btn .icon{width:14px;height:14px}
+.update-request .update-btn:disabled{color:#a9b8c8;cursor:default}
+.update-request .update-btn:disabled:hover{background:transparent;border-color:#3a5068}
+.update-request .update-feedback{flex-basis:100%;color:#6fcf9f;font-size:13px}
+.update-request .update-feedback:empty{display:none}
+.update-request .update-feedback .ut{white-space:nowrap}
+@media(max-width:650px){
+ main.admin h1{font-size:26px}
+ .kpis{gap:8px}
+ .kpi{padding:12px 10px}
+ .kpi small,.kpi p{font-size:11px}
+ .kpi strong{font-size:24px}
+ .adminpanel{padding:14px 12px}
+ .atools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:100%}
+ .atools input{width:100%}
+ .atools input,.atools select{min-height:42px}
+ .admintable,.admintable tbody,.admintable tr,.admintable td{display:block;width:100%}
+ .admintable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .admintable tbody tr{border:1px solid #2a3b4f;border-radius:10px;padding:8px 12px;margin-bottom:10px}
+ .admintable td{display:flex;justify-content:space-between;align-items:center;gap:10px;border:0;padding:6px 0;white-space:normal;overflow-wrap:anywhere;text-align:right}
+ .admintable td::before{content:attr(data-label);color:#8b9bb0;font-size:12px;flex:0 0 96px;text-align:left}
+ .admintable td.aname{display:block;font-size:16px;border-bottom:1px solid #243446;margin-bottom:4px;padding-bottom:10px;text-align:left}
+ .admintable td.aname::before,.admintable td[colspan]::before{display:none}
+ .admintable td[colspan]{display:block;text-align:left}
+ .admintable tbody tr:last-child td{border-bottom:0}
+ .admintable tbody tr:last-child td.aname{border-bottom:1px solid #243446}
+ .ahist{min-height:40px}
+ .arun{grid-template-columns:1fr 1fr}
+ .arun>div:first-child{grid-column:1/-1}
+}
+/* 게임 요약 상단 배치(2026-12-13 FE 담당자 결정). 배치·간격·줄바꿈만 바꾸고 글자·색·동작은 그대로.
+   ① 오른쪽 칸 = '업데이트 요청' 단추 + 대표 이미지. 단추는 이미지 바로 위, 오른쪽 끝을 이미지와 맞춤(이미지를 가리지 않음).
+      칸의 폭은 이전 이미지 폭(46%, 최대 460px) 그대로라 이미지 크기는 바뀌지 않는다 */
+.hero .heromedia{flex:0 0 46%;max-width:460px;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.hero .heromedia .gameimage{width:100%;max-width:none}
+.hero .update-request.heroreq{margin:0;justify-content:flex-end}
+.hero .update-request.herostatus{margin:10px 0 0}
+/* ①-보완(같은 날 FE 담당자 결정): 접수·중복·오류 안내는 단추 바로 아래, 오른쪽 맞춤. 칸 폭(= 이미지 폭) 안에서 줄을 바꾸고 이미지 위에 겹치지 않는다(흐름 안에 있어 이미지가 아래로 밀린다) */
+.hero .update-request.heroreq{width:100%;gap:6px 12px}
+.hero .update-request.heroreq .update-feedback{text-align:right;overflow-wrap:anywhere;word-break:keep-all}
+@media(max-width:650px){.hero .heromedia{flex:none;width:100%;max-width:none}}
+/* ② 큰 문장 두 개는 늘 위아래 두 줄. 줄 사이만 아주 살짝(6px) 넓힘 */
+.summary .lead .leadline{display:block}
+.summary .lead .leadline+.leadline{margin-top:6px}
+/* ③ 아래 설명(선호 2개 / 걱정 2개)은 문단마다 한 줄로 모으고, 오른쪽 끝은 대표 이미지 오른쪽 끝(= 내용 폭의 오른쪽 끝)까지.
+   예전 최대 폭 790px을 풀고 칸의 오른쪽 여백을 0으로 둔다. 넘치면 문장 안에서 줄을 바꾼다(위 40행의 keep-all·anywhere) */
+.summarypage .summary{padding-right:0}
+.summarypage .summary .summarybody{max-width:none}
+/* ③-보완(같은 날 FE 담당자 결정): 선호 문단만 6px 내리고 걱정 문단 위치는 그대로 → 두 문단 사이 16px에서 10px.
+   (큰 문장과 선호 문단 사이 16 → 22px. 걱정 문단의 윗변 = 이전과 같은 자리)
+   ④ '선택 기준' 줄을 지운 뒤 걱정 문단이 상자의 마지막이라, 아래 여백은 예전 마지막 줄과 같게(문단 아래 8px + 상자 안쪽 8px) */
+.summarypage .summary .lead+.summarybody{margin-top:22px;margin-bottom:10px}
+.summarypage .summary .summarybody+.summarybody{margin-top:10px}
+.summarypage .summary .summarybody:last-child{margin-bottom:8px}
+/* 상황별 리뷰: 업데이트 이후 묶음이 숨겨졌을 때의 안내. 버튼 줄에 붙이고 아래 묶음 제목과는 띄워, 묶음 설명이 아니라 버튼 줄에 대한 말로 읽히게 한다. 좁은 화면에서도 줄을 바꿔 다 보인다 */
+.situationspage .updatenote{margin:-6px 0 22px;max-width:850px;overflow-wrap:anywhere;word-break:keep-all}
