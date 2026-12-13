@@ -1,8 +1,9 @@
 """v0.3 mock 전부 만들기. 실행: python scripts/make_mocks.py
 
 흐름 (실데이터 반영과 같은 순서)
-1. 게임마다 AI가 보낼 세 파일과 같은 모양의 데이터를 만든다 (mock_lib)
-   - 578080, 1627720: 더미 실데이터(reference_v08) / 9999003~5: synthetic_games.py의 가짜 리뷰
+1. 게임마다 AI가 보내는 세 파일을 준비한다
+   - 1627720, 1091500, 730: AI가 보낸 실데이터 파일 그대로 (backend/data/{게임 폴더}, AI_GAMES)
+   - 578080: 더미 실데이터(reference_v08)로 같은 모양을 만든다 (mock_lib) / 9999003~5: synthetic_games.py의 가짜 리뷰
 2. 기준 업데이트: Steam 공지 스냅샷(backend/data/steam_events)에서 가장 최근 '주요 업데이트'를 고른다 (가짜 게임은 가짜 공지)
 3. backend/pipeline/publish.py로 응답 파일을 만든다: game, analysis, reviews, situations
 4. 추천 후보(recommendations.json), 관리자 mock(make_mock_admin.py)
@@ -65,7 +66,17 @@ REAL_GAMES = {
             "price": "무료 전환 뒤 유료 상품 가격이 비싸다는 의견이 있어요.",
         },
     },
+}
+
+# ---------- AI 실데이터 게임 (AI 담당자가 보낸 세 파일 그대로, 2026-12-13 첫 전달) ----------
+# backend/data/{folder}/ 의 games.json, reviews_stats.json, reviews_situations.json을 읽는다 (git에 안 올라감).
+# 상점 정보는 Steam 상점(appdetails, 한국 기준)에서 2026-12-13에 확인해 손으로 옮겼다. 정식 수집은 실데이터 모드에서.
+
+AI_DATA_DIR = MOCKS_GAMES.parents[1] / "data"
+
+AI_GAMES = {
     1627720: {
+        "folder": "p의 거짓",
         "store": {
             "name_ko": "P의 거짓", "name_en": "Lies of P",
             "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1627720/header.jpg",
@@ -73,24 +84,53 @@ REAL_GAMES = {
             "price": {"is_free": False, "amount": 64800, "currency": "KRW"},
             "korean_supported": True, "gamepad_support": True,
             "requirements": {
-                "minimum": "Windows 10 64비트 / Intel Core i3-6300 / 8GB RAM / GTX 960 4GB",
-                "recommended": "Windows 10 64비트 / Intel Core i5-11500 / 16GB RAM / RTX 2060",
+                "minimum": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 8GB RAM / RX 560 4GB, GTX 960 4GB",
+                "recommended": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 16GB RAM / RX 6500 XT 4GB, GTX 1660 6GB",
             },
         },
-        "headline": "피노키오 이야기를 어둡게 재해석한 소울라이크 액션 RPG",
-        "description": "벨 에포크 시대를 닮은 도시 크라트에서 인형 P가 되어, 폭주한 인형들과 싸우며 제페토를 찾아 나서는 게임이에요. 무기를 조합하고 의수를 바꿔 가며 까다로운 보스에 도전해요.",
-        "collected_at": ts("2026-12-03T10:10:00+09:00"),
-        "published_at": "2026-12-03T10:30:00+09:00",
-        # AI 명세 예시의 실제 수집 값
-        "steam_score": score((5354, 435, "Very Positive"), (78362, 7225, "Very Positive")),
-        "summaries": {
-            "control_combat": "퍼펙트 가드의 손맛과 묵직한 타격감이 호평받지만, 구르기 판정은 아쉽다는 의견이 있어요.",
-            "difficulty": "보스가 어렵지만 공략하는 재미가 있다는 의견과 난이도가 불친절하다는 의견이 함께 있어요.",
-            "world": "도시 크라트의 분위기는 좋지만, 맵 구조가 복잡하고 길 찾기가 어렵다는 의견이 많아요.",
-            "story": "스토리가 이해하기 쉽고 세계관이 매력적이라는 평가가 많아요.",
+        "published_at": "2026-12-13T11:00:00+09:00",
+    },
+    1091500: {
+        "folder": "사이버펑크2077",
+        "store": {
+            "name_ko": "사이버펑크 2077", "name_en": "Cyberpunk 2077",
+            "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+            "genres": ["RPG"], "play_modes": ["싱글플레이"],
+            "price": {"is_free": False, "amount": 66000, "currency": "KRW"},
+            "korean_supported": True, "gamepad_support": True,
+            "requirements": {
+                "minimum": "Windows 10 64비트 / Core i7-6700, Ryzen 5 1600 / 12GB RAM / GTX 1060 6GB, RX 580 8GB / SSD 70GB",
+                "recommended": "Windows 10 64비트 / Core i7-12700, Ryzen 7 7800X3D / 16GB RAM / RTX 2060 SUPER, RX 5700 XT / SSD 70GB",
+            },
         },
+        "published_at": "2026-12-13T11:00:00+09:00",
+    },
+    730: {
+        "folder": "카운터 스트라이크2",
+        "store": {
+            "name_ko": "카운터 스트라이크 2", "name_en": "Counter-Strike 2",
+            "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
+            "genres": ["액션", "무료 플레이"], "play_modes": ["온라인 멀티"],
+            "price": {"is_free": True, "amount": 0, "currency": "KRW"},
+            "korean_supported": True, "gamepad_support": False,
+            "requirements": {
+                "minimum": "Windows 10 / Intel Core i5 750 이상 (4코어) / 8GB RAM / VRAM 1GB 이상, DirectX 11 / 85GB",
+                "recommended": None,
+            },
+        },
+        "published_at": "2026-12-13T11:00:00+09:00",
     },
 }
+
+
+def load_ai_files(folder: str) -> tuple[dict, list[dict], list[dict]]:
+    """AI가 보낸 한 게임분: (games.json의 객체, reviews_stats, reviews_situations)."""
+    base = AI_DATA_DIR / folder
+
+    def read(name: str):
+        return json.loads((base / name).read_text(encoding="utf-8"))
+
+    return read("games.json")[0], read("reviews_stats.json"), read("reviews_situations.json")
 
 # ---------- 화면 확인용 가짜 게임 (리뷰 = synthetic_games.py) ----------
 
@@ -192,8 +232,26 @@ def candidate(out: dict, aspect_counts: list[dict] | None) -> dict:
     return {**{key: out["game"][key] for key in RECOMMENDATION_KEYS}, "aspects": aspect_counts}
 
 
+def summary_line(app_id: int, rows: list[dict], out: dict) -> None:
+    g = out["game"]
+    print(app_id, len(rows), "reviews",
+          "bins", [(b["min_minutes"], b["max_minutes_exclusive"], b["review_count"]) for b in out["analysis"]["bins"]],
+          "strengths", [s["aspect_id"] for s in g["strengths"]], "cautions", [c["aspect_id"] for c in g["cautions"]],
+          "reference", g["reference_update"]["display"], g["reference_update"]["hidden_reason"],
+          "situations", [(x["situation_id"], x["review_count"]) for x in out["situations"]["groups"]])
+
+
 def main() -> None:
     candidates = []
+
+    for app_id, info in AI_GAMES.items():
+        ai_game, rows, situation_rows = load_ai_files(info["folder"])
+        assert ai_game["appid"] == app_id, f"{info['folder']}: appid {ai_game['appid']} != {app_id}"
+        update = pick_major_update(load_events(app_id), cutoff=ai_game["collected_at"])
+        out = build_game(ai_game, rows, situation_rows, info["store"], update, info["published_at"])
+        write_outputs(app_id, out)
+        candidates.append(candidate(out, out["aspect_counts"]))
+        summary_line(app_id, rows, out)
 
     for app_id, info in {**REAL_GAMES, **SYNTHETIC_GAMES}.items():
         synthetic = app_id in SYNTHETIC_GAMES
@@ -218,12 +276,7 @@ def main() -> None:
 
         write_outputs(app_id, out)
         candidates.append(candidate(out, out["aspect_counts"]))
-        g = out["game"]
-        print(app_id, len(rows), "reviews",
-              "bins", [(b["min_minutes"], b["max_minutes_exclusive"], b["review_count"]) for b in out["analysis"]["bins"]],
-              "strengths", [s["aspect_id"] for s in g["strengths"]], "cautions", [c["aspect_id"] for c in g["cautions"]],
-              "reference", g["reference_update"]["display"], g["reference_update"]["hidden_reason"],
-              "situations", [(x["situation_id"], x["review_count"]) for x in out["situations"]["groups"]])
+        summary_line(app_id, rows, out)
 
     for game in (OVERALL_ONLY, NOT_ANALYZED):
         out = build_not_ready(game["app_id"], game["status"], game["store"], game["published_at"], game["extra"])

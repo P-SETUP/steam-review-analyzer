@@ -1,5 +1,132 @@
 [
   {
+    "app_id": 730,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-13T11:00:00+09:00",
+    "name_ko": "카운터 스트라이크 2",
+    "name_en": "Counter-Strike 2",
+    "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
+    "price": {
+      "is_free": true,
+      "amount": 0,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "무료 플레이"
+    ],
+    "play_modes": [
+      "온라인 멀티"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 17
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 6
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 6
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 8
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 24,
+        "evaluated_count": 30
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 19,
+        "neutral_count": 5,
+        "negative_count": 204,
+        "evaluated_count": 228
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 58,
+        "evaluated_count": 61
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 13
+      }
+    ]
+  },
+  {
     "app_id": 578080,
     "analysis_status": "ready",
     "last_published_at": "2026-12-04T18:15:00+09:00",
@@ -128,9 +255,135 @@
     ]
   },
   {
+    "app_id": 1091500,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-13T11:00:00+09:00",
+    "name_ko": "사이버펑크 2077",
+    "name_en": "Cyberpunk 2077",
+    "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+    "price": {
+      "is_free": false,
+      "amount": 66000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "RPG"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 41,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 53
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 35
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 44,
+        "neutral_count": 4,
+        "negative_count": 14,
+        "evaluated_count": 62
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 115,
+        "neutral_count": 3,
+        "negative_count": 18,
+        "evaluated_count": 136
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 41,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 51
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 26,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 22,
+        "neutral_count": 7,
+        "negative_count": 91,
+        "evaluated_count": 120
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 22
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 23,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 32
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 35,
+        "neutral_count": 3,
+        "negative_count": 3,
+        "evaluated_count": 41
+      }
+    ]
+  },
+  {
     "app_id": 1627720,
     "analysis_status": "ready",
-    "last_published_at": "2026-12-03T10:30:00+09:00",
+    "last_published_at": "2026-12-13T11:00:00+09:00",
     "name_ko": "P의 거짓",
     "name_en": "Lies of P",
     "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1627720/header.jpg",
@@ -150,87 +403,87 @@
     "aspects": [
       {
         "aspect_id": "control_combat",
-        "positive_count": 45,
-        "neutral_count": 3,
-        "negative_count": 65,
-        "evaluated_count": 113
+        "positive_count": 100,
+        "neutral_count": 17,
+        "negative_count": 62,
+        "evaluated_count": 179
       },
       {
         "aspect_id": "rules",
-        "positive_count": 13,
-        "neutral_count": 0,
-        "negative_count": 13,
-        "evaluated_count": 26
+        "positive_count": 24,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 38
       },
       {
         "aspect_id": "difficulty",
-        "positive_count": 67,
-        "neutral_count": 3,
-        "negative_count": 45,
-        "evaluated_count": 115
+        "positive_count": 72,
+        "neutral_count": 2,
+        "negative_count": 21,
+        "evaluated_count": 95
       },
       {
         "aspect_id": "balance",
         "positive_count": 1,
         "neutral_count": 0,
-        "negative_count": 3,
-        "evaluated_count": 4
+        "negative_count": 8,
+        "evaluated_count": 9
       },
       {
         "aspect_id": "content",
-        "positive_count": 17,
-        "neutral_count": 0,
-        "negative_count": 10,
-        "evaluated_count": 27
+        "positive_count": 36,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 50
       },
       {
         "aspect_id": "progression",
-        "positive_count": 0,
-        "neutral_count": 0,
-        "negative_count": 18,
-        "evaluated_count": 18
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 13,
+        "evaluated_count": 17
       },
       {
         "aspect_id": "world",
-        "positive_count": 18,
-        "neutral_count": 7,
-        "negative_count": 46,
-        "evaluated_count": 71
+        "positive_count": 42,
+        "neutral_count": 14,
+        "negative_count": 44,
+        "evaluated_count": 100
       },
       {
         "aspect_id": "story",
-        "positive_count": 55,
-        "neutral_count": 3,
-        "negative_count": 4,
-        "evaluated_count": 62
+        "positive_count": 146,
+        "neutral_count": 2,
+        "negative_count": 11,
+        "evaluated_count": 159
       },
       {
         "aspect_id": "art",
-        "positive_count": 16,
-        "neutral_count": 0,
-        "negative_count": 2,
-        "evaluated_count": 18
+        "positive_count": 54,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 69
       },
       {
         "aspect_id": "sound",
-        "positive_count": 24,
+        "positive_count": 61,
         "neutral_count": 1,
-        "negative_count": 3,
-        "evaluated_count": 28
+        "negative_count": 2,
+        "evaluated_count": 64
       },
       {
         "aspect_id": "tech",
-        "positive_count": 9,
-        "neutral_count": 0,
-        "negative_count": 18,
-        "evaluated_count": 27
+        "positive_count": 23,
+        "neutral_count": 2,
+        "negative_count": 16,
+        "evaluated_count": 41
       },
       {
         "aspect_id": "ui",
-        "positive_count": 5,
-        "neutral_count": 0,
-        "negative_count": 13,
-        "evaluated_count": 18
+        "positive_count": 21,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 33
       },
       {
         "aspect_id": "multiplayer",
@@ -241,17 +494,17 @@
       },
       {
         "aspect_id": "ops",
-        "positive_count": 2,
+        "positive_count": 3,
         "neutral_count": 0,
         "negative_count": 5,
-        "evaluated_count": 7
+        "evaluated_count": 8
       },
       {
         "aspect_id": "price",
-        "positive_count": 0,
-        "neutral_count": 0,
-        "negative_count": 15,
-        "evaluated_count": 15
+        "positive_count": 3,
+        "neutral_count": 3,
+        "negative_count": 4,
+        "evaluated_count": 10
       }
     ]
   },

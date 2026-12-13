@@ -1,0 +1,681 @@
+{
+  "app_id": 1091500,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-13T11:00:00+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 4175,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 2531,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 2531,
+      "max_minutes_exclusive": 6571,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 6571,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 3444,
+      "overall": {
+        "positive_count": 41,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 53,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 21,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "임플란트와 무기, 해킹을 조합해 다양한 빌드로 싸우는 1인칭 액션과 타격감을 호평하지만, 차량 운전 조작감과 보스전은 아쉽다는 평가가 많아요.",
+      "tags": {
+        "positive": [
+          "#임플란트액션",
+          "#다양한빌드"
+        ],
+        "negative": [
+          "#차량조작감",
+          "#보스전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 5135,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 35,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "자유로운 빌드 구성과 다양한 선택지, 다회차 플레이를 즐기는 의견이 많지만, NPC 상호작용이 부자연스럽고 초반 선택이 엔딩 외 결과에 미치는 영향이 적다는 지적도 비슷하게 나와요.",
+      "tags": {
+        "positive": [
+          "#빌드구성",
+          "#엔딩분기"
+        ],
+        "negative": [
+          "#NPC상호작용",
+          "#선택지영향"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 8308,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3658,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 6869,
+      "overall": {
+        "positive_count": 44,
+        "neutral_count": 4,
+        "negative_count": 14,
+        "evaluated_count": 62,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 23,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 27,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 32,
+          "info_count": 3
+        }
+      ],
+      "summary": "메인 스토리와 특색 있는 서브 퀘스트, 팬텀 리버티 DLC까지 방대한 즐길 거리를 높게 평가하지만, 엔딩 이후 콘텐츠와 생활 요소가 부족하고 의뢰가 반복적이라는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#팬텀리버티",
+          "#서브퀘스트"
+        ],
+        "negative": [
+          "#엔딩후콘텐츠",
+          "#반복의뢰"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 5858,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 12,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 6405,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 28,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 13,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 4788,
+      "overall": {
+        "positive_count": 115,
+        "neutral_count": 3,
+        "negative_count": 18,
+        "evaluated_count": 136,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 25,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 34,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 47,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 55,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 43,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 47,
+          "info_count": 1
+        }
+      ],
+      "summary": "디스토피아 세계관과 캐릭터 서사, 철학적인 메시지를 담은 메인·사이드 스토리에 깊이 몰입했다는 호평이 압도적이지만, 씁쓸하거나 허무하게 느껴지는 엔딩 구성에는 호불호가 갈려요.",
+      "tags": {
+        "positive": [
+          "#디스토피아세계관",
+          "#캐릭터서사"
+        ],
+        "negative": [
+          "#엔딩구성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3183,
+      "overall": {
+        "positive_count": 41,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 51,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "레이트레이싱을 비롯한 최상급 그래픽과 나이트 시티 특유의 미장센, 소품 디테일을 극찬하지만, 기본 NPC와 캐릭터 외모 모델링은 아쉽다는 반응이 있어요.",
+      "tags": {
+        "positive": [
+          "#나이트시티비주얼",
+          "#레이트레이싱"
+        ],
+        "negative": [
+          "#캐릭터모델링"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3530,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 28,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 3758,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 7,
+        "negative_count": 91,
+        "evaluated_count": 120,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 3,
+          "negative_count": 32,
+          "evaluated_count": 43,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 3,
+          "negative_count": 34,
+          "evaluated_count": 42,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 25,
+          "evaluated_count": 35,
+          "info_count": 2
+        }
+      ],
+      "summary": "패치 이후 프레임과 최적화가 개선되어 쾌적해졌다는 의견도 있지만, 여전히 잦은 잔버그와 크래시, 프레임 드랍을 겪는다는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화개선"
+        ],
+        "negative": [
+          "#잔버그",
+          "#크래시"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 4358,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 22,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 5816,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 32,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "출시 초기의 문제를 극복하고 꾸준한 패치와 대규모 업데이트로 완성도를 끌어올린 사후 관리를 높게 평가하지만, 미해결 버그와 미완성 공약에 대한 실망감도 남아 있어요.",
+      "tags": {
+        "positive": [
+          "#꾸준한패치",
+          "#사후관리"
+        ],
+        "negative": [
+          "#미해결버그",
+          "#공약미이행"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 4663,
+      "overall": {
+        "positive_count": 35,
+        "neutral_count": 3,
+        "negative_count": 3,
+        "evaluated_count": 41,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 14,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 13,
+          "info_count": 1
+        }
+      ],
+      "summary": "할인 기간에 구매하면 압도적인 가성비를 자랑해 돈이 아깝지 않다는 호평이 지배적이지만, 정가로 구매하기에는 다소 아쉽다는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

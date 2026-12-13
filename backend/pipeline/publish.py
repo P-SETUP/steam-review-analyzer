@@ -14,7 +14,7 @@ AI가 보낸 건수(aspect_summaries의 n·counts)가 직접 센 값과 다르�
 
 from datetime import datetime
 
-from backend.constants import AFTER_UPDATE, ASPECTS, KST, SITUATION_MAX_REVIEWS, SITUATIONS
+from backend.constants import AFTER_UPDATE, ASPECTS, KST, MIN_COUNT_FOR_SUMMARY, SITUATION_MAX_REVIEWS, SITUATIONS
 from backend.pipeline.evidence import locate_all
 from backend.pipeline.stats import (aspect_labels, aspect_playtime_medians, bin_of, count_aspects, median_minutes,
                                     pick_strengths_cautions, playtime_bins, sentiment_of)
@@ -129,13 +129,15 @@ def build_analysis(rows: list[dict], bins: list[dict], summaries: dict[str, dict
             c.pop("aspect_id")
             bin_counts.append({"bin_id": bin_id, **c})
         s = summaries[aspect_id]
+        # 요약·태그는 평가 30건 이상일 때만 (명세). AI는 더 적은 건수에도 만들어 보낼 수 있다 (2026-12-13부터 3건)
+        enough = overall["evaluated_count"] >= MIN_COUNT_FOR_SUMMARY
         aspects.append({
             "aspect_id": aspect_id,
             "playtime_median_minutes": medians[aspect_id],
             "overall": overall,
             "bins": bin_counts,
-            "summary": s["summary"],
-            "tags": s["tags"],
+            "summary": s["summary"] if enough else None,
+            "tags": s["tags"] if enough else None,
         })
     return {
         "review_count": len(rows),

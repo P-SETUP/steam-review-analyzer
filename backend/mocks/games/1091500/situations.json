@@ -1,0 +1,3067 @@
+{
+  "app_id": 1091500,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-13T11:00:00+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242841825",
+          "text": "'게임 개선 참여하기' 해결못하겠는데, 어떻게 해요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-12-01T21:49:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242763981",
+          "text": "3D 멀미 심하신 분들은 힘들듯;; 게임은 잘 만들었음 먼저 환불합니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2026-11-30T23:54:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3D 멀미 심하신 분들은 힘들듯;;",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242762790",
+          "text": "게임이 자꾸 터져서 플레이를 할수가없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-11-30T23:45:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 자꾸 터져서 플레이를 할수가없음",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242749862",
+          "text": "게임튕겨서 플레이를 못함 바로 환불 ㅅㄱ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2026-11-30T22:00:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임튕겨서 플레이를 못함",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242383497",
+          "text": "세일하길래 샀습니다. 재키가 친절하고 총쏘는 맛이 좋습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-11-28T19:04:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "재키가 친절하고 총쏘는 맛이 좋습니다",
+                  "start": 12,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "재키가 친절하고 총쏘는 맛이 좋습니다",
+                  "start": 12,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242325108",
+          "text": "더빙이 듣기 힘드네요 음성 못 바꾸나..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-11-28T14:30:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "더빙이 듣기 힘드네요",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242157358",
+          "text": "잘돌아갑니다.  스토리 깨고 멀티해보려구요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-11-27T20:16:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "잘돌아갑니다.",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242140347",
+          "text": "나에게는 이게 GTA6다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-11-27T18:05:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240363960",
+          "text": "애니 발사대",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2026-11-17T01:15:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240169709",
+          "text": "도현이 집 커요(안양역 대림대학교 인근 거주)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-11-14T18:10:48+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239677840",
+          "text": "개 쓰레기 최적화.. 돈이 아깝다...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2026-11-08T15:06:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개 쓰레기 최적화..",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238895693",
+          "text": "사두고 안하고있음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-10-30T15:39:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238682591",
+          "text": "그냥 심심해서 샀다. 일본음성으로 하니까 딱 맞노\n\n근데 역시 1인칭 극혐이다 이 겜은 3인칭으로 만들었어야했다.\n\n그럼 지금이 아니라 출시때부터 사줬을 거다\n\n\n바지 안 입었는데도 마우스 아래로 내려보면 바지가 입혀있음 뭔데.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2026-10-28T00:03:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 역시 1인칭 극혐이다",
+                  "start": 29,
+                  "end": 43
+                },
+                {
+                  "text": "이 겜은 3인칭으로 만들었어야했다.",
+                  "start": 44,
+                  "end": 63
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일본음성으로 하니까 딱 맞노",
+                  "start": 12,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바지 안 입었는데도 마우스 아래로 내려보면 바지가 입혀있음 뭔데.",
+                  "start": 91,
+                  "end": 127
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237701126",
+          "text": "시작한 지 30분도 채 안 돼서 버그가 보이는데 이게 갓겜이라고?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-10-14T23:04:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시작한 지 30분도 채 안 돼서 버그가 보이는데 이게 갓겜이라고?",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236678920",
+          "text": "컴퓨터가 개같이 골골대서 팔았음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-10-02T16:57:35+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236215277",
+          "text": "최적화가 이상한건지.. 튜토리얼에서 회피가 한박자씩 늦게 발동이 되는데... 이게 맞나 ㅡㅡ \n튜토리얼에서부터 개답답...앉기 버튼 눌렀는데 안앉아서 한번 더 눌렀더니 그때서야 앉으려다 섬..\n주먹전투도 모션이 어설퍼서 타이밍을 정확히 못재겠고 은신 튜토. 아무리 봐도 안들키고 가운데 갈수가 없는데 최대한 가까이 가서 뛰려고 했더니.. 알고보니 들키는 순간에 튜토안내창 뜨는거..다시 엄폐하래 ㅋㅋㅋ 니미... 감시카메라도 그냥 들키고 걍 지나감 진짜 튜토리얼 개짜치게 만들어놓음. 차량 조작감도 ㅈㄴ구리고...\n시점은 1인칭인데 총쏘는 느낌도 3인칭 TPS느낌이 더 강함. 저번 세일 구매만 해놨는데 환불 될지 모르겠지만 환불신청 넣음. 진짜 진심 돈 아까움.. 이거 살바에 그냥 다잉라이트류나 보더랜드류를 사겠다...라오어 파트1을 사든지..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2026-09-26T16:27:43+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이게 맞나 ㅡㅡ \n튜토리얼에서부터 개답답...앉기 버튼 눌렀는데 안앉아서 한번 더 눌렀더니 그때서야 앉으려다 섬..",
+                  "start": 43,
+                  "end": 107
+                },
+                {
+                  "text": "주먹전투도 모션이 어설퍼서 타이밍을 정확히 못재겠고 은신 튜토.",
+                  "start": 108,
+                  "end": 143
+                },
+                {
+                  "text": "차량 조작감도 ㅈㄴ구리고...",
+                  "start": 271,
+                  "end": 287
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "알고보니 들키는 순간에 튜토안내창 뜨는거..다시 엄폐하래 ㅋㅋㅋ",
+                  "start": 189,
+                  "end": 224
+                },
+                {
+                  "text": "감시카메라도 그냥 들키고 걍 지나감 진짜 튜토리얼 개짜치게 만들어놓음.",
+                  "start": 231,
+                  "end": 270
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231438551",
+          "text": "사실 이 게임은 제 인생 최고의 게임일지도 모르겠습니다. 이 게임은 진짜 극과 극이 공존하는 게임입니다. 한순간에는 믿을 수 없을 정도로 가혹하고 잔인하며 암울하다가도, 또 다른 순간에는 정말 따뜻하고 정감이 넘칩니다. 매번 다른 길을 선택하고 새로운 것을 발견하며 몇 번이고 다시 플레이하고 싶어지는 그런 게임 중 하나입니다.CD PROJEKT RED는 정말로 걸작을 만들어냈습니다. 사이버펑크 2077은 용병 V의 이야기뿐만 아니라 나이트 시티 그 자체의 이야기도 담고 있습니다. 이 도시는 단순한 배경에 그치지 않고 하나의 살아 숨 쉬는 캐릭터처럼 느껴집니다. 처음에는 화려한 불빛과 명성, 부, 그리고 메이저 리그에서의 삶이라는 약속으로 플레이어를 유혹합니다. 하지만 시간이 흐를수록 플레이어는 나이트 시티가 결코 기쁨과 밝은 미래의 도시가 아니라는 것을 깨닫게 됩니다. 나이트 시티는 끔찍하고 무자비하며 그 누구라도 무너뜨릴 수 있는 곳입니다. 하지만 그럼에도 불구하고, 동시에 그 나름의 방식으로 믿을 수 없이 아름답습니다.V의 이야기는 제가 게임에서 접한 가장 비극적인 이야기 중 하나입니다. 하지만 그 속에서도 더 나은 삶에 대한 희망과 마지막 순간까지 메이저 리그에서 자신의 자리를 지키기 위해 싸우려는 열망이 남아있습니다. 그러나 결국에는 그 어떤 메이저 리그도 '삶' 그 자체보다 더 높을 수는 없다는 것을 깨닫게 됩니다.사이버펑크 세계관을 창조한 마이크 폰드스미스와 CD PROJEKT RED의 작가들은 정말로 이 게임에 영혼을 불어넣었습니다. 스토리와 캐릭터뿐만 아니라 세계관 자체, 그 역사와 분위기, 그리고 메시지까지 정교하게 짜여 있습니다. 사이버펑크 2077은 단순한 게임이 아닙니다. 기억 속에 오랫동안 남아 인생, 꿈, 우정, 그리고 명성과 삶을 위해 인간이 기꺼이 지불하고자 하는 대가에 대해 생각해보게 만드는 이야기입니다.게임을 끝내고 나니 마음 한구석이 뭉클하면서도 여운이 깊게 남았습니다. 사이버펑크 2077 버전 2.0의 출시를 간절히 기다리겠습니다. CD PROJEKT RED에 감사드립니다. 울고 웃으며 보낸 제 인생 최고의 100시간이었습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-07-27T22:27:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매번 다른 길을 선택하고 새로운 것을 발견하며 몇 번이고 다시 플레이하고 싶어지는 그런 게임 중 하나입니다.CD PROJEKT RED는 정말로 걸작을 만들어냈습니다.",
+                  "start": 123,
+                  "end": 215
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그러나 결국에는 그 어떤 메이저 리그도 '삶' 그 자체보다 더 높을 수는 없다는 것을 깨닫게 됩니다.사이버펑크 세계관을 창조한 마이크 폰드스미스와 CD PROJEKT RED의 작가들은 정말로 이 게임에 영혼을 불어넣었습니다.",
+                  "start": 639,
+                  "end": 764
+                },
+                {
+                  "text": "스토리와 캐릭터뿐만 아니라 세계관 자체, 그 역사와 분위기, 그리고 메시지까지 정교하게 짜여 있습니다.",
+                  "start": 765,
+                  "end": 822
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229510616",
+          "text": "멀미가 너무심함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2026-07-04T00:44:43+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀미가 너무심함",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228965067",
+          "text": "기록용\n약 2시간정도 플레이했음\n스토리 몰입감 좋음\n다만 멀미가 너무 심해서 장시간 플레이하기 어려워 환불함.\n멀미 안하는사람은 꼭 해보면 좋을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2026-06-27T22:58:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 멀미가 너무 심해서 장시간 플레이하기 어려워 환불함.",
+                  "start": 29,
+                  "end": 61
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리 몰입감 좋음",
+                  "start": 18,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228930745",
+          "text": "이거 모드설치법을 모르겠어요...어디를 찾아가서 설치해야 할까요?\nREDmod까지 설치해도 뭐 변한건 없어보이고...전 창작마당 비스무리한게 있을거라고 막연하게 생각했거든요...\n\n외모 변경모드 정도는 생각하면서 게임 설치했는데 모드 설치법을 모르겠으니...아시는 분이 댓글이라도 좀 달아서 알려주시면 감사하겠습니다;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-06-27T13:29:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228798599",
+          "text": "ryzen pro 4650g에 rx580 2048sp쓰는 개 똥컴 유저입니다. 그래픽 카드가 최소 사양에 못 미쳐서 게임이 할인 했음에도 살까 말까 할인 3시간 전까지 고민하면서 결국 구매했는데 튜토리얼 돌리고 나니까 기분이 너무 좋습니다. 미쳐버릴거같아요. 다음주 월요일에 아주 중요한 시험을 보는데 왜 이 게임을 접하게 된건지.......... 하지만 애니도  보고 이 게임을 유튜브에서 보면서 나이트 시티가 밤에 얼마나 예쁜지 보고 구매하게 되었는데 진짜 너무 좋아요 진짜 ㅈㅂ 사세요 막 제가 이런 거 리뷰 남기는 사람이 아닌데 진짜 제가 이 겜을 진짜 조금 하고도 기분이 너무 좋았어요!!! 뭐 기분이 너무 좋아서 제가 뭔 말 하는지도 모르겠는데 아무튼 이 게임 진짜 너무 좋은 거 같아요. 이런 똥컴을 쓰고도 60프레임 언저리가 나오는 거 보니까 아주 좋네요... 꼭 사세요! 사실 이 겜 할인 꽤 많이 해서 막 할인할 때 사시면 진짜 만족하실 거 같아요... 뭐 암튼 긴 글 읽어주셔서 감사하고 꼭 사십쇼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-06-26T00:41:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "하지만 애니도  보고 이 게임을 유튜브에서 보면서 나이트 시티가 밤에 얼마나 예쁜지 보고 구매하게 되었는데 진짜 너무 좋아요",
+                  "start": 195,
+                  "end": 264
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이런 똥컴을 쓰고도 60프레임",
+                  "start": 392,
+                  "end": 408
+                },
+                {
+                  "text": "언저리가 나오는 거 보니까 아주 좋네요...",
+                  "start": 409,
+                  "end": 433
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사실 이 겜 할인 꽤 많이 해서 막 할인할 때 사시면 진짜 만족하실 거 같아요...",
+                  "start": 441,
+                  "end": 487
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228613710",
+          "text": "사람들은 부정적인 변화는 \"너 변했다\"라는 말과 짝지어 주지만 \n  긍정적인 변화는 \"사람 안 변한다\"라는 말로 수식합니다. 모순입니다.\n\n사람들은 부정적인 변화는 쉬이 믿지만 긍정적인 변화는 쉽게 믿지 않습니다. 일견 이해는 갑니다.\n 계단을 오르고 내리듯 나쁜 변화는 달려 내려가듯 관성을 붙여 가지만 긍정적인 변화는 매 발걸음이 자신의 무게만큼을 이겨내야 하기 때문입니다.\n\n솔직히 말해서 사이버펑크 2077의 시작은 사기였습니다. 대책 없는 마케팅팀의 부풀리기와 함께 제작사의 크런치, 무리한 스캐쥴 끝에 나온 작품은 깔로 대충 얼버무렸을 뿐이지 엉망이었습니다.\n\n하지만 오늘의 사이버펑크 2077은 어떤가요?. 후속 패치, 확장팩, 엣지러너, 명조 컬래버까지…. 사이버펑크 2077은 변했습니다!.\n\n그 의도의 순수함을 떠나서 이 제작사가 해낸 것을 보시죠. \n위쳐3 확장팩의 볼륨과 퀄리티로 보여줬던 그들의 호스피탈리티는 2077 출시 시점에 완전히 소멸한 것처럼 보였지만, \n\n오늘의 사이버펑크 2077에서 저는 그 당시의 온정을 다시 찾아볼 수 있었습니다. \n그것만으로도 제게는 이 게임이 가치 있고 소중합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-06-23T11:44:28+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그 의도의 순수함을 떠나서 이 제작사가 해낸 것을 보시죠.",
+                  "start": 397,
+                  "end": 429
+                },
+                {
+                  "text": "오늘의 사이버펑크 2077에서 저는 그 당시의 온정을 다시 찾아볼 수 있었습니다.",
+                  "start": 498,
+                  "end": 543
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228543489",
+          "text": "위쳐3에 비하면 걍 쓰레기. 같은 개발사라 기대좀 했는데... 걍 그래픽 좋은 나사빠진 gta3+와치독스 1 느낌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-06-22T13:19:40+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "걍 그래픽 좋은 나사빠진 gta3+와치독스 1 느낌",
+                  "start": 35,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227617971",
+          "text": "명조때문에 23년에 사고 박아놨던 사펑 다시시작합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-06-10T14:59:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225027766",
+          "text": "헬로우 나이트~~시티",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-05-08T20:47:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222263666",
+          "text": "발매당시에 어땠을지 몰라도 지금은 씹고트. 갓겜.. 엔딩보고 여운진짜 오래감. 개인적으로 애니보다 후유증 더 큰것같음.... 진짜 너무 재밌어서 pc로 재구매. 진짜 꼭 한번쯤은 해보길. 후회안함. 여자 V 최고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-04-02T01:44:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여자 V 최고",
+                  "start": 111,
+                  "end": 118
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220381640",
+          "text": "플스로 3회차했는데 데이원으로 산 거 후회말고는 갓겜 팬텀 리버티도 그렇고 아주 맛있는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-03-11T07:07:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "플스로 3회차했는데 데이원으로 산 거 후회말고는 갓겜 팬텀 리버티도 그렇고 아주 맛있는 게임",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216410630",
+          "text": "출시 전 기대를 많이 했지만 버그로 인해 실망하여 플레이 하지 않았습니다.\n하지만 몇년이 지나고 명작이라는 소리를 듣고 구입하여 시작했는데, 너무 재밌었습니다.\n요즘 3인칭게임만 하다보니 익숙하지 않았지만 콜옵을 생각하며 하다보니 바로 적응이 되었고\n생각보다 많은 컨텐츠. 사이버웨어 총기종류 근접무기 다양해서 너무 좋았고, 내방식 내마음대로 개조하고 파밍해서\n전투하는 것도 너무 마음에 들었습니다. 스토리와 배경도 너무 신선하고 마음에들었구요.\n파밍의 불편함과 놓친무기 캐릭터의 외형등은 모드로 플레이하여 더욱 몰입감있고 몇배는 더 재밌게 플레이 할 수 있습니다.\n꼭해보세요.. 콜옵과 GTA를 섞은 느낌?\n완전명작입니다. 앞으로도 기대가 됩니다.\n플레이타임은.. 제가 모드로 실행하고 스팀을 키지않아서 기록에 남지았았어요... 도전과제도요...\n꼭 스팀을켜고 동기화하고 플레이하세요 ㅜㅜ 제 예상은 500시간을 넘게 한 것 같아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-01-21T01:18:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "전투하는 것도 너무 마음에 들었습니다.",
+                  "start": 202,
+                  "end": 223
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사이버웨어 총기종류 근접무기 다양해서 너무 좋았고, 내방식 내마음대로 개조하고 파밍해서",
+                  "start": 153,
+                  "end": 201
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "생각보다 많은 컨텐츠.",
+                  "start": 140,
+                  "end": 152
+                },
+                {
+                  "text": "사이버웨어 총기종류 근접무기 다양해서 너무 좋았고, 내방식 내마음대로 개조하고 파밍해서",
+                  "start": 153,
+                  "end": 201
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리와 배경도 너무 신선하고 마음에들었구요.",
+                  "start": 224,
+                  "end": 249
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "파밍의 불편함과 놓친무기 캐릭터의 외형등은 모드로 플레이하여 더욱 몰입감있고 몇배는 더 재밌게 플레이 할 수 있습니다.",
+                  "start": 250,
+                  "end": 316
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214987301",
+          "text": "뭐야 이게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-01-03T13:43:44+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214331468",
+          "text": "*게임 플레이에 대한 리뷰가 아닙니다\n게임 실행이 안되는데 돈은 왜내라하고 왜 아직까지 버그 판인 게임 그대로인지.. 게임 설치하자마자 실행했을때 켜지기도전에 뻗었습니다! 요러면서ㅋㅋ 강제종료됐고 재설치, 무결점검사부터 시작해서 온라인 모든 커뮤니티에 존재하는 모든 해결방법과 이 문제가 아닌 다른 문제의 해결방법도 전부 사용해봤으나 한결같이 안켜짐 윈도우버전 롤백하는거말고는 다해봤고 불안정 감수하고 그방법까지 쓸 가치의 게임은 아니라 판단해서 포기했음 이짓거리하면서 48시간 지나서 환불도 안된단다\n누군가 보고 이방법 안한거아님? 저방법 안한거아님? 댓글달거면\n본인이 이문제 경험했고 아무도모를만큼 혁신적인 방법으로 해봤는데 해결됐다\n이런사람 제외하고는 걍 넘어가세요 그런생각하는 그쪽보다 제가 더 잘아니까\n혹시나 방금 얘기한 그런사람이 와서 댓글달아줬는데 해결되면 사례금드립니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-12-27T20:55:47+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 실행이 안되는데 돈은 왜내라하고 왜 아직까지 버그 판인 게임 그대로인지..",
+                  "start": 21,
+                  "end": 65
+                },
+                {
+                  "text": "게임 설치하자마자 실행했을때 켜지기도전에 뻗었습니다!",
+                  "start": 66,
+                  "end": 95
+                },
+                {
+                  "text": "한결같이 안켜짐 윈도우버전 롤백하는거말고는 다해봤고 불안정 감수하고 그방법까지 쓸 가치의 게임은 아니라 판단해서 포기했음",
+                  "start": 187,
+                  "end": 254
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 실행이 안되는데 돈은 왜내라하고 왜 아직까지 버그 판인 게임 그대로인지..",
+                  "start": 21,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": 29040,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243324582",
+          "text": "사펑은 아직도 성장하고 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34460,
+          "created_at": "2026-12-08T20:53:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사펑은 아직도 성장하고 있다.",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240744682",
+          "text": "흠 할만한듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77310,
+          "created_at": "2026-11-22T08:40:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240343947",
+          "text": "전투가 잼있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60539,
+          "created_at": "2026-11-16T18:45:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "전투가 잼있어요",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238477638",
+          "text": "게임은 재미있고 추천할만하다 \r\n2.5 버전을 해보는 중인데 사이드퀘에 \r\n진행불가 버그가 많다 그리고 플레임 생성을 쓰면\r\n갑자기 프레임이 오히려 떨어져서 끄면 잘 돌아감\r\n그리고 메뉴에 들어가면 프레임이 갑자기 떨어짐\r\n페치좀..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37318,
+          "created_at": "2026-10-25T03:09:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진행불가 버그가 많다",
+                  "start": 42,
+                  "end": 53
+                },
+                {
+                  "text": "생성을 쓰면\r\n갑자기 프레임이 오히려 떨어져서 끄면 잘 돌아감",
+                  "start": 62,
+                  "end": 96
+                },
+                {
+                  "text": "그리고 메뉴에 들어가면 프레임이 갑자기 떨어짐",
+                  "start": 98,
+                  "end": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238368415",
+          "text": "게임이 계속 발전해요. 노트북으로도 돌아가긴 해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34882,
+          "created_at": "2026-10-23T19:59:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "노트북으로도 돌아가긴 해요.",
+                  "start": 13,
+                  "end": 28
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임이 계속 발전해요.",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235544927",
+          "text": "앞으로도 없을 내 인생 최고의 게임. 모드질하면 진짜 3000시간도 넘게 할 자신 있음\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63430,
+          "created_at": "2026-09-19T01:36:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234905225",
+          "text": "사이버 펑크 새로운 추가 dlc or 2 나오면 좋을거 같아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47548,
+          "created_at": "2026-09-10T20:33:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234904539",
+          "text": "모드질 : 3배의 재미",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 43971,
+          "created_at": "2026-09-10T20:17:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드질 : 3배의 재미",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234690992",
+          "text": "이제 갓겜됬다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44409,
+          "created_at": "2026-09-07T20:55:06+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228884782",
+          "text": "처음엔 논란이 많았지만 레트로 사펑 감성으로 이만한 게임이 없다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32996,
+          "created_at": "2026-06-27T01:19:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음엔 논란이 많았지만 레트로 사펑 감성으로 이만한 게임이 없다.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228301776",
+          "text": "렉은 조금 걸리는데 재미있어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36155,
+          "created_at": "2026-06-19T12:10:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉은 조금 걸리는데 재미있어요.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226631778",
+          "text": "사펑2 당장.내놔.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62435,
+          "created_at": "2026-05-29T00:49:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226053691",
+          "text": "진짜 엣지러너랑 DLC가 살린 운수 좋은 게임 사펑 2077",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 358471,
+          "created_at": "2026-05-21T18:16:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 엣지러너랑 DLC가 살린 운수 좋은 게임 사펑 2077",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225894660",
+          "text": "1200시간하니까 질린다.\n\n\n\n이제 모드깔아야겠당",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74046,
+          "created_at": "2026-05-19T14:28:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224762236",
+          "text": "나는 이제 나이트 시티 주민이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42338,
+          "created_at": "2026-05-04T23:58:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224124397",
+          "text": "그냥 개꿀잼임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47497,
+          "created_at": "2026-04-26T17:44:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223035379",
+          "text": "난 전에 그랬었지, 내가 정말 사랑한 게임이 누군지 평생 모를 거라고. 지금 나이트 시티가 그립다. 동이 튼다. 오늘 날씨는 좋을 것 같은데, 저녁노을은 어떨까?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42284,
+          "created_at": "2026-04-12T01:41:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222364269",
+          "text": "나한텐 인생겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 33756,
+          "created_at": "2026-04-03T08:10:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221731919",
+          "text": "재밌습니다.\n돈이 아깝지 않아요.\n1회차는 바닐라로\n2회차는 모드질로 즐기세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 203309,
+          "created_at": "2026-03-26T19:09:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "돈이 아깝지 않아요.",
+                  "start": 7,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220985124",
+          "text": "대체재가 없다는게 제일 큰 단점",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50637,
+          "created_at": "2026-03-19T00:26:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220862626",
+          "text": "예약 구매 했었는데, 괜찮게 되서 감계무량 하네요.\r\n재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44732,
+          "created_at": "2026-03-17T09:32:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220558618",
+          "text": "내 인생 최고 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39283,
+          "created_at": "2026-03-13T20:38:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219561906",
+          "text": "갓겜 모드도 있다고는 하는데 사양좀 타는거같음\r\n바닐라로만 쭉 플레이중이지만 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30867,
+          "created_at": "2026-03-02T02:03:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "갓겜 모드도 있다고는 하는데 사양좀 타는거같음",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219265093",
+          "text": "내가 사이버펑크 세상에 있는듯한 몰입감.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29196,
+          "created_at": "2026-02-26T21:44:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내가 사이버펑크 세상에 있는듯한 몰입감.",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218355581",
+          "text": "말이 필요없지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35385,
+          "created_at": "2026-02-15T14:06:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217708702",
+          "text": "진짜 게임 개발에 유지 보수가 얼마나 중요한지 알려주는 게임이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32343,
+          "created_at": "2026-02-07T01:44:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 게임 개발에 유지 보수가 얼마나 중요한지 알려주는 게임이다",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217066420",
+          "text": "완벽한 드마라 그리고 영화와 같은 스토리의 게임 거기다 mod를 추가하면 현존 최고 게임중 하나",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39183,
+          "created_at": "2026-01-29T12:01:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "완벽한 드마라 그리고 영화와 같은 스토리의 게임 거기다",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216583168",
+          "text": "엣지러너 잼있게 보신분들은 이겜도 추천 드립니다 세일할때 구매해서 한번 즐게보세요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34130,
+          "created_at": "2026-01-23T11:27:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215975604",
+          "text": "내 인생작 게임.. 아직 히든 엔딩을 못봤지만.. 도대체 어떻게 보는거냐 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37364,
+          "created_at": "2026-01-15T04:57:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214889126",
+          "text": "팬텀 리버티는 필수.\r\n\r\n다양한 빌드로 플레이해보는 것 추천.\r\n(산데비스탄 카타나, 은신 암살 투척 나이프/소음기 피스톨, 넷러닝 특화 등)\r\n\r\n많은 미션들을 아예 들키지 않고 클리어하는걸 목표로 하면서 플레이하면 게임을 한층 더 깊이있게 즐길 수 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39196,
+          "created_at": "2026-01-02T14:33:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다양한 빌드로 플레이해보는 것 추천.",
+                  "start": 15,
+                  "end": 35
+                },
+                {
+                  "text": "많은 미션들을 아예 들키지 않고 클리어하는걸 목표로 하면서 플레이하면 게임을 한층 더 깊이있게 즐길 수 있다.",
+                  "start": 84,
+                  "end": 145
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "팬텀 리버티는 필수.",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242980659",
+          "text": "무슨일이 일어나고잇는지 모르겟어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 134,
+          "created_at": "2026-12-03T22:45:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242841825",
+          "text": "'게임 개선 참여하기' 해결못하겠는데, 어떻게 해요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-12-01T21:49:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242828941",
+          "text": "차량으로 펜스 못 부수고\n뒤도니까 방금은 없던 사건현장? 같은게 생겨있고\n\n중간중간 짜치는 부분이 쫌 많아서 아쉬웠었음\n\n그래도 게임은 괜춘한듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 148,
+          "created_at": "2026-12-01T16:18:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "차량으로 펜스 못 부수고\n뒤도니까 방금은 없던 사건현장?",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "같은게 생겨있고\n\n중간중간 짜치는 부분이 쫌 많아서 아쉬웠었음",
+                  "start": 32,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242762790",
+          "text": "게임이 자꾸 터져서 플레이를 할수가없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-11-30T23:45:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 자꾸 터져서 플레이를 할수가없음",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240169709",
+          "text": "도현이 집 커요(안양역 대림대학교 인근 거주)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-11-14T18:10:48+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237701126",
+          "text": "시작한 지 30분도 채 안 돼서 버그가 보이는데 이게 갓겜이라고?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-10-14T23:04:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시작한 지 30분도 채 안 돼서 버그가 보이는데 이게 갓겜이라고?",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236678920",
+          "text": "컴퓨터가 개같이 골골대서 팔았음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-10-02T16:57:35+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236196741",
+          "text": "할인해서 구입했습니다.\n역시 재미있네요\n5080 구입해서 열심히 하고있습니다.\n모드도 적용해볼께요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1165,
+          "created_at": "2026-09-26T09:51:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228965067",
+          "text": "기록용\n약 2시간정도 플레이했음\n스토리 몰입감 좋음\n다만 멀미가 너무 심해서 장시간 플레이하기 어려워 환불함.\n멀미 안하는사람은 꼭 해보면 좋을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2026-06-27T22:58:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 멀미가 너무 심해서 장시간 플레이하기 어려워 환불함.",
+                  "start": 29,
+                  "end": 61
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리 몰입감 좋음",
+                  "start": 18,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228543489",
+          "text": "위쳐3에 비하면 걍 쓰레기. 같은 개발사라 기대좀 했는데... 걍 그래픽 좋은 나사빠진 gta3+와치독스 1 느낌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-06-22T13:19:40+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "걍 그래픽 좋은 나사빠진 gta3+와치독스 1 느낌",
+                  "start": 35,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218362860",
+          "text": "게임 뭐같이 만들어놓고 철학 설파 훈계질하려는 게임\n스토리가 좋으면 드라마나 영화를 만들지\n게임이면 게임답게 게임을 잘 만들어줘 제발\n어떻게 몇 년전 게임인 GTA5보다 못하냐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 181,
+          "created_at": "2026-02-15T16:51:56+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 뭐같이 만들어놓고 철학 설파 훈계질하려는 게임",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215100548",
+          "text": "그냥 한번 해볼만한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-01-04T16:50:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214987301",
+          "text": "뭐야 이게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-01-03T13:43:44+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "212662539",
+          "text": "이 게임 재밌어요 아직 안 샀어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 129,
+          "created_at": "2025-12-06T12:45:30+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206348240",
+          "text": "예외 처리가 형편 없습니다. gta5에서는 실패가 뜨긴 하지만 스토리 밀때 총을 겨누거나 쏘고 상대가 역으로 총 꺼내는 모션이라도 볼 수 있지 여기선 그런 거 없으니 기대하지 마세요. 그럴 기회조차 주지 않습니다. 심지어 총들고 근처에 쏴갈겨도 시스템이 보호한다는 걸 안다는 것처럼 무시 때리고 지 갈 길 떠납니다. 총이 안되면 수류탄이나 근접이면 될까 싶었는데... 예. 오히려 스토리 인물보다 지나가는 시민1의 반응이 더 다체로워요. 근처 지나가는 길고양이 쏴도 총알이 통과가 되니 길고양한테까지 완벽하게 무시당하는 더럽게 왁벽한 자유가 보장됩니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2025-10-11T01:26:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "예외 처리가 형편 없습니다.",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "심지어 총들고 근처에 쏴갈겨도 시스템이 보호한다는 걸 안다는 것처럼 무시 때리고 지 갈 길 떠납니다.",
+                  "start": 120,
+                  "end": 176
+                },
+                {
+                  "text": "오히려 스토리 인물보다 지나가는 시민1의 반응이 더 다체로워요.",
+                  "start": 209,
+                  "end": 244
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205006401",
+          "text": "씹노잼 조작감 너무구림;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2025-09-23T14:13:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "씹노잼 조작감 너무구림;",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203592362",
+          "text": "환불하지말걸 무슨 게임이 10만원이 됐냐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-09-05T19:47:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "환불하지말걸 무슨 게임이 10만원이 됐냐",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203239173",
+          "text": "좀 지루해서 아쉬운",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 132,
+          "created_at": "2025-08-31T17:38:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201638723",
+          "text": "조작 불편하고 1인칭 시점인데 총기를 가운데 표현해서 시야를 다 가림",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2025-08-07T23:24:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작 불편하고 1인칭 시점인데 총기를 가운데 표현해서 시야를 다 가림",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198803960",
+          "text": "1인칭 멀미로 인해 게임을 지속 못해서 환불 하였습니다. \nFPS 시점은 저에겐 쥐약이네요.. \n그것과는 별개로 초반 만 했었지만, 계속 하고 싶었습니다.. 재밌었구요.. ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2025-07-03T15:02:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1인칭 멀미로 인해 게임을 지속 못해서 환불 하였습니다.",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "FPS 시점은 저에겐 쥐약이네요..",
+                  "start": 33,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195681996",
+          "text": "좆같음 ㅆ발 캐릭터 만들고 들어가면 뻗었다고 지랄하고 좀 되나 싶으면 뻗었다고 지랄하고 \n게임 들어가서 커마하고 뻣었다고 뜬거만 존나 처보네 좆같은 게임 \n내 사양이 딸리냐고?\n좆까지마 783d 4080super 32g 이게 딸리냐? \n검색 존나게 해서 하라는거 다해봤다 근대도 뻣었다고 지랄 염병싼다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2025-05-26T16:31:28+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좆같음 ㅆ발 캐릭터 만들고 들어가면 뻗었다고 지랄하고 좀 되나 싶으면 뻗었다고 지랄하고",
+                  "start": 0,
+                  "end": 48
+                },
+                {
+                  "text": "게임 들어가서 커마하고 뻣었다고 뜬거만 존나 처보네 좆같은 게임",
+                  "start": 50,
+                  "end": 85
+                },
+                {
+                  "text": "근대도 뻣었다고 지랄 염병싼다",
+                  "start": 152,
+                  "end": 168
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195344634",
+          "text": "생각보다 엄청 노잼이였음 몇시간 하고 바로 환불 해버렸음 ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 172,
+          "created_at": "2025-05-21T22:00:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193776708",
+          "text": "할인을 안해요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2025-04-28T22:51:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인을 안해요..",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190437915",
+          "text": "좆븅신게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2025-03-17T17:12:02+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189699665",
+          "text": "컴터가 구려서 못햇는데 컴터바꾸고 다시살께용 ^^\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2025-03-09T01:21:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186631241",
+          "text": "캐릭터의 모션이나 자동차의 움직임, 물리엔진 등이 너무 어색하고 별로임 3000원정도의 똥겜하는 느낌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 114,
+          "created_at": "2025-01-29T06:10:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캐릭터의 모션이나 자동차의 움직임, 물리엔진 등이 너무 어색하고 별로임",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178557569",
+          "text": "사양이 높아서 컴퓨터 바꾸면 꼭 해봐야지 벼르다가\n드디어 최근에 플레이를 해보게 되었는데요,\n기대를 너무 많이 한것 같습니다.\n블레이드 러너를 생각하고 구매했는데\ngta 미래 버전의 똥겜 느낌이에요...\n거기에 멀미를 곁들인...\n\n사이버펑크 도시를 막 맘대로 돌아다니면서\n구경하고 그런 기대를 가지고 있었는데,\ngta와 동일한 단점을 느꼈습니다.\n범죄 소재가 메인이라 그런건지\n잠깐 플레이해봤음에도 범죄 관련 콘텐츠 말고는\n다른 할수 있는게 별로 없어보였어요.\n\n시작하자마자 냅다 범죄 미션 부터 시켜서\n그런 느낌을 받았을 수도 있지만\n그냥 gta를 재구매 한것 같은 느낌이었습니다.\n그래픽이 괜찮고 ui나 커마 등 몇몇 요소에서\n디테일한 느낌을 받아서 그 부분은 좋았지만요.\n\n게임 멀미를 스스로 별로 안한다고 생각하지만\n유난히 제가 화면이 자주 흔들리거나 하는 게임에서\n멀미를 주로 느끼는데요,\n이 게임도 그런면에서 멀미를 심하게 느꼈습니다.\n미리 알고 구매하시는게 좋을것 같아요.\n잠깐 밖에 안해봐서 비추하기는 조금 그렇지만\n일단 제 취향의 게임은 아니었어요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2024-11-07T22:11:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀미를 주로 느끼는데요,\n이 게임도 그런면에서 멀미를 심하게 느꼈습니다.",
+                  "start": 434,
+                  "end": 474
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "잠깐 플레이해봤음에도 범죄 관련 콘텐츠 말고는",
+                  "start": 212,
+                  "end": 237
+                },
+                {
+                  "text": "다른 할수 있는게 별로 없어보였어요.",
+                  "start": 238,
+                  "end": 258
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽이 괜찮고 ui나 커마 등 몇몇 요소에서",
+                  "start": 328,
+                  "end": 353
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽이 괜찮고 ui나 커마 등 몇몇 요소에서",
+                  "start": 328,
+                  "end": 353
+                },
+                {
+                  "text": "디테일한 느낌을 받아서 그 부분은 좋았지만요.",
+                  "start": 354,
+                  "end": 379
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176042586",
+          "text": "데이비드.. 미안 1060은 버티지못했어,, 컴바꾸면 돌아올게",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 152,
+          "created_at": "2024-09-30T03:08:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "미안 1060은 버티지못했어,, 컴바꾸면 돌아올게",
+                  "start": 7,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165828768",
+          "text": "케릭 만들고 시작 하자마자 팅김..\n팅김 현상만 없으면 할만 한데..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2024-05-22T11:28:43+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "케릭 만들고 시작 하자마자 팅김..",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "팅김 현상만 없으면 할만 한데..",
+                  "start": 20,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "162063417",
+          "text": "스팀덱에선 비추천입니다.\n게임 렉+게임 멈춤으로 사람 빡치게만듭니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 125,
+          "created_at": "2024-04-03T06:20:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스팀덱에선 비추천입니다.",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "게임 렉+게임 멈춤으로 사람 빡치게만듭니다.",
+                  "start": 14,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243633274",
+          "text": "간만에 업뎃도 해주고 좋구만",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8780,
+          "created_at": "2026-12-12T21:08:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "간만에 업뎃도 해주고 좋구만",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243611566",
+          "text": "뭐 패치하고 개선하면서 망겜에서 갓겜됐다 그래서 기대하고 구매했는데 무수히 많은 버그, 혐오스러울 정도로 처참한 npc 상호작용, 단순하고 전혀 전달력 없는 스토리의 무의미한 반복 서브 임무들, 이런게 왜 인기가 많은지 이해불가함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7592,
+          "created_at": "2026-12-12T13:52:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래서 기대하고 구매했는데 무수히 많은 버그, 혐오스러울 정도로 처참한 npc 상호작용,",
+                  "start": 23,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단순하고 전혀 전달력 없는 스토리의 무의미한 반복 서브 임무들,",
+                  "start": 73,
+                  "end": 108
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단순하고 전혀 전달력 없는 스토리의 무의미한 반복 서브 임무들,",
+                  "start": 73,
+                  "end": 108
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래서 기대하고 구매했는데 무수히 많은 버그, 혐오스러울 정도로 처참한 npc 상호작용,",
+                  "start": 23,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243604264",
+          "text": "원래 좋아하는 게임류가 레데리2 위쳐3 이런데 사이버펑크 하고 나서 사펑 생각밖에 안난다.\r\n나에게 있어 최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4448,
+          "created_at": "2026-12-12T11:16:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243538012",
+          "text": "3회차 이상 플레이한 몇 안되는 게임입니다. 모드도 활발히 업로드 되어 매번 새로운 느낌이 드는 것 같습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9518,
+          "created_at": "2026-12-11T16:23:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드도 활발히 업로드 되어 매번 새로운 느낌이 드는 것 같습니다.",
+                  "start": 25,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243537711",
+          "text": "기본적인 임플란트지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 369,
+          "created_at": "2026-12-11T16:15:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243402125",
+          "text": "버그는 아직 꽤나 많음 그러나 재밌음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6088,
+          "created_at": "2026-12-09T21:11:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그는 아직 꽤나 많음",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243396331",
+          "text": "사이버펑크+오픈월드+높은 자유도+훌륭한 스토리+더럽게 훌륭한 그래픽+게임사의 끊임없는 수용과 발전\r\n이런 게임 없다고 생각함..\r\n사양만 어느정도 받쳐준다면 꼭 즐겨보아야 할 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8610,
+          "created_at": "2026-12-09T19:02:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사이버펑크+오픈월드+높은 자유도+훌륭한 스토리+더럽게 훌륭한 그래픽+게임사의 끊임없는 수용과 발전",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사이버펑크+오픈월드+높은 자유도+훌륭한 스토리+더럽게 훌륭한 그래픽+게임사의 끊임없는 수용과 발전",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사이버펑크+오픈월드+높은 자유도+훌륭한 스토리+더럽게 훌륭한 그래픽+게임사의 끊임없는 수용과 발전",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사이버펑크+오픈월드+높은 자유도+훌륭한 스토리+더럽게 훌륭한 그래픽+게임사의 끊임없는 수용과 발전",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243380959",
+          "text": "정신 나갈뻔했어요. 너무 너무 재밌어서!!!! 하루종일 사이버펑크 게임만 하고있네요!!추천!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1560,
+          "created_at": "2026-12-09T12:30:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243325565",
+          "text": "4K 모니터라 그런지 가끔 뻗는거 빼고는 재미있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13220,
+          "created_at": "2026-12-08T21:13:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4K 모니터라 그런지 가끔 뻗는거 빼고는 재미있어요",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243324582",
+          "text": "사펑은 아직도 성장하고 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34460,
+          "created_at": "2026-12-08T20:53:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사펑은 아직도 성장하고 있다.",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243315009",
+          "text": "살면서 한번쯤은 해볼만한 게임\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7322,
+          "created_at": "2026-12-08T16:20:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243200129",
+          "text": "한동안 눈 감으면 나이트시티",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 634,
+          "created_at": "2026-12-06T23:03:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243179000",
+          "text": "재밌어요 그런데 dlc 메인스토리는 별로",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9651,
+          "created_at": "2026-12-06T16:13:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그런데 dlc 메인스토리는 별로",
+                  "start": 5,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243102244",
+          "text": "도시가 미쳤음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 237,
+          "created_at": "2026-12-05T16:17:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "도시가 미쳤음.",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243095181",
+          "text": "할인할 때 제발 팬텀리버티 까지 함께 구매해서 한번에 즐기길 추천한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24908,
+          "created_at": "2026-12-05T13:26:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "할인할 때 제발 팬텀리버티 까지 함께 구매해서 한번에 즐기길 추천한다",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242975168",
+          "text": "게임 처음 나왔을 때가 어땠는지는 모르겠지만\n아무튼 지금은 상당히 재밌다.\n일단 100시간 정도하면서 심각한 버그를 본 기억은 없고 \n가끔 프레임드랍이 생기긴 하는데 충분히 넘어갈만한 정도이다.\n\n자유도가 높은 오픈월드다\n라고는 하지만\n내가 느끼기에는 그렇게까지 자유도가 높다고 생각되지는 않았다.\n\n적당히 자유도있는 오픈월드 게임.\n이정도가 딱 맞지 않을까?\n\n뭐가 되었든\n게임 전반적으로 할것이 굉장히 많아 한참동안 질리지않고 할수있다.\n게임 속의 반복퀘스트들이 말그대로의 '반복'퀘스트가 아니라 각자 특색이 있는 퀘스트인 점이 상당히 좋았다.\n\n그리고 이왕 살것이라면\n팬텀 리버티도 같이 사도록하자\nDLC가 본편보다 재밌다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6523,
+          "created_at": "2026-12-03T20:48:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "뭐가 되었든\n게임 전반적으로 할것이 굉장히 많아 한참동안 질리지않고 할수있다.",
+                  "start": 203,
+                  "end": 246
+                },
+                {
+                  "text": "게임 속의 반복퀘스트들이 말그대로의 '반복'퀘스트가 아니라 각자 특색이 있는 퀘스트인 점이 상당히 좋았다.",
+                  "start": 247,
+                  "end": 306
+                },
+                {
+                  "text": "DLC가 본편보다 재밌다.",
+                  "start": 338,
+                  "end": 352
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일단 100시간 정도하면서 심각한 버그를 본 기억은 없고",
+                  "start": 42,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242969623",
+          "text": "시작이 안되는데요? 몇일 째",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 392,
+          "created_at": "2026-12-03T18:24:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시작이 안되는데요? 몇일 째",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242958797",
+          "text": "싸펑 진짜 재미따!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3505,
+          "created_at": "2026-12-03T12:59:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242928475",
+          "text": "2026년 2.5 업데이트와 함께 이 게임을 시작한 내가 승자다.\n\n세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?\n\n게임 이해하려고 총 5시간 동안 세계관 설명 봤다, 알고 하니까 훨씬 재밌더라\n\n9.5/10",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3153,
+          "created_at": "2026-12-03T02:20:47+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?",
+                  "start": 38,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?",
+                  "start": 38,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?",
+                  "start": 38,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?",
+                  "start": 38,
+                  "end": 101
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242925468",
+          "text": "내 인셍 최고의 갓겜. 낭만충이라면 꼭 해볼것. 무엇보다 뛰어난 컨트롤 능력을 요구하지 않아서 게임 자체를 사랑하는 마음만으로도 즐길 수 있음. gta6가 사이버펑크 세계관이면 좋겠을 정도다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8308,
+          "created_at": "2026-12-03T01:35:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무엇보다 뛰어난 컨트롤 능력을 요구하지 않아서 게임 자체를 사랑하는 마음만으로도 즐길 수 있음.",
+                  "start": 27,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242858705",
+          "text": "메인스토리, 주요인물 서브스토리, 팬텀리버티까지 풀코스로 즐겼다.\n\n물론 자잘한 버그도 있었지만\n할인할때 샀기때문에 솔직히 이 가격에 이 정도의 게임을 했으면 됐지\n뭘 더 바라나 싶다\n\n이정도면 명작이다.\n맵 둘러보는 재미도 있고. 캐릭터도 매력적이고.\n더빙도 잘됐고. 대화할때 말투도 좋고.\n\n근데 ai가 몇년새 너무 발전해서\n2077년쯤이면 ai 특이점이 진작에 와서 사펑처럼은 안되지 않을까? 생각하긴했음.\n\n폭주 ai를 봉인해둔 블랙월이라는 설정이 있어서\n26년 지금 시점에서도 어쩌면 가능한 미래라고 생각해볼수있었음.\n\n버그 고친다고 개발 무산된 dlc들을 플레이 못해본다는건 좀 아쉽긴하다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7945,
+          "created_at": "2026-12-02T01:58:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "맵 둘러보는 재미도 있고.",
+                  "start": 115,
+                  "end": 129
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터도 매력적이고.",
+                  "start": 130,
+                  "end": 141
+                },
+                {
+                  "text": "폭주 ai를 봉인해둔 블랙월이라는 설정이 있어서",
+                  "start": 232,
+                  "end": 258
+                },
+                {
+                  "text": "26년 지금 시점에서도 어쩌면 가능한 미래라고 생각해볼수있었음.",
+                  "start": 259,
+                  "end": 294
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "더빙도 잘됐고.",
+                  "start": 142,
+                  "end": 150
+                },
+                {
+                  "text": "대화할때 말투도 좋고.",
+                  "start": 151,
+                  "end": 163
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "물론 자잘한 버그도 있었지만",
+                  "start": 38,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그 고친다고 개발 무산된 dlc들을 플레이 못해본다는건 좀 아쉽긴하다.",
+                  "start": 296,
+                  "end": 336
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "할인할때 샀기때문에 솔직히 이 가격에 이 정도의 게임을 했으면 됐지",
+                  "start": 54,
+                  "end": 91
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242838687",
+          "text": "루시 데이비또 없어도 갠차나 .....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 998,
+          "created_at": "2026-12-01T20:40:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242829618",
+          "text": "오픈 월드로 레데리에 버금가는 최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7047,
+          "created_at": "2026-12-01T16:40:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오픈 월드로 레데리에 버금가는 최고의 게임",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242736726",
+          "text": "최고의 게임. 스토리와 ost, 오픈월드 요소들도 너무 좋고 퀘스트들과의 연결성도 찾아보는 재미가 있습니다. 샤드들을 주워서 도시의 비밀을 푸는것도 재밌고 각종 퀘스트들이나 새로운 루트를 발견하고, 새 엔딩을 보는 재미도 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10451,
+          "created_at": "2026-11-30T19:51:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "샤드들을 주워서 도시의 비밀을 푸는것도 재밌고 각종 퀘스트들이나 새로운 루트를 발견하고, 새 엔딩을 보는 재미도 있습니다.",
+                  "start": 61,
+                  "end": 129
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리와 ost, 오픈월드 요소들도 너무 좋고 퀘스트들과의 연결성도 찾아보는 재미가 있습니다.",
+                  "start": 8,
+                  "end": 60
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리와 ost, 오픈월드 요소들도 너무 좋고 퀘스트들과의 연결성도 찾아보는 재미가 있습니다.",
+                  "start": 8,
+                  "end": 60
+                },
+                {
+                  "text": "샤드들을 주워서 도시의 비밀을 푸는것도 재밌고 각종 퀘스트들이나 새로운 루트를 발견하고, 새 엔딩을 보는 재미도 있습니다.",
+                  "start": 61,
+                  "end": 129
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리와 ost, 오픈월드 요소들도 너무 좋고 퀘스트들과의 연결성도 찾아보는 재미가 있습니다.",
+                  "start": 8,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242689212",
+          "text": "말그대로 사이버펑크",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8729,
+          "created_at": "2026-11-30T09:50:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242634295",
+          "text": "재미는 있는데, 눈까리가 아픔",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 363,
+          "created_at": "2026-11-30T02:25:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242606304",
+          "text": "실천이상의 유일한 대상.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2010,
+          "created_at": "2026-11-29T23:28:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242548702",
+          "text": "생각 없이 햇지만 재미잇네.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 373,
+          "created_at": "2026-11-29T16:08:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242544010",
+          "text": "브이... 즐거웠다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9276,
+          "created_at": "2026-11-29T15:21:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242510060",
+          "text": "시간 가는줄 모르고하는 시나리오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 596,
+          "created_at": "2026-11-29T09:35:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시간 가는줄 모르고하는 시나리오",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

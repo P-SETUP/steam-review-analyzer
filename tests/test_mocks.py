@@ -40,7 +40,7 @@ GAME_SUB_MOCKS = ["analysis.json", "situations.json"]
 
 GAME_DIRS = sorted(p.parent for p in MOCKS_DIR.glob("games/*/game.json"))
 
-REAL_GAMES = [578080, 1627720]  # 더미 실데이터 기반 게임
+REAL_GAMES = [578080, 1627720, 1091500, 730]  # 578080: 더미 실데이터, 나머지: AI 실데이터 (2026-12-13)
 SYNTHETIC_GAMES = [9999003, 9999004, 9999005]  # 화면 확인용 가짜 ready 게임 (scripts/synthetic_games.py)
 READY_GAMES = REAL_GAMES + SYNTHETIC_GAMES
 OVERALL_ONLY_GAME = 9999001  # 상태 테스트용 가짜 게임
@@ -197,6 +197,8 @@ def test_steam_score_totals(app_id: int):
 
 REFERENCE_CASES = {  # app_id → (display, hidden_reason)
     1627720: (True, None),
+    1091500: (True, None),
+    730: (False, "before_sample_period"),
     578080: (True, None),
     9999003: (False, "too_few_after"),
     9999004: (False, "no_major_update"),
@@ -756,7 +758,7 @@ def test_admin_update_requests_sorted_paged_filtered(fresh_requests):
 
 
 
-@pytest.mark.parametrize("app_id", [1627720, 578080])
+@pytest.mark.parametrize("app_id", [1627720, 1091500, 578080])
 def test_situations_after_update(app_id: int):
     """네 번째 묶음: 통계 표본에서 기준 업데이트 이후 리뷰를 최신순으로 최대 30건."""
     game = _game(app_id)
@@ -772,7 +774,7 @@ def test_situations_after_update(app_id: int):
     assert datetime.fromisoformat(g["reviews"][0]["created_at"]) >= latest
 
 
-@pytest.mark.parametrize("app_id", [9999003, 9999004, 9999005])
+@pytest.mark.parametrize("app_id", [730, 9999003, 9999004, 9999005])
 def test_situations_have_no_after_update_when_hidden(app_id: int):
     groups = client.get(f"/api/games/{app_id}/situations").json()["groups"]
     assert "after_update" not in [g["situation_id"] for g in groups]
