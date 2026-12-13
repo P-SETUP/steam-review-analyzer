@@ -1,0 +1,398 @@
+[
+  {
+    "appid": 1091500,
+    "name": "Cyberpunk 2077",
+    "headline": "미래 메갈로폴리스 나이트 시티를 배경으로 한 오픈 월드 액션 어드벤처 RPG",
+    "description": "권력과 돈, 끝없는 신체 개조에 집착하는 어두운 미래 도시 나이트 시티에서 살아가는 오픈 월드 액션 어드벤처 게임이에요. 임플란트로 신체를 개조하고 다양한 무기, 해킹, 근접 액션을 조합해 임무를 수행하며 나이트 시티의 이야기를 경험해요.",
+    "collected_at": 1797091814,
+    "steam_score": {
+      "korean": {
+        "positive": 20823,
+        "negative": 5576,
+        "total": 26399,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 892042,
+        "negative": 135000,
+        "total": 1027042,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "임플란트와 무기, 해킹을 조합해 다양한 빌드로 싸우는 1인칭 액션과 타격감을 호평하지만, 차량 운전 조작감과 보스전은 아쉽다는 평가가 많아요.",
+        "tags": {
+          "positive": [
+            "#임플란트액션",
+            "#다양한빌드"
+          ],
+          "negative": [
+            "#차량조작감",
+            "#보스전"
+          ]
+        },
+        "n": 53,
+        "counts": {
+          "positive": 41,
+          "neutral": 2,
+          "negative": 10,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "자유로운 빌드 구성과 다양한 선택지, 다회차 플레이를 즐기는 의견이 많지만, NPC 상호작용이 부자연스럽고 초반 선택이 엔딩 외 결과에 미치는 영향이 적다는 지적도 비슷하게 나와요.",
+        "tags": {
+          "positive": [
+            "#빌드구성",
+            "#엔딩분기"
+          ],
+          "negative": [
+            "#NPC상호작용",
+            "#선택지영향"
+          ]
+        },
+        "n": 35,
+        "counts": {
+          "positive": 18,
+          "neutral": 1,
+          "negative": 16,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "뛰어난 컨트롤 없이도 누구나 무난하게 클리어할 수 있고 최고 난이도에서는 용병이 된 듯한 긴장감을 느낄 수 있지만, 강한 적이나 보스가 부족하다는 아쉬움도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "무기와 사이버웨어의 다양성이 떨어지고 해킹 등 일부 빌드가 난이도를 과도하게 낮춰 재미가 반감된다는 의견이 많지만, 전반적으로 밸런스 있게 즐길 만하다는 반응도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#빌드밸런스"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "메인 스토리와 특색 있는 서브 퀘스트, 팬텀 리버티 DLC까지 방대한 즐길 거리를 높게 평가하지만, 엔딩 이후 콘텐츠와 생활 요소가 부족하고 의뢰가 반복적이라는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#팬텀리버티",
+            "#서브퀘스트"
+          ],
+          "negative": [
+            "#엔딩후콘텐츠",
+            "#반복의뢰"
+          ]
+        },
+        "n": 62,
+        "counts": {
+          "positive": 44,
+          "neutral": 4,
+          "negative": 14,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "신체를 개조하며 캐릭터를 육성하고 아이템을 파밍하는 성장 과정이 재밌다는 의견과, 새 회차 계승이 없고 엔딩 조건 관리가 번거롭다는 아쉬움이 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#캐릭터육성",
+            "#사이버웨어성장"
+          ],
+          "negative": [
+            "#다회차구조"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 5,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "네온 조명 아래 미래 도시 나이트 시티의 압도적인 밀도와 디테일을 탐험하는 재미를 크게 호평하지만, 월드 내 상호작용과 이동 구간의 공백을 아쉬워하는 시선도 있어요.",
+        "tags": {
+          "positive": [
+            "#나이트시티",
+            "#도시디테일"
+          ],
+          "negative": []
+        },
+        "n": 28,
+        "counts": {
+          "positive": 26,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "디스토피아 세계관과 캐릭터 서사, 철학적인 메시지를 담은 메인·사이드 스토리에 깊이 몰입했다는 호평이 압도적이지만, 씁쓸하거나 허무하게 느껴지는 엔딩 구성에는 호불호가 갈려요.",
+        "tags": {
+          "positive": [
+            "#디스토피아세계관",
+            "#캐릭터서사"
+          ],
+          "negative": [
+            "#엔딩구성"
+          ]
+        },
+        "n": 136,
+        "counts": {
+          "positive": 115,
+          "neutral": 3,
+          "negative": 18,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "레이트레이싱을 비롯한 최상급 그래픽과 나이트 시티 특유의 미장센, 소품 디테일을 극찬하지만, 기본 NPC와 캐릭터 외모 모델링은 아쉽다는 반응이 있어요.",
+        "tags": {
+          "positive": [
+            "#나이트시티비주얼",
+            "#레이트레이싱"
+          ],
+          "negative": [
+            "#캐릭터모델링"
+          ]
+        },
+        "n": 51,
+        "counts": {
+          "positive": 41,
+          "neutral": 1,
+          "negative": 9,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "현실감 넘치는 한국어 풀더빙과 분위기에 어우러지는 OST가 몰입감을 극대화한다는 호평이 대부분이지만, 사운드 크기 편차나 분위기 취향 차이를 언급한 의견도 소수 있어요.",
+        "tags": {
+          "positive": [
+            "#한국어풀더빙",
+            "#OST몰입감"
+          ],
+          "negative": []
+        },
+        "n": 28,
+        "counts": {
+          "positive": 26,
+          "neutral": 1,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "패치 이후 프레임과 최적화가 개선되어 쾌적해졌다는 의견도 있지만, 여전히 잦은 잔버그와 크래시, 프레임 드랍을 겪는다는 불만이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#최적화개선"
+          ],
+          "negative": [
+            "#잔버그",
+            "#크래시"
+          ]
+        },
+        "n": 120,
+        "counts": {
+          "positive": 22,
+          "neutral": 7,
+          "negative": 91,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "내비게이션 길 안내와 잦은 자동 세이브, 크로스 플레이 등 편의 기능을 긍정적으로 보지만, 불친절한 시스템 설명과 긴 튜토리얼, 스킵이 제한된 통화 연출은 불편하다는 의견도 비슷해요.",
+        "tags": {
+          "positive": [
+            "#내비게이션",
+            "#자동세이브"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#긴튜토리얼"
+          ]
+        },
+        "n": 22,
+        "counts": {
+          "positive": 12,
+          "neutral": 1,
+          "negative": 9,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "출시 초기의 문제를 극복하고 꾸준한 패치와 대규모 업데이트로 완성도를 끌어올린 사후 관리를 높게 평가하지만, 미해결 버그와 미완성 공약에 대한 실망감도 남아 있어요.",
+        "tags": {
+          "positive": [
+            "#꾸준한패치",
+            "#사후관리"
+          ],
+          "negative": [
+            "#미해결버그",
+            "#공약미이행"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 23,
+          "neutral": 1,
+          "negative": 8,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "할인 기간에 구매하면 압도적인 가성비를 자랑해 돈이 아깝지 않다는 호평이 지배적이지만, 정가로 구매하기에는 다소 아쉽다는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#할인가성비"
+          ],
+          "negative": [
+            "#정가부담"
+          ]
+        },
+        "n": 41,
+        "counts": {
+          "positive": 35,
+          "neutral": 3,
+          "negative": 3,
+          "info": 4
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765597552,
+      "period_to": 1797077314,
+      "window_from": 1765555814,
+      "window_to": 1797091814,
+      "years_used": 1,
+      "population_count": 2160,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": false,
+        "threshold_minutes": 29040
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 8798,
+      "invalid_short": 2389,
+      "invalid_spam": 13,
+      "kept_short_with_keyword": 40,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

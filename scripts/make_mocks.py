@@ -2,7 +2,7 @@
 
 흐름 (실데이터 반영과 같은 순서)
 1. 게임마다 AI가 보내는 세 파일을 준비한다
-   - 1627720, 1091500, 730: AI가 보낸 실데이터 파일 그대로 (backend/data/{게임 폴더}, AI_GAMES)
+   - 1627720, 1091500, 730: AI가 보낸 실데이터 파일 그대로 (ai_data/{app_id}, AI_GAMES)
    - 578080: 더미 실데이터(reference_v08)로 같은 모양을 만든다 (mock_lib) / 9999003~5: synthetic_games.py의 가짜 리뷰
 2. 기준 업데이트: Steam 공지 스냅샷(backend/data/steam_events)에서 가장 최근 '주요 업데이트'를 고른다 (가짜 게임은 가짜 공지)
 3. backend/pipeline/publish.py로 응답 파일을 만든다: game, analysis, reviews, situations
@@ -69,14 +69,13 @@ REAL_GAMES = {
 }
 
 # ---------- AI 실데이터 게임 (AI 담당자가 보낸 세 파일 그대로, 2026-12-13 첫 전달) ----------
-# backend/data/{folder}/ 의 games.json, reviews_stats.json, reviews_situations.json을 읽는다 (git에 안 올라감).
+# ai_data/{app_id}/ 의 games.json, reviews_stats.json, reviews_situations.json을 읽는다 (AI 담당자가 이 모양으로 올린다).
 # 상점 정보는 Steam 상점(appdetails, 한국 기준)에서 2026-12-13에 확인해 손으로 옮겼다. 정식 수집은 실데이터 모드에서.
 
-AI_DATA_DIR = MOCKS_GAMES.parents[1] / "data"
+AI_DATA_DIR = MOCKS_GAMES.parents[2] / "ai_data"
 
 AI_GAMES = {
     1627720: {
-        "folder": "p의 거짓",
         "store": {
             "name_ko": "P의 거짓", "name_en": "Lies of P",
             "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1627720/header.jpg",
@@ -91,7 +90,6 @@ AI_GAMES = {
         "published_at": "2026-12-13T11:00:00+09:00",
     },
     1091500: {
-        "folder": "사이버펑크2077",
         "store": {
             "name_ko": "사이버펑크 2077", "name_en": "Cyberpunk 2077",
             "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
@@ -106,7 +104,6 @@ AI_GAMES = {
         "published_at": "2026-12-13T11:00:00+09:00",
     },
     730: {
-        "folder": "카운터 스트라이크2",
         "store": {
             "name_ko": "카운터 스트라이크 2", "name_en": "Counter-Strike 2",
             "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
@@ -123,9 +120,9 @@ AI_GAMES = {
 }
 
 
-def load_ai_files(folder: str) -> tuple[dict, list[dict], list[dict]]:
+def load_ai_files(app_id: int) -> tuple[dict, list[dict], list[dict]]:
     """AI가 보낸 한 게임분: (games.json의 객체, reviews_stats, reviews_situations)."""
-    base = AI_DATA_DIR / folder
+    base = AI_DATA_DIR / str(app_id)
 
     def read(name: str):
         return json.loads((base / name).read_text(encoding="utf-8"))
@@ -245,8 +242,8 @@ def main() -> None:
     candidates = []
 
     for app_id, info in AI_GAMES.items():
-        ai_game, rows, situation_rows = load_ai_files(info["folder"])
-        assert ai_game["appid"] == app_id, f"{info['folder']}: appid {ai_game['appid']} != {app_id}"
+        ai_game, rows, situation_rows = load_ai_files(app_id)
+        assert ai_game["appid"] == app_id, f"ai_data/{app_id}: appid {ai_game['appid']} != {app_id}"
         update = pick_major_update(load_events(app_id), cutoff=ai_game["collected_at"])
         out = build_game(ai_game, rows, situation_rows, info["store"], update, info["published_at"])
         write_outputs(app_id, out)
