@@ -5,7 +5,8 @@ v0.3 mock은 "AI가 보낼 세 파일과 같은 모양의 데이터"를 먼저 �
 
 - 리뷰: 더미 실데이터(reference_v08, 888건) 또는 synthetic_games.py의 가짜 리뷰
 - 상황별 리뷰: 실제 AI는 한국어 리뷰 전체에서 뽑지만, mock은 표본 리뷰 안에서 같은 기준으로 뽑는다
-- 속성 요약·해시태그: AI(LLM)가 만들 문장의 자리를 채우는 예시 문장. 30건 미만이면 null (AI 명세와 같음)
+- 속성 요약·해시태그: AI(LLM)가 만들 문장의 자리를 채우는 예시 문장. 실제 AI처럼 평가 3건 미만이면
+  sample_short로 표시하고 "평가가 거의 없어요" 문장을 넣는다 (2026-12-13 실데이터 기준)
 """
 
 import json
@@ -18,8 +19,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO))
 
-from backend.constants import (ASPECTS, MIN_COUNT_FOR_SUMMARY, SITUATION_MAX_REVIEWS,  # noqa: E402
-                               SITUATIONS)
+from backend.constants import ASPECTS, SITUATION_MAX_REVIEWS, SITUATIONS  # noqa: E402
 from backend.pipeline.stats import count_aspects  # noqa: E402
 
 BACKEND = REPO / "backend"
@@ -127,6 +127,7 @@ TAGS = {
     "price": (["#가성비"], ["#비싼가격", "#할인추천"]),
 }
 MIN_EVIDENCE_FOR_TAGS = 3  # 한쪽 근거가 3문장 미만이면 그쪽 태그는 [] (AI 명세 4장)
+AI_MIN_MENTIONS_FOR_SUMMARY = 3  # AI가 요약을 만드는 최소 평가 건수 (실데이터 stats_sample.min_mentions_for_summary, 2026-12-13)
 
 
 def default_summary(code: str, c: dict) -> str:
@@ -143,12 +144,15 @@ def aspect_summaries(rows: list[dict], custom: dict[str, str], prefix: str = "")
     out = []
     for c in count_aspects(rows):
         code = c["aspect_id"]
-        short = c["evaluated_count"] < MIN_COUNT_FOR_SUMMARY
+        short = c["evaluated_count"] < AI_MIN_MENTIONS_FOR_SUMMARY
         pos_tags, neg_tags = TAGS[code]
+        name = ASPECTS[code]["name"]
         out.append({
             "code": code,
-            "name": ASPECTS[code]["name"],
-            "summary": None if short else prefix + custom.get(code, default_summary(code, c)),
+            "name": name,
+            # 실제 AI는 short일 때도 summary에 안내 문장을 넣는다 (백엔드는 이 문장을 쓰지 않고 null로 준다)
+            "summary": (f"리뷰에서 {name}에 대한 평가가 거의 없어요." if short
+                        else prefix + custom.get(code, default_summary(code, c))),
             "tags": None if short else {
                 "positive": pos_tags if c["positive_count"] >= MIN_EVIDENCE_FOR_TAGS else [],
                 "negative": neg_tags if c["negative_count"] >= MIN_EVIDENCE_FOR_TAGS else [],
@@ -179,7 +183,7 @@ def make_ai_game(app_id: int, rows: list[dict], situation_meta: dict, *, headlin
             "period_to": max(r["timestamp_created"] for r in rows),
             "years_used": max(1, math.ceil((collected_at - period_from) / YEAR_SECONDS)),
             "population_count": population_count,
-            "min_mentions_for_summary": MIN_COUNT_FOR_SUMMARY,
+            "min_mentions_for_summary": AI_MIN_MENTIONS_FOR_SUMMARY,
         },
         "situations": situation_meta,
     }

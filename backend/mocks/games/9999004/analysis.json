@@ -394,8 +394,17 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "[테스트] 스토리·세계관·캐릭터에 대한 평가가 엇갈려요.",
+      "tags": {
+        "positive": [
+          "#몰입감",
+          "#매력적인캐릭터"
+        ],
+        "negative": [
+          "#뻔한전개",
+          "#개연성"
+        ]
+      }
     },
     {
       "aspect_id": "art",

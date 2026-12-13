@@ -9,7 +9,7 @@ import collections
 import math
 import statistics
 
-from backend.constants import ASPECTS, LABEL_TO_SENTIMENT, MIN_COUNT_FOR_SUMMARY
+from backend.constants import ASPECTS, LABEL_TO_SENTIMENT, MIN_COUNT_FOR_STRENGTHS
 
 BIN_COUNT = 3  # 리뷰 수 3등분 (결정 2026-12-12, 최종 화면 기준)
 BIN_IDS = tuple(f"b{i + 1}" for i in range(BIN_COUNT))
@@ -118,7 +118,7 @@ def pick_strengths_cautions(counts: list[dict], limit: int = 3) -> tuple[list[di
     - 방향 조건 (FE 제안 반영, 2026-12-12): 긍정 > 부정이면 장점 후보, 부정 > 긍정이면 주의 후보. 같으면 어디에도 안 넣는다
     - 주의는 부정률, 장점은 긍정률 높은 순. 동점은 평가 건수 많은 순 → aspect_id 순
     """
-    enough = [a for a in counts if a["evaluated_count"] >= MIN_COUNT_FOR_SUMMARY]
+    enough = [a for a in counts if a["evaluated_count"] >= MIN_COUNT_FOR_STRENGTHS]
     cautions = [a for a in enough if a["negative_count"] > a["positive_count"]]
     strengths = [a for a in enough if a["positive_count"] > a["negative_count"]]
     cautions.sort(key=lambda a: (-_rate(a, "negative_count"), -a["evaluated_count"], a["aspect_id"]))

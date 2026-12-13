@@ -13,7 +13,7 @@ from pydantic import TypeAdapter
 
 from backend import repository
 from backend.config import MOCKS_DIR
-from backend.constants import ASPECTS, MIN_AFTER_UPDATE_COUNT, MIN_COUNT_FOR_SUMMARY
+from backend.constants import ASPECTS, MIN_AFTER_UPDATE_COUNT, MIN_COUNT_FOR_STRENGTHS, MIN_COUNT_FOR_TAGS
 from backend.main import app
 from backend.schemas.admin import GameUpdateRecord, UpdateRequest
 from backend.schemas.game import GameAnalysis, GameDetail, GameSituations
@@ -247,7 +247,7 @@ def test_strengths_and_cautions_follow_rule(app_id: int):
     """
     game = _game(app_id)
     cands = [{"aspect_id": k, **a["overall"]} for k, a in _overall(app_id).items()
-             if a["overall"]["evaluated_count"] >= MIN_COUNT_FOR_SUMMARY]
+             if a["overall"]["evaluated_count"] >= MIN_COUNT_FOR_STRENGTHS]
     rate = lambda a, key: a[key] / a["evaluated_count"]
     strengths = sorted((a for a in cands if a["positive_count"] > a["negative_count"]),
                        key=lambda a: (-rate(a, "positive_count"), -a["evaluated_count"], a["aspect_id"]))[:3]
@@ -482,11 +482,12 @@ def test_analysis_bins_match_reviews(app_id: int):
 
 
 @pytest.mark.parametrize("app_id", READY_GAMES)
-def test_analysis_summary_and_tags_only_from_30(app_id: int):
-    """요약·해시태그는 평가 30건 이상일 때만 있다. 태그는 각 쪽 0~2개, '#'으로 시작."""
+def test_analysis_summary_from_3_and_tags_from_10(app_id: int):
+    """요약은 평가 3건 이상(AI 기준), 해시태그는 평가 10건 이상일 때만 있다 (2026-12-13). 태그는 각 쪽 0~2개, '#'으로 시작."""
     for a in _analysis(app_id)["aspects"]:
-        enough = a["overall"]["evaluated_count"] >= MIN_COUNT_FOR_SUMMARY
-        assert (a["summary"] is not None) == enough == (a["tags"] is not None), a["aspect_id"]
+        n = a["overall"]["evaluated_count"]
+        assert (a["summary"] is not None) == (n >= 3), a["aspect_id"]
+        assert (a["tags"] is not None) == (n >= MIN_COUNT_FOR_TAGS), a["aspect_id"]
         if a["tags"]:
             for side in ("positive", "negative"):
                 assert len(a["tags"][side]) <= 2 and all(t.startswith("#") for t in a["tags"][side])
@@ -499,13 +500,13 @@ def test_synthetic_game_has_missing_playtime_reviews():
 
 
 def test_pattern_game_covers_count_levels():
-    """9999003: 30건 이상(요약 있음), 10~29건(비율만), 10건 미만, 0건, 구간 하나만 10건 미만인 속성이 다 있다."""
+    """9999003: 30건 이상(장점·주의 후보), 10~29건(요약·태그), 3~9건(요약만), 0건, 구간 하나만 10건 미만인 속성이 다 있다."""
     a = _overall(PATTERN_GAME)
     n = lambda k: a[k]["overall"]["evaluated_count"]
-    assert n("art") >= 30 and a["art"]["summary"]
-    assert 10 <= n("price") < 30 and a["price"]["summary"] is None
-    assert 0 < n("ops") < 10
-    assert n("multiplayer") == 0
+    assert n("art") >= 30 and a["art"]["summary"] and a["art"]["tags"]
+    assert 10 <= n("price") < 30 and a["price"]["summary"] and a["price"]["tags"]
+    assert 3 <= n("ops") < 10 and a["ops"]["summary"] and a["ops"]["tags"] is None
+    assert n("multiplayer") == 0 and a["multiplayer"]["summary"] is None
     assert n("sound") >= 30 and min(b["evaluated_count"] for b in a["sound"]["bins"]) < 10
     assert len(_game(PATTERN_GAME)["cautions"]) == 1  # 부정이 더 많은 30건 이상 속성은 tech 하나
 

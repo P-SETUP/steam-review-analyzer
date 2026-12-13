@@ -670,7 +670,7 @@
           "info_count": 0
         }
       ],
-      "summary": null,
+      "summary": "[테스트] 업데이트·운영에 대한 평가가 엇갈려요.",
       "tags": null
     },
     {
@@ -709,8 +709,16 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "[테스트] 가격·과금에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#가성비"
+        ],
+        "negative": [
+          "#비싼가격",
+          "#할인추천"
+        ]
+      }
     }
   ]
 }

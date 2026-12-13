@@ -61,8 +61,17 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "조작·전투에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#손맛"
+        ],
+        "negative": [
+          "#회피판정",
+          "#조작불편"
+        ]
+      }
     },
     {
       "aspect_id": "rules",
@@ -100,8 +109,16 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "규칙·전략에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#빌드연구",
+          "#전략성"
+        ],
+        "negative": [
+          "#단순한시스템"
+        ]
+      }
     },
     {
       "aspect_id": "difficulty",
@@ -187,7 +204,7 @@
           "info_count": 0
         }
       ],
-      "summary": null,
+      "summary": "밸런스·운에 대해 아쉽다는 의견이 호평보다 많아요.",
       "tags": null
     },
     {
@@ -226,8 +243,14 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "콘텐츠에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#콘텐츠부족",
+          "#반복"
+        ]
+      }
     },
     {
       "aspect_id": "progression",
@@ -382,8 +405,16 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "그래픽·아트에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#그래픽",
+          "#아트스타일"
+        ],
+        "negative": [
+          "#낡은그래픽"
+        ]
+      }
     },
     {
       "aspect_id": "sound",
@@ -421,7 +452,7 @@
           "info_count": 0
         }
       ],
-      "summary": null,
+      "summary": "사운드·분위기에 대해 아쉽다는 의견이 호평보다 많아요.",
       "tags": null
     },
     {
@@ -507,8 +538,14 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "UI·편의·안내에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불편한메뉴",
+          "#안내부족"
+        ]
+      }
     },
     {
       "aspect_id": "multiplayer",

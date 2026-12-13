@@ -109,8 +109,16 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "[테스트] 규칙·전략에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#빌드연구",
+          "#전략성"
+        ],
+        "negative": [
+          "#단순한시스템"
+        ]
+      }
     },
     {
       "aspect_id": "difficulty",
@@ -196,8 +204,16 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "[테스트] 밸런스·운에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#무기밸런스"
+        ],
+        "negative": [
+          "#사기무기",
+          "#확률"
+        ]
+      }
     },
     {
       "aspect_id": "content",
@@ -654,8 +670,17 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "[테스트] 업데이트·운영에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트",
+          "#소통"
+        ],
+        "negative": [
+          "#핵방치",
+          "#느린대응"
+        ]
+      }
     },
     {
       "aspect_id": "price",

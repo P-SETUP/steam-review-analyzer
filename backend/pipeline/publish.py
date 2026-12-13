@@ -14,7 +14,7 @@ AI가 보낸 건수(aspect_summaries의 n·counts)가 직접 센 값과 다르�
 
 from datetime import datetime
 
-from backend.constants import AFTER_UPDATE, ASPECTS, KST, MIN_COUNT_FOR_SUMMARY, SITUATION_MAX_REVIEWS, SITUATIONS
+from backend.constants import AFTER_UPDATE, ASPECTS, KST, MIN_COUNT_FOR_TAGS, SITUATION_MAX_REVIEWS, SITUATIONS
 from backend.pipeline.evidence import locate_all
 from backend.pipeline.stats import (aspect_labels, aspect_playtime_medians, bin_of, count_aspects, median_minutes,
                                     pick_strengths_cautions, playtime_bins, sentiment_of)
@@ -129,15 +129,16 @@ def build_analysis(rows: list[dict], bins: list[dict], summaries: dict[str, dict
             c.pop("aspect_id")
             bin_counts.append({"bin_id": bin_id, **c})
         s = summaries[aspect_id]
-        # 요약·태그는 평가 30건 이상일 때만 (명세). AI는 더 적은 건수에도 만들어 보낼 수 있다 (2026-12-13부터 3건)
-        enough = overall["evaluated_count"] >= MIN_COUNT_FOR_SUMMARY
+        # 요약: AI가 평가 3건 미만이라 sample_short로 표시한 속성만 null (그때 AI가 넣는 "평가가 거의 없어요" 문장은 쓰지 않는다)
+        # 태그: 평가 10건 이상일 때만 (2026-12-13 결정, 비율과 같은 기준)
+        summary = None if s["sample_short"] else s["summary"]
         aspects.append({
             "aspect_id": aspect_id,
             "playtime_median_minutes": medians[aspect_id],
             "overall": overall,
             "bins": bin_counts,
-            "summary": s["summary"] if enough else None,
-            "tags": s["tags"] if enough else None,
+            "summary": summary,
+            "tags": s["tags"] if summary is not None and overall["evaluated_count"] >= MIN_COUNT_FOR_TAGS else None,
         })
     return {
         "review_count": len(rows),
@@ -152,7 +153,8 @@ def build_strengths_cautions(rows: list[dict], summaries: dict[str, dict]) -> tu
     medians = aspect_playtime_medians(rows)  # /analysis와 같은 함수 → 두 API의 값이 항상 같다
 
     def item(a: dict, count_key: str, sentiment: str) -> dict:
-        summary = summaries[a["aspect_id"]]["summary"]
+        s = summaries[a["aspect_id"]]
+        summary = None if s["sample_short"] else s["summary"]
         if summary is None:
             raise ValueError(f"{a['aspect_id']}: 평가 {a['evaluated_count']}건인데 AI 요약이 없음")
         return {"aspect_id": a["aspect_id"], count_key: a[count_key], "evaluated_count": a["evaluated_count"],

@@ -93,6 +93,17 @@ def test_counts_match_ai_raw_rows(app_id):
         assert res["total"] == evaluated, code
 
 
+@pytest.mark.parametrize("app_id", REAL_APP_IDS)
+def test_summary_and_tags_pass_through_ai_data(app_id):
+    """요약은 AI 문장 그대로(AI가 sample_short로 표시한 속성만 null), 태그는 평가 10건 이상만 (2026-12-13 결정)."""
+    ai_game, _, _ = real_data.load_ai_files(app_id)
+    ai = {s["code"]: s for s in ai_game["aspect_summaries"]}
+    for aspect in client.get(f"/api/games/{app_id}/analysis").json()["aspects"]:
+        s, n = ai[aspect["aspect_id"]], aspect["overall"]["evaluated_count"]
+        assert aspect["summary"] == (None if s["sample_short"] else s["summary"]), aspect["aspect_id"]
+        assert aspect["tags"] == (s["tags"] if n >= 10 else None), aspect["aspect_id"]
+
+
 def test_recommendations_use_only_real_games():
     res = client.get("/api/recommendations", params={"positive": "story,art", "negative": "tech,price"})
     assert res.status_code == 200

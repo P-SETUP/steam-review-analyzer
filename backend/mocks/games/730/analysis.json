@@ -61,8 +61,16 @@
           "info_count": 0
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "머리를 맞힐 때의 손맛과 타격감을 좋아하는 의견이 많지만, 탄창·재장전 패치를 되돌려 달라는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#헤드샷손맛",
+          "#총격타격감"
+        ],
+        "negative": [
+          "#탄창패치"
+        ]
+      }
     },
     {
       "aspect_id": "rules",
@@ -100,7 +108,7 @@
           "info_count": 1
         }
       ],
-      "summary": null,
+      "summary": "연막 같은 유틸리티를 활용해 생각하며 전술적으로 플레이하는 재미를 좋게 평가해요.",
       "tags": null
     },
     {
@@ -139,7 +147,7 @@
           "info_count": 6
         }
       ],
-      "summary": null,
+      "summary": "익혀야 할 것이 많고 기존 유저와 실력 차이가 커서 초보자가 적응하기 어렵다는 아쉬움이 많아요.",
       "tags": null
     },
     {
@@ -217,7 +225,7 @@
           "info_count": 0
         }
       ],
-      "summary": null,
+      "summary": "데스매치나 무기레이스처럼 가볍게 즐길 수 있는 모드와 다양한 총기를 좋아해요.",
       "tags": null
     },
     {
@@ -256,7 +264,7 @@
           "info_count": 1
         }
       ],
-      "summary": null,
+      "summary": "상자 보상을 얻는 재미와 실력이 숫자로 보이는 프리미어 등급전을 계속 플레이하게 되는 요소로 꼽아요.",
       "tags": null
     },
     {
@@ -373,7 +381,7 @@
           "info_count": 0
         }
       ],
-      "summary": null,
+      "summary": "현대적으로 바뀐 그래픽과 예쁜 스킨 디자인을 마음에 들어 해요.",
       "tags": null
     },
     {
@@ -412,7 +420,7 @@
           "info_count": 0
         }
       ],
-      "summary": null,
+      "summary": "총을 쏠 때의 사운드와 게임에서 느껴지는 긴장감을 좋게 평가해요.",
       "tags": null
     },
     {
@@ -631,8 +639,16 @@
           "info_count": 2
         }
       ],
-      "summary": null,
-      "tags": null
+      "summary": "무료로 즐길 수 있다는 점은 좋아하지만, 비싼 스킨과 제대로 된 경쟁을 위해 프라임을 사야 하는 부담은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#무료플레이"
+        ],
+        "negative": [
+          "#비싼스킨",
+          "#프라임구매"
+        ]
+      }
     }
   ]
 }
