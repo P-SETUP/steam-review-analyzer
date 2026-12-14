@@ -156,6 +156,10 @@ div.ovit:hover{background:none}
 /* 상황별 리뷰(6단계): 환불 배지, 모자람 안내, 요소 단추로 이동한 리뷰의 표시 */
 .stag.refund{background:rgba(232,207,140,.16);color:#e8cf8c}
 .situationspage .shortnote{margin-top:-6px}
+/* 묶음 제목 옆 분류 조건(2026-12-14): 제목보다 작고 흐리게 */
+#situationBody h3 .sitcond{font-size:14px;font-weight:400;color:#a9b8c8;white-space:nowrap}
+/* 요소 단추가 없는 묶음은 고른 기간 줄이 글줄 바로 아래에 온다. 단추 줄 아래용 끌어올림(.countnote의 -12px)을 뺀다 */
+#situationBody p.muted + .countnote{margin-top:0}
 .sitreview{border-radius:8px;scroll-margin-top:90px}
 .sitreview:focus{outline:2px solid #7fbcec;outline-offset:4px}
 .sitreview:focus:not(:focus-visible){outline:2px solid rgba(127,188,236,.55)}

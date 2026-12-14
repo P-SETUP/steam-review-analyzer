@@ -6,8 +6,8 @@ import {
   SITUATION_STEP,
   SITUATION_TITLE,
   firstReviewWith,
-  groupCountLine,
-  groupDescription,
+  groupCondition,
+  groupRangeLine,
   knownGroups,
   labelsOf,
   shortNote,
@@ -134,42 +134,49 @@ describe('묶음 고르기(명세 3-5절)', () => {
   })
 })
 
-describe('묶음 설명(설계서 4-6절 ⑤ 433행: "가장 긴 순서로 골랐어요"는 쓰지 않는다)', () => {
+// 2026-12-14 FE 담당자 요청으로 바뀐 요구사항: 묶음 설명 문장(groupDescription)과 '건수 · 기간' 줄(groupCountLine)을 나눴다.
+//  - 분류 조건은 제목 옆 괄호(작은 글씨): groupCondition
+//  - 제목 아래는 "리뷰 N건"만
+//  - 고른 기간·정렬은 요소 단추 아래 한 줄: groupRangeLine (이전 '이 묶음에서 그 요소를 평가한 리뷰 수예요…' 자리)
+// 조건과 기간 값, "무작위로 골라 최신순"(명세 602~609행)·"이후 리뷰 중 최신"(616~618행)이라는 뜻은 이전 단언과 같게 본다.
+describe('묶음 조건(제목 옆 괄호. 설계서 4-6절 ⑤ 433행: "가장 긴 순서로 골랐어요"는 쓰지 않는다)', () => {
   it('처음 시작한 사람: 2시간 미만', () => {
-    expect(groupDescription(group(), null)).toBe('작성 당시 플레이타임이 2시간 미만인 리뷰예요.')
+    expect(groupCondition(group(), null)).toBe('작성 당시 플레이 2시간 미만')
   })
 
   it('가장 오래 플레이한 사람: 서버의 기준 시간을 내림한 시간으로 적는다', () => {
-    expect(groupDescription(group({ situation_id: 'top_playtime', threshold_minutes: 11337 }), null)).toBe('작성 당시 188시간 이상 플레이한 사람의 리뷰예요.')
-    expect(groupDescription(group({ situation_id: 'top_playtime', threshold_minutes: 229534 }), null)).toBe('작성 당시 3,825시간 이상 플레이한 사람의 리뷰예요.')
-    expect(groupDescription(group({ situation_id: 'top_playtime', threshold_minutes: 59 }), null)).toBe('작성 당시 59분 이상 플레이한 사람의 리뷰예요.')
-    expect(groupDescription(group({ situation_id: 'top_playtime', threshold_minutes: null }), null)).toBe('작성 당시 플레이타임이 상위 1%인 사람의 리뷰예요.')
-    expect(groupDescription(group({ situation_id: 'top_playtime', threshold_minutes: 11337 }), null)).not.toContain('긴 순서')
+    expect(groupCondition(group({ situation_id: 'top_playtime', threshold_minutes: 11337 }), null)).toBe('작성 당시 플레이 188시간 이상')
+    expect(groupCondition(group({ situation_id: 'top_playtime', threshold_minutes: 229534 }), null)).toBe('작성 당시 플레이 3,825시간 이상')
+    expect(groupCondition(group({ situation_id: 'top_playtime', threshold_minutes: 59 }), null)).toBe('작성 당시 플레이 59분 이상')
+    expect(groupCondition(group({ situation_id: 'top_playtime', threshold_minutes: null }), null)).toBe('작성 당시 플레이타임 상위 1%')
+    expect(groupCondition(group({ situation_id: 'top_playtime', threshold_minutes: 11337 }), null)).not.toContain('긴 순서')
   })
 
   it('환불한 사람', () => {
-    expect(groupDescription(group({ situation_id: 'refunded' }), null)).toBe('Steam에 환불 표시가 있는 리뷰예요.')
+    expect(groupCondition(group({ situation_id: 'refunded' }), null)).toBe('Steam 환불 표시')
   })
 
-  it('업데이트 이후: 기준 업데이트 날짜를 적고, 날짜가 없으면 날짜 없이 적는다', () => {
-    expect(groupDescription(group({ situation_id: 'after_update' }), update)).toBe('2025.06.07 업데이트 이후에 쓴 리뷰예요.')
-    expect(groupDescription(group({ situation_id: 'after_update' }), null)).toBe('기준 업데이트 이후에 쓴 리뷰예요.')
+  it('업데이트 이후: 기준 업데이트 날짜를 적고, 날짜가 없거나 읽을 수 없으면 괄호를 두지 않는다(제목과 같은 말이 된다)', () => {
+    expect(groupCondition(group({ situation_id: 'after_update' }), update)).toBe('2025.06.07 업데이트 이후')
+    expect(groupCondition(group({ situation_id: 'after_update' }), null)).toBeNull()
+    expect(groupCondition(group({ situation_id: 'after_update' }), { ...update, date: '날짜 아님' })).toBeNull()
   })
 })
 
-describe('묶음 건수 줄', () => {
-  it('건수와 뽑은 기간(years_used)을 적는다. 무작위로 골라 최신순으로 보인다는 것을 적는다', () => {
-    expect(groupCountLine(group({ review_count: 30, years_used: 1 }), null)).toBe('리뷰 30건 · 최근 1년 리뷰에서 골라 최신순으로 보여 줘요')
-    expect(groupCountLine(group({ review_count: 15, years_used: 4 }), null)).toBe('리뷰 15건 · 최근 4년 리뷰에서 골라 최신순으로 보여 줘요')
+describe('고른 기간과 정렬 줄', () => {
+  it('앞의 세 묶음: 뽑은 기간(years_used)에서 골라 최신순으로 보인다는 것을 적는다', () => {
+    expect(groupRangeLine(group({ review_count: 30, years_used: 1 }), null)).toBe('최근 1년간의 리뷰에서 골라 최신순으로 표시해요.')
+    expect(groupRangeLine(group({ review_count: 15, years_used: 4 }), null)).toBe('최근 4년간의 리뷰에서 골라 최신순으로 표시해요.')
+    expect(groupRangeLine(group({ situation_id: 'refunded', years_used: 2 }), update)).toBe('최근 2년간의 리뷰에서 골라 최신순으로 표시해요.')
   })
 
   it('뽑은 기간이 이상한 값이면 기간을 적지 않는다', () => {
-    expect(groupCountLine(group({ review_count: 3, years_used: 0 }), null)).toBe('리뷰 3건 · 최신순으로 보여 줘요')
+    expect(groupRangeLine(group({ review_count: 3, years_used: 0 }), null)).toBe('조건에 맞는 리뷰를 골라 최신순으로 표시해요.')
   })
 
-  it('업데이트 이후 묶음은 이후 리뷰 전체 수(reference_update.after_count) 중 담은 건수를 적는다', () => {
-    expect(groupCountLine(group({ situation_id: 'after_update', review_count: 30 }), update)).toBe('업데이트 이후 리뷰 220건 중 최신 30건이에요')
-    expect(groupCountLine(group({ situation_id: 'after_update', review_count: 30 }), null)).toBe('리뷰 30건 · 최신순으로 보여 줘요')
+  it('업데이트 이후 묶음은 이후 리뷰 전체 수(reference_update.after_count) 가운데 최신순이라고 적는다', () => {
+    expect(groupRangeLine(group({ situation_id: 'after_update', review_count: 30 }), update)).toBe('업데이트 이후 리뷰 220건 중 최신순으로 표시해요.')
+    expect(groupRangeLine(group({ situation_id: 'after_update', review_count: 30 }), null)).toBe('업데이트 이후 리뷰를 최신순으로 표시해요.')
   })
 
   it('끝까지 넓혀도 모자라면(is_short) "조건에 맞는 리뷰가 N건뿐이에요". 0건이면 빈 묶음 안내가 따로 나오므로 적지 않는다', () => {

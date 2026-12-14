@@ -12,8 +12,8 @@ import {
   SITUATION_FIRST,
   SITUATION_STEP,
   SITUATION_TITLE,
-  groupCountLine,
-  groupDescription,
+  groupCondition,
+  groupRangeLine,
   hiddenUpdateNote,
   knownGroups,
   labelsOf,
@@ -180,36 +180,44 @@ interface GroupViewProps {
   onRank: (aspect: AspectId) => void
 }
 
-/** 묶음 하나(v3 603행): 제목, 설명 · 건수, 많이 말한 요소, 리뷰 목록, 더 보기 */
+/**
+ * 묶음 하나(v3 603행): 제목(+분류 조건), 건수, 많이 말한 요소, 고른 기간·정렬, 리뷰 목록, 더 보기.
+ * 2026-12-14 FE 담당자 요청(중복 설명 줄이기): 조건은 제목 옆 작은 글씨, 제목 아래는 "리뷰 N건"만,
+ * 요소 단추 아래의 단추 설명은 지우고 그 자리에 고른 기간·정렬을 둔다. 단추가 없으면 건수 줄 아래 같은 순서 자리다.
+ * 이동하지 못했을 때의 안내(note)는 이전처럼 같은 줄에 대신 보인다.
+ */
 export function SituationGroupView({ group, update, limit, activeAspect, note, expandId, jumpEvidence = null, jumpSeq = 0, onMore, onRank }: GroupViewProps) {
   const top = topAspectsOf(group)
   const short = group.reviews.length > 0 ? shortNote(group) : null
   const shown = group.reviews.slice(0, limit)
+  const title = SITUATION_TITLE[group.situation_id]
+  const condition = groupCondition(group, update)
   return (
     <>
-      <h3>{SITUATION_TITLE[group.situation_id]}</h3>
-      <p className="muted">{`${groupDescription(group, update)} · ${groupCountLine(group, update)}`}</p>
+      <h3>
+        {condition ? `${title} ` : title}
+        {condition && <small className="sitcond">{`(${condition})`}</small>}
+      </h3>
+      <p className="muted groupcount">{`리뷰 ${formatCount(group.review_count)}`}</p>
       {short && <p className="muted shortnote">{short}</p>}
       {top.length > 0 && (
-        <>
-          <div className="groupstats" role="group" aria-label="이 묶음에서 많이 평가한 요소">
-            {top.map((item) => {
-              const on = item.aspect_id === activeAspect
-              return (
-                <button type="button" key={item.aspect_id} className={on ? 'rankbtn active' : 'rankbtn'} aria-pressed={on} onClick={() => onRank(item.aspect_id)}>
-                  <span className="cic">
-                    <Icon name={ASPECTS[item.aspect_id].icon} className="ic" />
-                  </span>
-                  {`${ASPECTS[item.aspect_id].name} · ${formatCount(item.review_count)}`}
-                </button>
-              )
-            })}
-          </div>
-          <p className={note ? 'muted countnote warnnote' : 'muted countnote'} role="status">
-            {note ?? '이 묶음에서 그 요소를 평가한 리뷰 수예요 · 누르면 그 요소의 첫 근거 구절로 이동해요'}
-          </p>
-        </>
+        <div className="groupstats" role="group" aria-label="이 묶음에서 많이 평가한 요소">
+          {top.map((item) => {
+            const on = item.aspect_id === activeAspect
+            return (
+              <button type="button" key={item.aspect_id} className={on ? 'rankbtn active' : 'rankbtn'} aria-pressed={on} onClick={() => onRank(item.aspect_id)}>
+                <span className="cic">
+                  <Icon name={ASPECTS[item.aspect_id].icon} className="ic" />
+                </span>
+                {`${ASPECTS[item.aspect_id].name} · ${formatCount(item.review_count)}`}
+              </button>
+            )
+          })}
+        </div>
       )}
+      <p className={note ? 'muted countnote warnnote' : 'muted countnote'} role="status">
+        {note ?? groupRangeLine(group, update)}
+      </p>
       <div className="review-list">
         {group.reviews.length === 0 ? (
           <p className="empty">이 묶음에 해당하는 리뷰가 없어요.</p>

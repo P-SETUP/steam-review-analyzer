@@ -91,9 +91,10 @@ describe('상황별 리뷰 화면 틀(v3 474행)', () => {
     expect(html).toMatch(/aria-pressed="true"[^>]*>처음 시작한 사람의 리뷰</)
   })
 
+  // 2026-12-14 FE 담당자 요청: 제목 옆에 분류 조건을 작은 글씨로 둔다(이전 단언은 제목만 있는 <h3>였다)
   it('주소의 묶음을 고른다. 틀린 묶음이면 첫 묶음', () => {
-    expect(renderPage([beginner, top], 'top_playtime')).toMatch(/<h3>가장 오래 플레이한 사람의 리뷰<\/h3>/)
-    expect(renderPage([beginner, top], 'what')).toMatch(/<h3>처음 시작한 사람의 리뷰<\/h3>/)
+    expect(renderPage([beginner, top], 'top_playtime')).toMatch(/<h3>가장 오래 플레이한 사람의 리뷰 <small class="sitcond">\(작성 당시 플레이 188시간 이상\)<\/small><\/h3>/)
+    expect(renderPage([beginner, top], 'what')).toMatch(/<h3>처음 시작한 사람의 리뷰 <small class="sitcond">\(작성 당시 플레이 2시간 미만\)<\/small><\/h3>/)
   })
 
   it('화면 말은 요소이고, 상황별 리뷰로 비율이나 긍정·부정 건수를 만들지 않는다(명세 533행)', () => {
@@ -113,39 +114,53 @@ describe('상황별 리뷰 화면 틀(v3 474행)', () => {
   })
 })
 
+// 2026-12-14 FE 담당자 요청으로 바뀐 요구사항(중복 설명 줄이기):
+//  - 제목 옆 괄호에 분류 조건(작은 글씨), 제목 아래에는 "리뷰 N건"만
+//  - 요소 단추 아래 안내 '이 묶음에서 그 요소를 평가한 리뷰 수예요 · 누르면…'를 지우고 그 자리에 고른 기간·정렬 한 줄
+// 조건·기간·이후 리뷰 전체 수를 보이는 것, "가장 긴 순서"라고 쓰지 않는 것은 이전과 같게 본다
+const OLD_DESCRIPTIONS = ['리뷰예요.', '보여 줘요', '이 묶음에서 그 요소를 평가한 리뷰 수예요', '첫 근거 구절로 이동해요']
+
 describe('묶음 내용(v3 603행)', () => {
-  it('제목, 설명, 건수 줄, 모자람 안내', () => {
-    const text = textOf(renderGroup(beginner))
-    expect(text).toContain('처음 시작한 사람의 리뷰')
-    expect(text).toContain('작성 당시 플레이타임이 2시간 미만인 리뷰예요.')
-    expect(text).toContain('리뷰 6건 · 최근 4년 리뷰에서 골라 최신순으로 보여 줘요')
+  it('제목(+조건), 건수 줄, 모자람 안내, 고른 기간·정렬', () => {
+    const html = renderGroup(beginner)
+    const text = textOf(html)
+    expect(html).toContain('<h3>처음 시작한 사람의 리뷰 <small class="sitcond">(작성 당시 플레이 2시간 미만)</small></h3>')
+    // 제목 바로 아래 줄은 건수만
+    expect(html).toContain('</h3><p class="muted groupcount">리뷰 6건</p>')
     expect(text).toContain('조건에 맞는 리뷰가 6건뿐이에요.')
+    expect(text).toContain('최근 4년간의 리뷰에서 골라 최신순으로 표시해요.')
+    for (const old of OLD_DESCRIPTIONS) expect(text).not.toContain(old)
   })
 
   it('가장 오래 플레이한 사람은 기준 시간을 적고, "가장 긴 순서"라고 쓰지 않는다', () => {
     const text = textOf(renderGroup(top))
-    expect(text).toContain('작성 당시 188시간 이상 플레이한 사람의 리뷰예요.')
+    expect(text).toContain('(작성 당시 플레이 188시간 이상)')
     expect(text).not.toContain('긴 순서')
   })
 
   it('업데이트 이후 묶음은 날짜와 이후 리뷰 전체 수를 적는다', () => {
-    const text = textOf(renderGroup(after))
-    expect(text).toContain('2025.06.07 업데이트 이후에 쓴 리뷰예요.')
-    expect(text).toContain('업데이트 이후 리뷰 220건 중 최신 30건이에요')
+    const html = renderGroup(after)
+    const text = textOf(html)
+    expect(html).toContain('<h3>업데이트 이후에 쓴 리뷰 <small class="sitcond">(2025.06.07 업데이트 이후)</small></h3>')
+    expect(html).toContain('<p class="muted groupcount">리뷰 30건</p>')
+    expect(text).toContain('업데이트 이후 리뷰 220건 중 최신순으로 표시해요.')
+    for (const old of OLD_DESCRIPTIONS) expect(text).not.toContain(old)
   })
 
-  it('많이 말한 요소 3개를 단추로 보인다(아이콘 · 이름 · 건수). 서버 순서 그대로', () => {
+  it('많이 말한 요소 3개를 단추로 보인다(아이콘 · 이름 · 건수). 서버 순서 그대로. 단추 바로 아래에 고른 기간·정렬', () => {
     const html = renderGroup(beginner)
     const buttons = [...html.matchAll(/<button type="button" class="rankbtn[^"]*"[^>]*>(.*?)<\/button>/g)].map((match) => textOf(match[1]))
     expect(buttons).toEqual(['맵·월드 · 7건', '난이도 · 4건', '조작·전투 · 3건'])
     expect(html).toContain('class="cic"')
-    expect(textOf(html)).toContain('이 묶음에서 그 요소를 평가한 리뷰 수예요 · 누르면 그 요소의 첫 근거 구절로 이동해요')
+    expect(html).toMatch(/<\/button><\/div><p class="muted countnote" role="status">최근 4년간의 리뷰에서 골라 최신순으로 표시해요\.<\/p>/)
   })
 
-  it('많이 말한 요소가 없으면([]) 그 줄을 숨긴다', () => {
+  it('많이 말한 요소가 없으면([]) 단추 줄을 숨기고, 고른 기간·정렬 줄은 건수 줄 아래에 그대로 둔다', () => {
     const html = renderGroup(top)
     expect(html).not.toContain('rankbtn')
     expect(textOf(html)).not.toContain('그 요소를 평가한 리뷰 수')
+    expect(html.match(/class="muted countnote"/g)).toHaveLength(1)
+    expect(textOf(html)).toContain('최근 4년간의 리뷰에서 골라 최신순으로 표시해요.')
   })
 
   it('고른 요소 단추는 눌린 상태로, 이동 안내가 있으면 보인다', () => {

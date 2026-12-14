@@ -46,14 +46,15 @@ describe('업데이트 이후 묶음이 숨겨졌을 때의 안내 자리', () =
 
   it('다른 묶음을 골라도 같은 자리에 같은 안내가 있다', () => {
     const html = render(three, hidden, 'refunded')
-    expect(html).toMatch(/<h3>환불한 사람의 리뷰<\/h3>/)
+    // 2026-12-14: 제목 옆에 분류 조건(작은 글씨)이 붙는다
+    expect(html).toMatch(/<h3>환불한 사람의 리뷰 <small class="sitcond">\(Steam 환불 표시\)<\/small><\/h3>/)
     expect(html.indexOf('id="updateNote"')).toBeLessThan(html.indexOf('id="situationBody"'))
     expect(html.match(/id="updateNote"/g)).toHaveLength(1)
   })
 
   it('숨겨진 묶음의 주소(?group=after_update)로 들어오면 첫 묶음이 열리고 안내가 보인다', () => {
     const html = render(three, hidden, 'after_update')
-    expect(html).toMatch(/<h3>처음 시작한 사람의 리뷰<\/h3>/)
+    expect(html).toMatch(/<h3>처음 시작한 사람의 리뷰 <small class="sitcond">\(작성 당시 플레이 2시간 미만\)<\/small><\/h3>/)
     expect(html).toContain('id="updateNote"')
   })
 

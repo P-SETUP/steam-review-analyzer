@@ -62,46 +62,52 @@ function thresholdText(minutes: number): string {
   return `${Math.floor(minutes / 60).toLocaleString('ko-KR')}시간`
 }
 
-/**
- * 묶음 설명. '가장 오래 플레이한 사람' 묶음은 "{N}시간 이상 플레이한 사람의 리뷰예요"로 쓴다.
- * v3의 "가장 긴 순서로 골랐어요"는 틀리다(명세 606행, 설계서 433행).
- */
-export function groupDescription(group: SituationGroup, update: ReferenceUpdate | null): string {
-  switch (group.situation_id) {
-    case 'beginner':
-      return '작성 당시 플레이타임이 2시간 미만인 리뷰예요.'
-    case 'top_playtime':
-      return group.threshold_minutes !== null && Number.isFinite(group.threshold_minutes) && group.threshold_minutes > 0
-        ? `작성 당시 ${thresholdText(group.threshold_minutes)} 이상 플레이한 사람의 리뷰예요.`
-        : '작성 당시 플레이타임이 상위 1%인 사람의 리뷰예요.'
-    case 'refunded':
-      return 'Steam에 환불 표시가 있는 리뷰예요.'
-    case 'after_update':
-      return update?.date ? `${formatDate(update.date)} 업데이트 이후에 쓴 리뷰예요.` : '기준 업데이트 이후에 쓴 리뷰예요.'
-  }
-}
-
-/**
- * 건수 줄. 앞의 세 묶음은 조건에 맞는 리뷰를 최근 years_used년에서 무작위로 골라 최신순으로 정렬한 것이다(명세 599~605행).
- * 업데이트 이후 묶음은 이후 리뷰 전체(after_count) 가운데 최신 리뷰를 담는다(명세 615행).
- */
-export function groupCountLine(group: SituationGroup, update: ReferenceUpdate | null): string {
-  const count = formatCount(group.review_count)
-  if (group.situation_id === 'after_update') {
-    return update?.after_count != null ? `업데이트 이후 리뷰 ${formatCount(update.after_count)} 중 최신 ${count}이에요` : `리뷰 ${count} · 최신순으로 보여 줘요`
-  }
-  const years = group.years_used
-  return Number.isInteger(years) && years > 0 ? `리뷰 ${count} · 최근 ${years}년 리뷰에서 골라 최신순으로 보여 줘요` : `리뷰 ${count} · 최신순으로 보여 줘요`
-}
-
-const AFTER_TITLE = "'업데이트 이후에 쓴 리뷰'"
-
 /** 읽을 수 있는 날짜면 '2025.04.01', 아니면 null(날짜를 지어내지 않는다) */
 function dateOrNull(iso: string | null): string | null {
   if (!iso) return null
   const text = formatDate(iso)
   return text === UNKNOWN_TIME ? null : text
 }
+
+// 2026-12-14 FE 담당자 요청(중복 설명 줄이기): 묶음 설명 문장과 '건수 · 기간' 줄을 나눴다.
+// 분류 조건은 제목 옆 괄호(groupCondition), 제목 아래는 "리뷰 N건"만, 고른 기간·정렬은 요소 단추 아래 한 줄(groupRangeLine).
+
+/**
+ * 제목 옆 괄호에 적는 분류 조건(괄호 없이 돌려준다). 적을 것이 없으면 null(괄호를 두지 않는다).
+ * '가장 오래 플레이한 사람'은 서버 기준 시간 이상이다. v3의 "가장 긴 순서로 골랐어요"는 틀리다(명세 597·609행, 설계서 433행).
+ * 업데이트 이후 묶음은 날짜를 모르면 제목과 같은 말이 되므로 null.
+ */
+export function groupCondition(group: SituationGroup, update: ReferenceUpdate | null): string | null {
+  switch (group.situation_id) {
+    case 'beginner':
+      return '작성 당시 플레이 2시간 미만'
+    case 'top_playtime':
+      return group.threshold_minutes !== null && Number.isFinite(group.threshold_minutes) && group.threshold_minutes > 0
+        ? `작성 당시 플레이 ${thresholdText(group.threshold_minutes)} 이상`
+        : '작성 당시 플레이타임 상위 1%'
+    case 'refunded':
+      return 'Steam 환불 표시'
+    case 'after_update': {
+      const date = dateOrNull(update?.date ?? null)
+      return date ? `${date} 업데이트 이후` : null
+    }
+  }
+}
+
+/**
+ * 고른 기간과 정렬. 앞의 세 묶음은 조건에 맞는 리뷰를 최근 years_used년에서 무작위로 골라 최신순으로 정렬한 것이다(명세 602~609행.
+ * 묶음마다 years_used가 달라 '1년'으로 고정하지 않고, "최신 리뷰"처럼 읽히지 않게 '골라'를 적는다).
+ * 업데이트 이후 묶음은 이후 리뷰 전체(after_count) 가운데 최신 리뷰를 최신순으로 담는다(명세 616~618행).
+ */
+export function groupRangeLine(group: SituationGroup, update: ReferenceUpdate | null): string {
+  if (group.situation_id === 'after_update') {
+    return update?.after_count != null ? `업데이트 이후 리뷰 ${formatCount(update.after_count)} 중 최신순으로 표시해요.` : '업데이트 이후 리뷰를 최신순으로 표시해요.'
+  }
+  const years = group.years_used
+  return Number.isInteger(years) && years > 0 ? `최근 ${years}년간의 리뷰에서 골라 최신순으로 표시해요.` : '조건에 맞는 리뷰를 골라 최신순으로 표시해요.'
+}
+
+const AFTER_TITLE = "'업데이트 이후에 쓴 리뷰'"
 
 /**
  * '업데이트 이후에 쓴 리뷰' 묶음이 없을 때 묶음 버튼 줄 아래에 적는 안내(2026-12-13 FE 담당자 결정, A안). 안내가 없으면 null.
