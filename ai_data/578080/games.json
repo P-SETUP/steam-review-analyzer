@@ -1,0 +1,377 @@
+[
+  {
+    "appid": 578080,
+    "name": "PUBG: BATTLEGROUNDS",
+    "headline": "점점 좁혀오는 블루존 속에서 무기와 보급품을 확보해 최후의 생존자가 되는 배틀로얄 슈팅 게임",
+    "description": "다양한 전장에 낙하하여 수십 종의 무기와 특수 장비를 파밍하고, 줄어드는 블루존을 피해 전략적인 전투를 벌이는 게임이에요. 시즌별 특별 이벤트나 팀 데스매치, 아케이드 모드, 커스텀 로비 등 다채로운 방식으로 경쟁하며 최후의 승리를 노려요.",
+    "collected_at": 1797217808,
+    "steam_score": {
+      "korean": {
+        "positive": 108611,
+        "negative": 45681,
+        "total": 154292,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 1713078,
+        "negative": 1124376,
+        "total": 2837454,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "현실적인 총기 반동과 탄낙차를 계산하는 사격 손맛과 긴장감 넘치는 교전을 좋아하는 반응과, 섬광탄 판정, 까다로운 반동과 조작감, 차량 전복 등을 불편해하는 의견이 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#사격손맛",
+            "#현실적교전"
+          ],
+          "negative": [
+            "#총기반동",
+            "#섬광탄판정"
+          ]
+        },
+        "n": 14,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 6,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "블루존을 활용한 생존 규칙과 자유도 높은 전략적 선택을 좋게 본 리뷰와 자기장 속도, 경쟁전 시간 제한에 불만을 표한 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#전략자유도"
+          ],
+          "negative": []
+        },
+        "n": 5,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "초반 진입 장벽이 높고 반동 제어나 근접 교전이 어려워 초보자가 적응하기 힘들다는 반응이 있는 반면, 쉽게 입문할 수 있다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#쉬운입문"
+          ],
+          "negative": [
+            "#높은진입장벽"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 4,
+          "info": 13
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "시즌별 총기 상·하향 조정과 무기 밸런스 붕괴, 파밍과 아이템 획득에 따르는 지나친 운 요소를 비판하는 의견이 주를 이뤄요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#총기밸런스",
+            "#파밍운"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 10,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 총기 파밍과 캐주얼 모드를 즐겁게 본 리뷰가 있는 한편, 잦은 콜라보레이션과 부족한 즐길 거리를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "특정 맵의 잦은 매칭과 맵 로테이션 제외, 맵 구성의 불균형에 불만을 표한 리뷰들이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#맵로테이션"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "스킨 디자인과 그래픽 품질을 좋게 평가한 리뷰가 있는 반면, 콜라보레이션 스킨의 분위기를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#스킨디자인"
+          ],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "공포 게임을 방불케 하는 극강의 긴장감과 심장이 뛰는 스릴 넘치는 분위기를 호평하는 리뷰가 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#극강의긴장감",
+            "#공포겜분위기"
+          ],
+          "negative": []
+        },
+        "n": 15,
+        "counts": {
+          "positive": 13,
+          "neutral": 1,
+          "negative": 1,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "낮은 사양에서도 원활하게 구동된다는 긍정적 반응도 일부 있지만, 잦은 튕김 현상, 클라이언트 실행 및 접속 오류, 프레임 드랍과 서버 렉 등 불안정한 최적화 문제를 지적하는 리뷰가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양구동"
+          ],
+          "negative": [
+            "#튕김현상",
+            "#최적화불량"
+          ]
+        },
+        "n": 53,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 46,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "채팅 기능 부재와 사운드 시각화 보조 옵션 부족, 생년월일 입력 절차에 불편함을 느낀 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#사운드보조부재"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 스쿼드를 이루어 소통하며 팀플레이를 즐기는 재미를 긍정적으로 보는 의견도 있으나, 핵 사용자와 고인물 유저의 과도한 비중, 매칭 불균형 및 일부 유저들의 비매너 행위를 비판하는 목소리가 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#친구와스쿼드"
+          ],
+          "negative": [
+            "#핵유저",
+            "#고인물장벽"
+          ]
+        },
+        "n": 71,
+        "counts": {
+          "positive": 16,
+          "neutral": 3,
+          "negative": 52,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "출석 이벤트나 꾸준한 업데이트를 긍정적으로 본 소수의 의견도 있지만, 핵과 방송 화면 유출(방플)에 대한 미흡한 제재, 편파적인 대회 운영 논란, 해킹 계정 정지 문의 대응 등 전반적인 운영 태도를 강하게 비판하는 리뷰가 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#잦은업데이트"
+          ],
+          "negative": [
+            "#핵제재미흡",
+            "#불공정운영"
+          ]
+        },
+        "n": 118,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 113,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "기본 무료 플레이와 무과금으로도 즐길 수 있는 점을 좋게 보는 의견도 있지만, 낮은 확률과 높은 천장, 이중 가챠 시스템 등 과도한 현질 유도를 비판하는 리뷰가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#무료플레이"
+          ],
+          "negative": [
+            "#이중가챠",
+            "#낮은뽑기확률"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 22,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765735091,
+      "period_to": 1797074060,
+      "window_from": 1765681808,
+      "window_to": 1797217808,
+      "years_used": 1,
+      "population_count": 7279,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": false,
+        "threshold_minutes": 188940
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 9,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 39677,
+      "invalid_short": 20642,
+      "invalid_spam": 109,
+      "kept_short_with_keyword": 459,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
