@@ -41,7 +41,7 @@ GAME_SUB_MOCKS = ["analysis.json", "situations.json"]
 
 GAME_DIRS = sorted(p.parent for p in MOCKS_DIR.glob("games/*/game.json"))
 
-REAL_GAMES = [578080, 1627720, 1091500, 730]  # 578080: 더미 실데이터, 나머지: AI 실데이터 (2026-12-13)
+REAL_GAMES = [578080, 1627720, 1091500, 730]  # AI 실데이터 (578080은 2026-12-14에 더미에서 실데이터로 바뀜)
 SYNTHETIC_GAMES = [9999003, 9999004, 9999005]  # 화면 확인용 가짜 ready 게임 (scripts/synthetic_games.py)
 READY_GAMES = REAL_GAMES + SYNTHETIC_GAMES
 OVERALL_ONLY_GAME = 9999001  # 상태 테스트용 가짜 게임

@@ -68,7 +68,7 @@ def test_review_items_match_mock(app_id):
     assert repository.get_review_items(app_id) == _mock(app_id, "reviews.json")
 
 
-@pytest.mark.parametrize("app_id", [578080, 9999001, 9999002, 9999003, 1])
+@pytest.mark.parametrize("app_id", [9999001, 9999002, 9999003, 1])  # 578080은 2026-12-14부터 실데이터 있음
 def test_games_without_real_data_are_404(app_id):
     for path in ("", "/analysis", "/situations", "/reviews?aspect_id=story"):
         res = client.get(f"/api/games/{app_id}{path}")
@@ -139,7 +139,7 @@ def test_update_requests_start_empty_and_persist():
     assert [r["request_id"] for r in saved] == [res.json()["request_id"]]
 
     assert client.post("/api/games/730/update-requests").status_code == 200  # 중복
-    assert client.post("/api/games/578080/update-requests").status_code == 404  # 실데이터 없는 게임
+    assert client.post("/api/games/9999003/update-requests").status_code == 404  # 실데이터 없는 게임 (mock 전용)
 
     repository.reset_update_requests()  # 서버 재시작과 같은 상황
     page = client.get("/api/admin/update-requests").json()

@@ -1,0 +1,716 @@
+{
+  "app_id": 1938090,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 695,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 525,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 525,
+      "max_minutes_exclusive": 1249,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1249,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 758,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 3,
+        "negative_count": 21,
+        "evaluated_count": 42,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 1
+        }
+      ],
+      "summary": "시원시원한 사격과 타격감, 빠른 템포의 전투는 호평받지만, 답답한 아군 AI와 장갑판 플레이 강요, 느린 조준 이동 속도와 과도한 패드 보정에 대해서는 아쉽다는 평가가 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#근접전투"
+        ],
+        "negative": [
+          "#아군AI",
+          "#장갑판시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2655,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 13,
+          "info_count": 2
+        }
+      ],
+      "summary": "자율적인 파밍과 PvE·PvP 선택에 대한 긍정적인 반응도 있지만, 주로 DMZ의 사망 시 장비 상실 압박과 불합리한 구출 비용, PvPvE 강제 등에 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#장비상실압박",
+          "#PvPvE강제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 763,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 5,
+        "info_count": 11
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 5
+        }
+      ],
+      "summary": "장갑판이 없을 때 급격히 높아지는 체감 난이도와 까다로운 QTE, 지나치게 강한 적 공세 때문에 어렵다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2158,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 26,
+        "evaluated_count": 26,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 21,
+          "info_count": 0
+        }
+      ],
+      "summary": "멀티플레이에서 지나치게 강력한 패드 에임 보정과 일부 한 방 무기의 편중된 성능 때문에 키보드·마우스 유저가 불리하다는 불만이 집중돼요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#패드에임보정",
+          "#총기밸런스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1122,
+      "overall": {
+        "positive_count": 99,
+        "neutral_count": 5,
+        "negative_count": 22,
+        "evaluated_count": 126,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 19,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 23,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 33,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 43,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 47,
+          "neutral_count": 3,
+          "negative_count": 10,
+          "evaluated_count": 60,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국군 파트를 비롯한 싱글 캠페인의 완성도와 재미에 호평이 압도적으로 많지만, 짧은 플레이 타임과 멀티플레이·DMZ의 완성도에 대해서는 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#싱글캠페인",
+          "#한국전쟁파트"
+        ],
+        "negative": [
+          "#짧은플레이타임",
+          "#멀티완성도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2940,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "빠른 장비 해금과 파밍의 재미를 긍정적으로 보는 의견도 있으나, DMZ에서 사망 시 지나치게 높은 오퍼레이터 복구 비용과 모딩 비용으로 인한 반복적인 파밍 부담을 지적하는 목소리가 더 커요.",
+      "tags": {
+        "positive": [
+          "#파밍재미"
+        ],
+        "negative": [
+          "#오퍼레이터복구비용",
+          "#노가다부담"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1445,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국 배경의 디테일한 표현과 탐색의 재미를 좋게 본 리뷰가 있는 반면, 멀티플레이의 좁은 맵 구조와 피아식별이 어려운 맵 디자인을 비판하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 607,
+      "overall": {
+        "positive_count": 58,
+        "neutral_count": 5,
+        "negative_count": 30,
+        "evaluated_count": 93,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 21,
+          "neutral_count": 3,
+          "negative_count": 12,
+          "evaluated_count": 36,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 20,
+          "neutral_count": 2,
+          "negative_count": 10,
+          "evaluated_count": 32,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 25,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국을 배경으로 한 몰입감 높은 시나리오와 현장감 있는 묘사가 큰 호평을 받지만, 기존 시리즈 캐릭터인 프라이스 파트의 개연성 부족과 급작스러운 전개에 대한 비판도 함께 존재해요.",
+      "tags": {
+        "positive": [
+          "#한국배경",
+          "#시나리오몰입감"
+        ],
+        "negative": [
+          "#프라이스파트",
+          "#개연성부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 675,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 20,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "편의점이나 경찰차 등 한국 배경을 사실적으로 구현한 고증과 전반적인 그래픽 품질에 대해 긍정적인 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#한국배경고증",
+          "#그래픽품질"
+        ],
+        "negative": [
+          "#모션아쉬움"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 477,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 12,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "자연스러운 한국어 더빙과 북한군 사투리 묘사, 도입부 BGM 등이 몰입감을 높여준다는 호평과 사운드 밸런스 불균형 및 일부 성우 연기의 이질감을 지적하는 아쉬움이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#한국어더빙",
+          "#배경음악"
+        ],
+        "negative": [
+          "#사운드밸런스",
+          "#대사자막불일치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 743,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 81,
+        "evaluated_count": 88,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 34,
+          "evaluated_count": 36,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 16,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 33,
+          "evaluated_count": 36,
+          "info_count": 1
+        }
+      ],
+      "summary": "쾌적한 프레임과 로딩을 칭찬하는 일부 의견도 있지만, 진행 불가 버그와 잦은 크래시, 보안 부팅 및 펌웨어 실행 오류, 탄 씹힘 현상 등 안정성 문제에 대한 불만이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#프레임최적화"
+        ],
+        "negative": [
+          "#진행불가버그",
+          "#실행오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 450,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 25,
+        "evaluated_count": 28,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 16,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "몰입감을 높이는 한국어 지원에 대한 긍정적 반응이 일부 있으나, 난잡한 통합 런처 구조와 어려운 피아식별, 스킵이 불가능하거나 오작동하는 컷신 조작 등에 대한 불편 호소가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#한국어지원"
+        ],
+        "negative": [
+          "#통합런처불편",
+          "#피아식별난해"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2637,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 3,
+        "negative_count": 35,
+        "evaluated_count": 45,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 27,
+          "evaluated_count": 35,
+          "info_count": 2
+        }
+      ],
+      "summary": "빠른 템포의 멀티플레이와 협동 플레이 자체를 즐기는 유저도 있지만, 다수의 핵 유저와 DMZ 탈출구 캠퍼, 불합리한 매칭 시스템으로 인한 피로감을 호소하는 리뷰가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#멀티플레이재미"
+        ],
+        "negative": [
+          "#핵유저",
+          "#탈출구캠퍼"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 7405,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 18,
+        "evaluated_count": 19,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 18,
+          "info_count": 0
+        }
+      ],
+      "summary": "PvE 모드 추가를 반기는 의견도 있으나, 핵과 버그 방치, 소통 없는 밸런스 패치, 잦은 업데이트로 인한 접속 불편 등 운영 전반에 대한 부정적 평가가 지배적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#핵버그방치",
+          "#소통부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 583,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 1,
+        "negative_count": 34,
+        "evaluated_count": 61,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 24,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 23,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 14,
+          "info_count": 1
+        }
+      ],
+      "summary": "몰입도 높은 캠페인만으로도 가격 값을 한다는 호평과, 짧은 싱글 플레이 타임에 비해 정가가 너무 비싸 할인을 기다려야 한다는 아쉬움이 팽팽하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#캠페인돈값"
+        ],
+        "negative": [
+          "#짧은플탐대비가격",
+          "#할인추천"
+        ]
+      }
+    }
+  ]
+}

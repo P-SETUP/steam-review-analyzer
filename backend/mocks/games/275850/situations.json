@@ -1,0 +1,3542 @@
+{
+  "app_id": 275850,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241900366",
+          "text": "10년 만에 플레이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-11-26T14:40:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236765354",
+          "text": "우주 오픈월드 공상과학 다좋아\n누군가 초반부만 이끌어주면 재밌겠어",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-10-03T17:36:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "누군가 초반부만 이끌어주면 재밌겠어",
+                  "start": 17,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235016617",
+          "text": "해보고싶은 게임이지만 실행이안됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2026-09-12T00:08:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해보고싶은 게임이지만 실행이안됨.",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233340451",
+          "text": "-그래픽이 못생겼음 \n- 행성도 별로 서로 별로 다른 게 없고 황무지임 탐사하는 재미가 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-08-21T22:01:01+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "-그래픽이 못생겼음 \n- 행성도 별로 서로 별로 다른 게 없고 황무지임",
+                  "start": 0,
+                  "end": 39
+                },
+                {
+                  "text": "탐사하는 재미가 없음",
+                  "start": 40,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "-그래픽이 못생겼음 \n- 행성도 별로 서로 별로 다른 게 없고 황무지임",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230106939",
+          "text": "노무현 재밌네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 116,
+          "created_at": "2026-07-10T18:14:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226874311",
+          "text": "조작감이 쉣임 무슨 캐릭터 이동이나 화면 조작에서 감도 조정하는것도 이상하고 플레이 10분도안되서 멀미나고 똥겜같음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-06-01T00:42:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 쉣임",
+                  "start": 0,
+                  "end": 7
+                },
+                {
+                  "text": "무슨 캐릭터 이동이나 화면 조작에서 감도 조정하는것도 이상하고 플레이 10분도안되서 멀미나고 똥겜같음",
+                  "start": 8,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222893209",
+          "text": "우주복을입은 우주인이~.... 다른 외계 행성에가서 '재료;'?모으는,,,,게임인거같은데 이게 상당스럽다. 쪼만해봐더 '재료'모으랴~~;;제작하랴 정말 짜증 내는 일 이 아니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-04-10T03:22:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "쪼만해봐더 '재료'모으랴~~;;제작하랴 정말 짜증 내는 일 이 아니다",
+                  "start": 60,
+                  "end": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218367414",
+          "text": "불친절한 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-02-15T18:26:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "불친절한 게임",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218139200",
+          "text": "플레이는 안해봤지만, 그냥 업뎃 계속 된 것만 봐도 즐거움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2026-02-12T19:50:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "플레이는 안해봤지만, 그냥 업뎃 계속 된 것만 봐도 즐거움",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215865754",
+          "text": "트러스트 마스터 포팅하려다 귀찮아서 때려치움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2026-01-13T11:09:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214759606",
+          "text": "충돌 또는 메모리 오만 오류가 난무해서 게임 자체를 못하고 있네요 뭔 오류가 이렇게 많은지.... 하기 싫어짐...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-01-01T04:15:04+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "충돌 또는 메모리 오만 오류가 난무해서 게임 자체를 못하고 있네요",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "뭔 오류가 이렇게 많은지....",
+                  "start": 37,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205743108",
+          "text": "좀 더 해봐야 하는 건가 모르겠다 이 게임 \n퀘스트 지점으로 비행해서 가는데 정말 현실시간으로 15분..? 쯤 비행만 한 거 같음 \n비행하는 동안 이벤트나 몬스터가 나타나거나 길이 험해서 비행을 요리조리 한다거나 이런 도파민 요소 1도없이 걍 앞키랑 쉬프트만 누르고 가야하고 내가 설정을 못찾은건지 자동비행도 없어서 계속 꽉 누르고 있어야 하니까 손가락 아파서 성질만 남; \n경치가 쥑이는 것도 아니고 그 비행에서 내가 뭔 재미를 찾아야 하는지 모르겠음\n기껏 퀘스트 장소 도착했는데 뭐,, 상자같은거 하나 파고 끝..?\n우주 덕후면 재밌게 할 수 있땠는데,, 나 나름 우주 덕후라고 생각했는데 내가.. 덕력이 부족했나보다,,\n환불하고 아바타나 사야지 ㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2025-10-03T13:03:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "비행하는 동안 이벤트나 몬스터가 나타나거나 길이 험해서 비행을 요리조리 한다거나 이런 도파민 요소 1도없이 걍 앞키랑 쉬프트만 누르고 가야하고 내가 설정을 못찾은건지 자동비행도 없어서",
+                  "start": 74,
+                  "end": 176
+                },
+                {
+                  "text": "기껏 퀘스트 장소 도착했는데 뭐,, 상자같은거 하나 파고 끝..?",
+                  "start": 254,
+                  "end": 290
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "비행하는 동안 이벤트나 몬스터가 나타나거나 길이 험해서 비행을 요리조리 한다거나 이런 도파민 요소 1도없이 걍 앞키랑 쉬프트만 누르고 가야하고 내가 설정을 못찾은건지 자동비행도 없어서",
+                  "start": 74,
+                  "end": 176
+                },
+                {
+                  "text": "계속 꽉 누르고 있어야 하니까 손가락 아파서 성질만 남;",
+                  "start": 177,
+                  "end": 208
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204002594",
+          "text": "게임 아주 좋아요 꾸준해 아주 대단ㅅ해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-09-10T18:22:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾸준해 아주 대단ㅅ해",
+                  "start": 10,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203701506",
+          "text": "인터페이스가 진짜 너무 구데기임\n인터페이스때문에 게임을 못하겠음\n인터페이스 하나때문에 환불런",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2025-09-06T23:28:23+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "인터페이스가 진짜 너무 구데기임",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "인터페이스때문에 게임을 못하겠음",
+                  "start": 18,
+                  "end": 35
+                },
+                {
+                  "text": "인터페이스 하나때문에 환불런",
+                  "start": 36,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203588017",
+          "text": "살려주세요 멀미때문에 죽을 것 같아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2025-09-05T18:24:42+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203441141",
+          "text": "타 플랫폼에서 약 400시간 정도 플레이했다가 업데이트 느린게 속터져서 스팀으로 넘어왔습니다. 크로스 세이브 기능으로 데이터 손실 없이 이주 완료했습니다 갓겜 꼭 하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2025-09-03T21:40:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "크로스 세이브 기능으로 데이터 손실 없이 이주 완료했습니다",
+                  "start": 53,
+                  "end": 85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203318668",
+          "text": "60퍼 할인이면 살만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2025-09-01T22:14:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "60퍼 할인이면 살만함",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203181096",
+          "text": "게임을 처음 들어가는 순간부터 뭔가 정신없고 난잡해서 아무리 해도 익숙해지질 않네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2025-08-30T22:26:28+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198368411",
+          "text": "내가 바로 우주해적이다 다 드루와 니들 싸움 잘하지? 나는 개못한다 죽일땐 죽이더라도 유언장만 쓰게 해줘..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2025-06-28T23:57:57+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196546382",
+          "text": "이 게임의 UI는 여러 게임을 해보면서 본 UI 중 단역 최악이며 이게임을 환불하는 첫번째 이유일것이다.\n\nUI디자이너를 구하거나 UI디자이너를 고용하거나 ,이미 UI디자이너가 이미있다면 당장 해고해야합니다.\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2025-06-07T00:45:34+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임의 UI는 여러 게임을 해보면서 본 UI 중 단역 최악이며 이게임을 환불하는 첫번째 이유일것이다.",
+                  "start": 0,
+                  "end": 58
+                },
+                {
+                  "text": "UI디자이너를 구하거나 UI디자이너를 고용하거나 ,이미 UI디자이너가 이미있다면 당장 해고해야합니다.",
+                  "start": 60,
+                  "end": 116
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196125130",
+          "text": "그냥 키자마자 노잼이던데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-06-01T12:23:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194786365",
+          "text": "친구랑 여행은 그냥 현실 여행 떠나시고 게임은 그냥 솔로 게임이라고 생각하심 될듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2025-05-13T10:56:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "친구랑 여행은 그냥 현실 여행 떠나시고 게임은 그냥 솔로 게임이라고 생각하심 될듯",
+                  "start": 0,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192017812",
+          "text": "빛 때문에 못하겠음... 뭐만하면 번쩍번쩍거림////",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2025-04-05T14:46:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "빛 때문에 못하겠음...",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "뭐만하면 번쩍번쩍거림////",
+                  "start": 14,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188197412",
+          "text": "튜토리얼이 너무 처 길어요\n\n나는 빨리 우주로 나가서 내 삶을 살고싶다고",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2025-02-19T00:57:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼이 너무 처 길어요",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187135161",
+          "text": "콘텐츠 확장성과 경험할 수 있는 표현력이 좋아 경험은 어마어마한데, 플레이할 목적성이 적고 반복될 것이라고 느껴 환불합니다.\n그래도 개발자가 긴 기간동안 완성도를 많이 높혀놨기 때문에 취향에 맞으시다면 추천은 하겠습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2025-02-04T18:46:55+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "콘텐츠 확장성과 경험할 수 있는 표현력이 좋아 경험은 어마어마한데, 플레이할 목적성이 적고 반복될 것이라고 느껴 환불합니다.",
+                  "start": 0,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "콘텐츠 확장성과 경험할 수 있는 표현력이 좋아 경험은 어마어마한데, 플레이할 목적성이 적고 반복될 것이라고 느껴 환불합니다.",
+                  "start": 0,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래도 개발자가 긴 기간동안 완성도를 많이 높혀놨기 때문에 취향에 맞으시다면 추천은 하겠습니다.",
+                  "start": 70,
+                  "end": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187026333",
+          "text": "갠적으로 이 우주겜을 뛰어넘는겜 별로 못본듯 생각나면 다시 킬듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2025-02-03T05:39:03+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186841312",
+          "text": "컨텐츠랄께 딱히 없이 그냥 돌캐고 잡초캐고 물캐고 끝... 스토리도 그냥 외계언어 해석하기가 끝... 업그레이드도 발전도 없다... 심지어 사람도 없다...생물체라곤 그냥 뚜까 패거나 구경하는게 전부... 처음 출시됐을때부터 광활한 우주에서 상상하는 모든걸 할 수 있다는 허위광고로 아묻따 전액 환불사태 발생... 이게임 아니면 더이상 뭣도 없어 계속 패치하고 꾸준히 발전시키지만 그뿐... 뭣도 없다 정말... 크래프트 게임을 해도 생존게임을 해도 탐험 게임을 해도 그 어떤것도 만족 시킬 수 없는 반푼 아니 반에 반에 반푼 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2025-02-01T03:13:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컨텐츠랄께 딱히 없이 그냥 돌캐고 잡초캐고 물캐고 끝...",
+                  "start": 0,
+                  "end": 32
+                },
+                {
+                  "text": "심지어 사람도 없다...생물체라곤 그냥 뚜까 패거나 구경하는게 전부...",
+                  "start": 74,
+                  "end": 114
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업그레이드도 발전도 없다...",
+                  "start": 57,
+                  "end": 73
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리도 그냥 외계언어 해석하기가 끝...",
+                  "start": 33,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "처음 출시됐을때부터 광활한 우주에서 상상하는 모든걸 할 수 있다는 허위광고로 아묻따 전액 환불사태 발생...",
+                  "start": 115,
+                  "end": 175
+                },
+                {
+                  "text": "이게임 아니면 더이상 뭣도 없어 계속 패치하고 꾸준히 발전시키지만 그뿐...",
+                  "start": 176,
+                  "end": 218
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186665187",
+          "text": "진짜 짱 재밌는 우주게임인듯!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2025-01-29T19:43:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186515618",
+          "text": "자유도가 높고 탐사를 우주 행성마다 탐험하며 생존하는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2025-01-27T15:53:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "자유도가 높고 탐사를 우주 행성마다 탐험하며 생존하는 게임",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185714263",
+          "text": "허허벌판에 던져져서 하고싶은거 맘대로 해보고 싶으면 추천 근데 내취향은 아닌듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2025-01-16T23:48:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "허허벌판에 던져져서 하고싶은거 맘대로 해보고 싶으면 추천 근데 내취향은 아닌듯",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 26,
+      "years_used": 11,
+      "is_short": true,
+      "threshold_minutes": 47880,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "237378824",
+          "text": "압도적인 개방감과 우주의 로망을 실현해 주는 무한한 자유도",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88308,
+          "created_at": "2026-10-11T00:10:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "압도적인 개방감과 우주의 로망을 실현해 주는 무한한 자유도",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237047410",
+          "text": "일단 우주 탐험 게임 중에선 탑급임 그건 인정함\r\n\r\n근데 버그가 거슬릴 정도로 너무 심함. 지금도 몇번이나 강제종료됨. 이 게임은 할인가에 사는게 좋음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82029,
+          "created_at": "2026-10-06T22:01:52+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 버그가 거슬릴 정도로 너무 심함.",
+                  "start": 30,
+                  "end": 51
+                },
+                {
+                  "text": "지금도 몇번이나 강제종료됨.",
+                  "start": 52,
+                  "end": 67
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이 게임은 할인가에 사는게 좋음.",
+                  "start": 68,
+                  "end": 86
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235817791",
+          "text": "장점: 싱글이던 멀티던  건축이던 자유도가 높음  단점: 멀티 플레이에서 접근 방식이 따른 불편함이 다소 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 158697,
+          "created_at": "2026-09-22T17:38:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점: 싱글이던 멀티던  건축이던 자유도가 높음  단점: 멀티 플레이에서 접근 방식이 따른 불편함이 다소 있습니다.",
+                  "start": 0,
+                  "end": 64
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "장점: 싱글이던 멀티던  건축이던 자유도가 높음  단점: 멀티 플레이에서 접근 방식이 따른 불편함이 다소 있습니다.",
+                  "start": 0,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223836710",
+          "text": "업뎃 그만좀 해! 나도 신작게임 좀 해 보자.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53649,
+          "created_at": "2026-04-22T20:19:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "업뎃 그만좀 해!",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220262017",
+          "text": "대체재가 거의없는 우주마크 자잘한 잡버그들 신경쓰이긴 한데 그래도 참아줄만한듯 \n한동안 안하다가도 연어처럼 한번씩 들어오는 게임, 처음에는 설명도 하다마는거같고 그래서 헤매다가 이젠좀 다적응되서 그냥저냥 할만해짐, 좀 아쉽다면 뉴비들이 즐기기엔 처음에 맛들이기까지 시간이 오래걸려서 제대로 맛을 못느끼고 폐사하는사람들이 많음, 함튼 맛들리면 재미짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 155911,
+          "created_at": "2026-03-09T19:09:47+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "대체재가 거의없는 우주마크 자잘한 잡버그들 신경쓰이긴 한데 그래도 참아줄만한듯",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한동안 안하다가도 연어처럼 한번씩 들어오는 게임, 처음에는 설명도 하다마는거같고 그래서 헤매다가",
+                  "start": 45,
+                  "end": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213037812",
+          "text": "자유도가 높은데 복잡한 컨트롤이 필요하지 않다. 다만... 한가지... 업데이트가 느리고 함선 이나 콜벳.. 그리고 건물 제작에 조금 더 퀄리티가 있으면 좋겠다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66041,
+          "created_at": "2025-12-11T18:53:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "자유도가 높은데 복잡한 컨트롤이 필요하지 않다.",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 건물 제작에 조금 더 퀄리티가 있으면 좋겠다.",
+                  "start": 61,
+                  "end": 90
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트가 느리고 함선 이나 콜벳..",
+                  "start": 40,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "212952615",
+          "text": "이제 코르벳 나왔으니 캐피탈 가즈아! 이참에 개인용 우주정거장도 추가\n화물선도 직접조립하고 싶당 함선커스텀은 문제가 있는데\n아니 함선 만드는거 보면 각도도 자유롭지못하고 기지부품 함선에 못붙히는데 글리치 모르면 딴애들 겁나 멋있는거 만들때 난 손가락 빨고있어야하고 글리치 모르는애들이 수두룩한데 자유도 풀어주면 안되냐? 심지어 수정프로그램 써서 만드는거보니까 그냥 게임내에서 만드는거랑 차원이 다른 자유도던데 왜 안해주지 아니 풀어주면 그런 작품들 다른애들도 만들수있는데 왜 안넣어주는거냐 격차가 너무 크잖냐 그냥 블럭뚝딱이랑 각도조정하고 기지부품넣고 세밀하게 조정해서 심지어는 부품수 오버해서 건담만들고 데스스타만들고 크기는 졸라크고.. 맞냐고...\n그리고 기지짓는것도 왜 콘솔이랑 pc랑 안합치고 나눠놔서 내 기지 안에 다른새키 건물을 허용하는거임?\n나는 보이지도않는 기지때문에 건물짓지도 못하고 항상 내 기지 올때마다 신고를 몇십번씩 하는게 맞냐?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60195,
+          "created_at": "2025-12-10T10:21:16+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 함선 만드는거 보면 각도도 자유롭지못하고 기지부품 함선에 못붙히는데",
+                  "start": 69,
+                  "end": 109
+                },
+                {
+                  "text": "글리치 모르면 딴애들 겁나 멋있는거 만들때 난 손가락 빨고있어야하고 글리치 모르는애들이 수두룩한데 자유도 풀어주면 안되냐?",
+                  "start": 110,
+                  "end": 178
+                },
+                {
+                  "text": "왜 안넣어주는거냐 격차가 너무 크잖냐 그냥 블럭뚝딱이랑 각도조정하고 기지부품넣고 세밀하게 조정해서",
+                  "start": 264,
+                  "end": 318
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 기지짓는것도 왜 콘솔이랑 pc랑 안합치고 나눠놔서 내 기지 안에 다른새키 건물을 허용하는거임?",
+                  "start": 365,
+                  "end": 421
+                },
+                {
+                  "text": "나는 보이지도않는 기지때문에 건물짓지도 못하고 항상 내 기지 올때마다 신고를 몇십번씩 하는게 맞냐?",
+                  "start": 422,
+                  "end": 477
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "210824983",
+          "text": "그 노잼즈 스카이가 노맨즈 스카이가 된지도 한참 지났는데 꾸준히 패치하면서 이제는 유잼즈 스카이까지 간다.\n아직도 계속되는 업데이트에 이제는 당당히 이거 갓겜이다고 재밌다고 말하면서 친구들에게 영업뛸수있다.\n마크처럼 이것저것 농사도하고 탐험도 하고 전투도 하고 하는 다양한 종합선물세트의 우주버전을 원한다면 \n진짜 괜찮은 게임이라고 추천.\n아직 부족한 점도 많지만. 믿는다. 개발진.  언젠간 업데이트 해줄거잖아 그치?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57508,
+          "created_at": "2025-11-26T19:39:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "마크처럼 이것저것 농사도하고 탐험도 하고 전투도 하고 하는 다양한 종합선물세트의 우주버전을 원한다면",
+                  "start": 116,
+                  "end": 171
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그 노잼즈 스카이가 노맨즈 스카이가 된지도 한참 지났는데 꾸준히 패치하면서 이제는 유잼즈 스카이까지 간다.",
+                  "start": 0,
+                  "end": 59
+                },
+                {
+                  "text": "아직도 계속되는 업데이트에 이제는 당당히 이거 갓겜이다고 재밌다고 말하면서 친구들에게 영업뛸수있다.",
+                  "start": 60,
+                  "end": 115
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "210708751",
+          "text": "우주갓겜! 더 이상 설명이 필요없습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61095,
+          "created_at": "2025-11-26T09:25:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203732496",
+          "text": "정제기를 믿지 마세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62038,
+          "created_at": "2025-09-07T05:55:51+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "182695641",
+          "text": "우주게임에선 갓겜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55951,
+          "created_at": "2024-12-14T12:54:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181373240",
+          "text": "NMS를 1800시간을 하면서 느낀 건 이 게임은 두세가지만 개선하면 될 거 같다. 일단 지상전투의 총기 시스템은 타격감과 사운드는 나쁘지 않은데 문제는 전투를 할 적대 세력 자체가 별로 없다. 그마저 있는 몇몇 적들은 그냥 내가 싸우고 싶을 때 건드리기만 하면 되는 수동적인 시스템이고 센티넬은 피라미드식 전투라 귀찮고 지루하며 퀘스트 때문에 마주쳐야 할 게 아니면 전투 자체를 피하게 된다. 행성 곳곳에 절차적 생성으로 유동적인 적대 세력이 많이 생겨야 할 듯. 그리고 행성 하나하나의 크기가 진짜 어마어마하게 큰데도 뛰고 걷고 제트팩으로 날아다니고 재료 파밍을 위한 마이닝 빔 쏘는 것 외에는 탐험 할 거리가 전혀 없다는 건 좀 치명적인 단점 같다. 행성의 동굴들 또한 너무 멋지게 잘 생성되게 만들어 놓고 그 안에 컨텐츠나 탐험 할 게 아예 없다 보니 굳이 궁금해서 들어갈 이유도 없다. 행성에 POI를 대량으로  넣어야 할 것 같다. 기지를 짓는 빌드 자체도 불편한 점도 많고 빌드에 이용되는 파츠도(현재보다 적어도 3,4배는 종류가 많아야 하는게 맞는 것 같음.) 굉장히 부족한 현실.. 그저 행성과 행성, 성계와 성계를 함선으로 날아다니는 것 밖에는 할게 없는 게임... 바다처럼 넓고 웅덩이 처럼 얕다는 말이 9년 째 이어져 오고 있는데 그 긴 시간 동안 가장 기본적인 걸 해결을 못 했다는게 이해는 안되지만 부디 월드 파트3에선 이 모든게 해결 되길 바래본다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 109417,
+          "created_at": "2024-12-02T03:57:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그마저 있는 몇몇 적들은 그냥 내가 싸우고 싶을 때 건드리기만 하면 되는 수동적인 시스템이고 센티넬은 피라미드식 전투라 귀찮고 지루하며 퀘스트 때문에 마주쳐야 할 게 아니면 전투 자체를 피하게 된다.",
+                  "start": 109,
+                  "end": 220
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 행성 하나하나의 크기가 진짜 어마어마하게 큰데도 뛰고 걷고 제트팩으로 날아다니고 재료 파밍을 위한 마이닝 빔 쏘는 것 외에는 탐험 할 거리가 전혀 없다는 건 좀 치명적인 단점 같다.",
+                  "start": 261,
+                  "end": 366
+                },
+                {
+                  "text": "행성의 동굴들 또한 너무 멋지게 잘 생성되게 만들어 놓고 그 안에 컨텐츠나 탐험 할 게 아예 없다",
+                  "start": 367,
+                  "end": 421
+                },
+                {
+                  "text": "기지를 짓는 빌드 자체도 불편한 점도 많고 빌드에 이용되는 파츠도(현재보다 적어도 3,4배는 종류가 많아야 하는게 맞는 것 같음.)",
+                  "start": 472,
+                  "end": 545
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "행성의 동굴들 또한 너무 멋지게 잘 생성되게 만들어 놓고 그 안에 컨텐츠나 탐험 할 게 아예 없다",
+                  "start": 367,
+                  "end": 421
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일단 지상전투의 총기 시스템은 타격감과 사운드는 나쁘지 않은데 문제는 전투를 할 적대 세력 자체가 별로 없다.",
+                  "start": 47,
+                  "end": 108
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "기지를 짓는 빌드 자체도 불편한 점도 많고 빌드에 이용되는 파츠도(현재보다 적어도 3,4배는 종류가 많아야 하는게 맞는 것 같음.)",
+                  "start": 472,
+                  "end": 545
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 긴 시간 동안 가장 기본적인 걸 해결을 못 했다는게 이해는 안되지만",
+                  "start": 645,
+                  "end": 684
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180740880",
+          "text": "노 잼 스카이가 재미있는 게임으로 돌아왔어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51091,
+          "created_at": "2024-11-29T20:26:31+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177097162",
+          "text": "개발을잘함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47902,
+          "created_at": "2024-10-15T22:57:39+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "165901263",
+          "text": "소 잃은 뒤 외양간을 정말 열심히 고친 게임의 대명사.\n그러나 근본적으로 호불호가 갈리는 게임성임에 유의하세요. \n\n전투, 스토리, RPG적인 요소는 희미하고\n탐험과 발견, 수집과 크래프팅 이런 요소가 강합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 54623,
+          "created_at": "2024-05-23T18:26:53+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "전투, 스토리, RPG적인 요소는 희미하고",
+                  "start": 65,
+                  "end": 88
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "탐험과 발견, 수집과 크래프팅 이런 요소가 강합니다.",
+                  "start": 89,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "탐험과 발견, 수집과 크래프팅 이런 요소가 강합니다.",
+                  "start": 89,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "전투, 스토리, RPG적인 요소는 희미하고",
+                  "start": 65,
+                  "end": 88
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "소 잃은 뒤 외양간을 정말 열심히 고친 게임의 대명사.",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149249767",
+          "text": "내가 이게임에서 경험한것\n\n* 이 게임 메인퀘는 사실상 튜토리얼 입니다\n한 두 시간만 깔짝 하고는 이 게임의 참 재미를 느끼기는 힘듭니다*\n\n\n0. 메인퀘가 좀 지루함 (튜토리얼 구간)\n\n1. 메인미션 하면서 해메다가 이것저것 건드려보고 차차 배워가기\n\n2. 우주정거장에서 NPC가 타고오는 함선 구경하기\n\n3. 아노말리에서 멍하니 서있다가 소매넣기 당하기\n\n4. 소매넣기 당한 돈으로 npc와 함선 거래하기\n\n5. 집을 지어가면서 건설에 재미 붙이기\n\n6. 상상만 하던걸 기지를 만들면서 구현해보기 \n   (센서 및 스위치를 이용한 응용)\n\n7. 현재 내집 3군데 마련\n\n8. 아노말리에서 다른 사람들이 타고오는 함선 구경하다가 \n    끌리는게 있으면 정보 검색해서 센티넬 함선, 리빙쉽 파밍하기\n\n9. 인터스텔라에서 나오는 비슷한 물만 가득한 행성 방문하기 \n    (월드 업데이트 이후로 물 그래픽 업그레이드 되고 파도가 생김)\n\n10. 극한 행성에 방문하여 번개 맞을뻔 하고 폭풍에 휩쓸려 날아갈뻔 하기\n\n11. 센티넬 건드리다가 개싸움하기 혹은 땅파서 숨어있다가 도망\n\n12. 함선타고 드라이브 하다가 갑자기 나타난 도망자 함선 격추하고 \n      현상금 받기\n\n13. 낙원 찾아다니기\n\n14. 이상한 물체와 생물로 가득한 일명 \"글리치 행성\" 방문하기\n\n15. 다른 사람이 만든 기지 방문하기\n\n16. 고대포탈에 아무문자 주소를 넣고 방문하기 \n     (운좋으면 사람 많은 곳으로 감)\n\n17. 행성에 돌아다니는 이상한 생물 팻으로 삼기\n\n18. 풍댕이 팻 삼아서 타고 다니기\n\n19. 하늘 날아다니는 npc함선을 멀티툴로 건드리다가 공격받기...\n      (그냥 배경인줄 알았는데...)\n\n20. 펄스로 우주 이동하다가 장사꾼 겍 상인에게 물건 사기\n\n21. 행성에서 나오는 거대 샌드웜 괴물 보기\n\n22. 이상한 알 멀티툴로 쏘다가 땅속에서 나오는 괴물 상대하기\n\n23. 물속으로 맨몸으로 들어가다가 심해 공포증 걸리기...\n\n24. 우주정거장에서 이상한 외계인 npc에 말걸었는데..음..\n      (사자같이 생긴...)\n\n25. 남들 해보는 해적질....난 안함 (나는 나쁜 사람이 아님)\n\n26. 거대 화물선 안에 기지 건설 해보기\n\n27. 행성에서 오토바이 타고 다니기\n\n28. 달 행성에 방문해서 저중력 상태에서 돌아다니고 \n      아폴로 마냥 깃발꼽고 사진찍기\n      (저중력에서 차량을 타고 점프하면 부~웅 올라감)\n\n29. 거주지 퀘하다가 센티넬 드론 펫 얻기\n\n30. 멀티툴로 통통 튀는 플라즈마 난사하다가 치명타 입기\n\n31. 심해 탐험하기 (월드 업데이트 이후로 생김)\n\n32. 물 행성에서 파도에 휩쓸리기\n\n33. 거대 가스행성 탐험하기\n\n34. 우주정거장에서 코르벳 함선 만들기\n\n---------------\n결국 1000 시간 넘김\n\n이겜은 같은 게임을 하면서도 사람마다 하는게 각자 다름\n\n어떤 사람은 해적질하면서 센티넬과 싸우고\n\n어떤 사람은 집만 짓고 다니고\n\n어떤 사람은 센티넬 함선형태가 여러가지라 그것만 찾으러 다님\n\n어떤 사람은 이게임이 아노말리 제외하고 \n다른 사람만날 확률이 극히 적다보니 \n우주에 다른사람의 흔적을 찾아다님\n\n이겜은 메인퀘 보다 자기가 하고 싶은걸 할때가 재미있는 게임임\n퀘스트 하다가 딴짓하고 딴짓 그리고 퀘스트 조금 하다가 또 딴짓\n이런게 가능한 게임이다\n\n팁 : 우주에서 센티넬이 쫓아오거나 다른 함선이 격추 시도한다면\n빠른메뉴에서 아노말리 소환해서 들어가면 전투가 해제됨\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67873,
+          "created_at": "2023-10-31T22:06:20+09:00",
+          "helpful_votes": 26,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "팁 : 우주에서 센티넬이 쫓아오거나 다른 함선이 격추 시도한다면",
+                  "start": 1652,
+                  "end": 1687
+                },
+                {
+                  "text": "빠른메뉴에서 아노말리 소환해서 들어가면 전투가 해제됨",
+                  "start": 1688,
+                  "end": 1717
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "결국 1000 시간 넘김\n\n이겜은 같은 게임을 하면서도 사람마다 하는게 각자 다름",
+                  "start": 1379,
+                  "end": 1424
+                },
+                {
+                  "text": "이겜은 메인퀘 보다 자기가 하고 싶은걸 할때가 재미있는 게임임",
+                  "start": 1567,
+                  "end": 1601
+                },
+                {
+                  "text": "이런게 가능한 게임이다",
+                  "start": 1638,
+                  "end": 1650
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "0. 메인퀘가 좀 지루함 (튜토리얼 구간)",
+                  "start": 80,
+                  "end": 103
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "31. 심해 탐험하기 (월드 업데이트 이후로 생김)",
+                  "start": 1270,
+                  "end": 1298
+                },
+                {
+                  "text": "33. 거대 가스행성 탐험하기",
+                  "start": 1321,
+                  "end": 1337
+                },
+                {
+                  "text": "34. 우주정거장에서 코르벳 함선 만들기",
+                  "start": 1339,
+                  "end": 1361
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "(월드 업데이트 이후로 물 그래픽 업그레이드 되고 파도가 생김)",
+                  "start": 432,
+                  "end": 467
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148794306",
+          "text": "역사에 남을 A/S 우주선 자랑 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79051,
+          "created_at": "2023-10-25T01:35:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "역사에 남을 A/S 우주선 자랑 게임",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112536492",
+          "text": "천시간 넘게 할만큼 만족스럽고 자유도가 높다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60667,
+          "created_at": "2022-03-20T22:06:31+09:00",
+          "helpful_votes": 11,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "105348898",
+          "text": "난 현자. 이 게임은 반복된 일상\n내용이 워낙 많아서 음슴체 씀\n\n멀티를 끄거나 사람 많은 성계 아니면, 지루할 수 있음\n전투는 있고, 적의 기함도 박살낼 수 있고\n행성 탐험하고, 워프하고, 전투하고 그게 다임\n함선도 직접 디자인 할 수 있음\n\n코스모스 업데이트\n이 업데이트는 우주 환경이 환골탈태 하는 업데이트로\n본격적으로 우주 성계 맵이 나오기 시작하고, 우주에 추가된 POI가 있음.\n그래서 우주 기지를 만들거나, 태양에 접근하거나, 노획 미션을 수행하거나,\n우주정거장을 점령할 수도 있음. \n\n취향이 갈리긴 하지만, \n만약 요즘 흥하는 '백룸'이라면, \n이것은 리미널의 본질이다. 난이도 설정에서 버려짐 선택하면 말이다.\n\n지금은 스타필드랑 비교하기 민망한 수준이긴 하지만,\n업데이트가 거듭되면서 버그가 많은 편\n\n그래픽은 썩 좋다고 볼 순 없겠지만, 색감은 화려한데,\n오픈월드 특성상 리소스 많이 잡아 먹고, 월드2 패치로 오브젝트가 훨씬 많아져서 \n최신 사양으로도 프레임이 좀 내려가는 편인데, \nDLSS5를 적용하면 느낌이 많이 달라짐\n\n특유의 영어 폰트는 백화점이나 패션쇼, 부띠끄 간판에 걸어 놔도 어울릴 정도로 잘 만듬.\n\n\n스페이스 아노말리를 접한 이후 게임이 본격적으로 시작\n워프 1번 하고, 우주정거장 들어가야 스페이스 아노말리가 활성화됨\n원래는 스토리를 어느 정도 지나야 나오는 요소\n\n포탈에서 상형문자 1번만 입력하면, 은하계 중심과 5500광년쯤 떨어진 성계로 감\n스토리 끝나면, 딱히 할게 없음. 원정이나 기다릴 뿐\n\n☆ OJC(Cosmos) 원정 기준\n[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2813279466]휴대용 정제기 아이템 복사[/url] : 유효 \n\n나노로봇 복사할때 출력쪽 아이템을 입력 쪽으로 옮긴 뒤에 겹칠것\n중첩한 정제기 수 만큼 불릴 수 있음 \n단, 업그레이드 모듈은 복사 안됨\n\n글리치 빌딩 : 유효\n글리치 빌딩은 재료가 없어도 건설 가능\n원하는 방향으로 설치 가능, 철거하면 재료 환불이라\n인벤토리에 없는 재료를 수급 할 수 있음.\n\n\n※ 게임 진행\n0, 노획된 데이터와\n노획된 데이터는 파손된 기계 근처에 파묻힌 기술 장치로 얻음\n1300개 정도면 노획된 데이터로 사는 설계도 다 살 수 있음\n개체당 1~4개 나옴\n\n1. 나노로봇은 한 행성계에 존재하는 모든 동물군을 스캔하고, \n보상을 수령하면 동물군 하나당 나노로봇 250개씩 주고, \n행성마다 동물군 수가 달라 (0~15) 찾는데 시간이 걸림\n\n통제불가 곰팡이(runaway mold)는 특이한 퇴적층(★3)을 부셔야 나오는데,\n그걸 가두는 기지를 건설하고, 단거리 텔레포트를 700u 이상 장거리로 연동해서 \n무한 리젠이 가능하게 만들면, 단 시간에 엄청 많이 얻을 수 있지만,\n정제에 시간이 오래 걸려서 정제기가 많이 필요함\n버그도 있으니 자리 떠나지 말것\n\n유충코어나 심해대코어 정제하면 나노로봇 50개 나옴\n정제기에 82개 분량 까지 집어넣을 수 있음\n\n버려진 건물 주변에 있는 속썩이는 알은 24개까지\n바닥에 굴러가는 유충코어 빨리 안줏으면 소멸\n\n버려진 건물안 터미널 33대 정도 털어보면, 결국 'Hello World' 만 나오는데, \n한 터미널에서 무한 반복 가능하고, 한 번에 120~150개 나옴\n\n\n2. 돈의 한도 : 4,294,967,295\n글리치 행성의 금 채굴이 유닛 모으는데 좋음\n\n가장 효율적인 추출기의 배치는 '전선 글리치 빌딩'으로 추출기를 눕히고, \n벽을 따라 수직방향으로 생선가시 모양으로 배치\nS급 기준 밀도 99~100% 짜리만 꽂을 수 있음\n한 보급선 네트워크당 추출기 2대 이상 연결하면 추출량 너프됨\n1넷 당 하나로 여러 개의 개별 파이프 네트워크로 분리 하는게 가장 효율적\n\n1넷 당 1대 씩 6개의 내트워크로 구성하는 것이 \n300대 짜리 한 네트워크 보다 성능이 월등히 좋음\n전자는 시간당 3750이 나오지만, 후자는 시간당 3000도 안나옴\n\n비고 : 100% 기준 1대 (625), 2대 (530/1060), 3대(392/1176), 4대 (315/1260)\n\n공급관은 접속부 기준 반경 3u 범위 내 보급소나 추출기가 모두 연결됨\n카메라 토글(B)로 자유시점 모드로 건설하면 편하게 배치 가능\n대기권을 뚫을 수 있을 정도로 높게 올릴 순 있음\n\n네트워크 당 보급소 용량은 24시간 분량을 권장\n※ 추출기 : 보급소 비율 = 1:16, 2:25 대\n\n전자기장과 가까운 장소를 선정. C급 전자기 발전기 1대가 \n태양광 6대+배터리 3개 총 9대를 대체함 \n\n돈벌이는 융합점화기나 스테이시스 모듈이 가장 돈이 되고, \n만들려면 가스추출기랑 바이오돔과 각종 작물이 필요함\n\n3. 인벤토리 업그레이드\nS급 기준 기술60+화물120 총 180개.\n함선은 종류에 따라 다름\n돈으로 확장하려면 돈이 많이 필요할 것임\n\n슈트 인벤토리는\n교역소나 거주지에서 드랍포드 도표 사서 쓰거나, 우주정거장에서 업그레이드\n업글 비용이 10만이 넘어가면, 드랍포드가 싸게 먹히는데, \n그냥 워프해서 정거장에서 업그레이드 하는게 빠름\n\n원정에서 얻은 슈트 확장유닛을 정제기로 복사하면, \n얼마 안가 인벤토리를 최대로 확장할 수 있고, \n원정을 마칠때 원정 말단에 확장유닛을 저장해서 본 세이브에 써먹을 수 있음\n\n4. 리빙쉽은 보기 좋은 애물단지\n업그레이드 수급이 어렵고, 그저그런 성능, 고철 회수 안되고, 연료도 다름\n워프드라이브는 기본 장착 하고 특수성계 까지 진입 가능\n결국 센티널 아니면 코르벳\n\n5. 자원 채집과 전투\n지상자원은 양전자, 소행성은 인프라나이프\n설정에서 '길게 눌러 확인' 체크 풀것\n돌과 식물을 스캔하고 채집하면, 채집 아이템 1가지가 더 나오게 됨\n농사에 필요한 자원도 나옴. 이제는 코르벳이 대세\n\n1) 양전자 발사기\n넓은 면적을 초토화해서 채집효율 좋음\n데미지는 로켓과 맞먹는 죽창이라, \n화물선에 있는 화물포트를 깔끔하게 부술 수 있음\n\n풀스팩 x급 풀과급 하면, 데미지도 흉악한데 연사력 까지 좋음\n코르벳은 인프라나이프급 연사력이 나와서\n센티널 요격기 워프하면 입구컷\n방열이 느려서, 매크로 써도 지속성은 좋지 않음\n\n2) 인프라 나이프 가속기\n페이저빔은 페이크 레이저였고, 이게 진짜 레이저임\n풀과급 풀스팩 X급+양자변환기로 DPS를 50만 까지 올려서 \n드레드노트 몇 초 컷\n\n방열 시간이 짧아, 매크로로 1ms 고속입력하면 열이 오르질 않음\n\n6. 거주지\n분쟁 이벤트는 답정너. 미지의 생산물은 생산성 떨어짐\n건설 이벤트는 끝이 있다.\n거주지 구조물 안에서 시작 하면, 구조물 안나올 수 있음\n방문자 환영 이벤트는 돕는 쪽으로\n\n7. 건설\n건설범위는 반경 300u, 1000u 까지 확장 가능\n텔레포터 타고 오면, 범위가 좁아져서 저장하고 불러오기\n구조물 높이가 150u 이상 되면, 뛰어내릴때 건물 쪽으로 향하면, \n원래자리로 순간이동 가능\n내부 공간이 너무 높고 넓으면, 지붕 있어도 실외 판정\nB키 더블클릭하면, 시점을 빠른 속도로 이동 가능하고, 초 장거리 건설 가능\n\n이 게임의 은하계는 지름이 210만 광년, 높이가 10만 광년쯤 되는데,\n그런 은하가 255 개가 있고, \n행성하나는 함선이 없으면 하루 종일 다녀도 다 못 돌 정도로 거대함\n\n세이브당 세울 수 있는 오브젝트 수 20000개, \n한 기지에 3000개 넘어가면 업로드 불가\n건설제한은 한 세이브 내에서 전체적으로 합산되고, 화물선과 코르벳도 포함\n코르벳은 소환된 코르벳에 한함\n\n8. 화물선\n센티널(참치) 보단 디스트로이어(넙치)가 남\n센티널은 이륙 하자마자 바로 장애물이 튀어나옴\n노획된 화물선 모듈은 총 7가지\n워프 거리 풀강하면 5500여 광년을 건너뛸 수 있음\n\n1) 호위함\n능력치 하나가 30 넘어가는 C급이 제일 좋음\n유능한 C급이 무능한 S급 보다 좋음\n지원선은 능력치가 평균 8 이상이면 가치 있음\n\n다섯 종류의 호위함을, 각 6대씩 굴리면 됨\n붉은색 다운그레이드는, 원정 몇 번만 보내주면 없어짐\n랭크 기준은 호위함의 파견시간에 따라 다름\n오래걸리는 미션에 보내는게 랭크업에 유리하고, 분야에 맞는 미션에 보내는게 좋음\n미션은 하루에 5개 밖에 안나옴\n\n균형 원정은 모든 능력치가 40이상, \n다른 미션은 1가지 능력치가 100이 넘어가야 별이 5개\n호위함은 S급이 아니면, 가능한 많이 보낸다. S급도 능력치 더 올릴 순 있음\n\nS급모듈을 모두 갖춘 S급 화물선은\n능력치가 31 이상이면 달랑 하나만 보내도 별이 5개\n\n2) 화물선 건설\n21*21*15칸 까지 건설 가능\n더러운 청동, 아로늄, 해록스를 정제하면 은 250개씩 나옴\n구조물이 너무 많으면, 메모리 할당과 병목 문제로 구멍 날 수 있음\n\n7. 퀵실버\n많이 얻으려면 주말 미션을 꾸준히 뛰어야 함\n세이브당 일일 미션을 각자 뛸 수 있고, 언락 상황은 공유되기 때문에\n세이브가 많을수록 유리 (부계정)\n넥서스 오른쪽에 퀵실버 마크 수에 따라 연속으로 수행 가능함\n시간이 지나면 미션 목록이 갱신되니 금방 끝나는 미션이 나올떄 까지 대기함\n상황 갱신이 느려서 너무 빠르면 완료된 미션을 자기도 모르게 취소할 수 있음\n세이브 불러오기로 거져먹을 수 있음\n\n[1] 금방 끝나는 미션\n1) 위험한 해적 사냥 \n3 웨이브로 구성됨\n해적을 부르기 전 미리 스페이스 아노말리 소환하면 빠른 귀환 가능\n\n2) 행성보급소 습격 \n기지 찾고, 퍼그늄 100개 준비, 보급소 부수고\n우주로 가서 재빨리 스페이스 아노말리 소환하고 입장하면 끝\n보급소는 함선무장으로 부술 수 있음\n\n3) 좌초된 생명체 구조 \n파묻힌 기술모듈 찾고, 아이템 쓰고, 단말기 찾으면, 가서 센티널 부수고 해독\n단말기는 여러 개 써도 안나올 수 있어서 복사 권장\n\n[2] 아이템을 미리 준비하면 금방 끝나는 미션\n화물선이 유용해지는 미션\n광물을 제외한 아이템은 4~15개 정도 요구함\n아이템 복사할 수 있다면, 금방 끝남\n\n1) 활성 원소 수집\n700~1000개 정도 요구한다 \n화물선 호위함 미션 보상에서도 종종 나오는 재료\n\n2) 유충코어 수집\n조난신호 행성도표로 유기된 건물 찾는게 훨씬 빠름\n\n3) 쿼드서보 수집\n'공격적인 센티널'인 행성에 가서 바닥에 널린 중성미자 공이나, \n지성체 식물의 알부민 진주를 따면 바로 3단계\n수배 3단계에 나오는 로봇개 부셔야 함\n\n4) 심해대코어 수집 \n바다속으로 가야함\n매혹적인 견본에서 빛나는거 건들면 아귀가 튀어나올 수 있음\n아귀는 즉사 공격이 있어서 리스크가 큼\n멀리서 루팅하고, 루팅할때 뒤로 살짝 빼면, 튈 수 있음\n수몰된 유물 찾아서 안전하게 수집할 수 있지만 시간이 좀 걸림\n\n5) 폭풍 결정체 수집\n'활성'원소가 나오는 행성에서 폭풍이 불 때만 나오고, 발광체라 찾기 쉬움\n행성 진입 전에 행성전체가 회색으로 보이면 폭풍이 부는 상태\n한 개만 있는 경우도 있지만 여러 개 모인 경우도 있음\n\n6) 기지건설\n지으라고 하는것만 지으면 됨\n항목이 넘어가면, 이전 항목에서 지었던 건물 철거해도 됨\n건설 제한 20000에 도달한 경우, 그냥 포기\n글리치빌딩은 재료 없이 지을 수 있음\n\n[3] 다른 미션\n\n1) 행성 탐험\n한 행성에 존재하는 다양한 식물과 무기물들을 스캔\n10가지 이상 스캔해야 함\n\n2) 흉물 퇴치 \n유기된 건물로 안내한다. 총 3군데 들려야 함\n학살할 겸, 유충코어도 많이 모을 수 있지만 시간이 걸림. \n지질탐사포 업그레이드 하면 멀리서 건물 가운데만 계속 때려서 \n전체 입구컷 가능\n\n3) 뼈 수집 \n매장터 간격이 멀어서, 동선이 긺\n많으면 한 곳에 5개 정도 나올 수 있지만, 하나만 나오는 경우가 많음\n인벤토리는 10개 이상 빈 슬롯이 있어야 함\n\n4) 위험천만한 식물 멸종시키기\n묘지 찾고, 근처 동굴 내부로 들어가서 포자식물을 학살\n함선 양전자로 파리지옥과 풍선, 촉수를 학살\n\n5) 야생 동물 길들이기\n동물에게 생물체 정제를 뿌려서 수 십 마리를 먹여야 함\n반려동물까지 만들 필요 없음\nX키 메뉴 ctrl 단축키 설정해서 숫자키로 정제 뿌릴 수 있음\n\n6) 센티널 기둥 해킹\n센티널 필러 주변 구조물 파괴\n6 페이즈. 페이즈 마다 드론 여러대 부셔야 하고, 워커까지 다 부셔야함\n요격기가 깔짝대도 착륙이 필요할때만 빼고 신경쓸 필요 없고, \n노획된 센티널 함선에 인프라나이프나 양전자로 정지비행 상태로 학살\n\n7) 감염 정화\n분석기 표적추적모드로 타겟을 찾아야 됨\n빨간바탕의 벌레 마커가 나오는데 거기 나오는 벌레 터트리면 됨\n함선무장으로 처리 가능\n\n8) 오염된 센티널 뿌리 뽑기\n부조화 공명기 분석기나 나침반으로 찾을 수 있음\n함선 무장으로 파괴 가능\n임무 중 센티널 함선 노획 가능\n\n9) 낚시\nB급 물고기 10마리 낚으려면...\n\n8. 유기된 화물선 탐험\n고철판매자에게 500만~3000만 짜리 비상 신호 수신기를 구매함\n점프가 안되고 이동속도가 느려서 바이오하자드7 처럼 답답함 \n돌진공격 하면 조금 빨라짐\n우주선 착륙시키지 않고 우주 유영으로 내부 텔레포터를 미리 켤 수 있음\n\n온도가 낮고, 곳곳에 난방기가 있다. S급 방열모듈을 권장함\n무장은 펄스스피터나 스캐터가 괜찮음\n폭탄류는 자폭 사고가 빈발해서 좋지 않음\n\n※ 지질탐사포 위력 \n1 방 : 드론, 오염된 쿼드, 강화 안된 자신 \n2 방 : 쿼드, 오염된 드론, 방어 풀강한 자신\n5 방 : 워커, 미노타우르스\n최대 유효반경 : 54u \n실드 파괴 반경 : 44u\n체력 최대 피해 반경 : 36u\n\n구역이 8개 이상이면 7구역을, 7개인 경우 4구역만 지나면 됨\n한 성계에서 도색은 다를 수 있어도 구조와 등급은 같음\n\nS급 모듈 화물선 찾았다면 그 화물선만 줄기차게 반복하면 됨\n여행자 찾아서 상형문자 다 모으고 아래 주소 입력해서 포탈 타면 됨\n유클리드 2,1,16,6 - 1,5,5,9 - 11,6,5,13 \n\n무법자 드레드노트 박살내도 S급 나오기 때문에, \n굳이 위 주소를 찾을 필요는 없지만, 발견하고 부수는게 시간이 더 걸림\n\n문 위에 보라색 ㅇ표시는 막다른 방. 숫자 표시나 사다리로 내려갈것\n환경과 적의 유형에 따라 분위기가 다름 \n\n환경\n1) 감염 안됨\n일반적, 수동문, 캐비닛이나 박스 파밍이 편함\n\n2) 감염됨 \n저그같은 분위기, 살아있는 점균이 쏠쏠함. 문을 쏴야 열림\n\n적 유형\n1) 드론\n감염 여부 상관 없이 등장\n둥지와 공존하지 않음\n\n2) 터렛\n감염 여부 상관 없고, 서치라이트 소리 요란함\n맷집과 화력이 세고, 경보 소리가 커서 놀랄 수 있음\n서치라이트 걸리거나, 선빵만 안하면 됨\n\n3) 끔찍한 둥지\n감염된데만 나옴, 오른쪽 아래 문구에 '감염경보' 나옴\n둥지가 많고, 화이트데이 연두 고등학교 2학년 8반 교실 분위기\n다 터트리면 바퀴벌레 수 십 마리가 기어 다님\n벽은 물론 천장도 기어 다니고, 침 까지 쏨\n\n적어도 7구역 짜리는 본 적이 없음\n문과 사다리만 잘 찾으면 돌진하면서 무시할 순 있음\n\n4) 형광 해파리\n감염에 상관 없이 등장, 이것만 나오는 경우도 있고 아예 없을 수도 있음\n맞으면 데미지가 꽤 큰 편.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126003,
+          "created_at": "2021-12-06T20:46:44+09:00",
+          "helpful_votes": 195,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "점프가 안되고 이동속도가 느려서 바이오하자드7 처럼 답답함",
+                  "start": 6197,
+                  "end": 6229
+                }
+              ]
+            },
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "무장은 펄스스피터나 스캐터가 괜찮음",
+                  "start": 6321,
+                  "end": 6340
+                },
+                {
+                  "text": "서치라이트 걸리거나, 선빵만 안하면 됨",
+                  "start": 6990,
+                  "end": 7011
+                },
+                {
+                  "text": "문과 사다리만 잘 찾으면 돌진하면서 무시할 순 있음",
+                  "start": 7162,
+                  "end": 7190
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "7. 건설\n건설범위는 반경 300u, 1000u 까지 확장 가능",
+                  "start": 3234,
+                  "end": 3269
+                },
+                {
+                  "text": "세이브당 세울 수 있는 오브젝트 수 20000개,",
+                  "start": 3528,
+                  "end": 3555
+                },
+                {
+                  "text": "건설제한은 한 세이브 내에서 전체적으로 합산되고, 화물선과 코르벳도 포함",
+                  "start": 3581,
+                  "end": 3621
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업그레이드 수급이 어렵고, 그저그런 성능, 고철 회수 안되고, 연료도 다름",
+                  "start": 2605,
+                  "end": 2646
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "데미지는 로켓과 맞먹는 죽창이라,",
+                  "start": 2851,
+                  "end": 2869
+                },
+                {
+                  "text": "풀과급 풀스팩 X급+양자변환기로 DPS를 50만 까지 올려서",
+                  "start": 3044,
+                  "end": 3077
+                },
+                {
+                  "text": "미지의 생산물은 생산성 떨어짐",
+                  "start": 3150,
+                  "end": 3166
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리 끝나면, 딱히 할게 없음.",
+                  "start": 724,
+                  "end": 742
+                },
+                {
+                  "text": "원정이나 기다릴 뿐\n\n☆ OJC(Cosmos) 원정 기준",
+                  "start": 743,
+                  "end": 774
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "행성 탐험하고, 워프하고, 전투하고 그게 다임",
+                  "start": 92,
+                  "end": 117
+                },
+                {
+                  "text": "그래서 우주 기지를 만들거나, 태양에 접근하거나, 노획 미션을 수행하거나,",
+                  "start": 218,
+                  "end": 259
+                },
+                {
+                  "text": "[3] 다른 미션\n\n1) 행성 탐험",
+                  "start": 5371,
+                  "end": 5390
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "워프 1번 하고, 우주정거장 들어가야 스페이스 아노말리가 활성화됨",
+                  "start": 614,
+                  "end": 650
+                },
+                {
+                  "text": "글리치 행성의 금 채굴이 유닛 모으는데 좋음",
+                  "start": 1648,
+                  "end": 1672
+                },
+                {
+                  "text": "돈벌이는 융합점화기나 스테이시스 모듈이 가장 돈이 되고,",
+                  "start": 2235,
+                  "end": 2266
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "코스모스 업데이트\n이 업데이트는 우주 환경이 환골탈태 하는 업데이트로",
+                  "start": 137,
+                  "end": 175
+                },
+                {
+                  "text": "본격적으로 우주 성계 맵이 나오기 시작하고, 우주에 추가된 POI가 있음.",
+                  "start": 176,
+                  "end": 217
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이 게임의 은하계는 지름이 210만 광년, 높이가 10만 광년쯤 되는데,",
+                  "start": 3429,
+                  "end": 3469
+                },
+                {
+                  "text": "행성하나는 함선이 없으면 하루 종일 다녀도 다 못 돌 정도로 거대함",
+                  "start": 3489,
+                  "end": 3526
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "특유의 영어 폰트는 백화점이나 패션쇼, 부띠끄 간판에 걸어 놔도 어울릴 정도로 잘 만듬.",
+                  "start": 532,
+                  "end": 581
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "DLSS5를 적용하면 느낌이 많이 달라짐",
+                  "start": 508,
+                  "end": 530
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이것은 리미널의 본질이다.",
+                  "start": 314,
+                  "end": 328
+                },
+                {
+                  "text": "둥지가 많고, 화이트데이 연두 고등학교 2학년 8반 교실 분위기",
+                  "start": 7054,
+                  "end": 7089
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트가 거듭되면서 버그가 많은 편",
+                  "start": 382,
+                  "end": 402
+                },
+                {
+                  "text": "최신 사양으로도 프레임이 좀 내려가는 편인데,",
+                  "start": 481,
+                  "end": 506
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2813279466]휴대용 정제기 아이템 복사[/url] : 유효",
+                  "start": 775,
+                  "end": 871
+                },
+                {
+                  "text": "글리치 빌딩 : 유효\n글리치 빌딩은 재료가 없어도 건설 가능",
+                  "start": 952,
+                  "end": 985
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "멀티를 끄거나 사람 많은 성계 아니면, 지루할 수 있음",
+                  "start": 37,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "99380593",
+          "text": "업데이트를 하면 유저를 피곤하게 만드는 심각한 버그가 종종 발생한다. 그리고 버그 제보를 할때 번역 문제 개선이 생겼는데 그걸 해도 딱히 바뀌는게 없어서 왜 넣었는지 모르겠다.  \n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 254085,
+          "created_at": "2021-09-15T16:25:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트를 하면 유저를 피곤하게 만드는 심각한 버그가 종종 발생한다.",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 버그 제보를 할때 번역 문제 개선이 생겼는데 그걸 해도 딱히 바뀌는게 없어서 왜 넣었는지 모르겠다.",
+                  "start": 39,
+                  "end": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "58194189",
+          "text": "과거의 No Man's Sky 는 없다...\n\n꾸준한 업데이트! 꾸준한 재미!\n\n어색한 번역!\n\n가격만큼은 한다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53014,
+          "created_at": "2019-11-27T23:27:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어색한 번역!",
+                  "start": 45,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾸준한 업데이트!",
+                  "start": 26,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가격만큼은 한다!",
+                  "start": 54,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "54838919",
+          "text": "이제 컨텐츠가 방대해졌으나 얕기때문에, 신규컨텐츠보다는 원래있던 컨텐츠에 깊이를 더하면 어떨까 싶습니다.\n아직 이거만한 우주게임없는것도 사실이나, 이것만 하기엔 아쉬운것도 사실임.\n진짜 좋은게임이된건확실함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 48013,
+          "created_at": "2019-08-27T22:29:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "이제 컨텐츠가 방대해졌으나 얕기때문에, 신규컨텐츠보다는 원래있던 컨텐츠에 깊이를 더하면 어떨까 싶습니다.",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "44124211",
+          "text": "모든 면에서 불친절한 게임. 그만큼 자유도는 높음. \n기지를 짓건 무역을 하건 탐사를 하건...\n이제는 자기가 원하는 취향의 함선까지 만들 수 있으니 말 다했음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 48978,
+          "created_at": "2018-08-14T02:31:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그만큼 자유도는 높음.",
+                  "start": 16,
+                  "end": 28
+                },
+                {
+                  "text": "기지를 짓건 무역을 하건 탐사를 하건...",
+                  "start": 30,
+                  "end": 53
+                },
+                {
+                  "text": "이제는 자기가 원하는 취향의 함선까지 만들 수 있으니 말 다했음.",
+                  "start": 54,
+                  "end": 90
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "모든 면에서 불친절한 게임.",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "32374086",
+          "text": "득도를 원하는 수행자를 위한 게임....\n\n게임 제목이 말하듯이 이런 쓰레기 게임을 하는 사람은 주위에 아무도 없다\n\nNO MAN'S....",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71717,
+          "created_at": "2017-06-13T06:00:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "30429315",
+          "text": "처음에 너무 막장을 타긴했지만\n열심히 계획했던 대로 변하고 있다.\n할인기간이니 사는걸 추천..!\n\n이젠 그때의 공약도 잘 실천했고\n유저들이 개발자들 회사 건물근처에 고맙다고 광고까지 할 정도면!\n\n저평가 할 필요가 이젠 없어졌음.\n얼마 안해봤는데도 재미있는 게임.\n\n2023년인 지금 다시 보아도 \n여전히 재미있다.\n\n2024년인 지금 다시 해보아도\n재미있다.\n\n2026년 디스코드 채널에 코르벳 스샷을 공유하며 즐겁게 놀고있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 129370,
+          "created_at": "2017-03-11T01:54:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "열심히 계획했던 대로 변하고 있다.",
+                  "start": 17,
+                  "end": 36
+                },
+                {
+                  "text": "이젠 그때의 공약도 잘 실천했고",
+                  "start": 55,
+                  "end": 72
+                },
+                {
+                  "text": "유저들이 개발자들 회사 건물근처에 고맙다고 광고까지 할 정도면!",
+                  "start": 73,
+                  "end": 108
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "24869044",
+          "text": "조금 해보니 잼있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61750,
+          "created_at": "2016-08-13T11:12:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 7,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243713681",
+          "text": "이게임은 행성 가지수만 1만개 이상",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131,
+          "created_at": "2026-12-13T20:05:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이게임은 행성 가지수만 1만개 이상",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235016617",
+          "text": "해보고싶은 게임이지만 실행이안됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2026-09-12T00:08:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해보고싶은 게임이지만 실행이안됨.",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208124816",
+          "text": "걍 실행이 안됨;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2025-11-01T20:47:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 실행이 안됨;;",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203701506",
+          "text": "인터페이스가 진짜 너무 구데기임\n인터페이스때문에 게임을 못하겠음\n인터페이스 하나때문에 환불런",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2025-09-06T23:28:23+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "인터페이스가 진짜 너무 구데기임",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "인터페이스때문에 게임을 못하겠음",
+                  "start": 18,
+                  "end": 35
+                },
+                {
+                  "text": "인터페이스 하나때문에 환불런",
+                  "start": 36,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203588017",
+          "text": "살려주세요 멀미때문에 죽을 것 같아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2025-09-05T18:24:42+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203181096",
+          "text": "게임을 처음 들어가는 순간부터 뭔가 정신없고 난잡해서 아무리 해도 익숙해지질 않네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2025-08-30T22:26:28+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196125130",
+          "text": "그냥 키자마자 노잼이던데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-06-01T12:23:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192209959",
+          "text": "지루한 생존게임.....\n어렵다\n복잡하다\n욕나온다\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 190,
+          "created_at": "2025-04-07T19:57:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "복잡하다",
+                  "start": 18,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "지루한 생존게임.....\n어렵다",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191138577",
+          "text": "일단 해보셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2025-03-25T19:02:05+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187135161",
+          "text": "콘텐츠 확장성과 경험할 수 있는 표현력이 좋아 경험은 어마어마한데, 플레이할 목적성이 적고 반복될 것이라고 느껴 환불합니다.\n그래도 개발자가 긴 기간동안 완성도를 많이 높혀놨기 때문에 취향에 맞으시다면 추천은 하겠습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2025-02-04T18:46:55+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "콘텐츠 확장성과 경험할 수 있는 표현력이 좋아 경험은 어마어마한데, 플레이할 목적성이 적고 반복될 것이라고 느껴 환불합니다.",
+                  "start": 0,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "콘텐츠 확장성과 경험할 수 있는 표현력이 좋아 경험은 어마어마한데, 플레이할 목적성이 적고 반복될 것이라고 느껴 환불합니다.",
+                  "start": 0,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래도 개발자가 긴 기간동안 완성도를 많이 높혀놨기 때문에 취향에 맞으시다면 추천은 하겠습니다.",
+                  "start": 70,
+                  "end": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185714263",
+          "text": "허허벌판에 던져져서 하고싶은거 맘대로 해보고 싶으면 추천 근데 내취향은 아닌듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2025-01-16T23:48:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "허허벌판에 던져져서 하고싶은거 맘대로 해보고 싶으면 추천 근데 내취향은 아닌듯",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "170442410",
+          "text": "전에는 가는 행성마다 다 비슷비슷했는데 최근 업데이트로 인해 지형도 다양해지고 행성의 종류도 많아진 것 같다. \n또한 2회차 플레이를 해보니 npc들의 대사들이 이제 이해가 된다. 전에는 번역이 이상한 건 줄 알았는데 이제야 제대로 즐기는 느낌이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7022,
+          "created_at": "2024-07-22T09:58:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "전에는 가는 행성마다 다 비슷비슷했는데 최근 업데이트로 인해 지형도 다양해지고 행성의 종류도 많아진 것 같다.",
+                  "start": 0,
+                  "end": 61
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "또한 2회차 플레이를 해보니 npc들의 대사들이 이제 이해가 된다.",
+                  "start": 63,
+                  "end": 100
+                },
+                {
+                  "text": "전에는 번역이 이상한 건 줄 알았는데 이제야 제대로 즐기는 느낌이다.",
+                  "start": 101,
+                  "end": 139
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153304945",
+          "text": "이 재미있는 게임을 이제야 만나다니.. 푸욱~ 빠졌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1099,
+          "created_at": "2023-12-11T00:16:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "148129769",
+          "text": "예전에 좆맨즈스카이일때와 다르게 갓겜이 되었다길래 멀티기능도 있겠다 친구랑 같이 하려고 구매했습니다\n\n맨처음 퀘스트 하고 비행선 타고 행성간 이동 할때 스페이스바 누르면서 이동할때까지가 제일 재미있었고..\n\n두번째 행성 도착해서 퀘스트 진행하려고하니까 퀘스트 진행이 이상해서 살펴보던 도중 이상한점을 발견했습니다\n\n여러명이서 하나의 퀘스트를 받아서 할땐 대부분 한명만 퀘스트를 진행해도 다른 인원까지 같이 진행되는 경우가 대부분인 반면\n\n이겜은 안그렇더라구요? 모든 플레이어가 목표를 달성해야하네요. 진행 자체는 같이 할 수 있으나 진행도는 따로인듯\n\n공유가 안되는것이 문제가 아니고 행성당 한번이나 같은 지역에서 한번만 진행 가능한 작업이 있을때 문제가 생깁니다\n\n예를들면 주거지 설정하는 구조물이 필요한데 이게 한번만 설치가 가능하답니다.\n\n그 한번이 각 행성당 한번인지 아니면 어느정도 구역당 한번인지 알수가 없어 진행을 할 수가 없습니다.\n\n플레이어1이 설치하고 나면 플레이어2,3,4 등등 다른플레이어는 설치를 못하기 때문에 퀘스트 진행이 안됩니다\n\n그와중에 화면에 보여지는 퀘스트 내용이랑 퀘스트 창 키를 열어서 나오는 퀘스트 진척도랑은 또 딴판이고.. 어쩌라는건지\n\n게임자체는 예전보다 훨씬 나아진건 맞지만, 멀티플레이쪽에선 아직이네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2023-10-13T21:42:57+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그와중에 화면에 보여지는 퀘스트 내용이랑 퀘스트 창 키를 열어서 나오는 퀘스트 진척도랑은 또 딴판이고..",
+                  "start": 537,
+                  "end": 595
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "공유가 안되는것이 문제가 아니고 행성당 한번이나 같은 지역에서 한번만 진행 가능한 작업이 있을때 문제가 생깁니다",
+                  "start": 309,
+                  "end": 371
+                },
+                {
+                  "text": "플레이어1이 설치하고 나면 플레이어2,3,4 등등 다른플레이어는 설치를 못하기 때문에 퀘스트 진행이 안됩니다",
+                  "start": 475,
+                  "end": 535
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145450428",
+          "text": "우주 탐험이라는 측면에선 이 게임이 스타필드 보다 나아 보입니다만, 게임으로선 글쎄요... 개인적으로 이 게임은 어디서 재미를 느껴야 할지 모르겠습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2023-09-01T22:57:36+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "우주 탐험이라는 측면에선 이 게임이 스타필드 보다 나아 보입니다만, 게임으로선 글쎄요...",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135286952",
+          "text": "스타 시티즌과 같이 우주선으로 모험하는 게임은 맞지만 너무 비현실적이라 마음에 들진 않았네요..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2023-03-24T15:37:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "134868718",
+          "text": "very good game but need higtspec computer... 암튼 사양좋으면 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2023-03-18T16:52:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "very good game but need higtspec computer...",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "133269831",
+          "text": "처음부터 홀로그램 회수 버그 걸리고 플레이가 안됨...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2023-02-21T11:37:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음부터 홀로그램 회수 버그 걸리고 플레이가 안됨...",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "129851603",
+          "text": "너무 친절하게 튜토리얼도 없고 뭐하나 만들려면 노가다 존나해야하고 본인이 시간 존나 많으면 해보세요^^",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 137,
+          "created_at": "2023-01-01T21:34:02+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 친절하게 튜토리얼도 없고 뭐하나 만들려면 노가다",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "존나해야하고 본인이 시간 존나 많으면 해보세요^^",
+                  "start": 30,
+                  "end": 57
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 친절하게 튜토리얼도 없고 뭐하나 만들려면 노가다",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "129439670",
+          "text": "정신병 공익들이 하는 게임 바로 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 162,
+          "created_at": "2022-12-28T01:17:07+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124273788",
+          "text": "좆같은 거북이새끼 죽일거임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2022-10-23T22:32:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "119730041",
+          "text": "게임 플레이가 제대로 되긴해야 뭘 평가를 하던지 말던지 하지 \n쓰레기를 팔고 있네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 125,
+          "created_at": "2022-07-30T08:54:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 플레이가 제대로 되긴해야 뭘 평가를 하던지 말던지 하지",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "118014106",
+          "text": "적당히 만든 게임을 잘 고쳐놓은 게임\n취향만 맞는다면 충분히 재미있다.\n\n근데 내 취향에는 안맞아서 비추.\n\n세일해서 만 오천원쯤 하면 사서 라이브러리 어딘가에 던져놓을지도.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2022-07-02T04:21:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "적당히 만든 게임을 잘 고쳐놓은 게임",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "106416586",
+          "text": "게임은 좋아졌지만 할인20000 정도 할때 사는게 좋아보인다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2021-12-24T19:59:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임은 좋아졌지만 할인20000 정도 할때 사는게 좋아보인다.",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "101765438",
+          "text": "뭘해야될지 모르겠지만 하다보면 길이보임. 상당히 방대하구만.. 이런겜이 있었다니",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 879,
+          "created_at": "2021-10-29T01:44:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "상당히 방대하구만..",
+                  "start": 23,
+                  "end": 34
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "뭘해야될지 모르겠지만 하다보면 길이보임.",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "98901662",
+          "text": "환불했지만 날이 갈수록 평가가 좋아지고 앞으로도 업데이트도 꾸준히 한다고 하니 평가가 좋아요로 도배 될때까지 찜 해놓고 존버하다 할인때 다시 구입 하겠습니다. ^^7",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2021-09-07T04:58:13+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "환불했지만 날이 갈수록 평가가 좋아지고 앞으로도 업데이트도 꾸준히 한다고 하니 평가가 좋아요로 도배 될때까지 찜 해놓고 존버하다",
+                  "start": 0,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "94666974",
+          "text": "이브온라인도 재미있게 즐겼는데 이건... 재미가 없어",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2021-06-30T01:01:29+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "86369775",
+          "text": "아주 전설적인 게임인양 커뮤니티에서 찬사를 아끼지 않길레\n뭐가 그리 잘났길레 해봤음\n소문난 잔치에 먹을 것 없다는 옛말답게\n바로 환불함.\n\n이렇게 튜토리얼에서 게임에 대한 흥미와 동기, 탐험욕구가 안 생기는 게임은 처음임.\n서브노티카가 얼마나 전설적인 성공을 이룬 것 과는 반대되는 모습",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2021-02-11T10:22:57+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이렇게 튜토리얼에서 게임에 대한 흥미와 동기, 탐험욕구가 안 생기는 게임은 처음임.",
+                  "start": 78,
+                  "end": 124
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "86237268",
+          "text": "과장광고, 허위사실, 저사양으로하면 암걸리고 온갖 버그가있는게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 140,
+          "created_at": "2021-02-09T09:46:38+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "과장광고, 허위사실, 저사양으로하면 암걸리고 온갖 버그가있는게임",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "과장광고, 허위사실, 저사양으로하면 암걸리고 온갖 버그가있는게임",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "63858293",
+          "text": "게임이 계속 팅깁니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2020-02-21T13:52:21+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 계속 팅깁니다.",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243713681",
+          "text": "이게임은 행성 가지수만 1만개 이상",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131,
+          "created_at": "2026-12-13T20:05:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이게임은 행성 가지수만 1만개 이상",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243684766",
+          "text": "버그가 많음, 한지 얼마 안 됐지만 내가 기지 지은 곳 바로앞에 외계인 기지 있는데, 그거 절반이 산에 뭍혀있음. 하지만 이착륙은 문제없이 됨. 내가 착륙하면 다시 못 탈 뿐. 산 속에 파뭍히니까",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 552,
+          "created_at": "2026-12-13T10:08:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그가 많음, 한지 얼마 안 됐지만 내가 기지 지은 곳 바로앞에 외계인 기지 있는데, 그거 절반이 산에 뭍혀있음.",
+                  "start": 0,
+                  "end": 63
+                },
+                {
+                  "text": "내가 착륙하면 다시 못 탈 뿐.",
+                  "start": 81,
+                  "end": 98
+                },
+                {
+                  "text": "산 속에 파뭍히니까",
+                  "start": 99,
+                  "end": 109
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243569657",
+          "text": "그냥 초갓겜 취향 맞으면 인생게임이다.  ㄹㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2680,
+          "created_at": "2026-12-12T01:38:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243426421",
+          "text": "이 게임은 10년이 지났어도 여전히 미완성.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 935,
+          "created_at": "2026-12-10T03:49:13+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242826346",
+          "text": "슴슴한 우리아이 건강 간식 같은 오픈 월드 게임.\n그냥 광활한 우주를 누비면서 힐링하는데 주를 두는게 좋다.\n너무 많은 것을 기대하지말길.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4238,
+          "created_at": "2026-12-01T15:01:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그냥 광활한 우주를 누비면서 힐링하는데 주를 두는게 좋다.",
+                  "start": 28,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242640171",
+          "text": "조작설정이나 화면등이 좀 불편하긴한데 그외에는 GOAT",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 571,
+          "created_at": "2026-11-30T03:05:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작설정이나 화면등이 좀 불편하긴한데 그외에는 GOAT",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242608186",
+          "text": "12/23 - 1/6 10주년 원정 복각임 지금 입문해라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12497,
+          "created_at": "2026-11-29T23:40:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "12/23 - 1/6 10주년 원정 복각임",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242446893",
+          "text": "꾸준한 업뎃. DLC 장사짓 안함. 갓갓",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45128,
+          "created_at": "2026-11-29T01:44:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾸준한 업뎃.",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "DLC 장사짓 안함. 갓갓",
+                  "start": 8,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242446469",
+          "text": "VR을 가지고 계신다면, 이건 게임이 아니라 새로운 세계입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3891,
+          "created_at": "2026-11-29T01:41:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242106645",
+          "text": "그냥 우주게임중에 최고임 ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11585,
+          "created_at": "2026-11-27T13:04:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241964156",
+          "text": "내 인생 게임중 하나임!\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9634,
+          "created_at": "2026-11-26T21:58:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241931942",
+          "text": "0에서 90까지 올라옴",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3678,
+          "created_at": "2026-11-26T18:45:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241900366",
+          "text": "10년 만에 플레이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-11-26T14:40:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241898827",
+          "text": "엔딩까지 보고 스팀업적 다 달성하고도 가끔 찾아오는 게임\n꾸준하게 업뎃 해주고 기간한정 원정도 나오고 하니 앞으로도 계속 먹을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19515,
+          "created_at": "2026-11-26T14:27:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾸준하게 업뎃 해주고 기간한정 원정도 나오고 하니 앞으로도 계속 먹을듯",
+                  "start": 32,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241710268",
+          "text": "언젠간 꼭 각잡고 해봐야지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 145,
+          "created_at": "2026-11-25T22:50:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241402975",
+          "text": "노맨즈 스카이. 출시 당시엔 한번 플레이 하고나면 한동안 생각 안나던 게임. 그러다 몇년뒤 다시 접속하면 할게 늘어나있어서 새롭게 컨텐츠들이 추가된 모습이 보였음.\n그리고 26년 11월 이번에 새로 접속했을 땐 컨텐츠의 완성이 느껴졌음.\n기존에는 폐지줍는 게임의 틀은 가지고있지만 결국 폐지를 주우며 달성해야할 목표가 흐릿했다면,\n지금은 폐지줍는 게임을 좋아하는 플레이어라면 몇백시간쯤은 즐길만한 목표가 뚜렷하게 보임.\n당신이 지금 이 게임을 구매할까 생각중이라면 당장 구매해서 해보길 바람.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3275,
+          "created_at": "2026-11-25T01:26:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "몇년뒤 다시 접속하면 할게 늘어나있어서 새롭게 컨텐츠들이 추가된 모습이 보였음.",
+                  "start": 47,
+                  "end": 91
+                },
+                {
+                  "text": "그리고 26년 11월 이번에 새로 접속했을 땐 컨텐츠의 완성이 느껴졌음.",
+                  "start": 92,
+                  "end": 132
+                },
+                {
+                  "text": "지금은 폐지줍는 게임을 좋아하는 플레이어라면 몇백시간쯤은 즐길만한 목표가 뚜렷하게 보임.",
+                  "start": 185,
+                  "end": 234
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241303283",
+          "text": "사후지원의 신",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13291,
+          "created_at": "2026-11-24T21:49:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사후지원의 신",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241267850",
+          "text": "제 발 나 랑 같 이 해 줘",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23208,
+          "created_at": "2026-11-24T20:20:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241267354",
+          "text": "인생 게임입니다. 패치도 오래동안 해주고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11015,
+          "created_at": "2026-11-24T20:19:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "패치도 오래동안 해주고",
+                  "start": 10,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241234066",
+          "text": "할인할때",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2043,
+          "created_at": "2026-11-24T18:51:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "할인할때",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241217328",
+          "text": "2026 \"어버이의 은혜 상\" 추천하고 왔음. 첫 출시가 2016년인데 아직도 업뎃 해주고\n\n똥겜에서 진짜 갓겜이 되었음... 스페이스 오디세이 좋아한다면 진짜 꼭 해봐야할 게임.\n\n물론 출시된지 10년이나 지나서 부족한 면도 많지만 그래도 정말 갓겜이라 생각함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16903,
+          "created_at": "2026-11-24T18:03:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "첫 출시가 2016년인데 아직도 업뎃 해주고",
+                  "start": 26,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240848547",
+          "text": "스토리를 이해하기가 좀 어렵긴한데 꽤나 철학적인 내용을 담고 있다.\n스토리를 진행하다보면 자주 나오는 \"너는 혼자가 아니다.\" 게임 제목과는 이율배반적인 대사인데,\n1800경개의 행성들이 있는 유클리드 은하계를 유량하다보면 정말 혼자가 아니긴 하다.\n\n다만 좀 아쉬운 것은 행성들이 모두 지구형 행성들만 있다는 것, 가스형 행성들도 있었으면 좀 더\n현실적인 느낌적인 느낌이 나지 않을까 싶다.\n\n얼른 통제불능 곰팡이 농장을 찾으러 가자 ㅜㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3728,
+          "created_at": "2026-11-23T20:46:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 좀 아쉬운 것은 행성들이 모두 지구형 행성들만 있다는 것, 가스형 행성들도 있었으면 좀 더",
+                  "start": 141,
+                  "end": 194
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리를 이해하기가 좀 어렵긴한데 꽤나 철학적인 내용을 담고 있다.",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240362310",
+          "text": "똥겜스카이일때 심하게 데였다가 거진 9년만에 켜봣는데 진짜 이만한 게임 없음 스타필드도 이렇게 나왔으면 100시간 넘게 햇을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1692,
+          "created_at": "2026-11-17T00:48:37+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239974930",
+          "text": "다 좋은데 한글은 지원 하면서 한글 입력이 안돼서 좀 불편하네요. 스팀 빅픽쳐 모드 왔다 갔다 하는 것도 귀챦고 10년째 개선 하지 않는 사항이라 기대는 안하지만 참고하세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4235,
+          "created_at": "2026-11-12T08:12:48+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다 좋은데 한글은 지원 하면서 한글 입력이 안돼서 좀 불편하네요.",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "스팀 빅픽쳐 모드 왔다",
+                  "start": 37,
+                  "end": 49
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "갔다 하는 것도 귀챦고 10년째 개선 하지 않는 사항이라 기대는 안하지만 참고하세요.",
+                  "start": 50,
+                  "end": 97
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239827225",
+          "text": "23년도에 200시간정도 플레이하고 빠르게 엔딩 및 업적을 하고 쳐박아뒀다가 3년이 지난 지금 다시금 처음부터 하고 있다. 그 당시만 하더라도 할 게임이 너무나 많아 치트를 적극 활용하던 시절이었는데. 이제 순수 피지컬로 손 덜덜덜 거리며 자원 캐러 다니니 오히려 더욱 재미지다. 개발자들이 아직까지 대규모 업데이트를 하는건 속죄인가 광기인가 애정인가? 나도 무언지 모를 열정에 진지하게 화답하러 돌아왔다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15144,
+          "created_at": "2026-11-10T09:31:38+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "개발자들이 아직까지 대규모 업데이트를 하는건 속죄인가 광기인가 애정인가?",
+                  "start": 157,
+                  "end": 197
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239806203",
+          "text": "11월 7일부터 지금까지 이만큼 했는데 앞으로 할 것도 개많고 개재밌어요  . . . .",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1885,
+          "created_at": "2026-11-10T02:59:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "11월 7일부터 지금까지 이만큼 했는데 앞으로 할 것도 개많고 개재밌어요  . . . .",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239472716",
+          "text": "알아야 할 것들은 많으나 우주란 원래 그런 걸 기대하고 들어가는 곳이니 불쾌하지 않다 게임이 하드하거나 불친절하지 않고 비교적 초반부터 건설 가능한 텔레포터와 스폰 지점이 곳곳에 있어 억까가 심하지도 않음 이걸 건드리니 ㅈ되네? ㅇㅋ 하고 나중에 건드리면 됨 우주에서 기대할 수 있는 대부분의 것들을 충족해 줌 자칫 복잡하게만 느껴질 수 있는 장르지만 UI 접근성이 타 게임 대비 나쁘지 않은 편 이 ㅈㄴ 뒤지게 넓은 우주에 나만 있는 게 아니며 남들이 발견하지 않은 낙원 행성을 찾고 싶단 감성 하나만으로도 우주를 헤맬 목표가 충분함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 839,
+          "created_at": "2026-11-06T10:01:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임이 하드하거나 불친절하지 않고 비교적 초반부터 건설 가능한 텔레포터와 스폰 지점이 곳곳에 있어 억까가 심하지도 않음 이걸 건드리니 ㅈ되네?",
+                  "start": 48,
+                  "end": 127
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "UI 접근성이 타 게임 대비 나쁘지 않은 편 이 ㅈㄴ 뒤지게 넓은 우주에 나만 있는 게 아니며 남들이 발견하지 않은 낙원 행성을 찾고 싶단 감성 하나만으로도 우주를 헤맬 목표가 충분함",
+                  "start": 197,
+                  "end": 299
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "UI 접근성이 타 게임 대비 나쁘지 않은 편 이 ㅈㄴ 뒤지게 넓은 우주에 나만 있는 게 아니며 남들이 발견하지 않은 낙원 행성을 찾고 싶단 감성 하나만으로도 우주를 헤맬 목표가 충분함",
+                  "start": 197,
+                  "end": 299
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239197199",
+          "text": "겁나 넓은 우주 마음에듬. 할 것도 겁나 많고. 가끔 반복이 짜증날때도 있기는 한데 그래도 아직 이만한 게임이 없음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45319,
+          "created_at": "2026-11-02T23:53:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "겁나 넓은 우주 마음에듬. 할 것도 겁나 많고.",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "겁나 넓은 우주 마음에듬. 할 것도 겁나 많고.",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238869994",
+          "text": "나 이런 장르 잘 맞는구나...! 재밌었다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1526,
+          "created_at": "2026-10-30T07:28:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238827841",
+          "text": "눈을 떴더니 최강 무장과 우주선을 가지고 있어서 집 한채를 목표로 용병으로 자유롭게 살고 싶다\n라는 애니메이션을 보고 나도 SF 형식의 겜 해보고 싶어서 \n언제 구매한지도 모르는 이 게임 플레이 해봄\n\n우주선 운행 개재밌음.\n노가다 재밌음.\n문제 게임이 자꾸 막힘. \n난이도 높음.  진입장벽 높음\n3D 멀미 심한 사람은 이거하면 토하거나 어지럼증 유발 할 듯\n나이 많은 사람은 하기 힘든 게임 \n게임 실력 좋아야함. \n내가 대부분 해온 생존겜 해보면 막히지 않고 착착 진행되는데\n이 게임은 자주 막힘. \n발헤임 이후인 듯 플레이타임 일단 많이 잡아야 할 듯.\n게임 플레이가 피곤하다? 느낌 공략보면서 하면 다를 수도\n근데 그냥 피곤하다.. ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 230,
+          "created_at": "2026-10-29T22:53:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "우주선 운행 개재밌음.\n노가다",
+                  "start": 113,
+                  "end": 129
+                }
+              ]
+            },
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "진입장벽 높음\n3D 멀미 심한 사람은 이거하면 토하거나 어지럼증 유발 할 듯",
+                  "start": 159,
+                  "end": 201
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "문제 게임이 자꾸 막힘.",
+                  "start": 135,
+                  "end": 148
+                },
+                {
+                  "text": "난이도 높음.",
+                  "start": 150,
+                  "end": 157
+                },
+                {
+                  "text": "이 게임은 자주 막힘. \n발헤임",
+                  "start": 269,
+                  "end": 286
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "우주선 운행 개재밌음.\n노가다",
+                  "start": 113,
+                  "end": 129
+                },
+                {
+                  "text": "재밌음.",
+                  "start": 121,
+                  "end": 125
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

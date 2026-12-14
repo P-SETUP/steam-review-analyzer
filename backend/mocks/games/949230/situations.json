@@ -1,0 +1,2073 @@
+{
+  "app_id": 949230,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 12
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240349262",
+          "text": "전작보다 구리고, 다시는 안할듯?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2026-11-16T20:56:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237765394",
+          "text": "재밌었어 근데 스카이라인1을 할거같아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2026-10-15T19:56:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237094223",
+          "text": "싸게 1 사서 모드 까셈 그게 2임ㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-10-07T09:59:26+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236164037",
+          "text": "최적화 좀 해줘ㅜㅜ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-09-26T01:43:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 좀 해줘ㅜㅜ",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231663457",
+          "text": "아직까지도 해결 못한 최적화 이슈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-07-30T21:50:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직까지도 해결 못한 최적화 이슈",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직까지도 해결 못한 최적화 이슈",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229915677",
+          "text": "절대 사지 마세요 그냥 1을 모드 넣어서 하세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-07-08T15:52:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224587831",
+          "text": "불친절하게 튜토리얼하기 이거만큼 별로인게 없을듯.... 스카이라인 1 하고 나서 2 사서 하는건데도 조작법도 아무것도 모르겠음.... 이쯤되면 ㄹㅇ 뭘 만들고 싶은지도 잘 모르겠음....\n\n특히 초반에 하수관이랑 정수관 만드는데 gg치고 갑니다......  범위도 안나오고 어쩌란건지 잘 모르겠음 1처럼 범위 나오는 것도 아니고.... 아이템 중첩만 뜨고... gg....",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-05-02T21:17:57+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "불친절하게 튜토리얼하기 이거만큼 별로인게 없을듯....",
+                  "start": 0,
+                  "end": 30
+                },
+                {
+                  "text": "스카이라인 1 하고 나서 2 사서 하는건데도 조작법도 아무것도 모르겠음....",
+                  "start": 31,
+                  "end": 74
+                },
+                {
+                  "text": "범위도 안나오고 어쩌란건지 잘 모르겠음",
+                  "start": 144,
+                  "end": 165
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219782045",
+          "text": "다 좋은데 너무 디테일함 특히 바람 산업지역 건설할때 예전에는 교통상황만 신경쓰면 됬는데 이제는 바람 방향까지 고려해야하는거가 좀 불편했음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2026-03-04T19:07:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다 좋은데 너무 디테일함",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "특히 바람 산업지역 건설할때 예전에는 교통상황만 신경쓰면 됬는데 이제는 바람 방향까지 고려해야하는거가 좀 불편했음",
+                  "start": 14,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219001316",
+          "text": "게임 들어가도 짹짹이가 문제가 발생했다 어쩌네 이러면서 못하게 막아요!!! 게임 참 잘 만드네요 ㅆ1발년들아 DV_Dose가 더 잘 만들겠어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-02-23T08:42:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 들어가도 짹짹이가 문제가 발생했다",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "어쩌네 이러면서 못하게 막아요!!!",
+                  "start": 22,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218842375",
+          "text": "시티즈 스카이라인1 보다 재미가 없다.\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-02-21T16:23:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218775117",
+          "text": "1편의 조잡한 맛이 안나지만 그냥 게임이 조잡해서 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-02-20T22:58:58+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218740234",
+          "text": "1을 생각하면 2는 그냥 추천 주기가 어렵다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-02-20T10:17:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218623020",
+          "text": "재구매 고민중입니다 자꾸 맴도네요 ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-02-18T22:55:36+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218541116",
+          "text": "진짜 조작감, UI 모두 ㅈㄴ 불편함 1편도 그리 좋은편이라고는 못하겠는데 적어도 이정도는 아니었음. 특히 도로 건설할때 그리드를 자동으로 만들어주는등의 기능이 생겼지만, 옛날보다 지시선이 상당히 불친절함. 기존에는 바둑판으로 도로 건설하기 정말 편했는데 일부러 그러는지는 몰라도 딱딱 맞는 바둑판 못만들게함. 모드로 해결할 수 있긴한데, 모드로 해결하면서 계속 플레이하면 얘네들 버릇 나빠질듯 전 환불하러 갑니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2026-02-17T23:46:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 조작감, UI 모두 ㅈㄴ 불편함 1편도 그리 좋은편이라고는 못하겠는데 적어도 이정도는 아니었음.",
+                  "start": 0,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 조작감, UI 모두 ㅈㄴ 불편함 1편도 그리 좋은편이라고는 못하겠는데 적어도 이정도는 아니었음.",
+                  "start": 0,
+                  "end": 56
+                },
+                {
+                  "text": "특히 도로 건설할때 그리드를 자동으로 만들어주는등의 기능이 생겼지만, 옛날보다 지시선이 상당히 불친절함.",
+                  "start": 57,
+                  "end": 115
+                },
+                {
+                  "text": "기존에는 바둑판으로 도로 건설하기 정말 편했는데 일부러 그러는지는 몰라도 딱딱 맞는 바둑판 못만들게함.",
+                  "start": 116,
+                  "end": 173
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217938002",
+          "text": "가격이 비싸다 최적화가 불안정하다 등 (가능하면 앤비디아 지포스 나우에서 하는걸 추천)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-02-09T23:05:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화가 불안정하다",
+                  "start": 8,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "등 (가능하면 앤비디아 지포스 나우에서 하는걸 추천)",
+                  "start": 19,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "가격이 비싸다",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217824120",
+          "text": "그램픽  좋음   심시티  건물 건설 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-02-08T10:26:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그램픽  좋음",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216252361",
+          "text": "최적화 문제까지 가지도 않았다.\n1시간도 안되어서 CS1에 비해 덜떨어진 실험작 수준처럼 느껴졌다.\n\n선명한 그래픽을 예상했지만 반겨준건 설정 만져도 여전한 찰흙덩어리 그래픽이었고,\n\n마일스톤 시스템을 도입해서 억지로 일정 수준까지 경험치 쌓으며 레벨업을 해야만 도시 시설을 해금해주어서 자연스러운 게임 플레이를 거의 방해하는 수준이고,\n\n도로 몇개 건설하고 건물 박으면 도시가 꽉 차버리는 심시티5(2013)의 악몽을 재현하는 듯한 작디 작은 맵 타일 사이즈는 한숨만 나온다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-01-18T23:02:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마일스톤 시스템을 도입해서 억지로 일정 수준까지 경험치 쌓으며",
+                  "start": 103,
+                  "end": 137
+                },
+                {
+                  "text": "레벨업을 해야만 도시 시설을 해금해주어서 자연스러운 게임 플레이를 거의 방해하는 수준이고,",
+                  "start": 138,
+                  "end": 188
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "도로 몇개 건설하고 건물 박으면 도시가 꽉 차버리는 심시티5(2013)의 악몽을 재현하는 듯한 작디 작은 맵 타일 사이즈는 한숨만 나온다.",
+                  "start": 190,
+                  "end": 267
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "선명한 그래픽을 예상했지만 반겨준건 설정 만져도 여전한 찰흙덩어리 그래픽이었고,",
+                  "start": 57,
+                  "end": 101
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215200915",
+          "text": "걍 렉이 너무 걸려요..게임이 재밌는거보다 렉 때문에 게임이 재미없게 느껴짐 최적화 좀 해줘라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2026-01-05T15:48:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 렉이 너무 걸려요..게임이 재밌는거보다 렉 때문에 게임이 재미없게 느껴짐 최적화 좀 해줘라",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "209191651",
+          "text": "시티즈 1에 DLC까지 사서 55000원 쓰는게 훨 낫습니다. 환불 ㄱ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2025-11-14T21:47:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시티즈 1에 DLC까지 사서 55000원 쓰는게 훨 낫습니다. 환불 ㄱ",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208623267",
+          "text": "최적화가 안좋음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-11-07T20:31:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화가 안좋음",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205957935",
+          "text": "ㅋㅋㅋㅋㅋㅋㅋㅋㅋ 아니 알트탭누르면 팅기고 테두리없는창모드로 키면 팅기고 시작도 안해보고 환불합니다 ㅅㄱ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2025-10-06T00:02:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 알트탭누르면 팅기고 테두리없는창모드로 키면 팅기고 시작도 안해보고 환불합니다 ㅅㄱ",
+                  "start": 10,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205539226",
+          "text": "생각보다 고사양 게임임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2025-09-30T21:36:06+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "생각보다 고사양 게임임",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203629872",
+          "text": "시 발 아 최 적 화 좀 해 라 게임 잘만들어놓고 뭐 RTX9090 나올때 까지 묵히라는 거임?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2025-09-06T04:03:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시 발 아 최 적 화 좀 해 라 게임 잘만들어놓고 뭐 RTX9090 나올때 까지 묵히라는 거임?",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201934288",
+          "text": "아니 재미는 있는데\n얼리엑세스같은 게임은 좀...\n그래서 환불하고 게임패스로 한다 \n고맙다 패러독스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2025-08-12T05:21:58+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199278558",
+          "text": "낭만으로 단점을 보완하는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-07-08T20:38:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194744254",
+          "text": "컴퓨터 4060쓰는데 중간옵션으로하면 살짝살짝 끊김 못할정도는아닌데 약간 거슬림\n시스카 1 100시간넘게했는데 확실히 편해지긴했음 하지만 아직 미흡한 부분이 많음\n1년뒤쯤에 다시 오면 지금보다는 나아져있을것같음 지금사는건 비추,,,",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2025-05-12T19:50:11+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컴퓨터 4060쓰는데 중간옵션으로하면 살짝살짝 끊김 못할정도는아닌데 약간 거슬림",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시스카 1 100시간넘게했는데 확실히 편해지긴했음",
+                  "start": 45,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194528275",
+          "text": "시작도 안했는데 튕기는 겜.\n그저 JOAT",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2025-05-09T19:25:23+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시작도 안했는데 튕기는 겜.",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187836261",
+          "text": "1을 생각하고 구매하시려는 분들께는 정말 비추드립니다.\n고려해야 할 요소가 정말 많아요.\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2025-02-14T04:45:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고려해야 할 요소가 정말 많아요.",
+                  "start": 31,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186155646",
+          "text": "예약구매 한지 1년하고도 3개월째\n이젠 하게 해줘...\nDLC 팔이 그렇게 하더니만\n개발사 배급사 망해라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2025-01-22T23:16:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이젠 하게 해줘...",
+                  "start": 19,
+                  "end": 30
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC 팔이 그렇게 하더니만",
+                  "start": 31,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184708329",
+          "text": "미완성작.\n튕겨서 게임을 할수가 없음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-01-04T13:56:06+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튕겨서 게임을 할수가 없음.",
+                  "start": 6,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 16,
+      "years_used": 4,
+      "is_short": true,
+      "threshold_minutes": 69300,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 11
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "239864503",
+          "text": "다양한 모드들이 생기면서 게임 자유도가 올라가고, 좋은 모드들은 게임 공식 기능으로 업데이트 되는 부분은 좋음.\n다만, 게임 공식 DLC 기능을 사용하는데도 문제가 있음.\n\n가장 외적으로 티가 많이 나는게 항구 DLC로, 항구 게이트 설치 후 항구 내부 건물(터미널, 저장 시설 등)을 설치하면 메인 게이트와 서브 게이트의 도로 꺼짐 현상이 아직도 있음. \n그리고 대규모로 항구에 저장소를 많이 설치하면 건물을 선택하고 위치 잡을 때 렉이 많이 생김. (설치 단계에서만 렉이 걸리고 평시에는 없음)\n\n그리고 자동 저장 될 때 게임 진행이 불가능할 정도로 멈추는 현상이 있음. 저장이 끝나면 돌아옴.\n\n출시 초반에 비해 최적화도 많이 되었고, 기능과 모드가 많은 만큼 어쩔 수 없다고 생각하면서도 아무 경고 없이 게임이 꺼지면 다시 켜기 망설여짐. 하지만, 한번 빠지면 오래 할 수 있는 게임은 맞음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88444,
+          "created_at": "2026-11-10T23:35:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다양한 모드들이 생기면서 게임 자유도가 올라가고, 좋은 모드들은 게임 공식 기능으로 업데이트 되는 부분은 좋음.",
+                  "start": 0,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "가장 외적으로 티가 많이 나는게 항구 DLC로, 항구 게이트 설치 후 항구 내부 건물(터미널,",
+                  "start": 97,
+                  "end": 149
+                },
+                {
+                  "text": "그리고 대규모로 항구에 저장소를 많이 설치하면 건물을 선택하고 위치 잡을 때 렉이 많이 생김.",
+                  "start": 200,
+                  "end": 252
+                },
+                {
+                  "text": "그리고 자동 저장 될 때 게임 진행이 불가능할 정도로 멈추는 현상이 있음.",
+                  "start": 280,
+                  "end": 321
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다양한 모드들이 생기면서 게임 자유도가 올라가고, 좋은 모드들은 게임 공식 기능으로 업데이트 되는 부분은 좋음.",
+                  "start": 0,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235184015",
+          "text": "4칸 밖에 차지하는 창고에 뭔 트럭을 수십 대 씩 불러가지고 공단이 도로로 꽉차는게 말이 된다고 생각합니까??\r\n아니 트럭도 정당히 많아야지 쓸데없이 많이 불러서 귀찮게 만드는게 맞나요? 도로를 점령하여 시뮬레이터 속도를 갉아먹는 놈들 때문에 스트레스 받네요. 또 창고에 들어갈려고 도로를 가로지어 들어가게 하여 도로를 막게 하네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 76537,
+          "created_at": "2026-09-13T21:51:19+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4칸 밖에 차지하는 창고에 뭔 트럭을 수십 대 씩 불러가지고 공단이 도로로 꽉차는게 말이 된다고 생각합니까??",
+                  "start": 0,
+                  "end": 61
+                },
+                {
+                  "text": "아니 트럭도 정당히 많아야지 쓸데없이 많이 불러서 귀찮게 만드는게 맞나요?",
+                  "start": 63,
+                  "end": 104
+                },
+                {
+                  "text": "또 창고에 들어갈려고 도로를 가로지어 들어가게 하여 도로를 막게 하네요.",
+                  "start": 146,
+                  "end": 186
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215891434",
+          "text": "사양을 바꾸니 어느정도 프레임 구성에 문제는 없다만, 아직도 바닐라 상태에서 비보호 우회전 제한 못하는게 나오지도 않음, 느그들 나라에서 있는걸 생각하려면 게임을 내지를 말던가 선택지는 주고 만들어야지 정신나간 교통체계 때문에 오늘도 게임을 하면서 스트레스를 받는다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79563,
+          "created_at": "2026-01-13T22:20:00+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구성에 문제는 없다만, 아직도 바닐라 상태에서 비보호 우회전 제한 못하는게 나오지도 않음,",
+                  "start": 17,
+                  "end": 67
+                },
+                {
+                  "text": "느그들 나라에서 있는걸 생각하려면 게임을 내지를 말던가 선택지는 주고 만들어야지 정신나간 교통체계 때문에 오늘도 게임을 하면서 스트레스를 받는다",
+                  "start": 68,
+                  "end": 148
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사양을 바꾸니 어느정도 프레임",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "구성에 문제는 없다만, 아직도 바닐라 상태에서 비보호 우회전 제한 못하는게 나오지도 않음,",
+                  "start": 17,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203867129",
+          "text": "몇 개월째 시티즈2를 못하고 있습니다. 바다화면와 수평선만 보이고 아무것도 안됩니다. 해결방법이 있을지.......",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79795,
+          "created_at": "2025-09-08T20:08:13+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바다화면와 수평선만 보이고 아무것도 안됩니다.",
+                  "start": 22,
+                  "end": 47
+                },
+                {
+                  "text": "몇 개월째 시티즈2를 못하고 있습니다.",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202956162",
+          "text": "사실 바닐라로도 재밌기는 함......",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70913,
+          "created_at": "2025-08-27T11:22:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196442385",
+          "text": "3분마다 튕기는게 정상임??",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96081,
+          "created_at": "2025-06-05T17:44:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3분마다 튕기는게 정상임??",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184442962",
+          "text": "뭐만 했다 하면 렉 걸리고, 튕기고, 오류 나고...\n진짜 이것을 게임이라고 할 수가 있겠습니까???",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95686,
+          "created_at": "2025-01-02T01:22:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하면 렉 걸리고, 튕기고, 오류 나고...",
+                  "start": 6,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182392825",
+          "text": "조금 해봤는데 시티즈 1이랑 단축키가 바뀌고 좀 적응해야 하는 감이 없지않아 있지만 재미있게 게임함\n\n800시간 더 해보고 느낀건데 좀만 도시 성장해도 cpu가 못버텨서 시뮬 속도 느려지고 도시 성장 늦어지고 이상한데서 로직 꼬이고 패치는 매번 늦고 dlc 추가도 늦는 쓰레기 게임\n\n여기서 800시간 더 했는데 요즘은 나쁘진 않은데 그래도 많이 부족함. 최적화를 더 했으면 하는 바램",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 99819,
+          "created_at": "2024-12-10T14:45:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조금 해봤는데 시티즈 1이랑 단축키가 바뀌고 좀 적응해야 하는 감이 없지않아 있지만 재미있게 게임함",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "800시간 더 해보고 느낀건데 좀만 도시 성장해도 cpu가 못버텨서 시뮬 속도 느려지고 도시 성장 늦어지고 이상한데서 로직 꼬이고 패치는 매번 늦고 dlc 추가도 늦는 쓰레기 게임",
+                  "start": 57,
+                  "end": 157
+                },
+                {
+                  "text": "최적화를 더 했으면 하는 바램",
+                  "start": 199,
+                  "end": 215
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "800시간 더 해보고 느낀건데 좀만 도시 성장해도 cpu가 못버텨서 시뮬 속도 느려지고 도시 성장 늦어지고 이상한데서 로직 꼬이고 패치는 매번 늦고 dlc 추가도 늦는 쓰레기 게임",
+                  "start": 57,
+                  "end": 157
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "179158574",
+          "text": "i5-13600k \n32G RAM\n4070ti\n2TB ROM\n\n요즘엔 최적화 꽤 해서 잘 돌아가지만 아직 도시를 꽤 크게 만들고 인구수 30만 넘으면 많이 느려지긴함\n(그래서 인구수 조절하면서 하고있는중)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107582,
+          "created_at": "2024-11-17T00:57:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "요즘엔 최적화 꽤 해서 잘 돌아가지만 아직 도시를 꽤 크게 만들고 인구수 30만 넘으면 많이 느려지긴함",
+                  "start": 35,
+                  "end": 92
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "170255622",
+          "text": "아직도 시린이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94930,
+          "created_at": "2024-07-20T01:53:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "163501013",
+          "text": "개발진이 발로 게임만들어요. 업데이트나 dlc 나올때마다 게임 크러쉬나요. 그렇다고 빠르게 대응이 하지도 않습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69857,
+          "created_at": "2024-04-24T22:45:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트나 dlc 나올때마다 게임 크러쉬나요.",
+                  "start": 16,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그렇다고 빠르게 대응이 하지도 않습니다.",
+                  "start": 42,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "162538096",
+          "text": "tq 1000시간 넘게 해본 유저로써 말해준다\n최적화 터졌다 이해를 할수가 없다. 건물 올라가는 시스템도 이해를 할수가 없다 빈공간 생기는게 탈모 마냥 생긴다\n도로시스템도 엉망이다 도로 만드는과정도 병같고 시민의식도 병같고 이게임 만든 회사는 시민의식이 떨어지나 의심이 된다. 경찰서 앞에서 불법유턴 갈기는 시민의식은 어느나라 시민의식이냐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69328,
+          "created_at": "2024-04-09T21:20:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "건물 올라가는 시스템도 이해를 할수가 없다",
+                  "start": 46,
+                  "end": 69
+                },
+                {
+                  "text": "도로시스템도 엉망이다",
+                  "start": 89,
+                  "end": 100
+                },
+                {
+                  "text": "경찰서 앞에서 불법유턴 갈기는 시민의식은 어느나라 시민의식이냐",
+                  "start": 155,
+                  "end": 189
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 터졌다",
+                  "start": 26,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158904490",
+          "text": "시티즈 1보다 최적화는 좋지 않지만 1보다 게임 자체는 부드럽고 게임 자체가 더 쉬워진 듯\n최적화는 오래걸리니까 기다리면 될듯\n\n1.2.5 패치하면서 시뮬 속도가 약 3~4배정도 증가함 20만 인구에서 시뮬 속도 1로 구동가능한게 이제 진짜 할만해진듯\n\n25년 10월 30일 02시 첫 dlc...\n\n에셋 에디터가 나왔는데 생각보다 복잡한걸 보니 게임 자체가 왜 패치가 느린지 대충알것 같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82534,
+          "created_at": "2024-02-22T02:09:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "시티즈 1보다 최적화는 좋지 않지만 1보다 게임 자체는 부드럽고 게임 자체가 더 쉬워진 듯",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1.2.5 패치하면서 시뮬 속도가 약 3~4배정도 증가함",
+                  "start": 72,
+                  "end": 103
+                },
+                {
+                  "text": "20만 인구에서 시뮬 속도 1로 구동가능한게 이제 진짜 할만해진듯",
+                  "start": 104,
+                  "end": 140
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "에셋 에디터가 나왔는데 생각보다 복잡한걸 보니 게임 자체가 왜 패치가 느린지 대충알것 같음",
+                  "start": 168,
+                  "end": 218
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155871568",
+          "text": "게임실행하는데 5분에서 10분기다려야함. \n오늘 패치 후 10분정도 기다려서 실행했더니 로딩끝나고 다운\n\n이걸 돈받고 파냐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103750,
+          "created_at": "2024-01-13T17:08:38+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임실행하는데 5분에서 10분기다려야함.",
+                  "start": 0,
+                  "end": 22
+                },
+                {
+                  "text": "오늘 패치 후 10분정도 기다려서 실행했더니 로딩끝나고 다운",
+                  "start": 24,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148963296",
+          "text": "여기에 맛 들리면 어쩔 수 없음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 114091,
+          "created_at": "2023-10-27T17:41:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "148848896",
+          "text": "게임의 정상화",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69877,
+          "created_at": "2023-10-25T21:58:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 15
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "237094223",
+          "text": "싸게 1 사서 모드 까셈 그게 2임ㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-10-07T09:59:26+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218775117",
+          "text": "1편의 조잡한 맛이 안나지만 그냥 게임이 조잡해서 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-02-20T22:58:58+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218623020",
+          "text": "재구매 고민중입니다 자꾸 맴도네요 ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-02-18T22:55:36+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213489918",
+          "text": "rtx506ti에 컴퓨터가 꺼지는게 맞냐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18417,
+          "created_at": "2025-12-17T19:02:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "rtx506ti에 컴퓨터가 꺼지는게 맞냐?",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205539226",
+          "text": "생각보다 고사양 게임임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2025-09-30T21:36:06+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "생각보다 고사양 게임임",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203629872",
+          "text": "시 발 아 최 적 화 좀 해 라 게임 잘만들어놓고 뭐 RTX9090 나올때 까지 묵히라는 거임?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2025-09-06T04:03:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시 발 아 최 적 화 좀 해 라 게임 잘만들어놓고 뭐 RTX9090 나올때 까지 묵히라는 거임?",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201934288",
+          "text": "아니 재미는 있는데\n얼리엑세스같은 게임은 좀...\n그래서 환불하고 게임패스로 한다 \n고맙다 패러독스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2025-08-12T05:21:58+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199278558",
+          "text": "낭만으로 단점을 보완하는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-07-08T20:38:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176432907",
+          "text": "컴퓨터가..... 녹아요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2024-10-06T02:12:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컴퓨터가..... 녹아요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169235675",
+          "text": "14600KF에 4070으로도 60프레임이 안나오냐 ㅋㅋㅋㅋㅋ\n아직 출시할 때가 아닌듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 68,
+          "created_at": "2024-07-07T21:33:20+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "14600KF에 4070으로도 60프레임이 안나오냐 ㅋㅋㅋㅋㅋ",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169061795",
+          "text": "ㅅㅂ 왜튕기는데 파라독스 애1미뒤진놈아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 471,
+          "created_at": "2024-07-05T23:37:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅅㅂ 왜튕기는데 파라독스 애1미뒤진놈아",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167997314",
+          "text": "cities skyline 1 재밌게 해서 이것도 재밌겠지 하면서 샀는데 이게 왠걸 컴퓨터가 용량이 남아 있는데도 발열 때문에 죽으려고 하고 화면은 주황색 으로 뒤덮히고 튕기고 해서 그냥 환불 받았습니다. 한 몇년 뒤에 사시는걸 추천 합니다. 비추천",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-06-23T20:00:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "샀는데 이게 왠걸 컴퓨터가 용량이 남아 있는데도 발열 때문에 죽으려고 하고 화면은 주황색 으로 뒤덮히고 튕기고 해서",
+                  "start": 37,
+                  "end": 101
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166914954",
+          "text": "휴 시발 1시간 59분 찍먹하고 환불받았다\n좆될뻔 ㄷㄷ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2024-06-08T15:11:45+09:00",
+          "helpful_votes": 13,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "166531200",
+          "text": "살짝 어려움, Cities: Skylines I을 적응 후 즐기다 오시는것을 추천함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2024-06-02T22:51:38+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "살짝 어려움, Cities: Skylines I을 적응 후 즐기다",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "164313339",
+          "text": "세이브 안하면 망겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2024-05-04T23:48:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162399943",
+          "text": "아직까진 게임 미완성인 느낌이다 \n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2024-04-07T18:47:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160242791",
+          "text": "렉 오짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2024-03-10T16:30:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉 오짐",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159132420",
+          "text": "시티 빌더 장르의 종말",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2024-02-24T18:21:09+09:00",
+          "helpful_votes": 48,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156199839",
+          "text": "쓸데없는 게임 방송좀 하지말고 그 시간에  최적화나 좀 해라 씨2벌것들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 123,
+          "created_at": "2024-01-18T08:33:50+09:00",
+          "helpful_votes": 73,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "쓸데없는 게임 방송좀 하지말고 그 시간에  최적화나 좀 해라 씨2벌것들아",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155797541",
+          "text": "그냥 시티즈 1 하셈 비추천 입니다 나는 환불했음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2024-01-12T15:18:37+09:00",
+          "helpful_votes": 15,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154715868",
+          "text": "켜지질 않아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2023-12-29T23:19:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "켜지질 않아",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154448826",
+          "text": "최적화는 냅다 버려지고 버그 투성이인 망겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2023-12-26T21:57:53+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화는 냅다",
+                  "start": 0,
+                  "end": 7
+                },
+                {
+                  "text": "버려지고 버그 투성이인 망겜",
+                  "start": 8,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153912567",
+          "text": "예약구매하고 10분해보고 바로 환불함!! 일단 고사양컴 아님 못함!! 1보다 개 복잡함!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2023-12-19T20:05:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1보다 개 복잡함!!",
+                  "start": 39,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 고사양컴 아님 못함!!",
+                  "start": 23,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "152501519",
+          "text": "게임이 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2023-11-29T17:23:55+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 안됨",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149241748",
+          "text": "하고싶어도 최적화때문에 못하는데 정말 짜증나네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2023-10-31T18:37:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하고싶어도 최적화때문에 못하는데 정말 짜증나네요",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149011695",
+          "text": "아..... 시티즈스카이라인 1을 정말 재밌게 하고 이번에는 또 그래픽이 얼마나 좋아졌으면 사양도 올리나 싶었는데\n그래픽 최대로 안하는 이상 시티즈 1이랑 다를게 별로 없고... 아직 사는 것 을 비추천 하고. 좀 최적화가 됐으면 다시 다운 받는것이 좋을 것 같다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2023-10-28T08:31:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래픽 최대로 안하는 이상 시티즈 1이랑 다를게 별로 없고...",
+                  "start": 64,
+                  "end": 99
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시티즈스카이라인 1을 정말 재밌게 하고 이번에는 또 그래픽이 얼마나 좋아졌으면 사양도 올리나 싶었는데",
+                  "start": 7,
+                  "end": 63
+                },
+                {
+                  "text": "좀 최적화가 됐으면 다시 다운 받는것이 좋을 것 같다.",
+                  "start": 118,
+                  "end": 148
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148910372",
+          "text": "튜토리얼에서 일본어 나오길래 걍 끔\n안그래도 프레임 씹창나서 참고 하고 있었는데 게임을 하라는 거야 말라는 거야\n\nCPU: 5950X\nGPU: RX 7900 XTX\nRAM: 128GB\n4K 최하옵에서 15프레임 나옴",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2023-10-26T22:30:06+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "씹창나서 참고 하고 있었는데 게임을 하라는 거야 말라는 거야",
+                  "start": 29,
+                  "end": 62
+                },
+                {
+                  "text": "RAM: 128GB\n4K 최하옵에서 15프레임 나옴",
+                  "start": 92,
+                  "end": 120
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼에서 일본어 나오길래 걍 끔",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148897420",
+          "text": "아...ㅋㅋ\n살면서 처음으로 예약구매라는 걸 했고.. 시티즈1 첫 구매일이 2019년 12월 24일 크리스마스 이브였다.. 스키장가서 넘어져서 팔 부러지고 깁스 한 상태로 여친도 없이 이브날 밤 11시부터 아침 7시까지 너무 재밌게 했던 게임이고 지금까지 1을 즐기고 있는 도시건설시뮬 광팬이다..\n\n2 나온다는 첫 소식 들은 날부터 10월 25일만을 목 빠지게 기다렸다. 유명한 모더들 다 데리고 가서 개발한다는 말 듣고 와.. 1에서 유용하게 썻던 move it 부터 시작해서 각종 모드들이 기본적으로 들어갈 줄 알았다.\n\n들어가긴 개뿔 별 시덥잖은 것들만 들어가 있고 제일 중요한 무브잇이 대체 왜 빠져있는지 모르겠다. 맵을 넓힐 게 아니라 고밀도 도시를 건설하고 싶어하는 니즈도 좀 파악했어야지... 너네가 핀란드에 있는 게 문제야. 그렇게 사람 없는 동네에서 게임을 개발하니 게임이 저 모양이지. 한국, 일본, 중국이나 미국 대도시 좀 참고해라 제발;;;\n\n레지덴셜 테마는 다 거기서 거기, 1보다 더 못해졌고 루즈하기 짝이 없다..\n결국 환불받았고 1이나 할랜다..\n\n2에 move it, find it 등등 1에서 편하게 쓰던 유용한 모드들 다 넣어주면 그 때 산다.\n\n아직 구매안하신 분들 지금 구매하면 후회합니다.\n특히 1에서 창작마당 재미 톡톡히 보셨던 분들은 2 불편해서 못해요. 고속도로 깔다가 화딱지 납니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 132,
+          "created_at": "2023-10-26T17:33:55+09:00",
+          "helpful_votes": 21,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "레지덴셜 테마는 다 거기서 거기, 1보다 더 못해졌고 루즈하기 짝이 없다..",
+                  "start": 485,
+                  "end": 527
+                },
+                {
+                  "text": "맵을 넓힐 게 아니라 고밀도 도시를 건설하고 싶어하는 니즈도 좀 파악했어야지...",
+                  "start": 350,
+                  "end": 395
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "들어가긴 개뿔 별 시덥잖은 것들만 들어가 있고 제일 중요한 무브잇이 대체 왜 빠져있는지 모르겠다.",
+                  "start": 295,
+                  "end": 349
+                },
+                {
+                  "text": "특히 1에서 창작마당 재미 톡톡히 보셨던 분들은 2 불편해서 못해요.",
+                  "start": 633,
+                  "end": 671
+                },
+                {
+                  "text": "고속도로 깔다가 화딱지 납니다.",
+                  "start": 672,
+                  "end": 689
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148834244",
+          "text": "환불...\n렉도 엄청걸리고 조작도 불편하고 건물 자유롭게 배치도 안돼 그래픽도 깨지고 이상한거 이것저것 추가 했으면서 기본적인 버스배차간격도 안되지 큰도로에 골목길 연결하면 교차로가 생기면 없앨수 있게 해야지 그것도 안돼 ㅋ 기본이 안되있으니 망했지 ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2023-10-25T15:46:10+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉도 엄청걸리고 조작도 불편하고 건물 자유롭게 배치도 안돼 그래픽도 깨지고 이상한거 이것저것 추가 했으면서",
+                  "start": 6,
+                  "end": 65
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉도 엄청걸리고 조작도 불편하고 건물 자유롭게 배치도 안돼 그래픽도 깨지고 이상한거 이것저것 추가 했으면서",
+                  "start": 6,
+                  "end": 65
+                },
+                {
+                  "text": "기본적인 버스배차간격도 안되지 큰도로에 골목길 연결하면 교차로가 생기면 없앨수 있게 해야지 그것도 안돼 ㅋ 기본이 안되있으니 망했지 ㅋㅋ",
+                  "start": 66,
+                  "end": 142
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉도 엄청걸리고 조작도 불편하고 건물 자유롭게 배치도 안돼 그래픽도 깨지고 이상한거 이것저것 추가 했으면서",
+                  "start": 6,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148800384",
+          "text": "하라고 만들었노 ㅅㅂ\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2023-10-25T03:00:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

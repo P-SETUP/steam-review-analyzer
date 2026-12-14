@@ -1,0 +1,731 @@
+{
+  "app_id": 892970,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 6330,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 3651,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 3651,
+      "max_minutes_exclusive": 9976,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 9976,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 6735,
+      "overall": {
+        "positive_count": 24,
+        "neutral_count": 2,
+        "negative_count": 41,
+        "evaluated_count": 67,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 13,
+          "evaluated_count": 19,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 24,
+          "info_count": 2
+        }
+      ],
+      "summary": "패링과 구르기의 손맛 및 타격감을 호평하는 의견도 있지만, 다대일 전투와 까다로운 몬스터·보스 패턴, 긴 선딜레이로 인해 전투가 불합리하다는 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#패링손맛",
+          "#타격감"
+        ],
+        "negative": [
+          "#다대일전투",
+          "#까다로운몬스터"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 5675,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 2,
+        "negative_count": 33,
+        "evaluated_count": 66,
+        "info_count": 11
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 20,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 15,
+          "evaluated_count": 27,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 19,
+          "info_count": 3
+        }
+      ],
+      "summary": "자유롭고 정교한 건축 시스템에 대한 호평이 많지만, 광물 포탈 이동 제한과 엄격한 무게 제한, 사망 시 아이템과 숙련도 손실로 인한 불편함을 지적하는 목소리도 팽팽해요.",
+      "tags": {
+        "positive": [
+          "#건축자유도",
+          "#하우징재미"
+        ],
+        "negative": [
+          "#광물포탈제한",
+          "#사망패널티"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 6711,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 29,
+        "info_count": 27
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 10,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 11,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 8,
+          "info_count": 7
+        }
+      ],
+      "summary": "성취감 있는 적절한 도전 수준이라는 의견도 있으나, 새로운 지역으로 넘어갈 때마다 급상승하는 난이도와 혼자 플레이하기 버거운 밸런스를 지적하는 평가가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#성취감",
+          "#난이도조절"
+        ],
+        "negative": [
+          "#솔로플레이고난도",
+          "#급격한난이도상승"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 5955,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "활과 석궁의 성능을 좋게 본 리뷰가 있지만, 전반적인 무기·장비 밸런스와 후반부 재료 균형이 맞지 않는다는 비판적인 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 8003,
+      "overall": {
+        "positive_count": 45,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 55,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 21,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ],
+      "summary": "건설, 파밍, 탐험, 보스전 등 즐길 거리가 방대하고 다회차 플레이와 모드 활용까지 가능해 볼륨이 풍부하다는 긍정적 평가가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#다양한즐길거리"
+        ],
+        "negative": [
+          "#반복구조",
+          "#편의성부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 7286,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 3,
+        "negative_count": 40,
+        "evaluated_count": 56,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 13,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 15,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 23,
+          "info_count": 5
+        }
+      ],
+      "summary": "보스를 처치하며 단계적으로 성장하는 구조에 성취감을 느끼는 의견도 있지만, 과도한 자원 채집 노가다와 느린 진행 템포에 지친다는 불만이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#단계적성장",
+          "#성취감"
+        ],
+        "negative": [
+          "#자원노가다",
+          "#느린진행속도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 6711,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 3,
+        "negative_count": 35,
+        "evaluated_count": 59,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 14,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ],
+      "summary": "매번 새롭게 생성되는 광활한 세계와 다채로운 바이옴을 탐험하는 모험감이 매력적이라는 평도 있지만, 지나치게 넓은 맵에서의 긴 이동 시간과 안개지대·늪지대 등의 불편한 지형 설계를 비판하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#탐험의재미",
+          "#자동생성월드"
+        ],
+        "negative": [
+          "#긴이동거리",
+          "#불편한지형설계"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 8341,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 10,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "북유럽 신화 기반의 바이킹 세계관과 분위기, 여정의 몰입감을 호평하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#북유럽신화세계관",
+          "#바이킹분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 6748,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 5,
+        "negative_count": 23,
+        "evaluated_count": 54,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 5,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ],
+      "summary": "작은 용량에도 불구하고 풍경과 광원, 북유럽 감성이 잘 어우러진 아트워크가 매력적이라는 평가와 투박한 저사양 점토풍 그래픽이 진입장벽이라는 평가가 엇갈려요.",
+      "tags": {
+        "positive": [
+          "#풍경과광원",
+          "#북유럽감성"
+        ],
+        "negative": [
+          "#투박한그래픽",
+          "#캐릭터외형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 8973,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 14,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "고즈넉한 배경음악과 웅장한 효과음이 모험과 힐링 분위기를 잘 살려준다는 긍정적 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#배경음악",
+          "#몰입감있는분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 6016,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 3,
+        "negative_count": 21,
+        "evaluated_count": 55,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 18,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 11,
+          "evaluated_count": 23,
+          "info_count": 0
+        }
+      ],
+      "summary": "1~2GB대의 매우 적은 용량과 낮은 사양에서도 원활히 구동되는 점을 높이 평가하는 의견이 많지만, 후반부 프레임 저하와 각종 버그·최적화 문제를 지적하는 불만도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#적은용량",
+          "#저사양구동"
+        ],
+        "negative": [
+          "#프레임저하",
+          "#잔버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 6149,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 55,
+        "evaluated_count": 61,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 16,
+          "evaluated_count": 21,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 20,
+          "info_count": 3
+        }
+      ],
+      "summary": "직관적인 진행과 한글화를 긍정적으로 본 소수 의견 외에는 인벤토리·장비칸 부족과 불친절한 가이드 등 편의성 결여를 지적하는 평가가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#한글화",
+          "#직관적진행"
+        ],
+        "negative": [
+          "#편의성부족",
+          "#불친절한가이드"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 6711,
+      "overall": {
+        "positive_count": 73,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 73,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 18,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 31,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 31,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 24,
+          "info_count": 3
+        }
+      ],
+      "summary": "친구들과 역할을 분담해 함께 건축하고 탐험할 때 재미가 배가된다며 멀티플레이를 적극 추천하는 의견이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#협동플레이",
+          "#역할분담"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 11173,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 25,
+        "evaluated_count": 31,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 18,
+          "info_count": 0
+        }
+      ],
+      "summary": "정식 출시와 꾸준한 개선에 감사를 표하는 의견도 일부 있지만, 느린 업데이트 속도와 오랜 기간 개선되지 않은 편의성 문제를 비판하는 목소리가 훨씬 커요.",
+      "tags": {
+        "positive": [
+          "#정식출시",
+          "#지속적업데이트"
+        ],
+        "negative": [
+          "#느린업데이트",
+          "#미흡한개선"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 6332,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 18,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "플레이 타임과 볼륨 대비 가성비가 뛰어나다는 의견과 정식 출시 후 인상된 정가보다는 할인가에 구매할 만하다는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#긴플레이타임"
+        ],
+        "negative": [
+          "#가격인상",
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

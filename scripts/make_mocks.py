@@ -2,8 +2,9 @@
 
 흐름 (실데이터 반영과 같은 순서)
 1. 게임마다 AI가 보내는 세 파일을 준비한다
-   - 1627720, 1091500, 730: AI가 보낸 실데이터 파일 그대로 (ai_data/{app_id}, AI_GAMES)
-   - 578080: 더미 실데이터(reference_v08)로 같은 모양을 만든다 (mock_lib) / 9999003~5: synthetic_games.py의 가짜 리뷰
+   - ai_data/에 있는 게임 전부: AI가 보낸 실데이터 파일 그대로 (ai_data/{app_id}, AI_GAMES)
+     578080(배틀그라운드)은 예전에 더미 실데이터(reference_v08)로 만들었으나, 2026-12-14 AI 실데이터가 와서 바꿨다
+   - 9999003~5: synthetic_games.py의 가짜 리뷰
 2. 기준 업데이트: Steam 공지 스냅샷(backend/catalog/steam_events)에서 가장 최근 '주요 업데이트'를 고른다 (가짜 게임은 가짜 공지)
 3. backend/pipeline/publish.py로 응답 파일을 만든다: game, analysis, reviews, situations
 4. 추천 후보(recommendations.json), 관리자 mock(make_mock_admin.py)
@@ -14,9 +15,8 @@
 
 import json
 import runpy
-from datetime import datetime
 
-from mock_lib import (MOCKS_GAMES, derive_situations, load_dummy_rows, load_events, make_ai_game,  # 경로 설정이 먼저
+from mock_lib import (MOCKS_GAMES, derive_situations, load_events, make_ai_game,  # 경로 설정이 먼저
                       write_mock)
 
 import synthetic_games  # noqa: E402
@@ -28,46 +28,11 @@ from backend.real_data import AI_DATA_DIR, load_ai_files, load_catalog  # noqa: 
 from backend.pipeline.stats import bin_of, playtime_bins  # noqa: E402
 
 
-def ts(text: str) -> int:
-    return int(datetime.fromisoformat(text).timestamp())
-
-
 def score(ko: tuple[int, int, str], all_: tuple[int, int, str]) -> dict:
     """AI 형식의 steam_score. (추천, 비추천, Steam 평가 문구)"""
     return {key: {"positive": p, "negative": n, "total": p + n, "desc": desc}
             for key, (p, n, desc) in (("korean", ko), ("all", all_))}
 
-
-# ---------- 실제 게임 (리뷰 = 더미 실데이터) ----------
-
-REAL_GAMES = {
-    578080: {
-        "store": {
-            "name_ko": "배틀그라운드", "name_en": "PUBG: BATTLEGROUNDS",
-            "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/578080/header.jpg",
-            "genres": ["액션", "어드벤처", "대규모 멀티플레이어"], "play_modes": ["온라인 멀티"],
-            "price": {"is_free": True, "amount": 0, "currency": "KRW"},
-            "korean_supported": True, "gamepad_support": False,
-            "requirements": {
-                "minimum": "Windows 10 64비트 / Intel Core i5-4430 / 8GB RAM / GTX 960 2GB",
-                "recommended": "Windows 10 64비트 / Intel Core i5-6600K / 16GB RAM / GTX 1060 3GB",
-            },
-        },
-        "headline": "최대 100명이 한 섬에 떨어져 마지막 생존자를 가리는 배틀로얄 슈팅 게임",
-        "description": "낙하산으로 섬에 내려 무기와 장비를 모으고, 점점 좁아지는 안전 구역 안에서 다른 플레이어와 싸우며 끝까지 살아남는 게임이에요. 혼자 또는 친구들과 팀을 이뤄 플레이할 수 있어요.",
-        "collected_at": ts("2026-12-04T17:45:00+09:00"),
-        "published_at": "2026-12-04T18:15:00+09:00",
-        # 예시 값 (실제 값은 AI가 보낸다)
-        "steam_score": score((61230, 48410, "Mixed"), (1452300, 1021800, "Mixed")),
-        "summaries": {
-            "ops": "핵 대응과 계정 정지 문의 처리에 대한 불만이 많아요.",
-            "tech": "튕김, 접속 오류, 안티치트 문제를 겪었다는 리뷰가 많아요.",
-            "multiplayer": "핵 사용자와 팀원 매너 문제로 게임 환경이 나빠졌다는 의견이 많아요.",
-            "difficulty": "처음엔 어렵지만 익숙해지면 할 만하다는 의견이 있어요.",
-            "price": "무료 전환 뒤 유료 상품 가격이 비싸다는 의견이 있어요.",
-        },
-    },
-}
 
 # ---------- AI 실데이터 게임 (AI 담당자가 보낸 세 파일 그대로, 2026-12-13 첫 전달) ----------
 # ai_data/{app_id}/ 의 세 파일과 backend/catalog/games.json의 상점 정보를 읽는다.
@@ -196,26 +161,25 @@ def main() -> None:
         candidates.append(candidate(out, out["aspect_counts"]))
         summary_line(app_id, rows, out)
 
-    for app_id, info in {**REAL_GAMES, **SYNTHETIC_GAMES}.items():
-        synthetic = app_id in SYNTHETIC_GAMES
-        rows = synthetic_games.rows(app_id) if synthetic else load_dummy_rows(app_id)
-        collected_at = synthetic_games.COLLECTED_AT if synthetic else info["collected_at"]
-        events = synthetic_games.EVENTS[app_id] if synthetic else load_events(app_id)
+    for app_id, info in SYNTHETIC_GAMES.items():
+        rows = synthetic_games.rows(app_id)
+        collected_at = synthetic_games.COLLECTED_AT
+        events = synthetic_games.EVENTS[app_id]
         situation_rows, situation_meta = derive_situations(rows, seed=app_id, collected_at=collected_at)
         ai_game = make_ai_game(
             app_id, rows, situation_meta, headline=info["headline"], description=info["description"],
             collected_at=collected_at, steam_score=info["steam_score"], population_count=len(rows),
-            summaries=info.get("summaries", {}), summary_prefix="[테스트] " if synthetic else "",
+            summaries=info.get("summaries", {}), summary_prefix="[테스트] ",
         )
         update = pick_major_update(events, cutoff=collected_at)
         out = build_game(ai_game, rows, situation_rows, info["store"], update, info["published_at"])
 
-        if synthetic:  # 생성 범위대로 구간이 나뉘는지 확인
-            bins = playtime_bins(rows)
-            expected = synthetic_games.expected_bins(app_id)
-            wrong = [r["recommendationid"] for r in rows
-                     if bin_of(r["author_playtime_at_review"], bins) != expected[r["recommendationid"]]]
-            assert not wrong, f"{app_id}: 의도와 다른 구간에 들어간 리뷰 {len(wrong)}개. SEGMENTS를 조정할 것 {bins}"
+        # 생성 범위대로 구간이 나뉘는지 확인
+        bins = playtime_bins(rows)
+        expected = synthetic_games.expected_bins(app_id)
+        wrong = [r["recommendationid"] for r in rows
+                 if bin_of(r["author_playtime_at_review"], bins) != expected[r["recommendationid"]]]
+        assert not wrong, f"{app_id}: 의도와 다른 구간에 들어간 리뷰 {len(wrong)}개. SEGMENTS를 조정할 것 {bins}"
 
         write_outputs(app_id, out)
         candidates.append(candidate(out, out["aspect_counts"]))

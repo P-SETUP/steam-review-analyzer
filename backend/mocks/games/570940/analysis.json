@@ -1,0 +1,691 @@
+{
+  "app_id": 570940,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2171,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1606,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1606,
+      "max_minutes_exclusive": 2997,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2997,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2451,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 11,
+        "negative_count": 99,
+        "evaluated_count": 126,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 30,
+          "evaluated_count": 31,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 6,
+          "negative_count": 36,
+          "evaluated_count": 47,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 5,
+          "negative_count": 33,
+          "evaluated_count": 48,
+          "info_count": 2
+        }
+      ],
+      "summary": "패링이나 뒤잡기를 활용한 액션 손맛과 보스전의 성취감을 좋아하지만, 락온 시 4방향으로 제한되는 구르기와 느리고 불편한 조작감을 아쉬워하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#패링손맛",
+          "#보스전성취감"
+        ],
+        "negative": [
+          "#4방향구르기",
+          "#불편한조작감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 4424,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "무기와 장비, 능력치 분배로 자신만의 공략법을 찾는 방식을 좋게 본 의견이 있는 반면, 무게 시스템이 괴상하게 짜여 있다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2972,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 36,
+        "info_count": 76
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 33
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 26
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 18,
+          "info_count": 17
+        }
+      ],
+      "summary": "패턴을 익혀 돌파하는 적당한 매운맛과 성취감을 높게 평가하는 편이지만, 보스보다 까다로운 필드 잡몹 구간이나 급변하는 난이도 곡선을 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#성취감",
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#필드잡몹",
+          "#난이도곡선"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3086,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "방패와 대검류에 쏠린 무기 간 밸런스나 기적 플레이의 답답함을 지적하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2607,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 9,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "DLC 구성과 전반적인 볼륨, 탐험 요소를 긍정적으로 본 리뷰가 있는 반면, 다회차 매력이 적고 볼륨이 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 3539,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 16,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 3
+        }
+      ],
+      "summary": "강해지며 보상을 얻는 진행 방식을 좋아하는 의견도 있지만, 복잡하고 난해한 무기 강화 시스템과 스탯 상승 체감 부족을 아쉬워하는 반응이 많아요.",
+      "tags": {
+        "positive": [
+          "#진행방식"
+        ],
+        "negative": [
+          "#난해한강화",
+          "#스탯체감부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2490,
+      "overall": {
+        "positive_count": 74,
+        "neutral_count": 12,
+        "negative_count": 61,
+        "evaluated_count": 147,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 3,
+          "negative_count": 17,
+          "evaluated_count": 35,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 23,
+          "neutral_count": 6,
+          "negative_count": 26,
+          "evaluated_count": 55,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 36,
+          "neutral_count": 3,
+          "negative_count": 18,
+          "evaluated_count": 57,
+          "info_count": 4
+        }
+      ],
+      "summary": "숏컷으로 정교하게 이어지는 유기적인 맵 디자인과 탐험의 재미를 크게 호평하는 동시에, 길 찾기가 어렵고 화톳불 간 거리가 멀어 이동이 불편하다는 반응도 많아요.",
+      "tags": {
+        "positive": [
+          "#유기적맵디자인",
+          "#탐험의재미"
+        ],
+        "negative": [
+          "#길찾기난이도",
+          "#먼화톳불"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 4168,
+      "overall": {
+        "positive_count": 39,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 41,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 25,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 26,
+          "info_count": 0
+        }
+      ],
+      "summary": "태초의 불을 중심으로 한 매력적인 세계관과 솔라, 지크마이어 같은 개성 있는 NPC 서사를 좋아하는 리뷰가 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#매력적세계관",
+          "#개성있는NPC"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2607,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 22,
+        "evaluated_count": 35,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 12,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 0
+        }
+      ],
+      "summary": "암울한 세계관에 어울리는 비주얼과 아노르 론도 등의 풍경을 좋게 보는 시각도 있지만, 리마스터임에도 옛날 게임 티가 나는 낮은 그래픽 수준을 아쉬워하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#어두운미장센",
+          "#풍경디자인"
+        ],
+        "negative": [
+          "#낮은그래픽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2066,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "특유의 어둡고 고독하며 진중한 분위기를 호평하는 리뷰가 많고, 사운드가 다소 부족하다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#특유의분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1639,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 16,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "해상도와 프레임 개선을 긍정적으로 본 반응도 있으나, 조이패드 미인식 오류와 각종 버그를 겪으며 불편을 호소하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#프레임개선"
+        ],
+        "negative": [
+          "#패드인식오류",
+          "#각종버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2837,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 47,
+        "evaluated_count": 47,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 21,
+          "info_count": 1
+        }
+      ],
+      "summary": "중반까지 화톳불 전송이 제한되는 점과 진행 방향을 알려주지 않는 불친절한 안내 및 편의성 부족을 아쉬워하는 반응이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#화톳불전송제한",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2203,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 18,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "바닥 메시지와 협력을 통한 유대감을 반기는 리뷰도 있지만, 세이브 데이터를 망가뜨리는 NPC 살해 핵 유저와 악질 침입 플레이어를 우려하는 반응이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#바닥메시지",
+          "#유저협력"
+        ],
+        "negative": [
+          "#NPC살해핵",
+          "#악질암령"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 3222,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "원작의 불편한 요소나 패드 버그를 고치지 않고 방치한 점과 리마스터의 개선 폭이 적은 점을 비판하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2764,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 5,
+        "evaluated_count": 8,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "리마스터의 개선 수준에 비해 정가가 비싸 세일할 때 구매하라는 의견이 있으며, 정가도 나쁘지 않다고 본 의견도 있어요.",
+      "tags": null
+    }
+  ]
+}

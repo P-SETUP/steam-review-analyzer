@@ -1,0 +1,806 @@
+{
+  "app_id": 2950790,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241976873",
+          "text": "센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치 센터에 놓고 스위치",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-11-26T22:59:53+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239232853",
+          "text": "뭘 하라는건지 모르겠음. 너무 불친절하고 인터페이스가 불편.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-11-03T09:21:08+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭘 하라는건지 모르겠음.",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "너무 불친절하고 인터페이스가 불편.",
+                  "start": 14,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238939042",
+          "text": "군필인데 이걸참을수있다고 ? \n\n너혹시 공익이야?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118,
+          "created_at": "2026-10-31T02:54:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233118525",
+          "text": "저는 자랑스러운 카스티야 군의 포병으로써 완벽한 커피를 추출 할 수 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-08-18T21:14:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233047075",
+          "text": "5120x1440 해상도 지원함.(32대9)\n게임 퀄리티가 장난이 아님.\n수학을 못하는 수포자도 대포를 장전하고, 거리를 측정하고 각도를 계산해서 사람 몸보다 더 큰 포탄과 탄약을 집어넣고 발사하는 쾌감.\n\n카스티야를 위하여!\n그대들은 7일치의 포탄을 가지고 있다!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2026-08-17T22:18:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "수학을 못하는 수포자도 대포를 장전하고, 거리를 측정하고 각도를 계산해서 사람 몸보다 더 큰 포탄과 탄약을 집어넣고 발사하는 쾌감.",
+                  "start": 41,
+                  "end": 114
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "5120x1440 해상도 지원함.(32대9)",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233019520",
+          "text": "k55a1 병포반장출신 오랜만에 가슴이 뛴다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2026-08-17T11:38:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232976801",
+          "text": "평소 아날로그 기계같은거 돌아가는거 ㅈㄴ 좋아하는 사람인데 기계 돌아가는 소리만 들어도 환장할 정도로 재미있음\n사운드가 진짜 지리는듯 철컹철컹 거리면서 펑 하는게 사람 미치게 함\n멀티 나오면 압도적 긍정적이 아니라 절대적으로 긍정적도 할 수 있을것 같음\n제ㅔㅔㅔ발 멀티 내줘",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2026-08-17T00:11:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사운드가 진짜 지리는듯",
+                  "start": 62,
+                  "end": 74
+                },
+                {
+                  "text": "평소 아날로그 기계같은거 돌아가는거 ㅈㄴ 좋아하는 사람인데 기계 돌아가는 소리만 들어도 환장할 정도로 재미있음",
+                  "start": 0,
+                  "end": 61
+                },
+                {
+                  "text": "철컹철컹 거리면서 펑 하는게 사람 미치게 함",
+                  "start": 75,
+                  "end": 99
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제ㅔㅔㅔ발 멀티 내줘",
+                  "start": 142,
+                  "end": 153
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232895559",
+          "text": "다른 플레이어 뚝배기로 크고 아름다운 포탄 배달해주고싶은데 왜 멀티플레이 없음?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-08-16T00:33:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다른 플레이어 뚝배기로 크고 아름다운 포탄 배달해주고싶은데 왜 멀티플레이 없음?",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232884282",
+          "text": "튜토리얼도 없고 대체 어떻게 하는지 모르겠다. 뭐 대충 사거리나 장전하고 대포를 쏘려고 하는데 왜 발사가 안되는 거임?  정말 불친절한 게임이네.. 그런데도 평가가 압긍이면 나랑 그냥 취향이 안맞는것일수도.. 바로 환불",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-08-15T21:48:03+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼도 없고 대체 어떻게 하는지 모르겠다.",
+                  "start": 0,
+                  "end": 25
+                },
+                {
+                  "text": "정말 불친절한 게임이네..",
+                  "start": 68,
+                  "end": 82
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232660178",
+          "text": "불친절하고 단점이 많음\n\n솔직히 미완성작 아닌가 싶기까지 함\n\n근데 그 단점이 \"쏴!\" 한번이면 다 사라짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-08-12T23:40:52+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "근데 그 단점이 \"쏴!\"",
+                  "start": 35,
+                  "end": 48
+                },
+                {
+                  "text": "한번이면 다 사라짐",
+                  "start": 49,
+                  "end": 59
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "불친절하고 단점이 많음",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232656102",
+          "text": "사운드 디테일이 개미쳤음 개발자가 디젤펑크 변태임이 분명하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-08-12T22:35:46+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사운드 디테일이 개미쳤음 개발자가 디젤펑크 변태임이 분명하다",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232627354",
+          "text": "커피머신은 이 시대의 혁신이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2026-08-12T11:44:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232521084",
+          "text": "처음엔 뭔지 아예 감도 안 잡혔는데 해보니까 유추하고 설계하고 정확하게 맞췄을 때에 쾌감이 진짜 좋네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2026-08-11T02:43:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음엔 뭔지 아예 감도 안 잡혔는데 해보니까 유추하고 설계하고 정확하게 맞췄을 때에 쾌감이 진짜 좋네",
+                  "start": 0,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232443365",
+          "text": "시간 가는 줄 모르고 했는데 재밋네용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-08-10T02:04:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232428834",
+          "text": "일병 1호봉 시절, 박격포 계산병 인수인계를 겨우 마친 나는 영문도 모른 채 끌려간 과학화 훈련에서 무전기가 알려주는 좌표를 향해 사격 제원을 산출하고 사격 명령을 하달했다.\n나는 적을 향해 쏘고 있다고 생각했으나, 포구가 향하는 방향을 보니 아군 진지 방향이라는 사실을 1초만에 알아차렸다.\n그러나 이미 아군을 향해 시원하게 30발을 쏜 나는 머쓱한 표정으로 나를 바라보는 포반장과 그대로 눈이 마주쳤다.\n\n어느 정도 시간이 지나고 나는 전역했다.\n이젠 사령부가 부르는 아군 관측소를 향해 사격 제원을 산출하고 고폭탄 3발을 갈긴다.\n그리고 머쓱한 표정을 짓지 못하도록 사령부에도 철갑탄 3발을 갈긴다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 116,
+          "created_at": "2026-08-09T22:44:41+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232404094",
+          "text": "하울의 움직이는 사족보행 800mm 쌍열포",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-08-09T14:48:47+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232360790",
+          "text": "히히 포탄이 꽝~!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-08-09T01:50:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232352958",
+          "text": "카스티야에 영광을!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-08-08T23:58:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232352675",
+          "text": "1. 최적화 및 그래픽 좋음\n2. 사운드도 좋음\n3. 번역이 매끄러운 편\n4. 제한된 정보로 작전하는 게 재밌음\n5. 삼각측량 재밌음\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-08-08T23:54:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "5. 삼각측량 재밌음",
+                  "start": 63,
+                  "end": 74
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "3. 번역이 매끄러운 편\n4. 제한된 정보로 작전하는 게 재밌음",
+                  "start": 27,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1. 최적화 및 그래픽 좋음",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "2. 사운드도 좋음",
+                  "start": 16,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1. 최적화 및 그래픽 좋음",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "3. 번역이 매끄러운 편\n4. 제한된 정보로 작전하는 게 재밌음",
+                  "start": 27,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232308646",
+          "text": "멀티가 된다면 같은 밀덕 친구들끼리 하기 최고의 게임\n\n5명씩 포수, 탄약수, 지휘관, 사격지휘병 2명 이렇게 하면 서로 역할 분담도 가능해서 좋을거 같다고 생각함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-08-08T09:26:58+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232281322",
+          "text": "이거 갓겜임\n튜토리얼 없어도 조작 자체는 심플해서 하기 좋은듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2026-08-08T01:56:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "튜토리얼 없어도 조작 자체는 심플해서 하기 좋은듯",
+                  "start": 7,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232270768",
+          "text": "카스티야에 영광을!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-08-07T23:20:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232253418",
+          "text": "데모로 플레이 했을때 무척 만족스러웠는데 정발은 더 깔끔해졌네요.\n\n그리고 로드맵에 멀티플레이가 적혀있던데 기대되는군요.\n\n마지막으로 코옵모드가 있다고 합니다.\n\n같이 할 친구가 없어서 테스트는 못해봤습니다.\n\n플레이 할 전우가 있는 분들은 참고 바랍니다.\n\n주소는 남겨드리겠습니다.\n\nhttps://www.nexusmods.com/ironnest/mods/20?tab=files\n\n카스티아에 영광을 ! !",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-08-07T17:44:39+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "마지막으로 코옵모드가 있다고 합니다.",
+                  "start": 69,
+                  "end": 89
+                },
+                {
+                  "text": "그리고 로드맵에 멀티플레이가 적혀있던데 기대되는군요.",
+                  "start": 38,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232246898",
+          "text": "내가 이 게임을 번역했다는게 자랑스럽다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-08-07T15:06:40+09:00",
+          "helpful_votes": 197,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232244837",
+          "text": "게임을 이해하니 재미는 있는데 뭔가 비는 기분이 든다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-08-07T14:14:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232238213",
+          "text": " 스읍~ 하..... 화약냄새",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2026-08-07T11:40:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232211742",
+          "text": "아 화약냄새",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2026-08-07T03:49:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232203419",
+          "text": "중포병에는 낭만이 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-08-07T01:52:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232202807",
+          "text": "일단 데모를 한참전에 완료하고 \n오늘 발매하자마자 바로 HE탄 장전하고 갈겼습니다\n정말 재미있습니다\n\n작도하고 거리와 방위각 재고 탄종 선택후 장전후 갈기는것...\n아 매콤하고도 귀가 얼얼한 그 추억이 생각나는 게임입니다\n\n재미있습니다\n데모때보다 다양하고 조금씩이지만 머리를 쓰기시작해야하는것\n초시계가 데모때에 비해 좀더 자세한 시각을 보여주는데 그 이유가 있었습니다\n\n\n다만 아직까지도 조금은 개선점이자 조금은 다양한 업뎃이 필요하긴합니다\n\n그중에서도 제일 지원되었으면 하는 부분은\n\n멀티플레이를 지원해주었으면...\n혼자서 하는것도 물론 재미있지만 본디 포병은 여럿이 같이 움직이는 팀이라고 생각합니다\n혼자서 작도하고 장전갈기고 사각 편각 재고 하는것 재미있지만\n최소 2명 많게는 3명이서 하게되면 어우 그 맛이 아주 잘 살아날것이라고 봅니다\n\n친구들한테도 알려줬는데\n너는 뭔 이런 ㅈ같은 겜을하냐고 10년전의 기억을 되살리고 싶으면 재입대 하라면서 아주 극찬을 하더라구요\n카스티아의 영광을 모르는 놈들이라 그런가???\n조만간 친구들에게도 이 맛을 알려주렵니다\n\n\n\n그냥 갓겜 그자체입니다 너무 재미있습니다\n\n카스티아에 영광을!!!!\n\n\n\n\n\n\n\nP.S 아 근데 왕궁에 HE 박아버리면 안되나??? STAR포탄이고 나발이고 HE도 번쩍 하잖아요 하늘에서 안터지고 땅에서 터질뿐이긴 하지만ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2026-08-07T01:43:24+09:00",
+          "helpful_votes": 36,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "작도하고 거리와 방위각 재고 탄종 선택후 장전후 갈기는것...",
+                  "start": 57,
+                  "end": 91
+                },
+                {
+                  "text": "재미있습니다",
+                  "start": 49,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "데모때보다 다양하고 조금씩이지만 머리를 쓰기시작해야하는것",
+                  "start": 132,
+                  "end": 163
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 아직까지도 조금은 개선점이자 조금은 다양한 업뎃이 필요하긴합니다",
+                  "start": 208,
+                  "end": 246
+                },
+                {
+                  "text": "멀티플레이를 지원해주었으면...",
+                  "start": 272,
+                  "end": 289
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232200532",
+          "text": "재미가있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-08-07T01:10:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 2,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": 2220,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "233021002",
+          "text": "포병 출신이거나 보병중에 포관련 출신(박격포) 이면 굉장히 마음에 들거나 아니면 경기를 일으킬 만한 게임\r\n일단 취향만 타면 미친 재미를 보장함. 진짜 정신없이 하게 되고 대부분 게임이 시각적인 면에 엄청 의존하지만\r\n이건 지도를 보면서 머리에 그림을 그리게 됨 그게 오히려 멋진 비주얼이 될 수도 있다고 생각함\r\n몇 가지 아쉬운 부분이 있다면 다음과 같은 부분이 추가 되었으면 좋겠음..\r\n\r\n--------------------------------------------------------------------------\r\n1. 나토 '밀' 단위가 추가 되었으면 좋겠음 우리가 아는 '360º = 6400mil' 이거 말하는거\r\n    바르샤바 조약기구 쪽은 '360º = 6000mil' 을 썼다는데 옵션에 선택 가능하게 생겼으면 함.\r\n\r\n2. 좌표의 세분화가 필요하다고 생각함. 인게임 좌표를 보면 100m 단위로 되어 있는데 지도상에\r\n표시는 안하더라도 관측병이나 최초 전장상황 정보 불러줄때 세밀한 단위 였으면 좋겠음.\r\n\r\n개인적으로는 현실에서 8계단 좌표인 10m 단위까지는 불러줘야 한다고 생각함.\r\n\r\n지도에 방안까지 나눌 필요는 없는게 보기에 복잡해지고 좌표만 알려줘도 오퍼레이터가 가상의 선을 긋고\r\n\r\n그곳에 마커로 표시하게 되면 100m 단위보다는 정확하니까.\r\n\r\n실제 병력 배치를 보면 좌표외곽에 조금 걸터 앉아 있거나 하는 경우가 있는데 이를 기준으로 방위각을\r\n재고 위치에서 거리를 찍고 정보로 알려준 기준점을 잡고 하다보면 마지막에 가서는 큰 오차가 나게 되더이다.\r\n초탄이 빗나가는 경우가 발생하는데 여기에 초탄 착탄후 대포병 시작 같은거면 심장에 좋지 않더라.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2243,
+          "created_at": "2026-08-17T12:10:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "이건 지도를 보면서 머리에 그림을 그리게 됨 그게 오히려 멋진 비주얼이 될 수도 있다고 생각함",
+                  "start": 122,
+                  "end": 174
+                },
+                {
+                  "text": "2. 좌표의 세분화가 필요하다고 생각함.",
+                  "start": 420,
+                  "end": 442
+                },
+                {
+                  "text": "개인적으로는 현실에서 8계단 좌표인 10m 단위까지는 불러줘야 한다고 생각함.",
+                  "start": 527,
+                  "end": 570
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1. 나토 '밀' 단위가 추가 되었으면 좋겠음",
+                  "start": 297,
+                  "end": 322
+                },
+                {
+                  "text": "바르샤바 조약기구 쪽은 '360º = 6000mil' 을 썼다는데 옵션에 선택 가능하게 생겼으면 함.",
+                  "start": 360,
+                  "end": 416
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232817416",
+          "text": "이 게임은 [b]포방부[/b]가 가장 눈여겨 볼 것이라고 믿는다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3349,
+          "created_at": "2026-08-15T00:55:07+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    }
+  ]
+}

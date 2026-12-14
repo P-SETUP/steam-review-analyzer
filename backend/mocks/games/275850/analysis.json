@@ -1,0 +1,719 @@
+{
+  "app_id": 275850,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2964,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1449,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1449,
+      "max_minutes_exclusive": 5446,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 5446,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1810,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 21,
+        "evaluated_count": 26,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 11,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "함선 조종이 재미있다는 의견도 있으나, 이질적인 비행 조작감과 어지럼증을 유발하는 카메라 무빙, 단조롭고 부실한 지상·우주 전투 시스템을 아쉬워하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#함선조종"
+        ],
+        "negative": [
+          "#비행조작감",
+          "#단조로운전투"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 5885,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 28,
+        "evaluated_count": 36,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 19,
+          "info_count": 5
+        }
+      ],
+      "summary": "높은 자유도와 샌드박스식 건축·탐험을 즐기는 반응도 있지만, 명확한 목표 없이 깊이가 얕고 복잡한 시스템을 아쉽게 보는 평가가 다수예요.",
+      "tags": {
+        "positive": [
+          "#높은자유도",
+          "#샌드박스탐험"
+        ],
+        "negative": [
+          "#얕은깊이",
+          "#복잡한시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1712,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 10,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        }
+      ],
+      "summary": "항목별로 난이도를 세부 조절할 수 있어 부담 없이 즐길 수 있다는 긍정적인 평가가 주를 이루며, 일부 진행이 막히거나 지나치게 쉽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#난이도세부조절"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 4093,
+      "overall": {
+        "positive_count": 86,
+        "neutral_count": 15,
+        "negative_count": 32,
+        "evaluated_count": 133,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 42,
+          "neutral_count": 4,
+          "negative_count": 11,
+          "evaluated_count": 57,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 34,
+          "neutral_count": 10,
+          "negative_count": 15,
+          "evaluated_count": 59,
+          "info_count": 2
+        }
+      ],
+      "summary": "행성 탐험과 기지 건설, 함선 제작 등 즐길 거리가 방대하다는 호평이 많지만, 반복적인 플레이와 깊이 부족을 지적하는 의견도 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#방대한콘텐츠",
+          "#함선제작"
+        ],
+        "negative": [
+          "#반복플레이",
+          "#깊이부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2710,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 28,
+        "evaluated_count": 39,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 12,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 12,
+          "info_count": 2
+        }
+      ],
+      "summary": "자원을 모아 함선과 장비를 맞추는 파밍의 보람을 느끼는 유저도 있으나, 과도한 자원 수집 노가다와 루즈한 진행 속도를 답답해하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#장비파밍"
+        ],
+        "negative": [
+          "#자원노가다",
+          "#루즈한진행"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 3501,
+      "overall": {
+        "positive_count": 74,
+        "neutral_count": 4,
+        "negative_count": 19,
+        "evaluated_count": 97,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 19,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 28,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 29,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 34,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 26,
+          "neutral_count": 3,
+          "negative_count": 6,
+          "evaluated_count": 35,
+          "info_count": 3
+        }
+      ],
+      "summary": "광활한 우주를 여행하며 다양한 행성을 누비는 경험에 대한 만족도가 높지만, 행성 환경과 생물이 비슷하게 반복된다는 아쉬움도 제기돼요.",
+      "tags": {
+        "positive": [
+          "#광활한우주",
+          "#행성탐험"
+        ],
+        "negative": [
+          "#행성복붙"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 4292,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 21,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "철학적인 주제를 흥미롭게 본 시각도 있으나, 난해한 설명과 몰입감 떨어지는 스토리텔링을 아쉽게 여기는 평가가 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#철학적주제"
+        ],
+        "negative": [
+          "#난해한스토리",
+          "#몰입감부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1997,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 2,
+        "negative_count": 7,
+        "evaluated_count": 21,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "우주와 행성의 색감, 독특한 함선 디자인 등 아름다운 배경 그래픽을 칭찬하는 의견이 많으며, 일부 광원 눈부심이나 크리처 외형에 대한 불호도 있어요.",
+      "tags": {
+        "positive": [
+          "#배경그래픽",
+          "#함선디자인"
+        ],
+        "negative": [
+          "#눈부신광원",
+          "#크리처디자인"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3821,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "우주의 고요하고 신비로운 분위기를 살린 OST와 사운드를 좋게 본 리뷰가 있으며, 탐험 중 긴장감이 부족하다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2686,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 54,
+        "evaluated_count": 65,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 22,
+          "evaluated_count": 23,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 22,
+          "info_count": 2
+        }
+      ],
+      "summary": "쾌적한 프레임과 최적화를 긍정적으로 본 사례도 있지만, 진행을 방해하는 잦은 버그와 강제 종료 오류를 겪었다는 불만이 크게 앞서요.",
+      "tags": {
+        "positive": [
+          "#쾌적한최적화"
+        ],
+        "negative": [
+          "#잦은버그",
+          "#강제종료"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1866,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 2,
+        "negative_count": 39,
+        "evaluated_count": 48,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 11,
+          "evaluated_count": 18,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 12,
+          "info_count": 0
+        }
+      ],
+      "summary": "한글화와 편의 기능을 좋게 평가하는 반응도 있으나, 직관성이 떨어지는 UI와 불친절한 퀘스트·조합법 안내로 초반 적응이 어렵다는 지적이 많아요.",
+      "tags": {
+        "positive": [
+          "#편의기능"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#불편한UI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2964,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 0,
+        "negative_count": 18,
+        "evaluated_count": 32,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 13,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "함께 우주를 여행하거나 아노말리에서 유저들과 교류하는 재미를 느낀 반응과, 파티 플레이의 상호작용 부족이나 일부 유저의 방해를 아쉬워하는 평가가 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#유저교류",
+          "#협동탐험"
+        ],
+        "negative": [
+          "#상호작용부족",
+          "#강제나눔부담"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 6040,
+      "overall": {
+        "positive_count": 82,
+        "neutral_count": 2,
+        "negative_count": 6,
+        "evaluated_count": 90,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 27,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 29,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 44,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 49,
+          "info_count": 0
+        }
+      ],
+      "summary": "출시 이후 수년간 별도 유료 DLC 없이 대규모 무료 업데이트를 이어온 개발사의 꾸준한 사후지원에 대한 찬사가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#무료대규모업데이트",
+          "#꾸준한사후지원"
+        ],
+        "negative": [
+          "#개선부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 5568,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 2,
+        "negative_count": 7,
+        "evaluated_count": 27,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 14,
+          "info_count": 2
+        }
+      ],
+      "summary": "할인 시 가성비가 뛰어나고 별도 유료 DLC가 없어 정가 이상의 가치를 한다는 호평이 많으며, 일부 비싸거나 돈이 아깝다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#할인가성비",
+          "#유료DLC없음"
+        ],
+        "negative": [
+          "#높은정가"
+        ]
+      }
+    }
+  ]
+}

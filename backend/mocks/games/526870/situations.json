@@ -1,0 +1,2401 @@
+{
+  "app_id": 526870,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238970048",
+          "text": "파밍을 좀더 효율적으로 올리기 위한 파밍. 테크 올리는 오픈월드 게임. 효율적인 공장시스템을 만들기 위한 게임. 그럼에도 빠져나올 수 없는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2026-10-31T11:22:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236381508",
+          "text": "게임이 정말 재밌어요 공장 천천히 해도 시간 살살 녹는편이고 제가 느끼기엔 게임이 최적화가 잘된거같습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2026-09-28T14:43:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공장 천천히 해도 시간 살살 녹는편이고 제가 느끼기엔 게임이 최적화가 잘된거같습니다.",
+                  "start": 12,
+                  "end": 59
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215433559",
+          "text": "The Riftbreaker 와 비교되는 게임입니다\r\n\r\nRiftbreaker의 경우 퀄리티가 상당히 높지만 진행 상황이나 다음 티어 등 자동화 부분에선 좀 불만인 경우가 있었는데\r\n\r\n이 게임의 자동화는 아예 급이 다르다고 느껴지네요\r\n일단 매우매우매우 만족합니다\r\n퀄리티는 높지 않습니다. 제작을 누르거나 업그레이드를 누르면 과정은 생략되고 '그냥'만들어지는 수준입니다\r\n하지만 확실히 그런 디테일보다는 자동화에 힘을 쓴게 확실하게 느껴집니다\r\n\r\n플레이 타임은 그리 깊지는 않지만 굉장히 기대할만 하고 플레이의 기대감이 매우 높게 상승합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-01-08T06:29:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 게임의 자동화는 아예 급이 다르다고 느껴지네요",
+                  "start": 104,
+                  "end": 131
+                },
+                {
+                  "text": "하지만 확실히 그런 디테일보다는 자동화에 힘을 쓴게 확실하게 느껴집니다",
+                  "start": 210,
+                  "end": 249
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "퀄리티는 높지 않습니다.",
+                  "start": 150,
+                  "end": 163
+                },
+                {
+                  "text": "제작을 누르거나 업그레이드를 누르면 과정은 생략되고 '그냥'만들어지는 수준입니다",
+                  "start": 164,
+                  "end": 208
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204360606",
+          "text": "게임 불감증에 어떤 게임을 켜도 잠만오고 스팀 라이브러리 목록만 늘어가던 어느 날\n나 노가다 게임 좋아하지 거지키우기 이딴 게임.. \n새티스팩토리란 제목 만족스럽공장 뭔가 느낌이 좋아서 구매\n이 게임 하다 과로사 할뻔했다 10일만에 200시간 돒파... \n\n진짜 드론날리고 핵발전소 돌아가기 시작하고 깊은 숙면을 취할 수 있었다.\n친구가 있다면 더 재미있을 것\n\n고인물은 커녕 아직 포장을 뜯지도 않은 뉴비란걸 알고있다. 출시되고 구매해서 10일만에 끝내고 한참을 쉬었으니 평가는 상당히 늦은편... \n\n게임을 하다보면 알게 될 것이다 내가 만족할만한 배치와 건설을 마친 플레이어는 세상에 극 소수라는 걸... 유투브에나 존재한다는 걸 끝없는 여정을 향해 가는 고단한 길이지만 즐겁다... 꼭 해보길 바란다\n팩토리오에서 오는 불쾌함과 불편함도 없었고 하는 내내 즐거웠다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2025-09-15T07:20:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198738110",
+          "text": "친구들이랑 하셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2025-07-02T22:45:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들이랑 하셈",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196725443",
+          "text": "TIP. [ 빠르게 자동화 하는법 ]\n\n친구를 초대한다\n나는 유튜브를 본다.\n조금 있다가 친구가 생성한 재료들로 모험을 떠난다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2025-06-09T00:42:24+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196554272",
+          "text": "제 시간 돌려줘요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2025-06-07T02:35:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196530529",
+          "text": "얘는 한글지원을 써놓고 안되면 어쩌란거임? 저번 할인때도 삿다가 안되서 걍 환불한거같은데?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-06-06T20:43:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "얘는 한글지원을 써놓고 안되면 어쩌란거임?",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "저번 할인때도 삿다가 안되서 걍 환불한거같은데?",
+                  "start": 24,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185312251",
+          "text": "한글 안돼\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-01-11T11:54:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글 안돼",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182796749",
+          "text": "그냥 시작하면 1시간이 소멸함 꿀잼임 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68,
+          "created_at": "2024-12-15T17:24:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181507988",
+          "text": "재밌긴함 \n근데 3d라 건물 부수고 짓고 할 생각에 답답해서 포기함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2024-12-02T22:51:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 3d라 건물 부수고 짓고 할 생각에 답답해서 포기함",
+                  "start": 6,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175308372",
+          "text": "Assertion failed: JournalWriter [File:C:\\BuildAgent\\work\\b731a33f2a691e17\\UE4\\Engine\\Source\\Runtime\\RHI\\Private\\PipelineFileCache.cpp] [Line: 2329] \n저장 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2024-09-19T23:34:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "Assertion failed: JournalWriter [File:C:\\BuildAgent\\work\\b731a33f2a691e17\\UE4\\Engine\\Source\\Runtime\\RHI\\Private\\PipelineFileCache.cpp] [Line: 2329]",
+                  "start": 0,
+                  "end": 147
+                },
+                {
+                  "text": "저장 안됨",
+                  "start": 149,
+                  "end": 154
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175220294",
+          "text": "패드 정식지원안하는게 제일 문제임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2024-09-18T14:13:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패드 정식지원안하는게 제일 문제임",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "174732724",
+          "text": "설계, 구조 조정, 기차역 등의 건물 빌딩을 좋아하면 추천.\n\n매니폴드, 포설, 청사진을 알게해준 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2024-09-11T22:55:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "설계, 구조 조정, 기차역 등의 건물 빌딩을 좋아하면 추천.",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169122259",
+          "text": "어렵다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2024-07-06T15:58:28+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어렵다",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168257535",
+          "text": "1인칭 뷰라서 존나 어지러움. 노가다가 보통이 아니라서 할것도 많은데 멀미나서 오래 못함. \n\n혼자서 작업량 커버가 안됨. 겜이 아니라 준노동임. 재밌으면 시간 갈아넣으면서 꾸역꾸역 할텐데 개노잼이라 도저히 못하겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2024-06-27T00:16:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1인칭 뷰라서 존나 어지러움.",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "노가다가 보통이 아니라서 할것도 많은데 멀미나서 오래 못함.",
+                  "start": 17,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노가다가 보통이 아니라서 할것도 많은데 멀미나서 오래 못함.",
+                  "start": 17,
+                  "end": 50
+                },
+                {
+                  "text": "겜이 아니라 준노동임.",
+                  "start": 69,
+                  "end": 81
+                },
+                {
+                  "text": "혼자서 작업량 커버가 안됨.",
+                  "start": 53,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165106679",
+          "text": "시간 갈아 넣을 자신 있었는데... \n3D멀미가 너무 심해서 바로 접게 된 아쉬운 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2024-05-11T11:05:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3D멀미가 너무 심해서 바로 접게 된 아쉬운 게임",
+                  "start": 21,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160831399",
+          "text": "아직 안해봤는데 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2024-03-18T18:14:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "159634725",
+          "text": "산지 오래되고 처음으로 오늘 해보는데    초반 허브  뭐시기 때문에 시간만 낭비했네,,, 에휴,,,    나침반 말고 지도로 해주지,,",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2024-03-02T05:39:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "산지 오래되고 처음으로 오늘 해보는데    초반 허브  뭐시기 때문에 시간만 낭비했네,,, 에휴,,,    나침반 말고 지도로 해주지,,",
+                  "start": 0,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156852487",
+          "text": "전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스 전기 이파리 나무 바이오매스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2024-01-26T18:23:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156626399",
+          "text": "본계정으로 100시간? 정도 했는데 일단 시간은 정말 보내기 좋긴함, 근데 질릴수도 있어서 테크트리타고 건축만 하지 말고 탐험도 하고 친구랑 놀면서 해야 재밌음 친구 없어도 재밌긴한데 친구 있어야 더 재밌음 다들 잼게 해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2024-01-23T22:25:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "테크트리타고 건축만 하지 말고 탐험도 하고 친구랑 놀면서 해야 재밌음 친구 없어도 재밌긴한데 친구 있어야 더 재밌음 다들 잼게 해요",
+                  "start": 51,
+                  "end": 124
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154607525",
+          "text": "너무 불친절함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2023-12-28T16:21:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 불친절함",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "150272782",
+          "text": "UI와 편의성이 구림.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2023-11-17T20:24:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "UI와 편의성이 구림.",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149431849",
+          "text": "마음먹고 31000원 짜리 게임을 샀는데 \n게임하다 다른 게임 하려고 잠깐 지웟는데 3,1000원짜리 다시 사란다....\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2023-11-03T19:44:43+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "147448752",
+          "text": "처음하기엔 조작이 너무 어러움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2023-10-02T01:50:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음하기엔 조작이 너무 어러움",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "143251461",
+          "text": "인생을 이렇게 효율적으로 살았다면",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2023-08-02T18:43:26+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "143208354",
+          "text": "노가다를 해볼려고 해봐도 머리가 안좋아서 그런지 이해가 안됨 그리고 좀 어려운 면도 있음 한 50시간 잡고 하면 재밌긴 할듯 근데 환불함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2023-08-02T00:19:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그리고 좀 어려운 면도 있음 한 50시간 잡고 하면 재밌긴 할듯",
+                  "start": 34,
+                  "end": 69
+                },
+                {
+                  "text": "노가다를 해볼려고 해봐도 머리가 안좋아서 그런지 이해가 안됨",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141954108",
+          "text": "아무리 얼리엑세스라고 해도 뭐 하나 제대로 되는게 하나도 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2023-07-13T10:45:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아무리 얼리엑세스라고 해도 뭐 하나 제대로 되는게 하나도 없음",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141378368",
+          "text": "첫 인트로 끝나고 포드에서 내리려고 하는 찰나에 존나 뜬금없이 하늘 위로 순간이동하길래 그대로 떨어져서 뒤짐 그래도 첫 시작이고 기분이 개좃같은 버그는 아니니까 그럴 수 있지 하면서 그냥 넘기고 진행했음 아무것도 모르니까 미션 몇개 깨면서 시키는대로 하는데 문득 개노가다 겜이구나 하는게 확 느껴져서 바로 탈출함 기지건설/관리 류의 게임은 좋아하지만 개씹노가다 게임은 불호라서 개인적으로 재미있는지는 모르겠음 그래도 잘 만든 게임인건 분명함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2023-07-06T00:29:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아무것도 모르니까 미션 몇개 깨면서 시키는대로 하는데 문득 개노가다",
+                  "start": 114,
+                  "end": 151
+                },
+                {
+                  "text": "겜이구나 하는게 확 느껴져서 바로 탈출함",
+                  "start": 152,
+                  "end": 174
+                },
+                {
+                  "text": "기지건설/관리 류의 게임은 좋아하지만 개씹노가다",
+                  "start": 175,
+                  "end": 201
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "첫 인트로 끝나고 포드에서 내리려고 하는 찰나에 존나 뜬금없이 하늘 위로 순간이동하길래 그대로 떨어져서 뒤짐 그래도 첫 시작이고 기분이 개좃같은 버그는 아니니까",
+                  "start": 0,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "119791963",
+          "text": "건설게임의 혁신",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2022-07-31T09:06:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": 68280,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "226851138",
+          "text": "아직까지도 못해본 새로운 요소가 있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72956,
+          "created_at": "2026-05-31T18:52:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아직까지도 못해본 새로운 요소가 있네요",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221806033",
+          "text": "체계적인 공장게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103496,
+          "created_at": "2026-03-27T15:40:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221741823",
+          "text": "정신 놓고 하기 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119473,
+          "created_at": "2026-03-26T22:10:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213710358",
+          "text": "장점:잘 만들어진 구성력, 확실한 성취감, 나만의 특별한 공장설계, 특별한 몰입감, 기초광물자원부터 우라늄자원까지다양하고 광범위한 자원의 활용도\r\n단점:몰입도가 높아 시간가는 줄 모른다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 162567,
+          "created_at": "2025-12-20T18:12:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점:잘 만들어진 구성력, 확실한 성취감, 나만의 특별한 공장설계, 특별한 몰입감, 기초광물자원부터 우라늄자원까지다양하고 광범위한 자원의 활용도",
+                  "start": 0,
+                  "end": 80
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점:잘 만들어진 구성력, 확실한 성취감, 나만의 특별한 공장설계, 특별한 몰입감, 기초광물자원부터 우라늄자원까지다양하고 광범위한 자원의 활용도",
+                  "start": 0,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200656093",
+          "text": "잠깐 해봤는데 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70118,
+          "created_at": "2025-07-25T18:17:41+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200194764",
+          "text": "시간을 순삭 시키는 마법을 보실겁니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 248214,
+          "created_at": "2025-07-20T09:21:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194508780",
+          "text": "조금 접해봤는데 일단 재밌네요. 정확한 평가를 위해서는 더 해봐야 알 거 같습니다. 그럼 이만",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98017,
+          "created_at": "2025-05-09T09:56:29+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180426494",
+          "text": "목적이 생겼으면 좋겠습니다. 끝까지 하고나니 할일이 너무 없어요.ㅠㅠ\r\n우주로 보내는 미션같은게 더 있으면 좋을탠대.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69428,
+          "created_at": "2024-11-28T22:34:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "끝까지 하고나니 할일이 너무 없어요.ㅠㅠ",
+                  "start": 16,
+                  "end": 38
+                },
+                {
+                  "text": "우주로 보내는 미션같은게 더 있으면 좋을탠대.....",
+                  "start": 40,
+                  "end": 69
+                },
+                {
+                  "text": "목적이 생겼으면 좋겠습니다.",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180058785",
+          "text": "이제 겨우 게임에 적응했습니다.\n좋은 게임입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113156,
+          "created_at": "2024-11-28T05:48:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176902315",
+          "text": "시작은 뱀의 꼬리와 같이 끝은 용의 머리와 같이 뒤돌아볼때마다 뿌듯해지는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81069,
+          "created_at": "2024-10-13T00:45:48+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시작은 뱀의 꼬리와 같이 끝은 용의 머리와 같이 뒤돌아볼때마다 뿌듯해지는 게임",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "174800117",
+          "text": "공돌이라면 무조건 해라.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77609,
+          "created_at": "2024-09-12T23:32:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167448387",
+          "text": "채굴기 깔고.. 분배기.. 제련기 설치.. 철 주괴.. 다시 분배.. 철판 만들고... 철봉.. 나사제작하고.. 조립기깔고... 아 맞다 철봉하나 더 해야하는데.......\n[A FEW MOMENTS LATER...]\n아니 티어도 다뚫고 새월드 하나 더해서 또 다 뚫었는데 이제 뭐하냐? 이 게임 컨텐츠 진짜 없네? 정식 출시 언제하냐?\n[UHHH....]\n아니 정식 출시되니까 분량이 2배가 되다니....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74599,
+          "created_at": "2024-06-16T06:43:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아니 정식 출시되니까 분량이 2배가 되다니....",
+                  "start": 200,
+                  "end": 227
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166411180",
+          "text": "이거 산지 존나 오래 됬는데\n아직 듀토리얼 안끝남",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81295,
+          "created_at": "2024-06-01T03:19:43+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "159334745",
+          "text": "이제 좀 리뷰 쓸 여유가 생기네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73860,
+          "created_at": "2024-02-27T01:42:15+09:00",
+          "helpful_votes": 63,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154895935",
+          "text": "쉬는 날마다 이거만 하게됨 당구배울때 처럼 자꾸 생각남\n지금도 업데이트중  너무 재미있어요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79632,
+          "created_at": "2023-12-31T22:36:56+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "지금도 업데이트중  너무 재미있어요~",
+                  "start": 31,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "152320231",
+          "text": "이거 시간 사라짐 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73138,
+          "created_at": "2023-11-28T09:39:40+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "151470477",
+          "text": "각 잡고 만들다보니 어느새 2700시간",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 165113,
+          "created_at": "2023-11-24T12:47:28+09:00",
+          "helpful_votes": 44,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "149803341",
+          "text": "취향 맞는다면 재미 오지게 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83760,
+          "created_at": "2023-11-09T18:15:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "144956210",
+          "text": "정말 너무 재밌어요. 재미볼꺼 다보고나서도 공장 꾸미기 컨텐츠는 무한이라 플레이타임도 무한입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92867,
+          "created_at": "2023-08-25T11:01:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "재미볼꺼 다보고나서도 공장 꾸미기 컨텐츠는 무한이라 플레이타임도 무한입니다.",
+                  "start": 12,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141652427",
+          "text": "정식 출시를 축하합니다!~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69373,
+          "created_at": "2023-07-09T13:26:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "137620271",
+          "text": "너무 재미있어요 시간가는줄 모르고 하게 되네요~꼭 한번 해보시길 추천드립니다~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 148996,
+          "created_at": "2023-05-01T23:37:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "128792493",
+          "text": "시작하면 멈출수 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83798,
+          "created_at": "2022-12-18T22:07:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124136398",
+          "text": "걍!~  우주 공돌이 된 기분  ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69056,
+          "created_at": "2022-10-21T09:10:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "121986345",
+          "text": "안 했으면 후회 할 뻔한 갓겜\n\n할만큼 했다고 생각한다면...\n\n아직 시작도 안한거다.\n\n아직 할게 너무 많다!\n\n바닐라모드만으로도 만족스러운 갓겜\n\n단점은...\n멀티가 불안정하다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85777,
+          "created_at": "2022-09-10T01:23:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아직 할게 너무 많다!",
+                  "start": 50,
+                  "end": 62
+                },
+                {
+                  "text": "아직 시작도 안한거다.",
+                  "start": 36,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티가 불안정하다.",
+                  "start": 91,
+                  "end": 101
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120413895",
+          "text": "천시간을 넘긴 최초의 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118936,
+          "created_at": "2022-08-11T07:16:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "117579102",
+          "text": "2024-10-13 추가\n1.0 정식 오픈 업적 완료\n유튜브 보면 다들 깔끔하게 잘짓는데 나는왜 깔끔하게 안지어질까?\n근데 개판으로 지어져도 생산되는거보면 재미있음\n\n2024-01-07 추가\nEarly Access 언제 끝남? Update 6가 마지막으로 했던것 같은데 아직도 얼리중이네\n\n2022-06-22\n할게 없음\nEarly Access 끝나고 다시해야지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73808,
+          "created_at": "2022-06-25T22:00:40+09:00",
+          "helpful_votes": 20,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "근데 개판으로 지어져도 생산되는거보면 재미있음",
+                  "start": 66,
+                  "end": 91
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2022-06-22\n할게 없음",
+                  "start": 162,
+                  "end": 178
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "Early Access 언제 끝남?",
+                  "start": 107,
+                  "end": 126
+                },
+                {
+                  "text": "Update 6가 마지막으로 했던것 같은데 아직도 얼리중이네",
+                  "start": 127,
+                  "end": 160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "114942667",
+          "text": "연습은 끝났다!!\n\n이제 시작해 볼까~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 150605,
+          "created_at": "2022-05-05T01:08:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "112525143",
+          "text": "손이잇고 머리가잇으면 해봐라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68329,
+          "created_at": "2022-03-20T17:54:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109047026",
+          "text": "정규출시 했으니까 이제 신맵 들고와라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111388,
+          "created_at": "2022-01-30T04:46:53+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "108054312",
+          "text": "핵폐기물만 묘하게 현실적으로 만들어놔서 ㅈ같긴 하지만 전체적으론 재미있음\n\n1.0 나올때까지 8번 갈아엎었네?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 236316,
+          "created_at": "2022-01-15T21:50:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵폐기물만 묘하게 현실적으로 만들어놔서 ㅈ같긴 하지만 전체적으론 재미있음",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 11,
+      "years_used": 6,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "203450184",
+          "text": "엔드필드 연습용 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 184,
+          "created_at": "2025-09-04T00:41:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "175220294",
+          "text": "패드 정식지원안하는게 제일 문제임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2024-09-18T14:13:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패드 정식지원안하는게 제일 문제임",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168257535",
+          "text": "1인칭 뷰라서 존나 어지러움. 노가다가 보통이 아니라서 할것도 많은데 멀미나서 오래 못함. \n\n혼자서 작업량 커버가 안됨. 겜이 아니라 준노동임. 재밌으면 시간 갈아넣으면서 꾸역꾸역 할텐데 개노잼이라 도저히 못하겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2024-06-27T00:16:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1인칭 뷰라서 존나 어지러움.",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "노가다가 보통이 아니라서 할것도 많은데 멀미나서 오래 못함.",
+                  "start": 17,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노가다가 보통이 아니라서 할것도 많은데 멀미나서 오래 못함.",
+                  "start": 17,
+                  "end": 50
+                },
+                {
+                  "text": "겜이 아니라 준노동임.",
+                  "start": 69,
+                  "end": 81
+                },
+                {
+                  "text": "혼자서 작업량 커버가 안됨.",
+                  "start": 53,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165106679",
+          "text": "시간 갈아 넣을 자신 있었는데... \n3D멀미가 너무 심해서 바로 접게 된 아쉬운 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2024-05-11T11:05:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3D멀미가 너무 심해서 바로 접게 된 아쉬운 게임",
+                  "start": 21,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160831399",
+          "text": "아직 안해봤는데 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2024-03-18T18:14:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154607525",
+          "text": "너무 불친절함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2023-12-28T16:21:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 불친절함",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149431849",
+          "text": "마음먹고 31000원 짜리 게임을 샀는데 \n게임하다 다른 게임 하려고 잠깐 지웟는데 3,1000원짜리 다시 사란다....\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2023-11-03T19:44:43+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "147448752",
+          "text": "처음하기엔 조작이 너무 어러움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2023-10-02T01:50:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음하기엔 조작이 너무 어러움",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "119877141",
+          "text": "자동화를 구축할때마다 점점 작아져만 가는 나의 뇌용량..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2022-08-01T20:43:01+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "104086183",
+          "text": "재미는 있는데 멀미남 \n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 165,
+          "created_at": "2021-11-26T22:23:43+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미는 있는데 멀미남",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "103303823",
+          "text": "왜 하는지 전혀 모르겟는게임... 이거 다만들면 무슨 만족도가 있는거죠..?\n계속 노가다 해서 뭔가 만드는게 재밋다고..? 글쎄..\n광석캐서 만들고만들고 이거 반복같아서 초반에 좀 하다가 환불결정",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2021-11-23T09:46:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "계속 노가다",
+                  "start": 43,
+                  "end": 49
+                },
+                {
+                  "text": "광석캐서 만들고만들고 이거 반복같아서 초반에 좀 하다가 환불결정",
+                  "start": 74,
+                  "end": 109
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243706226",
+          "text": "\"본인이 자원개발 노예가 되고 싶다면 추천\"\r\n\r\n\r\n<단점>\r\n1. 아무것도 안 해도 생존이 가능함\r\n\r\n: 공장형 게임은 사실 공장을 빙자한 생존게임 장르색이 강한데\r\n이 게임에서는 그냥 아무것도 안 하고 멍하니 있어도\r\n뒤질 요소가 아예 없음\r\n\r\n밥도 안 먹어도 되고, 물도 안 마셔도 되고,\r\n잠도 안 자도 되고, 몬스터 습격도 없고, 병도 안 걸리고\r\n\r\n그러다보니 게임에 긴장감은 전혀 없음\r\n\r\n\r\n2. 공장설비도 너무 단순함\r\n\r\n발전소만 잘 굴려주면\r\n공장 생산 과정에서 애로요소가\r\n전혀 없음\r\n\r\n공장 자동화가 너무 쉬움\r\n그래서 초반에는 재밌는데\r\n금방 지루해짐\r\n\r\n \r\n3. 너무 노예임\r\n\r\n40시간 내내\r\n노예마냥 외계행성 자원 캐서\r\n지구로 보내고 있음\r\n\r\n나로 돌아오는 페이백이 거의 없음\r\n\r\n힘들게 고급부품 생산해서 지구로 보낸 다음에\r\n나는 남는 부품이나 새로 탐험해서 얻은 부품 몇 개로\r\n내 무기 몇 개 만들고 끝임\r\n이마저도 게임 시작하고 20~30시간 한참 후에나 가능함\r\n\r\n초반에는 진짜 노예처럼\r\n계속 공장짓고, 자동화 돌리고, 지구로 보내고\r\n이거 세 개의 반복임\r\n\r\n내가 그래도 설계, 생산, 설비 다 하고 있는데\r\n나에게 돌아오는 페이백이 전혀 없음\r\n\r\n그나마 '제트팩' 이랑 '집라인' 기대하고\r\n고티어 개발까지 꾸역꾸역했는데\r\n\r\n막상 제트팩 성능은 너무 구리고\r\n집라인은 너무 느림\r\n\r\n이 게임에서의 보상시스템은\r\n공장 자동화 성공의 쾌감? 이것말고는 전혀 없음\r\n\r\n\r\n<장점>\r\n1. 시원시원한 그래픽 공장\r\n: 사실 시스템적으로는 '팩토리오' 가 더 재밌음\r\n그런데 팩토리오는 내 취향이 아니었음\r\n\r\n너무 작고, 자원은 지나치게 작아서\r\n클릭하기가 너무 힘들었음\r\n\r\n그런데 이거는 크고 웅장하게 건물과 설비가 지어져서\r\n그래픽적으로 굉장히 화려하고 취향에 맞아서 맘에 듦\r\n\r\n\r\n2. 공장만 신경써도 됨\r\n: 단점들을 거꾸로 하면 진짜로 \r\n공장 자동화만 신경쓰면 됨\r\n\r\n공장설계만 신경쓰고\r\n가끔씩 탐험만 잠깐 해주면\r\n진짜로 신경쓸 게 거의 없음\r\n\r\n자원도 무제한이라 내가 설계한 대로\r\n계속 두면 공장이 잘 굴러감\r\n\r\n\r\n<총평>\r\n\r\n공장형 게임에서 순수하게 공장설계만 집중하고 싶다면\r\n이 게임은 추천\r\n\r\n외계행성이라는 설정에 맞게 생존도 챙기고, 성장도 챙기고\r\n몬스터 방어나 산소 등 이것저것 자유롭게 현실감 있게\r\n여러가지를 동시에 케어하면서 공장자동화를 하고 싶다면 이 게임은 비추천\r\n\r\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 2416,
+          "created_at": "2026-12-13T17:41:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "막상 제트팩 성능은 너무 구리고",
+                  "start": 670,
+                  "end": 687
+                },
+                {
+                  "text": "집라인은 너무 느림\r\n\r\n이 게임에서의 보상시스템은",
+                  "start": 689,
+                  "end": 717
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "그러다보니 게임에 긴장감은 전혀 없음",
+                  "start": 205,
+                  "end": 225
+                },
+                {
+                  "text": "2. 공장설비도 너무 단순함",
+                  "start": 231,
+                  "end": 246
+                },
+                {
+                  "text": "가끔씩 탐험만 잠깐 해주면\r\n진짜로 신경쓸 게 거의 없음",
+                  "start": 994,
+                  "end": 1025
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "공장 자동화가 너무 쉬움\r\n그래서 초반에는 재밌는데",
+                  "start": 290,
+                  "end": 318
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나로 돌아오는 페이백이 거의 없음",
+                  "start": 387,
+                  "end": 405
+                },
+                {
+                  "text": "나에게 돌아오는 페이백이 전혀 없음",
+                  "start": 602,
+                  "end": 621
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그런데 이거는 크고 웅장하게 건물과 설비가 지어져서",
+                  "start": 865,
+                  "end": 893
+                },
+                {
+                  "text": "그래픽적으로 굉장히 화려하고 취향에 맞아서 맘에 듦",
+                  "start": 895,
+                  "end": 923
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243699386",
+          "text": "너무 어려워",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1567,
+          "created_at": "2026-12-13T15:16:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어려워",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243691170",
+          "text": "공장 만드는 재미가 있는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63737,
+          "created_at": "2026-12-13T12:21:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공장 만드는 재미가 있는 게임",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243652696",
+          "text": "시간 가는 줄 모르고 하는 게임\r\n공장 돌아가는 거 보니까 기쁘고 뿌듯하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2158,
+          "created_at": "2026-12-13T01:46:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공장 돌아가는 거 보니까 기쁘고 뿌듯하다",
+                  "start": 19,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243469856",
+          "text": "요새 노가다콤이 유행이라며 연속 5000공수 조질수 있습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13820,
+          "created_at": "2026-12-10T19:24:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243459104",
+          "text": "솔직히 이거만한 공장겜 없을듯 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24607,
+          "created_at": "2026-12-10T14:56:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243362608",
+          "text": "게임을 하다보면 자꾸 다시시작하고싶어짐 초반을 이렇게하면 나중에 수월해지겠지 이렇게하면 효율적이겠지 하는 생각들때문에 처음으로 돌아가고싶어짐. 때문에 본인은 정작 게임을 하며 한번도 엔딩을 못봄ㅋ \n\n근데 이 게임에서 이런 생각들이 불필요하다고 보진 않음. 효율을 극대화시키고 동선을 최적화하고 미래지향적으로 생각하는건 결국 이 게임의 본질이기 때문에 게임을 즐기는 하나의 방법이라고 봄...\n\n게임을 하시려는 모든분들 하다가 권태기가 찾아올때는 과감하게 잠깐 접는것을 추천드려요. 이런 공장류 게임을 좋아하는 사람은 결국 이 게임으로 돌아오게 되어있습니다. 머리 아파가며 이 게임을 계속 붙잡다가 힘에 부쳐 공장마감을 대충 마무리 하시다가 저처럼 후회하고 리턴을 수백번 고민하시지 말고 과감히 다음을 기약하세요. 앞에서 그런자세는 좋다고 얘기했는데 물론 좋지만 그렇게 놓치는 추억이 담긴 공장들을 보며 아쉬움도 분명 남기때문에 이런말들을 해드리고싶었습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23766,
+          "created_at": "2026-12-09T06:18:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243196598",
+          "text": "전생엔 직장인이었던 내가 이세계에선 공장장?!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1039,
+          "created_at": "2026-12-06T22:07:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243139815",
+          "text": "개꿀잼 갓갓갓겜 컴 사양 안좋으면 하지마셈 테크 늘어날수록 렉 개심해서 암것도 모담 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1966,
+          "created_at": "2026-12-06T03:29:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개꿀잼 갓갓갓겜 컴 사양 안좋으면 하지마셈",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "테크 늘어날수록 렉 개심해서 암것도 모담 ㅋㅋ",
+                  "start": 24,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243111622",
+          "text": "이틀만에 18시간플레이후 남기는 후기...\r\n자동화를 좋아한다면 정말 꼭해보시길",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1102,
+          "created_at": "2026-12-05T19:43:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242863991",
+          "text": "미친 거미야 그만 따라와",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5324,
+          "created_at": "2026-12-02T03:17:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242647547",
+          "text": "공장 게임 대표 중 하나\n정식버전이 되면서 엔딩이 생겼으나 엔딩까지 도달하기 위해서는 처음에는 엄청 긴 시간을 요구할 것이라 되도록이면 끝까지 같이 해줄 수 있는 사람이랑 멀티로 하기를 추천드립니다.\n물론 대부분의 사람은 티어3~4부터 조금씩 떨어져 나가고 최대 5~6쯤에 이미 이 게임에 흥미를 잃어 결국 혼자가 되어있을 가능성이 엄청나기에 (N번째 경험) 엔딩을 보고 싶다면 각오를 단단히 해야할 것입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28485,
+          "created_at": "2026-11-30T03:55:36+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "엔딩까지 도달하기 위해서는 처음에는 엄청 긴 시간을 요구할 것이라 되도록이면 끝까지 같이 해줄 수 있는 사람이랑 멀티로 하기를 추천드립니다.",
+                  "start": 33,
+                  "end": 111
+                },
+                {
+                  "text": "물론 대부분의 사람은 티어3~4부터 조금씩 떨어져 나가고 최대 5~6쯤에 이미 이 게임에 흥미를 잃어 결국 혼자가 되어있을 가능성이 엄청나기에 (N번째 경험) 엔딩을 보고 싶다면 각오를 단단히 해야할 것입니다.",
+                  "start": 112,
+                  "end": 229
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "엔딩까지 도달하기 위해서는 처음에는 엄청 긴 시간을 요구할 것이라 되도록이면 끝까지 같이 해줄 수 있는 사람이랑 멀티로 하기를 추천드립니다.",
+                  "start": 33,
+                  "end": 111
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242582332",
+          "text": "이제까지 해본 스팀게임 전체중 1등\n너무 재밌고 낭만 터집니다(멘탈도 터질수도)\n시간을 갈아 넣어야 하지만 갈아 넣을만큼 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29446,
+          "created_at": "2026-11-29T20:53:22+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "시간을 갈아 넣어야 하지만 갈아 넣을만큼 재밌음",
+                  "start": 45,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242184990",
+          "text": "이 게임 최대의 장애물은 드릅게 큰 기계와 드래곤볼 마냥 흩어져있는 자원...\r\n번외편으로 심심하면 달려오는 멧돼지넘들 으아아아악",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2594,
+          "created_at": "2026-11-27T23:13:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "번외편으로 심심하면 달려오는 멧돼지넘들 으아아아악",
+                  "start": 45,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임 최대의 장애물은 드릅게 큰 기계와 드래곤볼 마냥 흩어져있는 자원...",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241752370",
+          "text": "목표치를 따라가기 쉽게 주고 모험하는 재미 건설하는 재미 둘다있음 \n후반으로 갈수록 자원 요구량과 복잡도가 거의 괴랄한 수준이라서 접었지만 60시간 했으면 아주 재밌게 했음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3790,
+          "created_at": "2026-11-26T01:13:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "목표치를 따라가기 쉽게 주고 모험하는 재미 건설하는 재미 둘다있음",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "목표치를 따라가기 쉽게 주고 모험하는 재미 건설하는 재미 둘다있음",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "후반으로 갈수록 자원 요구량과 복잡도가 거의 괴랄한 수준이라서 접었지만 60시간 했으면 아주 재밌게 했음",
+                  "start": 38,
+                  "end": 96
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "목표치를 따라가기 쉽게 주고 모험하는 재미 건설하는 재미 둘다있음",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241691812",
+          "text": "차원포탈 야잇",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13938,
+          "created_at": "2026-11-25T21:46:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241631094",
+          "text": "끝만 보고 달리기엔 기다릴 시간이 너무 김",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5634,
+          "created_at": "2026-11-25T17:28:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "끝만 보고 달리기엔 기다릴 시간이 너무 김",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241631022",
+          "text": "플레이 시간: 10시간/ 잠수시간:30시간/ 고장나서 고치는시간:30시간",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4552,
+          "created_at": "2026-11-25T17:27:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241615511",
+          "text": "스파게티의 참맛",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16462,
+          "created_at": "2026-11-25T15:50:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241435174",
+          "text": "생산도 하고 싶고, 여행도 하고 싶으면 추천하는 게임입니다.\r\n생산이 너무 빡세지 않아서 가볍게 즐길 수 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31030,
+          "created_at": "2026-11-25T02:38:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "생산이 너무 빡세지 않아서 가볍게 즐길 수 있습니다.",
+                  "start": 35,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241344471",
+          "text": "팩토리 게임의 정석 of 정석",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15521,
+          "created_at": "2026-11-24T23:20:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241311882",
+          "text": "혼자해도 할만하지만 같이할 사람을 간절히 찾게 되는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9664,
+          "created_at": "2026-11-24T22:09:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "혼자해도 할만하지만 같이할 사람을 간절히 찾게 되는 게임",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240994970",
+          "text": "다른 공장 게임들을 해봐도 결국 이것만한게 없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22480,
+          "created_at": "2026-11-24T06:43:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240864703",
+          "text": "자동화 게임을 좋아한다면 이거 만한 작품이 없다\n\n다만 공장을 깔끔하게 짓고 싶어지는 순간 지옥이 시작된다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6200,
+          "created_at": "2026-11-24T01:47:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240845263",
+          "text": "진짜 자동화 게임이나 개그 게임 좋아하면 추천합니다 하지만 노동력이 많이 필요합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26169,
+          "created_at": "2026-11-23T19:13:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "하지만 노동력이 많이 필요합니다",
+                  "start": 29,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240750062",
+          "text": "진행되어 갈수록 팩토리오 보다 훨씬 보기 좋은 공장 스케일\r\n대신 팩토리오 보다 훨씬 공장 짓기 어려움...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1177,
+          "created_at": "2026-11-22T10:38:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "대신 팩토리오 보다 훨씬 공장 짓기 어려움...",
+                  "start": 34,
+                  "end": 60
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진행되어 갈수록 팩토리오 보다 훨씬 보기 좋은 공장 스케일",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240560541",
+          "text": "걍 재밌음 꼭하셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1826,
+          "created_at": "2026-11-19T18:37:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240558571",
+          "text": "다른 공장겜 대비 편의성이 압도적으로 딸려서 상당히 짜증남\r\n\r\n나름의 탐사 요소가 섞여서 색다른 맛이 있긴 했지만 이마저도 대충 만들고 치운 느낌\r\n\r\n깔려고 하면 몇페이지를 채워서 깔 수 있겠지만, 그래도 공장 단지 만들어서 잘 굴러가는걸 3D로 보고있으면 나름 성취감이 있어서 추천은 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14261,
+          "created_at": "2026-11-19T17:38:49+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "나름의 탐사 요소가 섞여서 색다른 맛이 있긴 했지만 이마저도 대충 만들고 치운 느낌",
+                  "start": 36,
+                  "end": 82
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "깔려고 하면 몇페이지를 채워서 깔 수 있겠지만, 그래도 공장 단지 만들어서 잘 굴러가는걸 3D로 보고있으면 나름 성취감이 있어서 추천은 함",
+                  "start": 86,
+                  "end": 163
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다른 공장겜 대비 편의성이 압도적으로 딸려서 상당히 짜증남",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240500207",
+          "text": "엔딩 다보고 골든너트까지 획득함\n내적성에 너무잘맞는 최고의게임\n내가 계획하고 통제하는대로 딱딱 설계대로 되는 그런게임 다만들면 보람이느껴지는게임\n하지만 욕심부려서 너무이쁘고 복잡하게하려다가 엔딩못보고 접는사람이많은게임\n그래서 욕심부리지말고 편하고 쉽게 벨트도 스파게티로 막엉켜도 대충하십쇼 그래야 엔딩까지갑니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41358,
+          "created_at": "2026-11-18T21:38:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내가 계획하고 통제하는대로 딱딱 설계대로 되는 그런게임 다만들면 보람이느껴지는게임",
+                  "start": 35,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240431022",
+          "text": "저는 공장 게임이랑 안 맞나봐요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 219,
+          "created_at": "2026-11-18T00:10:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}
