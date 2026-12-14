@@ -1,8 +1,9 @@
 // 추천 응답을 화면에 보이기 전의 처리. 서버가 준 순위·점수·순서는 바꾸지 않는다(명세 3-1절).
 // FE가 하는 일은 이름 검색(받은 목록 안에서 거름, 명세 245행)과, 순위 있는 게임과 없는 게임을 나눠 보이는 것뿐이다.
 
-import type { RecommendationItem } from '../api/types'
+import type { RecommendationAspect, RecommendationItem } from '../api/types'
 import { ASPECTS, isAspectId } from '../constants/aspects'
+import { MIN_EVALUATED } from '../constants/thresholds'
 import type { Preferences } from './preferences'
 
 /** 검색어를 비교하기 좋게 다듬는다. 앞뒤 공백을 빼고 영문은 소문자로 */
@@ -48,6 +49,20 @@ export function unrankedReason(item: RecommendationItem): string {
   if (zero.length > 0) return '평가 정보를 표시하기 어려운 게임이에요'
   // 명세에 없는 경우(평가가 모두 있는데 순위가 없음). 이유를 지어내지 않는다
   return '점수를 내지 않은 게임이에요'
+}
+
+/**
+ * 순위 있는 추천 카드의 표본 근거 문구(명세 v0.3.2 3-1절: FE가 aspects[].evaluated_count와 10건 기준으로 정한다).
+ * 서버 점수는 평가 10건 미만 요소를 50점 쪽으로 당겨 계산한다(같은 절의 표본 보정). 그 요소가 몇 개인지만 알린다.
+ * 문구는 서현의 제안 그대로, 자리는 v3의 "전체 플레이타임 리뷰 기준" 줄을 대신한다(2026-12-14 서현 결정).
+ * 요소가 없거나 4개가 아니면(명세에 없는 응답) 문구를 만들지 않는다
+ */
+export function sampleBasisLabel(aspects: readonly RecommendationAspect[] | null): string | null {
+  if (aspects === null || aspects.length !== 4) return null
+  const short = aspects.filter((aspect) => aspect.evaluated_count < MIN_EVALUATED).length
+  if (short === 0) return '4개 요소 평가 근거 확보'
+  if (short === aspects.length) return '전체 요소 표본 부족'
+  return '일부 요소 표본 부족'
 }
 
 /** 선호도를 한 줄 글자로 만든다(순서 포함). 더 보기를 펼칠 때의 선호도를 기록하는 데 쓴다 */

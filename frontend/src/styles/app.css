@@ -80,7 +80,8 @@ a.card.withdonut{color:inherit;text-decoration:none}
 /* 3) 요소 카드의 원 그래프 오른쪽: 서버 요약과 태그(시안의 .rsum·.rtags). 태그는 글자일 뿐이라 칩 모양을 주지 않는다 */
 .rsum{display:block;min-width:0;text-align:left}
 .rsumtext{display:block;font-size:16px;font-weight:700;line-height:1.65;color:#e8eef4;word-break:keep-all;overflow-wrap:anywhere}
-.rtags{display:block;margin-top:8px;font-size:13px;line-height:1.8}
+/* 범위를 요소 카드로 좁힌다(ISSUE-080, 2026-12-14). 범위 없이 .rtags만 쓰면 리뷰 카드 머리줄(p.rtags)의 v3 규칙(flex·간격 8px·가운데 정렬, v4.css)까지 덮어 칩이 처지고 붙었다 */
+.rsum .rtags,.csum .rtags{display:block;margin-top:8px;font-size:13px;line-height:1.8}
 /* v4.css에 남아 있는 .rtags span(알약 모양 여백)을 지운다(시안의 .rsum .rtags span과 같음) */
 .rsum .rtags .pos,.rsum .rtags .neg,.csum .rtags .pos,.csum .rtags .neg{display:inline;margin:0 10px 0 0;padding:0;border:0;background:none;white-space:nowrap}
 .rsum .rtags .pos,.csum .rtags .pos{color:#6fcf9f}
