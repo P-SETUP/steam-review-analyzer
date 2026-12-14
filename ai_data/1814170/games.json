@@ -1,0 +1,300 @@
+[
+  {
+    "appid": 1814170,
+    "name": "Lingo",
+    "headline": "기하학적인 추상 공간을 탐험하며 비선형적으로 단어 퍼즐을 풀어 나가는 1인칭 퍼즐 어드벤처",
+    "description": "플레이어는 서로 연결된 거대한 추상 세계를 자유롭게 돌아다니며 수백 개의 단어 퍼즐과 숨겨진 비밀을 파헤쳐요. 키보드로 단어를 입력해 규칙을 유추하고 퍼즐을 풀 때마다 새로운 공간이 점차 펼쳐지는 게임이에요.",
+    "collected_at": 1797220695,
+    "steam_score": {
+      "korean": {
+        "positive": 5,
+        "negative": 1,
+        "total": 6,
+        "desc": "6 user reviews"
+      },
+      "all": {
+        "positive": 806,
+        "negative": 52,
+        "total": 858,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "리뷰에서 조작·전투에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "정답을 떠올렸을 때의 쾌감을 좋게 본 리뷰가 있는 반면, 규칙이 지나치게 추상적이고 난해하거나 정해진 단어만 정답으로 인정되어 억지스럽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#추상적규칙",
+            "#정답제한"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 3
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "리뷰에서 콘텐츠에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 1,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "리뷰에서 그래픽·아트에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "리뷰에서 최적화·버그·서버에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "리뷰에서 UI·편의·안내에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "리뷰에서 가격·과금에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      }
+    ],
+    "stats_sample": {
+      "count": 5,
+      "period_from": 1691762660,
+      "period_to": 1792013090,
+      "window_from": 1671076695,
+      "window_to": 1797220695,
+      "years_used": 4,
+      "population_count": 5,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 0,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": true
+      },
+      "top_playtime": {
+        "count": 1,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": true,
+        "threshold_minutes": 15240
+      },
+      "refunded": {
+        "count": 0,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 6,
+      "invalid_short": 1,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 0,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,417 @@
+[
+  {
+    "appid": 892970,
+    "name": "Valheim",
+    "headline": "노르드 신화 속 사후 세계를 배경으로 한 바이킹 협동 탐험 생존 게임",
+    "description": "타락한 열 번째 세계 '발헤임'에서 바이킹이 되어 다양한 생물군계와 바다를 탐험하며 장주택과 기지를 건설하는 게임이에요. 재료를 모아 무기와 방어구를 제작하고 음식을 요리해 체력과 스태미나를 관리하며 지역 보스 '버림받은 자'들을 쓰러뜨려야 해요. 혼자서도 즐길 수 있지만 최대 10명까지 함께 협동하며 모험을 떠날 수 있어요.",
+    "collected_at": 1797218741,
+    "steam_score": {
+      "korean": {
+        "positive": 7586,
+        "negative": 670,
+        "total": 8256,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 560598,
+        "negative": 38062,
+        "total": 598660,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "패링과 구르기의 손맛 및 타격감을 호평하는 의견도 있지만, 다대일 전투와 까다로운 몬스터·보스 패턴, 긴 선딜레이로 인해 전투가 불합리하다는 불만이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#패링손맛",
+            "#타격감"
+          ],
+          "negative": [
+            "#다대일전투",
+            "#까다로운몬스터"
+          ]
+        },
+        "n": 67,
+        "counts": {
+          "positive": 24,
+          "neutral": 2,
+          "negative": 41,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "자유롭고 정교한 건축 시스템에 대한 호평이 많지만, 광물 포탈 이동 제한과 엄격한 무게 제한, 사망 시 아이템과 숙련도 손실로 인한 불편함을 지적하는 목소리도 팽팽해요.",
+        "tags": {
+          "positive": [
+            "#건축자유도",
+            "#하우징재미"
+          ],
+          "negative": [
+            "#광물포탈제한",
+            "#사망패널티"
+          ]
+        },
+        "n": 66,
+        "counts": {
+          "positive": 31,
+          "neutral": 2,
+          "negative": 33,
+          "info": 11
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "성취감 있는 적절한 도전 수준이라는 의견도 있으나, 새로운 지역으로 넘어갈 때마다 급상승하는 난이도와 혼자 플레이하기 버거운 밸런스를 지적하는 평가가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#성취감",
+            "#난이도조절"
+          ],
+          "negative": [
+            "#솔로플레이고난도",
+            "#급격한난이도상승"
+          ]
+        },
+        "n": 29,
+        "counts": {
+          "positive": 7,
+          "neutral": 1,
+          "negative": 21,
+          "info": 27
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "활과 석궁의 성능을 좋게 본 리뷰가 있지만, 전반적인 무기·장비 밸런스와 후반부 재료 균형이 맞지 않는다는 비판적인 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#장비밸런스",
+            "#후반부균형"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "건설, 파밍, 탐험, 보스전 등 즐길 거리가 방대하고 다회차 플레이와 모드 활용까지 가능해 볼륨이 풍부하다는 긍정적 평가가 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#다양한즐길거리"
+          ],
+          "negative": [
+            "#반복구조",
+            "#편의성부족"
+          ]
+        },
+        "n": 55,
+        "counts": {
+          "positive": 45,
+          "neutral": 1,
+          "negative": 9,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "보스를 처치하며 단계적으로 성장하는 구조에 성취감을 느끼는 의견도 있지만, 과도한 자원 채집 노가다와 느린 진행 템포에 지친다는 불만이 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#단계적성장",
+            "#성취감"
+          ],
+          "negative": [
+            "#자원노가다",
+            "#느린진행속도"
+          ]
+        },
+        "n": 56,
+        "counts": {
+          "positive": 13,
+          "neutral": 3,
+          "negative": 40,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "매번 새롭게 생성되는 광활한 세계와 다채로운 바이옴을 탐험하는 모험감이 매력적이라는 평도 있지만, 지나치게 넓은 맵에서의 긴 이동 시간과 안개지대·늪지대 등의 불편한 지형 설계를 비판하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#탐험의재미",
+            "#자동생성월드"
+          ],
+          "negative": [
+            "#긴이동거리",
+            "#불편한지형설계"
+          ]
+        },
+        "n": 59,
+        "counts": {
+          "positive": 21,
+          "neutral": 3,
+          "negative": 35,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "북유럽 신화 기반의 바이킹 세계관과 분위기, 여정의 몰입감을 호평하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#북유럽신화세계관",
+            "#바이킹분위기"
+          ],
+          "negative": []
+        },
+        "n": 10,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "작은 용량에도 불구하고 풍경과 광원, 북유럽 감성이 잘 어우러진 아트워크가 매력적이라는 평가와 투박한 저사양 점토풍 그래픽이 진입장벽이라는 평가가 엇갈려요.",
+        "tags": {
+          "positive": [
+            "#풍경과광원",
+            "#북유럽감성"
+          ],
+          "negative": [
+            "#투박한그래픽",
+            "#캐릭터외형"
+          ]
+        },
+        "n": 54,
+        "counts": {
+          "positive": 26,
+          "neutral": 5,
+          "negative": 23,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "고즈넉한 배경음악과 웅장한 효과음이 모험과 힐링 분위기를 잘 살려준다는 긍정적 평가가 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#배경음악",
+            "#몰입감있는분위기"
+          ],
+          "negative": []
+        },
+        "n": 14,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "1~2GB대의 매우 적은 용량과 낮은 사양에서도 원활히 구동되는 점을 높이 평가하는 의견이 많지만, 후반부 프레임 저하와 각종 버그·최적화 문제를 지적하는 불만도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#적은용량",
+            "#저사양구동"
+          ],
+          "negative": [
+            "#프레임저하",
+            "#잔버그"
+          ]
+        },
+        "n": 55,
+        "counts": {
+          "positive": 31,
+          "neutral": 3,
+          "negative": 21,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "직관적인 진행과 한글화를 긍정적으로 본 소수 의견 외에는 인벤토리·장비칸 부족과 불친절한 가이드 등 편의성 결여를 지적하는 평가가 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#한글화",
+            "#직관적진행"
+          ],
+          "negative": [
+            "#편의성부족",
+            "#불친절한가이드"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 5,
+          "neutral": 1,
+          "negative": 55,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 역할을 분담해 함께 건축하고 탐험할 때 재미가 배가된다며 멀티플레이를 적극 추천하는 의견이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#협동플레이",
+            "#역할분담"
+          ],
+          "negative": []
+        },
+        "n": 73,
+        "counts": {
+          "positive": 73,
+          "neutral": 0,
+          "negative": 0,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "정식 출시와 꾸준한 개선에 감사를 표하는 의견도 일부 있지만, 느린 업데이트 속도와 오랜 기간 개선되지 않은 편의성 문제를 비판하는 목소리가 훨씬 커요.",
+        "tags": {
+          "positive": [
+            "#정식출시",
+            "#지속적업데이트"
+          ],
+          "negative": [
+            "#느린업데이트",
+            "#미흡한개선"
+          ]
+        },
+        "n": 31,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 25,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "플레이 타임과 볼륨 대비 가성비가 뛰어나다는 의견과 정식 출시 후 인상된 정가보다는 할인가에 구매할 만하다는 의견이 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#긴플레이타임"
+          ],
+          "negative": [
+            "#가격인상",
+            "#정가부담"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 9,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765803986,
+      "period_to": 1797159509,
+      "window_from": 1765682741,
+      "window_to": 1797218741,
+      "years_used": 1,
+      "population_count": 785,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 2,
+        "short": false,
+        "threshold_minutes": 50100
+      },
+      "refunded": {
+        "count": 29,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 6,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 8255,
+      "invalid_short": 2017,
+      "invalid_spam": 16,
+      "kept_short_with_keyword": 37,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

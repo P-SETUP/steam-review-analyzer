@@ -1,0 +1,377 @@
+[
+  {
+    "appid": 949230,
+    "name": "Cities: Skylines II",
+    "headline": "빈 지도에서 시작해 심층 시뮬레이션과 경제 시스템을 다루며 거대한 도시를 건설하는 시뮬레이션 게임",
+    "description": "플레이어는 도로, 배관, 전력 같은 기본 인프라부터 주거지와 산업 구역을 계획해 나만의 대도시를 세워 나가요. 낮과 밤, 계절과 날씨의 변화 속에서 시민들의 일상을 관리하며 도시가 성장할수록 늘어나는 교통 혼잡이나 범죄 같은 문제를 해결해야 해요. 세밀한 맞춤 설정과 현실적인 경제 모델을 바탕으로 내린 모든 결정이 도시 전반에 파급 효과를 일으키는 시스템을 갖추고 있어요.",
+    "collected_at": 1797220530,
+    "steam_score": {
+      "korean": {
+        "positive": 1190,
+        "negative": 863,
+        "total": 2053,
+        "desc": "Mixed"
+      },
+      "all": {
+        "positive": 54573,
+        "negative": 42882,
+        "total": 97455,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "전작에 비해 조작감이 불편하고 지형 평탄화나 도로 및 땅의 높이·각도를 수치에 맞춰 조절하기 까다롭다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#지형평탄화",
+            "#높이각도조절"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 6,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "원하는 구조대로 도시를 세세하게 꾸미고 현실적인 수요와 공급을 설계하는 재미를 좋아하는 반응도 있지만, 비보호 좌회전·신호 체계 미흡과 시민·차량 AI의 무단횡단 및 교통체증으로 스트레스를 받는다는 불만이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#도시커스터마이징",
+            "#현실적시뮬레이션"
+          ],
+          "negative": [
+            "#교통체증",
+            "#차량시민AI"
+          ]
+        },
+        "n": 76,
+        "counts": {
+          "positive": 18,
+          "neutral": 6,
+          "negative": 52,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "전작보다 어려워져 재미있다는 평도 있지만, 초반 적자만 넘기면 경영이나 범죄율 관리 난이도가 너무 쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#쉬운경영난이도"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 3,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "전작 DLC 요소가 기본으로 포함되고 모드로 자유도가 높아졌다는 긍정적인 시선도 있으나, 에셋과 건물 종류, 모드 자유도가 전작에 비해 크게 부족하다는 아쉬움이 훨씬 커요.",
+        "tags": {
+          "positive": [
+            "#바닐라콘텐츠",
+            "#모드지원"
+          ],
+          "negative": [
+            "#에셋부족",
+            "#창작마당부재"
+          ]
+        },
+        "n": 45,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 33,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "시뮬레이션과 건설 진행 속도가 너무 느리고 마일스톤 레벨업으로 시설 해금을 강제하며 후반 보상이 부족하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#느린시뮬레이션속도",
+            "#마일스톤해금"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 7,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "모드로 한국 맵처럼 자유롭게 꾸밀 수 있다는 긍정적 시각과 함께 맵 타일 크기가 너무 좁아 확장이 답답하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "일부 텍스처 표현이나 건축 연출에 대한 아쉬움도 있지만, 전작보다 훨씬 현실적이고 디테일해진 건물 디자인과 살아있는 도시 풍경의 그래픽을 호평하는 반응이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#현실적그래픽",
+            "#건물디테일"
+          ],
+          "negative": [
+            "#텍스처품질",
+            "#건축연출"
+          ]
+        },
+        "n": 36,
+        "counts": {
+          "positive": 31,
+          "neutral": 1,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "패치를 거치며 사양 대비 실행이 안정화되었다는 일부 반응도 있으나, 심각한 최적화 문제와 인구 증가 시 급격한 프레임 드랍, 잦은 강제 종료 및 각종 버그에 대한 불만이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#최적화개선",
+            "#패치안정화"
+          ],
+          "negative": [
+            "#프레임드랍",
+            "#잦은강제종료"
+          ]
+        },
+        "n": 300,
+        "counts": {
+          "positive": 27,
+          "neutral": 6,
+          "negative": 267,
+          "info": 26
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "도로 건설 툴과 전작 모드 기능의 본편 편입으로 편의성이 좋아졌다는 평과, 패러독스 자체 모드 시스템의 불편함·자동저장 기본 비활성화·불친절한 튜토리얼을 지적하는 평이 비슷하게 맞서요.",
+        "tags": {
+          "positive": [
+            "#도로건설툴",
+            "#편의기능편입"
+          ],
+          "negative": [
+            "#패러독스모드불편",
+            "#불친절한튜토리얼"
+          ]
+        },
+        "n": 42,
+        "counts": {
+          "positive": 19,
+          "neutral": 1,
+          "negative": 22,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "개발사 교체 이후 잦은 패치로 개선되고 있다는 긍정적 반응도 있지만, 미완성 상태의 출시와 느린 업데이트 및 버그 방치 등 개발사의 운영 행보를 비판하는 목소리가 훨씬 커요.",
+        "tags": {
+          "positive": [
+            "#개발사교체",
+            "#꾸준한패치"
+          ],
+          "negative": [
+            "#느린업데이트",
+            "#미완성출시"
+          ]
+        },
+        "n": 67,
+        "counts": {
+          "positive": 15,
+          "neutral": 1,
+          "negative": 51,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "전작 일부 DLC의 무료화와 플레이 재미 덕분에 돈이 아깝지 않다는 의견도 있으나, 게임 완성도에 비해 정가가 너무 비싸고 콘텐츠를 DLC로 쪼개 판다는 불만이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#전작DLC무료화",
+            "#가격대비만족"
+          ],
+          "negative": [
+            "#높은정가",
+            "#DLC쪼개팔기"
+          ]
+        },
+        "n": 25,
+        "counts": {
+          "positive": 5,
+          "neutral": 2,
+          "negative": 18,
+          "info": 0
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1734256220,
+      "period_to": 1797152618,
+      "window_from": 1734148530,
+      "window_to": 1797220530,
+      "years_used": 2,
+      "population_count": 608,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 16,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 4,
+        "short": true,
+        "threshold_minutes": 69300
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 4,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 2052,
+      "invalid_short": 300,
+      "invalid_spam": 2,
+      "kept_short_with_keyword": 22,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

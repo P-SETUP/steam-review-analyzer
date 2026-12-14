@@ -1,0 +1,404 @@
+[
+  {
+    "appid": 275850,
+    "name": "No Man's Sky",
+    "headline": "무한한 은하계를 누비며 미지의 행성을 탐험하고 생존하는 SF 액션 어드벤처 게임",
+    "description": "로딩 없이 우주 공간과 수많은 행성 지표면을 오가며 지금까지 보지 못한 장소와 생명체를 발견하는 게임이에요. 싸움꾼이나 현상금 사냥꾼, 상인, 탐험가 등 원하는 방식을 선택해 자신만의 항해를 이어갈 수 있어요. 자원을 모아 거래하거나 함선과 무기, 슈트를 업그레이드하며 극한의 환경과 해적의 위협 속에서 살아남아요.",
+    "collected_at": 1797220378,
+    "steam_score": {
+      "korean": {
+        "positive": 2437,
+        "negative": 744,
+        "total": 3181,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 370201,
+        "negative": 62278,
+        "total": 432479,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "함선 조종이 재미있다는 의견도 있으나, 이질적인 비행 조작감과 어지럼증을 유발하는 카메라 무빙, 단조롭고 부실한 지상·우주 전투 시스템을 아쉬워하는 리뷰가 많아요.",
+        "tags": {
+          "positive": [
+            "#함선조종"
+          ],
+          "negative": [
+            "#비행조작감",
+            "#단조로운전투"
+          ]
+        },
+        "n": 26,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 21,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "높은 자유도와 샌드박스식 건축·탐험을 즐기는 반응도 있지만, 명확한 목표 없이 깊이가 얕고 복잡한 시스템을 아쉽게 보는 평가가 다수예요.",
+        "tags": {
+          "positive": [
+            "#높은자유도",
+            "#샌드박스탐험"
+          ],
+          "negative": [
+            "#얕은깊이",
+            "#복잡한시스템"
+          ]
+        },
+        "n": 36,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 28,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "항목별로 난이도를 세부 조절할 수 있어 부담 없이 즐길 수 있다는 긍정적인 평가가 주를 이루며, 일부 진행이 막히거나 지나치게 쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#난이도세부조절"
+          ],
+          "negative": []
+        },
+        "n": 10,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 3,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "행성 탐험과 기지 건설, 함선 제작 등 즐길 거리가 방대하다는 호평이 많지만, 반복적인 플레이와 깊이 부족을 지적하는 의견도 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#방대한콘텐츠",
+            "#함선제작"
+          ],
+          "negative": [
+            "#반복플레이",
+            "#깊이부족"
+          ]
+        },
+        "n": 133,
+        "counts": {
+          "positive": 86,
+          "neutral": 15,
+          "negative": 32,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "자원을 모아 함선과 장비를 맞추는 파밍의 보람을 느끼는 유저도 있으나, 과도한 자원 수집 노가다와 루즈한 진행 속도를 답답해하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#장비파밍"
+          ],
+          "negative": [
+            "#자원노가다",
+            "#루즈한진행"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 28,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "광활한 우주를 여행하며 다양한 행성을 누비는 경험에 대한 만족도가 높지만, 행성 환경과 생물이 비슷하게 반복된다는 아쉬움도 제기돼요.",
+        "tags": {
+          "positive": [
+            "#광활한우주",
+            "#행성탐험"
+          ],
+          "negative": [
+            "#행성복붙"
+          ]
+        },
+        "n": 97,
+        "counts": {
+          "positive": 74,
+          "neutral": 4,
+          "negative": 19,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "철학적인 주제를 흥미롭게 본 시각도 있으나, 난해한 설명과 몰입감 떨어지는 스토리텔링을 아쉽게 여기는 평가가 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#철학적주제"
+          ],
+          "negative": [
+            "#난해한스토리",
+            "#몰입감부족"
+          ]
+        },
+        "n": 21,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 16,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "우주와 행성의 색감, 독특한 함선 디자인 등 아름다운 배경 그래픽을 칭찬하는 의견이 많으며, 일부 광원 눈부심이나 크리처 외형에 대한 불호도 있어요.",
+        "tags": {
+          "positive": [
+            "#배경그래픽",
+            "#함선디자인"
+          ],
+          "negative": [
+            "#눈부신광원",
+            "#크리처디자인"
+          ]
+        },
+        "n": 21,
+        "counts": {
+          "positive": 12,
+          "neutral": 2,
+          "negative": 7,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "우주의 고요하고 신비로운 분위기를 살린 OST와 사운드를 좋게 본 리뷰가 있으며, 탐험 중 긴장감이 부족하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#우주분위기OST"
+          ],
+          "negative": []
+        },
+        "n": 6,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "쾌적한 프레임과 최적화를 긍정적으로 본 사례도 있지만, 진행을 방해하는 잦은 버그와 강제 종료 오류를 겪었다는 불만이 크게 앞서요.",
+        "tags": {
+          "positive": [
+            "#쾌적한최적화"
+          ],
+          "negative": [
+            "#잦은버그",
+            "#강제종료"
+          ]
+        },
+        "n": 65,
+        "counts": {
+          "positive": 11,
+          "neutral": 0,
+          "negative": 54,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "한글화와 편의 기능을 좋게 평가하는 반응도 있으나, 직관성이 떨어지는 UI와 불친절한 퀘스트·조합법 안내로 초반 적응이 어렵다는 지적이 많아요.",
+        "tags": {
+          "positive": [
+            "#편의기능"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#불편한UI"
+          ]
+        },
+        "n": 48,
+        "counts": {
+          "positive": 7,
+          "neutral": 2,
+          "negative": 39,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "함께 우주를 여행하거나 아노말리에서 유저들과 교류하는 재미를 느낀 반응과, 파티 플레이의 상호작용 부족이나 일부 유저의 방해를 아쉬워하는 평가가 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#유저교류",
+            "#협동탐험"
+          ],
+          "negative": [
+            "#상호작용부족",
+            "#강제나눔부담"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 14,
+          "neutral": 0,
+          "negative": 18,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "출시 이후 수년간 별도 유료 DLC 없이 대규모 무료 업데이트를 이어온 개발사의 꾸준한 사후지원에 대한 찬사가 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#무료대규모업데이트",
+            "#꾸준한사후지원"
+          ],
+          "negative": [
+            "#개선부족"
+          ]
+        },
+        "n": 90,
+        "counts": {
+          "positive": 82,
+          "neutral": 2,
+          "negative": 6,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "할인 시 가성비가 뛰어나고 별도 유료 DLC가 없어 정가 이상의 가치를 한다는 호평이 많으며, 일부 비싸거나 돈이 아깝다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#할인가성비",
+            "#유료DLC없음"
+          ],
+          "negative": [
+            "#높은정가"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 18,
+          "neutral": 2,
+          "negative": 7,
+          "info": 8
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1706967040,
+      "period_to": 1797159913,
+      "window_from": 1702612378,
+      "window_to": 1797220378,
+      "years_used": 3,
+      "population_count": 915,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 26,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 11,
+        "short": true,
+        "threshold_minutes": 47880
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 7,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 2405,
+      "invalid_short": 436,
+      "invalid_spam": 1,
+      "kept_short_with_keyword": 15,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

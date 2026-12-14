@@ -1,0 +1,407 @@
+[
+  {
+    "appid": 1938090,
+    "name": "콜 오브 듀티®",
+    "headline": "모던 워페어 4, 블랙 옵스 7, 워존 등을 통합해 즐길 수 있는 액션 슈팅 게임",
+    "description": "콜 오브 듀티®는 모던 워페어 4, 블랙 옵스 7, 그리고 무료 배틀 로얄 및 리서전스 전장인 워존 등을 지원하는 게임이에요. 플레이어는 각 타이틀의 캠페인과 멀티플레이를 넘나들며 끝없는 전쟁을 경험하게 돼요. 게임 내 화폐인 콜 오브 듀티® 포인트(CP)를 사용해 여러 시리즈의 새로운 게임 콘텐츠를 구매할 수 있어요.",
+    "collected_at": 1797217215,
+    "steam_score": {
+      "korean": {
+        "positive": 4677,
+        "negative": 3262,
+        "total": 7939,
+        "desc": "Mixed"
+      },
+      "all": {
+        "positive": 483214,
+        "negative": 337348,
+        "total": 820562,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "시원시원한 사격과 타격감, 빠른 템포의 전투는 호평받지만, 답답한 아군 AI와 장갑판 플레이 강요, 느린 조준 이동 속도와 과도한 패드 보정에 대해서는 아쉽다는 평가가 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#타격감",
+            "#근접전투"
+          ],
+          "negative": [
+            "#아군AI",
+            "#장갑판시스템"
+          ]
+        },
+        "n": 42,
+        "counts": {
+          "positive": 18,
+          "neutral": 3,
+          "negative": 21,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "자율적인 파밍과 PvE·PvP 선택에 대한 긍정적인 반응도 있지만, 주로 DMZ의 사망 시 장비 상실 압박과 불합리한 구출 비용, PvPvE 강제 등에 불만이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#장비상실압박",
+            "#PvPvE강제"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 15,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "장갑판이 없을 때 급격히 높아지는 체감 난이도와 까다로운 QTE, 지나치게 강한 적 공세 때문에 어렵다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#장갑판부재",
+            "#QTE난이도"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 5,
+          "info": 11
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "멀티플레이에서 지나치게 강력한 패드 에임 보정과 일부 한 방 무기의 편중된 성능 때문에 키보드·마우스 유저가 불리하다는 불만이 집중돼요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#패드에임보정",
+            "#총기밸런스"
+          ]
+        },
+        "n": 26,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 26,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "한국군 파트를 비롯한 싱글 캠페인의 완성도와 재미에 호평이 압도적으로 많지만, 짧은 플레이 타임과 멀티플레이·DMZ의 완성도에 대해서는 아쉬워하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#싱글캠페인",
+            "#한국전쟁파트"
+          ],
+          "negative": [
+            "#짧은플레이타임",
+            "#멀티완성도"
+          ]
+        },
+        "n": 126,
+        "counts": {
+          "positive": 99,
+          "neutral": 5,
+          "negative": 22,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "빠른 장비 해금과 파밍의 재미를 긍정적으로 보는 의견도 있으나, DMZ에서 사망 시 지나치게 높은 오퍼레이터 복구 비용과 모딩 비용으로 인한 반복적인 파밍 부담을 지적하는 목소리가 더 커요.",
+        "tags": {
+          "positive": [
+            "#파밍재미"
+          ],
+          "negative": [
+            "#오퍼레이터복구비용",
+            "#노가다부담"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "한국 배경의 디테일한 표현과 탐색의 재미를 좋게 본 리뷰가 있는 반면, 멀티플레이의 좁은 맵 구조와 피아식별이 어려운 맵 디자인을 비판하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#맵디자인"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "한국을 배경으로 한 몰입감 높은 시나리오와 현장감 있는 묘사가 큰 호평을 받지만, 기존 시리즈 캐릭터인 프라이스 파트의 개연성 부족과 급작스러운 전개에 대한 비판도 함께 존재해요.",
+        "tags": {
+          "positive": [
+            "#한국배경",
+            "#시나리오몰입감"
+          ],
+          "negative": [
+            "#프라이스파트",
+            "#개연성부족"
+          ]
+        },
+        "n": 93,
+        "counts": {
+          "positive": 58,
+          "neutral": 5,
+          "negative": 30,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "편의점이나 경찰차 등 한국 배경을 사실적으로 구현한 고증과 전반적인 그래픽 품질에 대해 긍정적인 평가가 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#한국배경고증",
+            "#그래픽품질"
+          ],
+          "negative": [
+            "#모션아쉬움"
+          ]
+        },
+        "n": 20,
+        "counts": {
+          "positive": 16,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "자연스러운 한국어 더빙과 북한군 사투리 묘사, 도입부 BGM 등이 몰입감을 높여준다는 호평과 사운드 밸런스 불균형 및 일부 성우 연기의 이질감을 지적하는 아쉬움이 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#한국어더빙",
+            "#배경음악"
+          ],
+          "negative": [
+            "#사운드밸런스",
+            "#대사자막불일치"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "쾌적한 프레임과 로딩을 칭찬하는 일부 의견도 있지만, 진행 불가 버그와 잦은 크래시, 보안 부팅 및 펌웨어 실행 오류, 탄 씹힘 현상 등 안정성 문제에 대한 불만이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#프레임최적화"
+          ],
+          "negative": [
+            "#진행불가버그",
+            "#실행오류"
+          ]
+        },
+        "n": 88,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 81,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "몰입감을 높이는 한국어 지원에 대한 긍정적 반응이 일부 있으나, 난잡한 통합 런처 구조와 어려운 피아식별, 스킵이 불가능하거나 오작동하는 컷신 조작 등에 대한 불편 호소가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#한국어지원"
+          ],
+          "negative": [
+            "#통합런처불편",
+            "#피아식별난해"
+          ]
+        },
+        "n": 28,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 25,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "빠른 템포의 멀티플레이와 협동 플레이 자체를 즐기는 유저도 있지만, 다수의 핵 유저와 DMZ 탈출구 캠퍼, 불합리한 매칭 시스템으로 인한 피로감을 호소하는 리뷰가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#멀티플레이재미"
+          ],
+          "negative": [
+            "#핵유저",
+            "#탈출구캠퍼"
+          ]
+        },
+        "n": 45,
+        "counts": {
+          "positive": 7,
+          "neutral": 3,
+          "negative": 35,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "PvE 모드 추가를 반기는 의견도 있으나, 핵과 버그 방치, 소통 없는 밸런스 패치, 잦은 업데이트로 인한 접속 불편 등 운영 전반에 대한 부정적 평가가 지배적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#핵버그방치",
+            "#소통부족"
+          ]
+        },
+        "n": 19,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 18,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "몰입도 높은 캠페인만으로도 가격 값을 한다는 호평과, 짧은 싱글 플레이 타임에 비해 정가가 너무 비싸 할인을 기다려야 한다는 아쉬움이 팽팽하게 맞서요.",
+        "tags": {
+          "positive": [
+            "#캠페인돈값"
+          ],
+          "negative": [
+            "#짧은플탐대비가격",
+            "#할인추천"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 26,
+          "neutral": 1,
+          "negative": 34,
+          "info": 3
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765788199,
+      "period_to": 1797189351,
+      "window_from": 1765681215,
+      "window_to": 1797217215,
+      "years_used": 1,
+      "population_count": 2280,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 4,
+        "short": false,
+        "threshold_minutes": 76980
+      },
+      "refunded": {
+        "count": 26,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 5,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 7939,
+      "invalid_short": 1773,
+      "invalid_spam": 15,
+      "kept_short_with_keyword": 71,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
