@@ -1,0 +1,397 @@
+[
+  {
+    "appid": 3764200,
+    "name": "BIOHAZARD requiem",
+    "headline": "FBI 분석관 그레이스와 DSO 요원 레온의 시점에서 라쿤 시티 사건의 진실에 맞서는 서바이벌 호러 액션 어드벤처 게임",
+    "description": "폐허가 된 호텔과 재앙의 도시 라쿤 시티를 배경으로 연쇄 변사체 사건을 조사하는 게임이에요. 추리와 분석에 능한 그레이스와 초인적인 신체 능력을 지닌 레온을 번갈아 플레이하며 전투와 탐색, 퍼즐, 자원 관리를 수행해요. 1인칭과 3인칭 시점을 자유롭게 오가며 각기 다른 스타일의 공포와 액션을 체험할 수 있어요.",
+    "collected_at": 1797185067,
+    "steam_score": {
+      "korean": {
+        "positive": 3127,
+        "negative": 100,
+        "total": 3227,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 200974,
+        "negative": 7951,
+        "total": 208925,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "레온 파트의 시원한 총기·도끼 액션과 패링·처형 연출을 호평하는 의견이 많지만, 그레이스의 느린 이동 속도와 일부 보스전·체술 활용에는 아쉬움을 표해요.",
+        "tags": {
+          "positive": [
+            "#레온액션",
+            "#패링처형"
+          ],
+          "negative": [
+            "#느린달리기",
+            "#아쉬운보스전"
+          ]
+        },
+        "n": 142,
+        "counts": {
+          "positive": 113,
+          "neutral": 6,
+          "negative": 23,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "그레이스의 공포와 레온의 액션을 번갈아 배치한 구성과 고전적인 퍼즐·자원 관리 방식을 높게 평가하지만, 제한된 인벤토리와 반복적인 열쇠·부품 찾기 기믹은 답답하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#공포액션교차",
+            "#고전퍼즐"
+          ],
+          "negative": [
+            "#인벤토리압박",
+            "#반복적인수집"
+          ]
+        },
+        "n": 59,
+        "counts": {
+          "positive": 44,
+          "neutral": 1,
+          "negative": 14,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "전반적으로 긴장감을 유지하면서도 무리 없이 클리어할 수 있는 적당한 퍼즐과 전투 난이도라는 의견이 주를 이루며, 일부 후반 구간의 높은 피격 피해와 물량 배치가 까다롭다는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도",
+            "#도전과제수월"
+          ],
+          "negative": [
+            "#후반물량압박"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 3,
+          "info": 16
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "두 주인공의 상반된 플레이와 알찬 초회차 구성에 만족하는 평가와, 짧은 플레이타임과 다회차·부가 모드의 부재를 아쉬워하는 의견이 팽팽하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#알찬초회차",
+            "#팬서비스요소"
+          ],
+          "negative": [
+            "#짧은플레이타임",
+            "#다회차부족"
+          ]
+        },
+        "n": 84,
+        "counts": {
+          "positive": 34,
+          "neutral": 6,
+          "negative": 44,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "공포로 긴장을 조이다 액션으로 해소하는 두 파트의 완급 조절을 좋게 보는 시각이 많으나, 구간별 분량 편차나 회차 계승 요소가 부족해 흐름이 끊긴다는 지적도 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#완급조절",
+            "#파트교차시너지"
+          ],
+          "negative": [
+            "#분량불균형",
+            "#회차초기화"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 16,
+          "neutral": 0,
+          "negative": 11,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "폐허가 된 라쿤 시티 경찰서 등 전작의 추억을 자극하는 공간 연출은 반갑지만, 복잡하게 꼬인 동선과 길찾기, 텅 빈 듯한 중반부 맵 구성은 아쉽다는 반응이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#라쿤시티재현",
+            "#레벨디자인"
+          ],
+          "negative": [
+            "#복잡한길찾기",
+            "#허전한맵구성"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 15,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "전작의 오마주와 캐릭터들을 엮어낸 라쿤 시티 서사에 몰입했다는 호평이 우세하지만, 개연성이 떨어지는 후반부 전개와 일부 인물의 행동에는 아쉬움을 나타내요.",
+        "tags": {
+          "positive": [
+            "#전작오마주",
+            "#라쿤시티서사"
+          ],
+          "negative": [
+            "#개연성부족",
+            "#후반부전개"
+          ]
+        },
+        "n": 118,
+        "counts": {
+          "positive": 79,
+          "neutral": 10,
+          "negative": 29,
+          "info": 14
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "패스 트레이싱을 활용한 사실적인 그래픽과 기괴한 몬스터 디자인, 캐릭터 외형에 대한 만족도가 매우 높아요.",
+        "tags": {
+          "positive": [
+            "#패스트레이싱",
+            "#캐릭터비주얼"
+          ],
+          "negative": []
+        },
+        "n": 91,
+        "counts": {
+          "positive": 84,
+          "neutral": 4,
+          "negative": 3,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "1인칭 시점과 어우러진 음향 효과와 그레이스 파트의 압도적인 공포 분위기를 극찬하는 반응이 대다수이며, 공포감이 기대보다 약하거나 일부 배경음악이 아쉽다는 소수 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#공포분위기",
+            "#사운드연출"
+          ],
+          "negative": [
+            "#공포감부족",
+            "#배경음악"
+          ]
+        },
+        "n": 128,
+        "counts": {
+          "positive": 118,
+          "neutral": 1,
+          "negative": 9,
+          "info": 16
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "고해상도와 레이 트레이싱 환경에서도 쾌적하게 구동되는 최적화를 호평하는 리뷰가 많지만, 특정 구간 프레임 드랍과 프리징·튕김 버그를 겪었다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#준수한최적화",
+            "#프레임방어"
+          ],
+          "negative": [
+            "#프레임드랍",
+            "#튕김버그"
+          ]
+        },
+        "n": 53,
+        "counts": {
+          "positive": 32,
+          "neutral": 1,
+          "negative": 20,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "1인칭과 3인칭 시점을 자유롭게 전환할 수 있는 편의성과 문서 열람 개선에 만족하는 반응과, 좁은 기본 시야각(FOV) 조절 불가와 불친절한 길 안내·세이브 구조를 불편해하는 의견이 비슷하게 갈려요.",
+        "tags": {
+          "positive": [
+            "#시점자유전환",
+            "#퍼즐편의성"
+          ],
+          "negative": [
+            "#FOV조절불가",
+            "#불친절한안내"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 11,
+          "neutral": 0,
+          "negative": 12,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "높은 그래픽과 게임성 덕분에 정가를 주고 구매해도 돈이 아깝지 않다는 긍정적 평가가 압도적으로 많으며, 분량 대비 가격이 다소 비싸 할인을 권하는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#정가가치충분",
+            "#풀프라이스만족"
+          ],
+          "negative": [
+            "#분량대비가격"
+          ]
+        },
+        "n": 52,
+        "counts": {
+          "positive": 41,
+          "neutral": 2,
+          "negative": 9,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1772172618,
+      "period_to": 1797136309,
+      "window_from": 1765649067,
+      "window_to": 1797185067,
+      "years_used": 1,
+      "population_count": 2741,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 28,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": true,
+        "threshold_minutes": 5760
+      },
+      "refunded": {
+        "count": 11,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 3227,
+      "invalid_short": 485,
+      "invalid_spam": 1,
+      "kept_short_with_keyword": 7,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

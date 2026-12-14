@@ -1,0 +1,383 @@
+[
+  {
+    "appid": 2668510,
+    "name": "Red Dead Redemption",
+    "headline": "전직 무법자 존 마스턴이 옛 갱단 일원들을 추적하는 서부 시대 배경의 싱글 플레이 액션 게임",
+    "description": "악명 높은 반 더 린드 갱단의 마지막 남은 일원들을 쫓아 서부를 누비는 존 마스턴의 이야기를 다루는 게임이에요. 본편과 좀비 호러 스토리인 언데드 나이트메어를 모두 싱글 플레이로 즐길 수 있어요. 4K 해상도와 HDR 조명, 울트라와이드 모니터 지원 등 PC 환경에 맞춘 화면 및 품질 설정 기능을 제공해요.",
+    "collected_at": 1797184077,
+    "steam_score": {
+      "korean": {
+        "positive": 281,
+        "negative": 48,
+        "total": 329,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 21637,
+        "negative": 1751,
+        "total": 23388,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "총기 타격감과 데드아이 사격을 호평하는 의견도 있지만, 말 조종이나 질주 연타 등 구식 조작감이 불편하다는 아쉬움이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#총기타격감",
+            "#데드아이"
+          ],
+          "negative": [
+            "#말조작감",
+            "#구식조작"
+          ]
+        },
+        "n": 42,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 33,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "번거로운 관리 요소가 줄어들어 단순하게 즐길 수 있다는 점은 좋지만, 정해진 방식대로만 진행해야 하는 강제적인 퀘스트 방식과 상호작용 부족은 아쉽다는 반응이 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#단순한시스템"
+          ],
+          "negative": [
+            "#퀘스트강제성",
+            "#상호작용부족"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 2
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "서부 감성의 미션과 완성도 높은 언데드 나이트메어 DLC를 재미있게 즐겼다는 평가가 많지만, 퀘스트가 단조롭고 서브 즐길 거리가 부족하다는 의견도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#언데드나이트메어",
+            "#서부미션"
+          ],
+          "negative": [
+            "#단조로운퀘스트",
+            "#즐길거리부족"
+          ]
+        },
+        "n": 26,
+        "counts": {
+          "positive": 14,
+          "neutral": 1,
+          "negative": 11,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "전작보다 스토리가 빠르고 시원하게 진행되어 좋다는 의견과 랭크 상승이나 시간대 대기 과정이 번거롭다는 의견이 모두 있어요.",
+        "tags": {
+          "positive": [
+            "#빠른진행감"
+          ],
+          "negative": []
+        },
+        "n": 5,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 2,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "서부 자연 경관의 해방감을 좋게 본 리뷰도 있지만, 넓은 맵에 비해 상호작용이 적고 텅 빈 느낌이 들어 지루하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#텅빈오픈월드"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 6,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "반 더 린드 갱단의 결말을 다루는 서사와 여운 깊은 엔딩, 매력적인 주인공을 극찬하는 반응이 대다수지만, 일부는 초중반 전개가 지루하고 인물 행동의 개연성이 부족하다고 느껴요.",
+        "tags": {
+          "positive": [
+            "#여운깊은엔딩",
+            "#존마스턴"
+          ],
+          "negative": [
+            "#지루한중반부",
+            "#개연성부족"
+          ]
+        },
+        "n": 87,
+        "counts": {
+          "positive": 66,
+          "neutral": 8,
+          "negative": 13,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "고해상도 지원으로 배경과 비주얼이 볼만하다는 평도 있지만, 옛날 게임을 그대로 옮겨 텍스처와 모션이 투박하고 낡아 보인다는 아쉬움이 더 커요.",
+        "tags": {
+          "positive": [
+            "#고해상도지원"
+          ],
+          "negative": [
+            "#구식그래픽",
+            "#어색한모션"
+          ]
+        },
+        "n": 57,
+        "counts": {
+          "positive": 19,
+          "neutral": 7,
+          "negative": 31,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "서부 시대 특유의 차갑고 낭만적인 분위기와 성우 연기를 높이 사는 반응이 주를 이루며, 사운드가 다소 낡았다고 느끼는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#서부시대분위기",
+            "#성우연기"
+          ],
+          "negative": []
+        },
+        "n": 14,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "낮은 사양과 적은 용량으로도 쾌적하게 돌아간다는 점은 긍정적이지만, 게임 튕김이나 런처 오류, 각종 진행 버그가 잦다는 불만이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양최적화",
+            "#적은용량"
+          ],
+          "negative": [
+            "#잦은튕김",
+            "#진행버그"
+          ]
+        },
+        "n": 28,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 17,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "드디어 공식 한국어로 플레이할 수 있게 된 점은 크게 반기지만, 투박한 인터페이스와 폰트 깨짐, 스페인어 미번역 같은 현지화 완성도는 아쉽다는 평가가 팽팽해요.",
+        "tags": {
+          "positive": [
+            "#공식한국어화"
+          ],
+          "negative": [
+            "#불편한UI",
+            "#번역완성도"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 14,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "단순 PC 이식에 그치고 별다른 개선점이나 사후 지원 노력이 보이지 않는다는 부정적인 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#단순이식"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "오래된 게임을 리메이크 없이 단순 이식했음에도 정가가 지나치게 비싸 할인할 때 구매해야 한다는 비판이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#할인가추천"
+          ],
+          "negative": [
+            "#비싼정가",
+            "#단순포팅가격"
+          ]
+        },
+        "n": 108,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 104,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 281,
+      "period_from": 1730212410,
+      "period_to": 1797159195,
+      "window_from": 1702576077,
+      "window_to": 1797184077,
+      "years_used": 3,
+      "population_count": 281,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 2,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": true,
+        "threshold_minutes": 9720
+      },
+      "refunded": {
+        "count": 7,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 329,
+      "invalid_short": 48,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 2,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

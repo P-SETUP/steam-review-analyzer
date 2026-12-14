@@ -1,0 +1,468 @@
+[
+  {
+    "recommendationid": "220045736",
+    "appid": 333640,
+    "review": "일단 구매 한글화좀 ㅠㅠ",
+    "voted_up": true,
+    "timestamp_created": 1772856881,
+    "timestamp_updated": 1772856881,
+    "author_playtime_at_review": 16,
+    "author_playtime_forever": 637,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 176,
+    "author_num_reviews": 1,
+    "votes_up": 2,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.5045045018196106,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "일단 구매 한글화좀 ㅠㅠ"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "213018970",
+    "appid": 333640,
+    "review": "한국어 지원 좀 해줘요ㅠㅠ",
+    "voted_up": true,
+    "timestamp_created": 1765414755,
+    "timestamp_updated": 1765414755,
+    "author_playtime_at_review": 61,
+    "author_playtime_forever": 134,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 15,
+    "votes_up": 24,
+    "votes_funny": 2,
+    "comment_count": 0,
+    "weighted_vote_score": 0.7236016988754272,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": true,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "한국어 지원 좀 해줘요ㅠㅠ"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner",
+      "refunded"
+    ]
+  },
+  {
+    "recommendationid": "212824912",
+    "appid": 333640,
+    "review": "내가 영어만 할 줄 알았다면",
+    "voted_up": true,
+    "timestamp_created": 1765163726,
+    "timestamp_updated": 1765163726,
+    "author_playtime_at_review": 35,
+    "author_playtime_forever": 56,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 70,
+    "votes_up": 3,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.5303159952163696,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "내가 영어만 할 줄 알았다면"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "211195305",
+    "appid": 333640,
+    "review": "진짜 잘 만든 로그라이크",
+    "voted_up": true,
+    "timestamp_created": 1764258037,
+    "timestamp_updated": 1764258037,
+    "author_playtime_at_review": 104,
+    "author_playtime_forever": 168,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 3533,
+    "author_num_reviews": 20,
+    "votes_up": 1,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.5049504637718201,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "208377321",
+    "appid": 333640,
+    "review": "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음.\n근데 환전소가 없음;",
+    "voted_up": true,
+    "timestamp_created": 1762246279,
+    "timestamp_updated": 1762246374,
+    "author_playtime_at_review": 10,
+    "author_playtime_forever": 34,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 58,
+    "votes_up": 8,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.5825666785240173,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "content",
+        "label": "긍정",
+        "evidence": [
+          "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음."
+        ]
+      },
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음.",
+          "근데 환전소가 없음;"
+        ]
+      },
+      {
+        "code": "price",
+        "label": "긍정",
+        "evidence": [
+          "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음."
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "196707326",
+    "appid": 333640,
+    "review": "한글화만 있다면 완벽한 게임",
+    "voted_up": true,
+    "timestamp_created": 1749382759,
+    "timestamp_updated": 1749382759,
+    "author_playtime_at_review": 6,
+    "author_playtime_forever": 14,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 154,
+    "author_num_reviews": 33,
+    "votes_up": 13,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.6521189212799072,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "한글화만 있다면 완벽한 게임"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "182401339",
+    "appid": 333640,
+    "review": "영어 기본기만 되면 가능하대서 해봤는데 ㅅㅂ 한글 보고싶어서 뛰쳐나왔음",
+    "voted_up": false,
+    "timestamp_created": 1733822082,
+    "timestamp_updated": 1733822082,
+    "author_playtime_at_review": 33,
+    "author_playtime_forever": 34,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 13,
+    "votes_up": 65,
+    "votes_funny": 13,
+    "comment_count": 0,
+    "weighted_vote_score": 0.8063142895698547,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "영어 기본기만 되면 가능하대서 해봤는데 ㅅㅂ 한글 보고싶어서 뛰쳐나왔음"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "182041810",
+    "appid": 333640,
+    "review": "잼있어보여서 사긴했지만\n\n영어를못한다....\n내가 영어를 공부하는것보다는 빨리 한글화가 나오겠지?",
+    "voted_up": true,
+    "timestamp_created": 1733496463,
+    "timestamp_updated": 1733496463,
+    "author_playtime_at_review": 14,
+    "author_playtime_forever": 14,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 210,
+    "author_num_reviews": 12,
+    "votes_up": 0,
+    "votes_funny": 1,
+    "comment_count": 0,
+    "weighted_vote_score": 0.5,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "잼있어보여서 사긴했지만 영어를못한다...."
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "113577324",
+    "appid": 333640,
+    "review": "그렇게 갓겜이라는데 까막눈이라 도무지 할수가 없다...",
+    "voted_up": true,
+    "timestamp_created": 1649510012,
+    "timestamp_updated": 1649510012,
+    "author_playtime_at_review": 106,
+    "author_playtime_forever": 276,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 17,
+    "votes_up": 0,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.5,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "그렇게 갓겜이라는데 까막눈이라 도무지 할수가 없다..."
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "91288728",
+    "appid": 333640,
+    "review": "재밌어 보이긴 하나 영어가 너무 어려움.. 편-안히 하려면 원어민 수준을 넘어서 영문 고전을 무난히 읽을 정도의 실력이 필요해 보임 ㅋㅋ",
+    "voted_up": true,
+    "timestamp_created": 1619958327,
+    "timestamp_updated": 1619958327,
+    "author_playtime_at_review": 28,
+    "author_playtime_forever": 152,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 2,
+    "votes_up": 16,
+    "votes_funny": 0,
+    "comment_count": 0,
+    "weighted_vote_score": 0.6271101236343384,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "재밌어 보이긴 하나 영어가 너무 어려움..",
+          "편-안히 하려면 원어민 수준을 넘어서 영문 고전을 무난히 읽을 정도의 실력이 필요해 보임 ㅋㅋ"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "81636662",
+    "appid": 333640,
+    "review": "이게 진짜 진입장벽이 낮아요?\n영어를 원어민 수준으로 해야되는데?",
+    "voted_up": true,
+    "timestamp_created": 1607145477,
+    "timestamp_updated": 1607145477,
+    "author_playtime_at_review": 39,
+    "author_playtime_forever": 346,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 24,
+    "votes_up": 58,
+    "votes_funny": 8,
+    "comment_count": 0,
+    "weighted_vote_score": 0.7905092239379883,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": true,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "영어를 원어민 수준으로 해야되는데?"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner",
+      "refunded"
+    ]
+  },
+  {
+    "recommendationid": "44950239",
+    "appid": 333640,
+    "review": "나 빼고 다 영어 잘해",
+    "voted_up": true,
+    "timestamp_created": 1537975452,
+    "timestamp_updated": 1537975452,
+    "author_playtime_at_review": 18,
+    "author_playtime_forever": 175,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 147,
+    "author_num_reviews": 16,
+    "votes_up": 44,
+    "votes_funny": 22,
+    "comment_count": 0,
+    "weighted_vote_score": 0.8048800826072693,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "ui",
+        "label": "부정",
+        "evidence": [
+          "나 빼고 다 영어 잘해"
+        ]
+      }
+    ],
+    "situations": [
+      "beginner"
+    ]
+  },
+  {
+    "recommendationid": "169989690",
+    "appid": 333640,
+    "review": "PCB 보드를 닮은 녹색 바탕, CRT 모니터를 보는 듯한 도트와 노이즈만 보아도 레트로 미학에 기반한 게임임을 알 수 있다. 던전 파헤치고 점점 강해지는 단순한 커브, 다 알아보기도 힘들지만 나름 이유는 다 있는 상호작용 등 고전적인 게임이지만 UI는 현대 게임스런 편의성도 어느정도 갖추었고, 모드도 지원한다.\n\n취향이 정말, 정말로 많이 갈리겠지만 신규 출시 게임 중에서 비슷한 게임은 보기 힘들거라 장담 할 수 있다. 레트로 미학이 아름답고, 글또한 그렇다. 다만...\n\n플레이어가 순수 인간 보단 뮤턴트여야 서사가 자연스럽다는 점은 넘어갈만하다. 고칠거 같지도 않고. 진짜 문제는 그 정체성 운운하는걸 질문으로 던져서 보는 사람이 직접 고민하게 만드는게 아니고, `당연한 이야기이니 그냥 얌전히 들어라`라는 식으로 나오는 지문이다. 질문 하나 잘못 고르면 히스테릭한 문장을 대뜸 지르는 꼴을 종종 볼 수 있다. 그게 대수롭지 않다고 생각하는 사람이라면 안 살 이유가 없는 게임이다. 이 점만 빼면 장점이 넘치는 게임이라서. 아, 물론 칼침으로 대답 해 줄수도 있다. 그런 방법을 선호한다면야.\n\n그 부분은 넘어가고, Look 커맨드로 나오는 묘사나 대화하는 지문들은 작가 양반 자캐 머리색보다도 화려하고 멋지다. 다만, 그만큼 독해 난이도가 매우 높다. 세계관 고유의 합성어, 성경과 중동의 문화에서 비롯된 고유명사라던가, 학술 용어를 형용사처럼 쓰는 등 사전 봐도 저게 뭔가 싶을 경우가 자주 있을 것이다. 또 작중 인물들의 문장자체가 호흡이 대단히 긴 편이고, NPC 개개인의 성격을 세세하게 반영하여 등장인물 마다 확연히 다른 말투를 -일부 인외는 인외랍시고 특이한 문법을- 사용하는 등 구어체의 특징을 우리 보는 문장에 잔뜩 녹여놨다. 개인적으로는 이런 부분이 장점이라고 생각한다. 이런 특이한 서술이 게임의 분위기와 꽤 잘 어울리니까.\n\n게임 내 시스템은 요소들이 잘 맞물려 있어 재밌는 상호작용이 많고, 그래서 하나씩 찾아내는게 꽤 재밌다. 특이한 아이템들도 많아서 속된 말로 `사기` 치는 조합이 자주 나오기도 한다. 다만 그런 아이템을 얻을 상점 리롤과 루팅에 시간을 너무 많이 소모해야 한다는 점은 문제이다. 상점 NPC 를 어떻게 해서 이를 우회하는 방법도 있다만, 그것도 쉽지는 않다.\n\n글을 읽기도, 게임을 하기도 힘든 벅찬 게임이다. 하지만, 다른 게임에선 찾을 수 없는 독특한 감성이 있다.",
+    "voted_up": true,
+    "timestamp_created": 1721126830,
+    "timestamp_updated": 1738314674,
+    "author_playtime_at_review": 41007,
+    "author_playtime_forever": 41924,
+    "author_playtime_last_two_weeks": 0,
+    "author_num_games_owned": 0,
+    "author_num_reviews": 13,
+    "votes_up": 5,
+    "votes_funny": 1,
+    "comment_count": 0,
+    "weighted_vote_score": 0.44657430052757263,
+    "steam_purchase": true,
+    "received_for_free": false,
+    "refunded": false,
+    "aspects": [
+      {
+        "code": "rules",
+        "label": "긍정",
+        "evidence": [
+          "게임 내 시스템은 요소들이 잘 맞물려 있어 재밌는 상호작용이 많고, 그래서 하나씩 찾아내는게 꽤 재밌다.",
+          "특이한 아이템들도 많아서 속된 말로 `사기` 치는 조합이 자주 나오기도 한다."
+        ]
+      },
+      {
+        "code": "progression",
+        "label": "부정",
+        "evidence": [
+          "다만 그런 아이템을 얻을 상점 리롤과 루팅에 시간을 너무 많이 소모해야 한다는 점은 문제이다."
+        ]
+      },
+      {
+        "code": "story",
+        "label": "긍정",
+        "evidence": [
+          "레트로 미학이 아름답고, 글또한 그렇다.",
+          "그 부분은 넘어가고, Look 커맨드로 나오는 묘사나 대화하는 지문들은 작가 양반 자캐 머리색보다도 화려하고 멋지다.",
+          "개인적으로는 이런 부분이 장점이라고 생각한다."
+        ]
+      },
+      {
+        "code": "art",
+        "label": "긍정",
+        "evidence": [
+          "PCB 보드를 닮은 녹색 바탕, CRT 모니터를 보는 듯한 도트와 노이즈만 보아도 레트로 미학에 기반한 게임임을 알 수 있다.",
+          "레트로 미학이 아름답고, 글또한 그렇다."
+        ]
+      },
+      {
+        "code": "ui",
+        "label": "긍정",
+        "evidence": [
+          "나름 이유는 다 있는 상호작용 등 고전적인 게임이지만 UI는 현대 게임스런 편의성도 어느정도 갖추었고, 모드도 지원한다."
+        ]
+      },
+      {
+        "code": "ui",
+        "label": "기타",
+        "evidence": [
+          "다만, 그만큼 독해 난이도가 매우 높다.",
+          "학술 용어를 형용사처럼 쓰는 등 사전 봐도 저게 뭔가 싶을 경우가 자주 있을 것이다."
+        ]
+      }
+    ],
+    "situations": [
+      "top_playtime"
+    ]
+  }
+]

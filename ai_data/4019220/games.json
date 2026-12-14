@@ -1,0 +1,381 @@
+[
+  {
+    "appid": 4019220,
+    "name": "Dressmaker",
+    "headline": "실제 드레스 제작 과정을 경험하며 나만의 의상을 만드는 캐주얼 크래프팅 시뮬레이션",
+    "description": "원단을 고르고 식서나 바이어스 결에 맞춰 패턴을 재단한 뒤, 빈티지 재봉틀로 봉제해 드레스를 완성하는 게임이에요. 단추와 리본, 레이스 등 다양한 액세서리로 의상을 자유롭게 꾸밀 수 있어요. 지역 주민들의 취향과 행사에 맞춘 드레스를 제작해 납품하거나 기성복으로 판매하며 평판과 수익을 쌓아요.",
+    "collected_at": 1797192647,
+    "steam_score": {
+      "korean": {
+        "positive": 348,
+        "negative": 6,
+        "total": 354,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 36085,
+        "negative": 345,
+        "total": 36430,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "재봉틀을 다루는 손맛과 쉬운 조작법을 긍정적으로 보는 시각도 있지만, 장식 부착의 불편함과 시점 이동, 재봉틀 조작감의 답답함을 아쉬워하는 의견도 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#재봉틀손맛",
+            "#쉬운조작"
+          ],
+          "negative": [
+            "#장식부착불편",
+            "#재봉조작감"
+          ]
+        },
+        "n": 20,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 11,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "고객의 요구 조건 안에서 원단과 액세서리를 자유롭게 조합해 디자인하는 재미를 호평하는 반응이 주를 이루며, 완성한 드레스를 손님이 직접 입은 모습을 볼 수 없는 점은 아쉬움으로 꼽혀요.",
+        "tags": {
+          "positive": [
+            "#자유로운디자인",
+            "#의뢰제작"
+          ],
+          "negative": [
+            "#착용모습부재",
+            "#반복작업"
+          ]
+        },
+        "n": 72,
+        "counts": {
+          "positive": 57,
+          "neutral": 0,
+          "negative": 15,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "게임의 전반적인 난이도가 까다롭지 않고 적당해서 부담 없이 즐길 수 있다는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도"
+          ],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 0,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 원단과 패턴을 활용한 의상 제작 볼륨은 긍정적으로 평가되지만, 완성한 옷의 착용 모습 부재와 디자인·액세서리·NPC 종류의 부족, 반복적인 플레이를 아쉬워하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#다양한원단",
+            "#모드지원"
+          ],
+          "negative": [
+            "#착용모습부재",
+            "#디자인부족"
+          ]
+        },
+        "n": 55,
+        "counts": {
+          "positive": 15,
+          "neutral": 1,
+          "negative": 39,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "레벨업과 의뢰 보상으로 새로운 디자인과 재료가 여유롭게 열린다는 평가와 초반 자금 부족 및 해금 속도가 느려 답답하다는 의견이 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#여유로운보상",
+            "#재료해금"
+          ],
+          "negative": [
+            "#초반자금부족",
+            "#느린해금속도"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 5,
+          "neutral": 1,
+          "negative": 5,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "개성 넘치는 마을 손님들의 사연과 캐릭터 간의 관계, 따뜻하고 흥미로운 스토리를 호평하는 의견이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#개성있는손님",
+            "#흥미로운스토리"
+          ],
+          "negative": []
+        },
+        "n": 34,
+        "counts": {
+          "positive": 32,
+          "neutral": 1,
+          "negative": 1,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "원단 질감 표현과 예쁜 캐릭터 일러스트를 긍정적으로 보는 시각도 있으나, 의뢰인이 완성된 드레스를 입은 모습을 볼 수 없는 점과 일부 의상 디자인의 미감을 아쉬워하는 목소리가 더 커요.",
+        "tags": {
+          "positive": [
+            "#원단질감",
+            "#예쁜일러스트"
+          ],
+          "negative": [
+            "#착용모습부재",
+            "#의상디자인"
+          ]
+        },
+        "n": 19,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 14,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "재봉틀을 돌릴 때 나는 소리와 차분한 힐링 분위기를 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#재봉틀소리"
+          ],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양에서도 잘 돌아간다는 반응이 소수 있지만, 진행이 막히거나 데이터가 사라지는 버그와 심한 렉, 발열 등 최적화 문제를 지적하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#진행버그",
+            "#발열과렉"
+          ]
+        },
+        "n": 16,
+        "counts": {
+          "positive": 1,
+          "neutral": 2,
+          "negative": 13,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "유저 한글 패치와 일부 편의 기능에 만족하는 반응도 있으나, 공식 한국어 미지원에 대한 아쉬움과 실행 취소·액세서리 고정 등 편집 편의 기능 부족을 지적하는 의견이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#유저한글패치",
+            "#한국어지원"
+          ],
+          "negative": [
+            "#공식한글화요청",
+            "#편의기능부족"
+          ]
+        },
+        "n": 61,
+        "counts": {
+          "positive": 9,
+          "neutral": 2,
+          "negative": 50,
+          "info": 26
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "요청이 많았던 언어 추가 등 개발사의 적극적인 업데이트와 소통을 긍정적으로 평가하는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#적극적업데이트"
+          ],
+          "negative": []
+        },
+        "n": 5,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "과금 유도 없이 가격 대비 플레이 타임과 재미가 충분해 돈값을 한다는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#가성비",
+            "#무과금요소"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 315,
+      "period_from": 1790007611,
+      "period_to": 1797151858,
+      "window_from": 1765656647,
+      "window_to": 1797192647,
+      "years_used": 1,
+      "population_count": 315,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 21,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": true
+      },
+      "top_playtime": {
+        "count": 3,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": true,
+        "threshold_minutes": 7380
+      },
+      "refunded": {
+        "count": 2,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 354,
+      "invalid_short": 39,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 0,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

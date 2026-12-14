@@ -1,0 +1,359 @@
+[
+  {
+    "appid": 333640,
+    "name": "Caves of Qud",
+    "headline": "천년의 문명이 쌓인 사이언스 판타지 세계를 탐험하는 샌드박스 로그라이크 RPG",
+    "description": "생태계와 물리 법칙이 정교하게 구현된 세계 '쿼드(Qud)'에서 토착 돌연변이나 순수 혈통 후손이 되어 살아남는 게임이에요. 백여 가지의 변이와 사이버네틱스, 각종 유물과 기술을 조합하고 70개 이상의 세력과 관계를 맺으며 턴제 탐험과 전투를 펼쳐요.",
+    "collected_at": 1797192424,
+    "steam_score": {
+      "korean": {
+        "positive": 89,
+        "negative": 4,
+        "total": 93,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 12383,
+        "negative": 651,
+        "total": 13034,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "리뷰에서 조작·전투에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "방대한 특수능력과 임플란트 조합, 세력 평판과 동료 영입 등 높은 자유도와 상호작용이 돋보이는 정통 로그라이크 시스템을 호평하는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#높은자유도",
+            "#능력조합"
+          ],
+          "negative": []
+        },
+        "n": 17,
+        "counts": {
+          "positive": 16,
+          "neutral": 0,
+          "negative": 1,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "초보자를 위한 난이도 옵션과 적당한 진입장벽을 긍정적으로 보기도 하지만, 후반에는 적이 약해 허무해진다는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 1,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "초반부터 강력한 적이나 포탑을 만나고 스킬 습득을 위한 세력 관계가 운에 크게 좌우된다는 점을 아쉬워하는 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#운빨요소",
+            "#초반억까"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 0,
+          "neutral": 1,
+          "negative": 4,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "보조 퀘스트와 동료 육성, 모드 확장성 등 파고들 요소가 풍부해 오래 즐길 수 있다는 호평이 많지만, 메인 퀘스트 라인이 짧고 후반 장비 종류가 부족하다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#풍부한파고들기",
+            "#모드확장성"
+          ],
+          "negative": [
+            "#짧은메인퀘스트"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 3,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "빌드를 짜며 캐릭터를 성장시키는 과정은 즐겁지만, 화폐로 쓰이는 물이 너무 무겁고 파밍과 상점 리롤에 시간이 오래 걸린다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#물화폐무게",
+            "#파밍노가다"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 4,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "즉석에서 구조적으로 생성되는 절차적 맵과 지하 유적, 기묘한 포스트아포칼립스 세계를 탐험하는 재미가 뛰어나다는 평이 많아요.",
+        "tags": {
+          "positive": [
+            "#탐험의재미",
+            "#절차적맵생성"
+          ],
+          "negative": []
+        },
+        "n": 11,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 2,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "방대한 텍스트와 문학적인 묘사, 매 판 새롭게 쓰이는 역사와 아포칼립스 세계관은 매력적이지만, 메인 스토리 볼륨이 작고 미완성인 점이 아쉽다는 반응이 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#방대한텍스트",
+            "#독특한세계관"
+          ],
+          "negative": [
+            "#빈약한메인스토리"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 4,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "CRT 모니터와 도트를 살린 레트로 미학과 깔끔한 타일 그래픽이 분위기를 잘 살려준다는 의견과, 화려한 전투 이펙트가 없고 그래픽이 단순해 아쉽다는 의견이 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#레트로감성",
+            "#타일그래픽"
+          ],
+          "negative": [
+            "#단순한그래픽"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "업데이트 시 세이브 파일이 손상되거나 마을과 탐사 정보가 초기화되는 버그, 메모리 누수로 인한 튕김 현상을 지적하는 리뷰가 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#세이브손상버그",
+            "#메모리누수"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "인터페이스와 키맵핑 자체는 편리하다는 일부 의견도 있으나, 공식 한국어 미지원과 난해한 영문 텍스트로 인한 높은 언어 장벽과 낮은 시각적 가시성을 아쉬워하는 반응이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#편리한UI"
+          ],
+          "negative": [
+            "#한국어미지원",
+            "#높은언어장벽"
+          ]
+        },
+        "n": 28,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 24,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "리뷰에서 가격·과금에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      }
+    ],
+    "stats_sample": {
+      "count": 79,
+      "period_from": 1439618195,
+      "period_to": 1795511945,
+      "window_from": 1418760424,
+      "window_to": 1797192424,
+      "years_used": 12,
+      "population_count": 79,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 12,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 9,
+        "short": true
+      },
+      "top_playtime": {
+        "count": 1,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": true,
+        "threshold_minutes": 40980
+      },
+      "refunded": {
+        "count": 2,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 7,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 93,
+      "invalid_short": 14,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 1,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,353 @@
+[
+  {
+    "appid": 4530370,
+    "name": "Football Manager 27",
+    "headline": "세계 최고의 축구 클럽을 이끄는 감독이 되어 선수단을 구성하고 전술을 지휘하는 스포츠 시뮬레이션 게임",
+    "description": "살아 숨 쉬는 축구 세계에 뛰어들어 팀을 선택하고 유망주를 육성하며 나만의 축구 철학을 구현해요. 새롭게 추가된 전술 효율성과 개편된 훈련 시스템으로 선수단을 성장시키고, 벤치에서 실시간으로 전술을 조정해 경기를 이끌어요. 또한 대진 추첨, 이적 마감일과 함께 새로운 공식 라이선스 리그 및 1,500개 이상의 대회 업데이트를 경험할 수 있어요.",
+    "collected_at": 1797185528,
+    "steam_score": {
+      "korean": {
+        "positive": 210,
+        "negative": 58,
+        "total": 268,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 5566,
+        "negative": 1160,
+        "total": 6726,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "전작보다 현실적인 스탯 반영을 긍정적으로 본 소수의 의견도 있지만, 대다수의 리뷰어가 매치엔진의 부자연스러운 움직임과 수비 AI, 잦은 골대 강타 및 오프사이드 판정에 큰 불만을 표해요.",
+        "tags": {
+          "positive": [
+            "#현실적스탯반영"
+          ],
+          "negative": [
+            "#매치엔진",
+            "#수비AI"
+          ]
+        },
+        "n": 33,
+        "counts": {
+          "positive": 3,
+          "neutral": 2,
+          "negative": 28,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "전술 설정이 전작보다 세밀해지고 전략 짜는 재미가 있다는 긍정적 평가가 많지만, 선수들의 잦은 불만 표출과 전술 자유도 제한을 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#전술세분화",
+            "#전략구성"
+          ],
+          "negative": [
+            "#선수불만"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 4,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 4
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "3백·5백 등 특정 기형 전술만 강요되고 우세한 경기력에도 패배하거나 카드·부상이 지나치게 많이 발생한다는 불만이 지배적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#전술고착화",
+            "#카드부상빈도"
+          ]
+        },
+        "n": 20,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 20,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "유저들이 제작한 다양한 AI 모드와 플러그인, 감독 커스터마이징 및 컵 대회 추첨 복귀 덕분에 몰입감이 크게 높아졌다는 호평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#AI모드",
+            "#유저패치"
+          ],
+          "negative": []
+        },
+        "n": 20,
+        "counts": {
+          "positive": 18,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "인게임 그래픽과 모션이 크게 개선되었다는 긍정적인 의견이 있는 반면, 기본 라이선스와 엠블럼, 유니폼 구현이 부실하다는 지적도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "전작보다 가벼워져 저사양에서도 잘 돌아간다는 의견도 일부 있지만, 잦은 크래시 덤프와 튕김 현상, 무한 로딩 및 각종 인게임 버그를 호소하는 리뷰가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양구동"
+          ],
+          "negative": [
+            "#크래시덤프",
+            "#진행버그"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 3,
+          "neutral": 1,
+          "negative": 14,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "전작에 비해 깔끔하고 직관적이라는 긍정적인 평가도 적지 않으나, 가독성이 떨어지고 눈이 피로하며 메뉴 접근성과 이적·검색 기능이 불편하다는 부정적 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#직관적UI",
+            "#스페이스넘김"
+          ],
+          "negative": [
+            "#불편한동선",
+            "#가독성저하"
+          ]
+        },
+        "n": 34,
+        "counts": {
+          "positive": 13,
+          "neutral": 2,
+          "negative": 19,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "개발진의 안일한 업데이트와 완성도 부족을 비판하며 유저 패치에 의존하는 운영 방식을 지적하는 부정적인 의견이 대부분이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#개발진무능",
+            "#유저패치의존"
+          ]
+        },
+        "n": 19,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 19,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가에 비해 완성도가 아쉽고 기본 라이선스도 부족해 추후 업데이트나 할인 기간에 구매하는 것이 낫다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#할인구매추천"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 196,
+      "period_from": 1794326672,
+      "period_to": 1797173920,
+      "window_from": 1765649528,
+      "window_to": 1797185528,
+      "years_used": 1,
+      "population_count": 196,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 6,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 1,
+        "short": true
+      },
+      "top_playtime": {
+        "count": 2,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": true,
+        "threshold_minutes": 19440
+      },
+      "refunded": {
+        "count": 0,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 1,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 268,
+      "invalid_short": 72,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 1,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
