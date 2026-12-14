@@ -1,0 +1,113 @@
+{
+  "app_id": 4530370,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "Football Manager 27",
+  "name_en": "Football Manager 27",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+  "genres": [
+    "시뮬레이션",
+    "스포츠",
+    "전략"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 69800,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 or 11 with all updates / Desktop: Intel Core i3-530 or AMD FX-4100 Laptop: Intel Core i3-330M or AMD A6-5200 Requires SSE4.2 & SSSE3 / 6 GB RAM / Desktop: NVIDIA GeForce GTX 960 or AMD Radeon R9 380 or Intel HD 530 Laptop: NVIDIA GeForce GTX 960M or AMD Radeon R9 M375 or Intel HD 530 1 GiB VRAM Requires Shader Model 5.0 / 20 GB 사용 가능 공간",
+    "recommended": "Windows 11 with all updates - 64 bit / Desktop: Intel Core i5-9600 or AMD Ryzen 5 2600 Laptop: Intel Core i5-1035G7 or AMD Ryzen 7 3750H / 12 GB RAM / Desktop: NVIDIA GeForce RTX 2060 or AMD Radeon RX 5600 XT Laptop: NVIDIA GeForce RTX 2060 Mobile or AMD Radeon RX 6600M 2 GiB VRAM / 20 GB 사용 가능 공간"
+  },
+  "headline": "세계 최고의 축구 클럽을 이끄는 감독이 되어 선수단을 구성하고 전술을 지휘하는 스포츠 시뮬레이션 게임",
+  "description": "살아 숨 쉬는 축구 세계에 뛰어들어 팀을 선택하고 유망주를 육성하며 나만의 축구 철학을 구현해요. 새롭게 추가된 전술 효율성과 개편된 훈련 시스템으로 선수단을 성장시키고, 벤치에서 실시간으로 전술을 조정해 경기를 이끌어요. 또한 대진 추첨, 이적 마감일과 함께 새로운 공식 라이선스 리그 및 1,500개 이상의 대회 업데이트를 경험할 수 있어요.",
+  "stats_sample": {
+    "review_count": 196,
+    "population_count": 196,
+    "years_used": 1,
+    "oldest_review_at": "2026-11-11T01:04:32+09:00",
+    "newest_review_at": "2026-12-13T23:58:40+09:00",
+    "collected_at": "2026-12-14T03:12:08+09:00"
+  },
+  "reference_update": {
+    "date": "2026-12-09T21:18:58+09:00",
+    "title": "FM27 27.2.0 Update Out Now",
+    "before_count": 183,
+    "after_count": 13,
+    "display": false,
+    "hidden_reason": "too_few_after"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 210,
+      "negative_count": 58,
+      "total_count": 268,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 5566,
+      "negative_count": 1160,
+      "total_count": 6726,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [],
+  "cautions": [
+    {
+      "aspect_id": "control_combat",
+      "negative_count": 28,
+      "evaluated_count": 33,
+      "playtime_median_minutes": 3690,
+      "summary": "전작보다 현실적인 스탯 반영을 긍정적으로 본 소수의 의견도 있지만, 대다수의 리뷰어가 매치엔진의 부자연스러운 움직임과 수비 AI, 잦은 골대 강타 및 오프사이드 판정에 큰 불만을 표해요.",
+      "representative_review": {
+        "review_id": "241941809",
+        "text": "[SI Official] The best coach in the world : Sam Allardyce\n\n개발자 놈들은 제발 축구 안본 티 그만내고 경기 좀 보고 매치엔진 좀 만들어라\n그 많은 일대일 찬스를 다 틀어막아내는 골키퍼가 몇게임 연속 나오는게 정상이냐? \n그리고 크로스바 챌린지 하는거도 아니고 골대는 왜이렇게 많이 맞추냐 \n내가 전술 친숙도가 높아도 짜놓은 지침대로 안움직여지는 경우는 왜 이렇게 많으며 \n수비진은 멍때리고 있는 경우가 왜이렇게 많이 나오냐 \n득점 장면도 실점 장면도 불쾌하기 짝이 없다\n축구 경기 보는 사람이면 매치엔진을 이따구로 짜놓고 완성된거라고 정품으로 내놓을 리가 없다",
+        "evidence": [
+          {
+            "text": "그 많은 일대일 찬스를 다 틀어막아내는 골키퍼가 몇게임 연속 나오는게 정상이냐?",
+            "start": 103,
+            "end": 147
+          },
+          {
+            "text": "내가 전술 친숙도가 높아도 짜놓은 지침대로 안움직여지는 경우는 왜 이렇게 많으며",
+            "start": 188,
+            "end": 232
+          },
+          {
+            "text": "수비진은 멍때리고 있는 경우가 왜이렇게 많이 나오냐",
+            "start": 234,
+            "end": 262
+          }
+        ],
+        "playtime_at_review_minutes": 7458,
+        "helpful_votes": 19
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "negative_count": 19,
+      "evaluated_count": 34,
+      "playtime_median_minutes": 1902,
+      "summary": "전작에 비해 깔끔하고 직관적이라는 긍정적인 평가도 적지 않으나, 가독성이 떨어지고 눈이 피로하며 메뉴 접근성과 이적·검색 기능이 불편하다는 부정적 의견이 더 많아요.",
+      "representative_review": {
+        "review_id": "240246812",
+        "text": "소신 발언하자면, 오히려 2026이 가독성은 더 좋았음. 2027 올려치기 적당히 햇으면.",
+        "evidence": [
+          {
+            "text": "소신 발언하자면, 오히려 2026이 가독성은 더 좋았음.",
+            "start": 0,
+            "end": 31
+          }
+        ],
+        "playtime_at_review_minutes": 298,
+        "helpful_votes": 15
+      }
+    }
+  ]
+}

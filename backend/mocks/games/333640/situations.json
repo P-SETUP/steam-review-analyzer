@@ -1,0 +1,547 @@
+{
+  "app_id": 333640,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 12,
+      "years_used": 9,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 11
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "220045736",
+          "text": "일단 구매 한글화좀 ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-03-07T13:14:41+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 구매 한글화좀 ㅠㅠ",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213018970",
+          "text": "한국어 지원 좀 해줘요ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2025-12-11T09:59:15+09:00",
+          "helpful_votes": 24,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 지원 좀 해줘요ㅠㅠ",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "212824912",
+          "text": "내가 영어만 할 줄 알았다면",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2025-12-08T12:15:26+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내가 영어만 할 줄 알았다면",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "211195305",
+          "text": "진짜 잘 만든 로그라이크",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2025-11-28T00:40:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "208377321",
+          "text": "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음.\n근데 환전소가 없음;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-11-04T17:51:19+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음.",
+                  "start": 0,
+                  "end": 68
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음.",
+                  "start": 0,
+                  "end": 68
+                },
+                {
+                  "text": "근데 환전소가 없음;",
+                  "start": 69,
+                  "end": 80
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 외관만 보면 진짜 양 엄청난 돼지수육국밥 같은데, 진짜 가성비도 좋은데, 값을 현금으로만 받고 그것조차 달러로 받음.",
+                  "start": 0,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196707326",
+          "text": "한글화만 있다면 완벽한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2025-06-08T20:39:19+09:00",
+          "helpful_votes": 13,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글화만 있다면 완벽한 게임",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182401339",
+          "text": "영어 기본기만 되면 가능하대서 해봤는데 ㅅㅂ 한글 보고싶어서 뛰쳐나왔음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2024-12-10T18:14:42+09:00",
+          "helpful_votes": 65,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "영어 기본기만 되면 가능하대서 해봤는데 ㅅㅂ 한글 보고싶어서 뛰쳐나왔음",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182041810",
+          "text": "잼있어보여서 사긴했지만\n\n영어를못한다....\n내가 영어를 공부하는것보다는 빨리 한글화가 나오겠지?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-12-06T23:47:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "잼있어보여서 사긴했지만\n\n영어를못한다....",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "113577324",
+          "text": "그렇게 갓겜이라는데 까막눈이라 도무지 할수가 없다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2022-04-09T22:13:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그렇게 갓겜이라는데 까막눈이라 도무지 할수가 없다...",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "91288728",
+          "text": "재밌어 보이긴 하나 영어가 너무 어려움.. 편-안히 하려면 원어민 수준을 넘어서 영문 고전을 무난히 읽을 정도의 실력이 필요해 보임 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2021-05-02T21:25:27+09:00",
+          "helpful_votes": 16,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌어 보이긴 하나 영어가 너무 어려움..",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "편-안히 하려면 원어민 수준을 넘어서 영문 고전을 무난히 읽을 정도의 실력이 필요해 보임 ㅋㅋ",
+                  "start": 24,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "81636662",
+          "text": "이게 진짜 진입장벽이 낮아요?\n영어를 원어민 수준으로 해야되는데?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2020-12-05T14:17:57+09:00",
+          "helpful_votes": 58,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "영어를 원어민 수준으로 해야되는데?",
+                  "start": 17,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "44950239",
+          "text": "나 빼고 다 영어 잘해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2018-09-27T00:24:12+09:00",
+          "helpful_votes": 44,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나 빼고 다 영어 잘해",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 1,
+      "years_used": 3,
+      "is_short": true,
+      "threshold_minutes": 40980,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "169989690",
+          "text": "PCB 보드를 닮은 녹색 바탕, CRT 모니터를 보는 듯한 도트와 노이즈만 보아도 레트로 미학에 기반한 게임임을 알 수 있다. 던전 파헤치고 점점 강해지는 단순한 커브, 다 알아보기도 힘들지만 나름 이유는 다 있는 상호작용 등 고전적인 게임이지만 UI는 현대 게임스런 편의성도 어느정도 갖추었고, 모드도 지원한다.\n\n취향이 정말, 정말로 많이 갈리겠지만 신규 출시 게임 중에서 비슷한 게임은 보기 힘들거라 장담 할 수 있다. 레트로 미학이 아름답고, 글또한 그렇다. 다만...\n\n플레이어가 순수 인간 보단 뮤턴트여야 서사가 자연스럽다는 점은 넘어갈만하다. 고칠거 같지도 않고. 진짜 문제는 그 정체성 운운하는걸 질문으로 던져서 보는 사람이 직접 고민하게 만드는게 아니고, `당연한 이야기이니 그냥 얌전히 들어라`라는 식으로 나오는 지문이다. 질문 하나 잘못 고르면 히스테릭한 문장을 대뜸 지르는 꼴을 종종 볼 수 있다. 그게 대수롭지 않다고 생각하는 사람이라면 안 살 이유가 없는 게임이다. 이 점만 빼면 장점이 넘치는 게임이라서. 아, 물론 칼침으로 대답 해 줄수도 있다. 그런 방법을 선호한다면야.\n\n그 부분은 넘어가고, Look 커맨드로 나오는 묘사나 대화하는 지문들은 작가 양반 자캐 머리색보다도 화려하고 멋지다. 다만, 그만큼 독해 난이도가 매우 높다. 세계관 고유의 합성어, 성경과 중동의 문화에서 비롯된 고유명사라던가, 학술 용어를 형용사처럼 쓰는 등 사전 봐도 저게 뭔가 싶을 경우가 자주 있을 것이다. 또 작중 인물들의 문장자체가 호흡이 대단히 긴 편이고, NPC 개개인의 성격을 세세하게 반영하여 등장인물 마다 확연히 다른 말투를 -일부 인외는 인외랍시고 특이한 문법을- 사용하는 등 구어체의 특징을 우리 보는 문장에 잔뜩 녹여놨다. 개인적으로는 이런 부분이 장점이라고 생각한다. 이런 특이한 서술이 게임의 분위기와 꽤 잘 어울리니까.\n\n게임 내 시스템은 요소들이 잘 맞물려 있어 재밌는 상호작용이 많고, 그래서 하나씩 찾아내는게 꽤 재밌다. 특이한 아이템들도 많아서 속된 말로 `사기` 치는 조합이 자주 나오기도 한다. 다만 그런 아이템을 얻을 상점 리롤과 루팅에 시간을 너무 많이 소모해야 한다는 점은 문제이다. 상점 NPC 를 어떻게 해서 이를 우회하는 방법도 있다만, 그것도 쉽지는 않다.\n\n글을 읽기도, 게임을 하기도 힘든 벅찬 게임이다. 하지만, 다른 게임에선 찾을 수 없는 독특한 감성이 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41007,
+          "created_at": "2024-07-16T19:47:10+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 내 시스템은 요소들이 잘 맞물려 있어 재밌는 상호작용이 많고, 그래서 하나씩 찾아내는게 꽤 재밌다.",
+                  "start": 927,
+                  "end": 985
+                },
+                {
+                  "text": "특이한 아이템들도 많아서 속된 말로 `사기` 치는 조합이 자주 나오기도 한다.",
+                  "start": 986,
+                  "end": 1029
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 그런 아이템을 얻을 상점 리롤과 루팅에 시간을 너무 많이 소모해야 한다는 점은 문제이다.",
+                  "start": 1030,
+                  "end": 1082
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레트로 미학이 아름답고, 글또한 그렇다.",
+                  "start": 238,
+                  "end": 260
+                },
+                {
+                  "text": "그 부분은 넘어가고, Look 커맨드로 나오는 묘사나 대화하는 지문들은 작가 양반 자캐 머리색보다도 화려하고 멋지다.",
+                  "start": 562,
+                  "end": 627
+                },
+                {
+                  "text": "개인적으로는 이런 부분이 장점이라고 생각한다.",
+                  "start": 869,
+                  "end": 894
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "PCB 보드를 닮은 녹색 바탕, CRT 모니터를 보는 듯한 도트와 노이즈만 보아도 레트로 미학에 기반한 게임임을 알 수 있다.",
+                  "start": 0,
+                  "end": 70
+                },
+                {
+                  "text": "레트로 미학이 아름답고, 글또한 그렇다.",
+                  "start": 238,
+                  "end": 260
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "나름 이유는 다 있는 상호작용 등 고전적인 게임이지만 UI는 현대 게임스런 편의성도 어느정도 갖추었고, 모드도 지원한다.",
+                  "start": 108,
+                  "end": 175
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "다만, 그만큼 독해 난이도가 매우 높다.",
+                  "start": 628,
+                  "end": 650
+                },
+                {
+                  "text": "학술 용어를 형용사처럼 쓰는 등 사전 봐도 저게 뭔가 싶을 경우가 자주 있을 것이다.",
+                  "start": 690,
+                  "end": 737
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 2,
+      "years_used": 7,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "213018970",
+          "text": "한국어 지원 좀 해줘요ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2025-12-11T09:59:15+09:00",
+          "helpful_votes": 24,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 지원 좀 해줘요ㅠㅠ",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "81636662",
+          "text": "이게 진짜 진입장벽이 낮아요?\n영어를 원어민 수준으로 해야되는데?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2020-12-05T14:17:57+09:00",
+          "helpful_votes": 58,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "영어를 원어민 수준으로 해야되는데?",
+                  "start": 17,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

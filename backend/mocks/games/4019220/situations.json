@@ -1,0 +1,889 @@
+{
+  "app_id": 4019220,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 21,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 10
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242066401",
+          "text": "이런게 힐링 게임이지요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-11-27T06:41:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241902238",
+          "text": "한글번역 plz..\r\n+ 다 좋은데 인게임 감도조절이 되었으면 좋겠어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2026-11-26T14:55:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글번역 plz..",
+                  "start": 0,
+                  "end": 10
+                },
+                {
+                  "text": "+ 다 좋은데 인게임 감도조절이 되었으면 좋겠어요",
+                  "start": 12,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241363695",
+          "text": "할게 허벌나게 많음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-11-25T00:02:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "할게 허벌나게 많음",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240080728",
+          "text": "다 좋아요 제발 한글 제발요!!! 재미있는데 스토리도 큰 요소 같은데 즐기기가 어려워요 생각보다 큰 언어장벽",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2026-11-13T16:18:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제발 한글 제발요!!!",
+                  "start": 6,
+                  "end": 18
+                },
+                {
+                  "text": "재미있는데 스토리도 큰 요소 같은데 즐기기가 어려워요 생각보다 큰 언어장벽",
+                  "start": 19,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239934722",
+          "text": "게임을 3D로 만들어서 드레스를 손님이 입은 모습을 볼 수 있으면 좋겠다 하는 아쉬움이 있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-11-11T22:23:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임을 3D로 만들어서 드레스를 손님이 입은 모습을 볼 수 있으면 좋겠다 하는 아쉬움이 있네요",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239264497",
+          "text": "좋은 드레스, 위대한 드레스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-11-03T21:04:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238751286",
+          "text": "찍먹 환불 후 한글화까지 존버중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-10-28T23:53:47+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "찍먹 환불 후 한글화까지 존버중",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238599767",
+          "text": "제발 한국어 플리즈 \nwe need the korean plzzzzzzzzzzzzzzzzzzzzzzzz",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2026-10-26T17:32:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제발 한국어 플리즈 \nwe need the korean plzzzzzzzzzzzzzzzzzzzzzzzz",
+                  "start": 0,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238434635",
+          "text": "게임은 정말 재미있고 잘 만들었는데 내 드레스 디자인 실력이 너무밤티임. 하다보면 나 자신의 디자인 실력에 펜을 내려놓고야 만다.... 디자인 잘하는 사람은 정말 재미있게 할듯... 저는 실패작이라 하면 괴로워짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-10-24T15:57:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238238137",
+          "text": "너무 재밌는데 한국어좀 지원해주세요 파파고 돌려가면서 하고있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2026-10-21T22:51:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 재밌는데 한국어좀 지원해주세요",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "파파고 돌려가면서 하고있어요",
+                  "start": 20,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237467852",
+          "text": "진짜 너무 좋고 재밌는데요 제발 한국어 출시 해주세요ㅠㅠ 영잘못들은 웁니다 제발 한국어ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-10-11T23:19:36+09:00",
+          "helpful_votes": 85,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 너무 좋고 재밌는데요 제발 한국어 출시 해주세요ㅠㅠ",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "제발 한국어ㅠㅠ",
+                  "start": 42,
+                  "end": 50
+                },
+                {
+                  "text": "영잘못들은 웁니다",
+                  "start": 32,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237387608",
+          "text": "생일 선물로 받은 스팀 월렛으로 뭐 사지 고민하다가\n유튜브 쇼츠에 뜬 드레스 메이커 너무 재미있어보여서 구매...\n근데 진짜 너무 재미있어요! 다만 현실에서도 바느질 못하는데,\n여기서도 맘이 급해서 재봉질 100->75 떨어지고 난리남 ㅋㅋㅋㅋ\n뭔가 조리있게 잘 만든 게임이라 오래오래 계속 할 느낌 ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-10-11T01:47:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237276634",
+          "text": "과정이 너무 세밀해서 오히려 피로도가 높길래 환불했었는데...... 환불하고나니 자꾸 생각이 나서 결국 다시 재구매함. 마성의 겜...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2026-10-09T20:31:08+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "과정이 너무 세밀해서 오히려 피로도가 높길래 환불했었는데......",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236795475",
+          "text": "평이 아주 좋아서 기대하고 샀는데요.\n게임은 잘 만들었지만, 옷 만드는 거? 창작? 패션 자체를 정말로 즐길 수 있는 사람이 사야 합니다....\n디자인도 천도 고객이 요구하는 조건에 맞춰서 정렬된 거 수치 제일 좋은 거 고른 다음\n모조리 같은 천으로 자르고 재봉하고 제출하는 거 반복하다가 끄게 되더라고요.\n만드는 거 자체에 진짜로 재미를 느끼는 사람이 해야 재밌는 게임이에요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2026-10-04T00:45:04+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "디자인도 천도 고객이 요구하는 조건에 맞춰서 정렬된 거 수치 제일 좋은 거 고른 다음",
+                  "start": 81,
+                  "end": 128
+                },
+                {
+                  "text": "모조리 같은 천으로 자르고 재봉하고 제출하는 거 반복하다가 끄게 되더라고요.",
+                  "start": 129,
+                  "end": 171
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236392564",
+          "text": "바빠서 많이는 안했지만 진짜 갓겜이 맞는거 같아요\n한국어 패치가 빨리 됐으면 좋겠어요 그래도 번역기 써가면서 하고 있어요 아직은 돈이 많이 없어 화려하게 못 꾸미지만 언젠간 화려한 드레스 만드는 날이 오겠죠?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-09-28T20:09:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 패치가 빨리 됐으면 좋겠어요",
+                  "start": 28,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236018079",
+          "text": "★이 게임은 코코룩의 드림을 해결해줄 게임이 아닙니다!!!\n프리뷰에 나온게 다에요!!!!(ㄹㅇ)★\n\n솔직히 고급양장사게임이 아니고 좋피위피 공순이(미싱공) 버전같네요. \n\n미싱을 마우스훨로 구현한게 대박이\n지만 개쩌는 미싱구현뿐입니다.\n\n장식을 다는 부분에 있어서\n마네킹 화면 이동이 3D xyz이동 느낌이 아니라 답답해 짜증납니다. 게임 특유 방식에 적응해야돼요.\n\n게임구성이 간단한데 비해 꽤 반?하이폴리3D에 많은 옷감,장식(=재질텍스쳐) 지원해주는 자유도 게임이라 그런지 컴퓨터한테 무리가 가긴하나봐요. (그래도 컨텐츠도 적고 가게는 2d일러스트로 구현한데 비해 너무한거아닌감..)\n\n맥(m5 pro)으로 돌리면 뜨거운 난로가 따로 필요없습니다.\n\n온라인미싱체험만 하고싶으면 공식한글화 전인 지금 사셔도 충분히 재밌으시나\n\n드레스 셀러로서 판매하는 재미에는 전문용어나 인물관계를 아는 맛도 중요하니까 공식한글화 나오기전에 구매 비추할께요 + 고객에게 옷을 입혀보거나 직접적인 피드백을 받는 연장컨텐츠조차 없나봐요. (다른 비추리뷰보니)\n\n그리고 1시간밖에 안해서 모르겠는데\n진짜 주인공이 중국인인 설정이거나 게임 대표 제작자가 중국인이면 인정해요.\n 근데 딱 보이는 세계관(배경)상 거꾸로 달린 복이 너무 짜치거든요?\n좋피위피처럼 인테리어 설정 바꾸는게 꼭 있어야돼요.. ,.있죠? 그죠?\n\n옷을 만들었는데 입혀진 고객후기도 못보는 구조에 그저 미싱시뮬레이션을 가동했을뿐인데 최적화가 정신나간 상태라 별로입니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-09-24T17:40:29+09:00",
+          "helpful_votes": 19,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "미싱을 마우스훨로 구현한게 대박이",
+                  "start": 96,
+                  "end": 114
+                },
+                {
+                  "text": "장식을 다는 부분에 있어서\n마네킹 화면 이동이 3D xyz이동 느낌이 아니라 답답해 짜증납니다.",
+                  "start": 133,
+                  "end": 186
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "(그래도 컨텐츠도 적고 가게는 2d일러스트로 구현한데 비해 너무한거아닌감..)",
+                  "start": 286,
+                  "end": 329
+                },
+                {
+                  "text": "공식한글화 나오기전에 구매 비추할께요 + 고객에게 옷을 입혀보거나 직접적인 피드백을 받는 연장컨텐츠조차 없나봐요.",
+                  "start": 452,
+                  "end": 515
+                },
+                {
+                  "text": "옷을 만들었는데 입혀진 고객후기도 못보는 구조에 그저 미싱시뮬레이션을 가동했을뿐인데 최적화가 정신나간 상태라 별로입니다.",
+                  "start": 671,
+                  "end": 738
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 딱 보이는 세계관(배경)상 거꾸로 달린 복이 너무 짜치거든요?",
+                  "start": 592,
+                  "end": 629
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "옷을 만들었는데 입혀진 고객후기도 못보는 구조에 그저 미싱시뮬레이션을 가동했을뿐인데 최적화가 정신나간 상태라 별로입니다.",
+                  "start": 671,
+                  "end": 738
+                },
+                {
+                  "text": "맥(m5 pro)으로 돌리면 뜨거운 난로가 따로 필요없습니다.",
+                  "start": 331,
+                  "end": 365
+                },
+                {
+                  "text": "게임구성이 간단한데 비해 꽤 반?하이폴리3D에 많은 옷감,장식(=재질텍스쳐) 지원해주는 자유도 게임이라 그런지 컴퓨터한테 무리가 가긴하나봐요.",
+                  "start": 206,
+                  "end": 285
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "드레스 셀러로서 판매하는 재미에는 전문용어나 인물관계를 아는 맛도 중요하니까",
+                  "start": 409,
+                  "end": 451
+                },
+                {
+                  "text": "공식한글화 나오기전에 구매 비추할께요 + 고객에게 옷을 입혀보거나 직접적인 피드백을 받는 연장컨텐츠조차 없나봐요.",
+                  "start": 452,
+                  "end": 515
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235908919",
+          "text": "재봉틀의 떨림은 구현이 되어 있지 않지만 제 수전증이 대신 역할을 해주네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-09-23T22:31:36+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235889309",
+          "text": "다른분이 한패 만드시기전에 임시로 사용하시라고 기계번역 한글패치 두고갑니다.\n\nhttps://x.com/oxy_1023/status/2102623966104105176\n\n정말 재밌네요. 초반에 돈을 너무 많이써서 망했지만..............",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-09-23T17:17:37+09:00",
+          "helpful_votes": 30,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "다른분이 한패 만드시기전에 임시로 사용하시라고 기계번역 한글패치 두고갑니다.",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235810497",
+          "text": "중세유럽 감성인데 복(福) 거꾸로 되있는거 벽에 붙어있는거를 플레이한뒤에 발견해서 좀 짜식음...굳이 붙여놔야했냐 니들..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-09-22T14:02:25+09:00",
+          "helpful_votes": 26,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "중세유럽 감성인데 복(福) 거꾸로 되있는거 벽에 붙어있는거를 플레이한뒤에 발견해서 좀 짜식음...굳이 붙여놔야했냐 니들..",
+                  "start": 0,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235809097",
+          "text": "너무너무 잘 만든 게임\n재봉 좋아하는 분이라면 무조건 좋아할거예요\n\n현실적인 부분이 타 게임에 비해 잘 반영 되어 있고\n디테일이 좋아요\n원단마다 결도 다르고,,, 종류도 많습니다.\n\n패턴도 다양하고, 내가 만들고 싶은 옷을 만들 수 있어서 좋습니다.\n패션 대회에 나온 기분이예요 ㅋㅋ\n\n영어/중국어/일본어만 지원되지만 언어를 모르더라도 게임하는 데 큰 지장 없습니다.\n\n한 가지 요구사항이 있다면\nesc키 눌러서 메인탭(어떤 업무를 할 지 고르는 곳)으로 갈 수 있게 해주면 좋겠네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-09-22T13:22:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "현실적인 부분이 타 게임에 비해 잘 반영 되어 있고",
+                  "start": 38,
+                  "end": 66
+                },
+                {
+                  "text": "디테일이 좋아요",
+                  "start": 67,
+                  "end": 75
+                },
+                {
+                  "text": "패턴도 다양하고, 내가 만들고 싶은 옷을 만들 수 있어서 좋습니다.",
+                  "start": 102,
+                  "end": 139
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "원단마다 결도 다르고,,, 종류도 많습니다.",
+                  "start": 76,
+                  "end": 100
+                },
+                {
+                  "text": "패턴도 다양하고, 내가 만들고 싶은 옷을 만들 수 있어서 좋습니다.",
+                  "start": 102,
+                  "end": 139
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한 가지 요구사항이 있다면\nesc키 눌러서 메인탭(어떤 업무를 할 지 고르는 곳)으로 갈 수 있게 해주면 좋겠네요",
+                  "start": 207,
+                  "end": 270
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "영어/중국어/일본어만 지원되지만 언어를 모르더라도 게임하는 데 큰 지장 없습니다.",
+                  "start": 160,
+                  "end": 205
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235792775",
+          "text": "이상하다..드레스 세벌 밖에 안만들었는데 시간 어디갔지..? \n\n재밌습니다. 집중도 잘되고..뭔가 요구사항 들어주면서도 어..이것도 해보고싶고 저것도 해보고싶은..!! 똥손인 저도.. 만족스럽게 할수 있었어요.  \n\n쉽고 간단하고 태그도 정리 잘해둬서 좋은 거 같아요. 검색도 되고.! 한글화만 해주면 진짜 좋을텐데.. 없는건 아쉽지만..못알아 먹을정도는 아닙니다. 튜토 꽤 친절한편 이에요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2026-09-22T06:52:11+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "집중도 잘되고..뭔가 요구사항 들어주면서도 어..이것도 해보고싶고 저것도 해보고싶은..!!",
+                  "start": 43,
+                  "end": 93
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "쉽고 간단하고 태그도 정리 잘해둬서 좋은 거 같아요.",
+                  "start": 121,
+                  "end": 150
+                },
+                {
+                  "text": "한글화만 해주면 진짜 좋을텐데..",
+                  "start": 160,
+                  "end": 178
+                },
+                {
+                  "text": "튜토 꽤 친절한편 이에요.",
+                  "start": 205,
+                  "end": 219
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 3,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": 7380,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243095969",
+          "text": "이렇게까지 중독될줄 몰랐는데 밥먹고 드레스만 만들고 있습니다 룩덕겜 좋아하는 사람들은 진짜 꼭 해주세요 존잼 예쁜 모드도 진짜 많아서 개미지옥임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14087,
+          "created_at": "2026-12-05T13:46:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "존잼 예쁜 모드도 진짜 많아서 개미지옥임",
+                  "start": 58,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242539569",
+          "text": "-스토리에 관심이 없다면 영어를 잘 몰라도 플레이에 큰 지장이 없을 것 같음.\n\n-원단 패턴과 종류가 정말 다양하고 상세하게 있음\n\n- 차분한 힐링게임인데 재미있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9973,
+          "created_at": "2026-11-29T14:36:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "-원단 패턴과 종류가 정말 다양하고 상세하게 있음",
+                  "start": 45,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "-스토리에 관심이 없다면 영어를 잘 몰라도 플레이에 큰 지장이 없을 것 같음.",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236618197",
+          "text": "재밌고 중독성 있음, 하지만 몇 가지 아쉬운 점도 있음. \n\n1. 상의, 하의 라인이 모두 같은 길이인 드레스만 만들 수 있음.\n하의가 가슴 밑에서 바로 내려오는 엠파이어 드레스 같은건 못 만듦.\n\n2. 옷을 판매하고 나면 스케치 노트 수정 불가능\n옷 만들 때 스케치를 하는데, 그 옆에 어떤 원단과 악세사리를 쓸 건지 드래그 할 수 있음. 그런데 옷은 만들면서 원단이 비뀌기도 하고 추가되기도 한단 말임. 악세사리 같은 경우도 예상에 없던 걸 쓸 수도 있는거고. 근데 판매한 후에 뒤늦게 스케치 수정을 깜빡하는 때가 있음. 하지만 수정을 못해서 계속 거슬림.\n\n+ 돈 모으는 법\n아무 원단 쓰고, 40원 되는 브로치를 100+n개정도 구입해서 옷에 무지성으로 왕창 붙임. 그리고 판매하면 됨. 브로치 마구 붙인게 거슬린다면 붙인 브로치를 모두 '뒤로 보내기'를 눌러 옷 안으로 집어 넣으셈\n브로치 아니어도 비싼 장신구면 다 됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7423,
+          "created_at": "2026-10-01T22:12:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1. 상의, 하의 라인이 모두 같은 길이인 드레스만 만들 수 있음.",
+                  "start": 34,
+                  "end": 71
+                },
+                {
+                  "text": "하의가 가슴 밑에서 바로 내려오는 엠파이어 드레스 같은건 못 만듦.",
+                  "start": 72,
+                  "end": 109
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "+ 돈 모으는 법\n아무 원단 쓰고, 40원 되는 브로치를 100+n개정도 구입해서 옷에 무지성으로 왕창 붙임.",
+                  "start": 315,
+                  "end": 376
+                },
+                {
+                  "text": "그리고 판매하면 됨.",
+                  "start": 377,
+                  "end": 388
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2. 옷을 판매하고 나면 스케치 노트 수정 불가능",
+                  "start": 111,
+                  "end": 138
+                },
+                {
+                  "text": "하지만 수정을 못해서 계속 거슬림.",
+                  "start": 294,
+                  "end": 313
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 2,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238751286",
+          "text": "찍먹 환불 후 한글화까지 존버중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-10-28T23:53:47+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "찍먹 환불 후 한글화까지 존버중",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237467852",
+          "text": "진짜 너무 좋고 재밌는데요 제발 한국어 출시 해주세요ㅠㅠ 영잘못들은 웁니다 제발 한국어ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-10-11T23:19:36+09:00",
+          "helpful_votes": 85,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 너무 좋고 재밌는데요 제발 한국어 출시 해주세요ㅠㅠ",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "제발 한국어ㅠㅠ",
+                  "start": 42,
+                  "end": 50
+                },
+                {
+                  "text": "영잘못들은 웁니다",
+                  "start": 32,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

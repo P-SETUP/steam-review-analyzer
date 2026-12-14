@@ -1,0 +1,2422 @@
+{
+  "app_id": 1794680,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242203479",
+          "text": "소소하게 재미 있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-11-28T00:47:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237529967",
+          "text": "ui가 쌈마이한테 이 가격에 이정도면 혜자다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2026-10-12T17:01:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ui가 쌈마이한테 이 가격에 이정도면 혜자다",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "ui가 쌈마이한테 이 가격에 이정도면 혜자다",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236200690",
+          "text": "처음에는 그냥 걸어다니면 알아서 공격하는 게임이라길래 이게 뭐가 재밌나 싶었다\n몇 분 지나니까 경험치 하나만 더 먹고 싶어진다\n레벨 오르면 무기 하나 고르고\n또 레벨 오르면 하나 더 고른다\n그러다 조합 맞춰서 진화무기 하나 뜨는 순간부터 사람이 변한다\n뭐가 죽고 있는지는 모르겠는데 숫자 올라가는 건 존나 기분 좋다\n이제 그만해야지 하고 시계 보면 한 판만 더 할 시간이 남아있다\n게임 끄는 게 제일 어렵다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2026-09-26T11:13:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "조합 맞춰서 진화무기 하나 뜨는 순간부터 사람이 변한다",
+                  "start": 110,
+                  "end": 140
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "몇 분 지나니까 경험치 하나만 더 먹고 싶어진다",
+                  "start": 44,
+                  "end": 70
+                },
+                {
+                  "text": "뭐가 죽고 있는지는 모르겠는데 숫자 올라가는 건 존나 기분 좋다",
+                  "start": 141,
+                  "end": 176
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234767020",
+          "text": "약간 아이작 느낌인거 대강은 알고 생각하고 왔는데.\n골드 모와서 수치딸각하는 거 같고 개인적으론 취향에 안맞음.\n너무 옛날 보글보글 록맨 느낌 사운드라.\n옛날 게임일 수 있고 도트그래픽일 수 있기한데.\n목표가 너무 없는 느낌이고 초반문턱이 있는지는 모르겠지만\n1스테이지부터 아무리 생각해도 꺠는법은 잘 모르겠고\n무기는 구리고 몇번 죽어야하는거 같은데 이거 난 넘기가 좀 힘든듯.\n몰입도 없는 게임도 괜찮음. 오히려 뒤에 나온 메가봉크는 재밌어보였음.\n심지어 보스도 없고 그냥 빌드짜기 겜인거 같아서 뱀서는 잘모르겠음.\n아무래도 이런류 게임들이 뒤에 많이 파생되서 그런거 같기도 함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-09-08T21:03:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "심지어 보스도 없고 그냥 빌드짜기 겜인거 같아서 뱀서는 잘모르겠음.",
+                  "start": 252,
+                  "end": 289
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "목표가 너무 없는 느낌이고 초반문턱이 있는지는 모르겠지만",
+                  "start": 113,
+                  "end": 144
+                },
+                {
+                  "text": "심지어 보스도 없고 그냥 빌드짜기 겜인거 같아서 뱀서는 잘모르겠음.",
+                  "start": 252,
+                  "end": 289
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1스테이지부터 아무리 생각해도 꺠는법은 잘 모르겠고",
+                  "start": 145,
+                  "end": 173
+                },
+                {
+                  "text": "무기는 구리고 몇번 죽어야하는거 같은데 이거 난 넘기가 좀 힘든듯.",
+                  "start": 174,
+                  "end": 211
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "골드 모와서 수치딸각하는 거 같고 개인적으론 취향에 안맞음.",
+                  "start": 29,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 옛날 보글보글 록맨 느낌 사운드라.",
+                  "start": 63,
+                  "end": 85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230743094",
+          "text": "어렵긴한데 재밌다\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2026-07-18T18:00:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어렵긴한데 재밌다",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229239784",
+          "text": "좀 더 해봐야겠지만, 일단 다른 뱀서라이크 겜이 훨씬 재밌네요. 그냥 사람들이  오리지날에 의미를 두고 오래하다가\n빠지게 되는 경향이 있는듯?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2026-06-30T22:15:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217983577",
+          "text": "탕탕특공대 모방게임 아니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2026-02-10T14:07:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217378344",
+          "text": "생각보단 재미없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-02-02T06:16:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214891414",
+          "text": "재미는 보장인데 생각보다 지루해지는게 빠르더라구요?\r\n주의!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-01-02T15:18:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213904351",
+          "text": "이것보다 탕탕특공대가 더 재밌네 바이럴겜 ㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-12-22T20:04:24+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213714072",
+          "text": "뱀서류의 시초",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2025-12-20T19:18:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213097566",
+          "text": "2인 멀티 플레이 어떻게 하나요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2025-12-12T15:06:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207716376",
+          "text": "이지 하면서도 중독성있는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2025-10-27T22:40:46+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이지 하면서도 중독성있는 게임",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207452441",
+          "text": "메가봉크의 아버지라길래 플레이 해봤으나 메가봉크가 수십단계는 발전된 형태라는 것만 깨닫고 30분만에 폐사",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2025-10-24T19:37:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206668063",
+          "text": "반짝하고 떠오른 게임\n조작이 간단하고 여러 변수창출이 가능해서\n이것저것 시도해보다보면 시간이 흘러있다\n초반에는 능력치가 낮아서 컨트롤을 아무리 잘해도 얼마못가는데요\n조금씩 능력치를 키우다보면 사방에서 몰려와도 잘 버팁니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2025-10-14T06:51:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "반짝하고 떠오른 게임\n조작이 간단하고 여러 변수창출이 가능해서",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "반짝하고 떠오른 게임\n조작이 간단하고 여러 변수창출이 가능해서",
+                  "start": 0,
+                  "end": 34
+                },
+                {
+                  "text": "이것저것 시도해보다보면 시간이 흘러있다",
+                  "start": 35,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "초반에는 능력치가 낮아서 컨트롤을 아무리 잘해도 얼마못가는데요",
+                  "start": 57,
+                  "end": 91
+                },
+                {
+                  "text": "조금씩 능력치를 키우다보면 사방에서 몰려와도 잘 버팁니다",
+                  "start": 92,
+                  "end": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199354716",
+          "text": "수집하는것 좋아하는 게이머로서 플탐이 생각보다 길것이라고 생각되고 스킬도 다양하지만 완전 단순게임이므로 대할인할때 사길 권장 !!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-07-09T18:10:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "수집하는것 좋아하는 게이머로서 플탐이 생각보다 길것이라고 생각되고 스킬도 다양하지만 완전 단순게임이므로 대할인할때 사길 권장 !!",
+                  "start": 0,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "수집하는것 좋아하는 게이머로서 플탐이 생각보다 길것이라고 생각되고 스킬도 다양하지만 완전 단순게임이므로 대할인할때 사길 권장 !!",
+                  "start": 0,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198710928",
+          "text": "증독성 쩔음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2025-07-02T15:28:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198617642",
+          "text": "뱀서류\r\n뱀서라이크\r\n참 맛있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-07-01T14:55:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188252544",
+          "text": "사람들이 이 게임을 일명 뱀서류 게임의 원조라고 한다.\r\n단순한 게임 조작에 로그라이크 서바이벌 게임이다.\r\n이 게임은 심플한게 가장 큰 매력이다.\r\n게임을 진행해나가며 새로운 캐릭터가 열리거나, 캐릭터의 능력치를 업그레이드하면서\r\n보다 더 재밌는 게임을 진행할 수 있다.\r\n\r\n타임 킬링 + 심플 로는 좋다.\r\n누구나 쉽고 재밌게 플레이할 수 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-02-19T16:36:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "단순한 게임 조작에 로그라이크 서바이벌 게임이다.",
+                  "start": 32,
+                  "end": 59
+                },
+                {
+                  "text": "이 게임은 심플한게 가장 큰 매력이다.",
+                  "start": 61,
+                  "end": 82
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "누구나 쉽고 재밌게 플레이할 수 있다.",
+                  "start": 175,
+                  "end": 196
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임을 진행해나가며 새로운 캐릭터가 열리거나, 캐릭터의 능력치를 업그레이드하면서",
+                  "start": 84,
+                  "end": 128
+                },
+                {
+                  "text": "보다 더 재밌는 게임을 진행할 수 있다.",
+                  "start": 130,
+                  "end": 152
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186008044",
+          "text": "생각보다 뉴비는 가벼운 마음으로 하기 힘든 게임인 거 같습니다 킬링타임용으론 최고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-01-20T19:46:08+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177632189",
+          "text": "뱀서류중 제일 재미 있는 뱀서",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2024-10-24T18:16:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177481560",
+          "text": "시간 가는 줄 모르고 했네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2024-10-22T03:50:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "169495830",
+          "text": "아니 한번도 못 살아남는다고?\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2024-07-10T20:32:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167414286",
+          "text": "솔직히 재밌게는 했는데.... \n\n근데 이게 재밌다고 소문나서 재밌게 한거 같음. 아무런 편견없이 게임을 접했으면 몇 분 살짝하고 지웠을 듯. \n\n첫 캐릭으로 채찍질 하는데 모션도 없고 공격 텀도 길어서 채찍 나갈때까지 정지해서 기다려야하고... 뭐가 이런가 싶은데 \n\n살짝 병맛?? or 히트 친 게임 접한다는 느낌으로 해서 별 실망없이 게임을 계속한 거 같은데 \n\n나중되니 재밌는 있었음. \n\n게임 내용은 별거 없는 지라 오래 즐긴 게임은 아니만 6,7 시간 정도는 재밌게 즐길 수 있는 것 같음. \n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2024-06-15T21:33:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "첫 캐릭으로 채찍질 하는데 모션도 없고 공격 텀도 길어서 채찍 나갈때까지 정지해서 기다려야하고...",
+                  "start": 82,
+                  "end": 137
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 내용은 별거 없는 지라 오래 즐긴 게임은 아니만 6,7 시간 정도는 재밌게 즐길 수 있는 것 같음.",
+                  "start": 222,
+                  "end": 280
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165841588",
+          "text": "아 시발 9초만 줘봐 30분까지 9초 남았다고;;;;;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2024-05-22T17:59:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "165100719",
+          "text": "추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2024-05-11T09:00:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161772707",
+          "text": "솔직히 기대 안했는데 킬링타임용으로 괜찮음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2024-03-30T11:30:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161046644",
+          "text": "시간 살살 녹네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2024-03-21T14:31:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "155614514",
+          "text": "뱀서라이크의 원조. 그러나 무수한 '원조'들이 으레 그러했듯, 수많은 아류작과 비교하면 특별히 재미있진 않다.\n\n장르를 개척했다는 점에서 평가할 만하나, 게임은 결국 재미가 있어야 한다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2024-01-09T19:43:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "153836240",
+          "text": "무조건 강추지라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2023-12-18T13:04:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": 12660,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243553420",
+          "text": "아 시간 사라지노 레전드 미친게임~ 줴줴이야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12810,
+          "created_at": "2026-12-11T21:58:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242635548",
+          "text": "시간될 때 부담없이 계속 즐기게 되는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34425,
+          "created_at": "2026-11-30T02:34:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242539617",
+          "text": "왜 이 장르를 뱀서류라고 하는지 알려주는 게임\n튜닝의 끝은 순정, 돌고돌아 돌아오게 만드는 게임\n영원히 업데이트 해줘 제발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39561,
+          "created_at": "2026-11-29T14:37:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241104741",
+          "text": "시간 순삭으로는 최고임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22104,
+          "created_at": "2026-11-24T11:46:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237879855",
+          "text": "시작하면 시간이 개빨리감... 아 몇일을 밤샛네..ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18087,
+          "created_at": "2026-10-17T05:45:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237862840",
+          "text": "내가 생각하는 우선순위\r\n1. 콩(매혹구) 2. 왕관 3. 빈책 4. (복제)반지 5.금(토로나의상자) 6.파마산\r\n날개는 2배속 3배속 나오고부터는 필요가 없어짐\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36236,
+          "created_at": "2026-10-17T01:44:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "내가 생각하는 우선순위\r\n1. 콩(매혹구) 2. 왕관 3. 빈책 4. (복제)반지 5.금(토로나의상자) 6.파마산",
+                  "start": 0,
+                  "end": 63
+                },
+                {
+                  "text": "날개는 2배속 3배속 나오고부터는 필요가 없어짐",
+                  "start": 65,
+                  "end": 91
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236957495",
+          "text": "시간 때우기 최고임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15332,
+          "created_at": "2026-10-05T19:18:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234213467",
+          "text": "하나의 게임 장르를 만든 근본",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15024,
+          "created_at": "2026-09-01T14:29:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234167082",
+          "text": "무난히 하기 좋습니다. 다만 이제 뭐해야할지 모르겠음.\r\n게임 자체에서 뭔가 목표를 주었으면 하는 바도있슴.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19228,
+          "created_at": "2026-08-31T23:58:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 이제 뭐해야할지 모르겠음.",
+                  "start": 13,
+                  "end": 30
+                },
+                {
+                  "text": "게임 자체에서 뭔가 목표를 주었으면 하는 바도있슴.",
+                  "start": 32,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227215818",
+          "text": "뱀서 이후로 비슷한 게임들이 많이 나왔지만\n\n뱀서 만큼의 재미를 준건 없었어요\n\n그냥 이 시스템이 질린 걸수도 있겠지만\n\n제 마음속엔 1등입니다.\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18778,
+          "created_at": "2026-06-05T16:33:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226890526",
+          "text": "한국어 번역 몇개 오류난거빼곤 존나개씹재밋는갓겜 근데 번역오류때매 캐릭해금하는거 시간낭비함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13242,
+          "created_at": "2026-06-01T04:12:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 번역 몇개 오류난거빼곤 존나개씹재밋는갓겜 근데 번역오류때매 캐릭해금하는거 시간낭비함",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224114090",
+          "text": "오예 도전과제 올 클리어\r\n시간 죽이는데 이만한 게임이 없음 단순하고 esc로 언제든지 멈출 수도 있고 잘 질리지도 않음\r\n질리긴 하는데 몇개월 안하다가 다시 하면 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12985,
+          "created_at": "2026-04-26T14:04:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "단순하고 esc로 언제든지 멈출 수도 있고 잘 질리지도 않음",
+                  "start": 34,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221095142",
+          "text": "뱀서류건 양서류건 이제 쫌 그만\n처음에 너무나 신선해서 뱀서라이크라는 장르까지 \n생겼건만 이미 다 끝난게임 뭐하나 찔끔찔금\n업데이트하는게 도전과제 획득 다해논 입장에서는\n아주 짜증납니다\n콘트라나 악마성등 유료 dlc는 괜찮은데\n무료로 막 업데이트 던져주는 것들이\n어거지로 함부로 막만드는 느낌이 심합니다.\n\n트리플AAA 게임들조차 도전과제를 이렇게 무성의하게\n남발하지 않는데 이거 화면보호기수준의 게임이 \n도전과제가 200개가 넘어뻔짐니다\n이거 안말리면 몇년후 500개까지 갈듯.\n적당히를 몰라요 적당히를\n\n이미 아름다운 이별을 매듭진 연인관계에서 \n간간히 새벽에 술처먹고 장문의 문자가 와있는듯한\n질척이는듯한 느낌을 받아 매우 불쾌합니다\n\n시덥지않은 업데이트로 도전과제만 늘려서\n자니? 나 잊어버린거 아니지?  하는듯한\n질척임에 아주 정내미가 떨어져서\n뱀서류게임 자체가 아주 진절머리납니다.\n\n제작사의 이러한 만행에\n천도제까지 마친 죽은자식 영혼이\n저승에 안가고 이승에 질척이는듯한 수준의 집착이 느껴져서\n아주 소름끼칩니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 15153,
+          "created_at": "2026-03-20T09:45:27+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "콘트라나 악마성등 유료 dlc는 괜찮은데",
+                  "start": 104,
+                  "end": 126
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어거지로 함부로 막만드는 느낌이 심합니다.",
+                  "start": 147,
+                  "end": 170
+                },
+                {
+                  "text": "남발하지 않는데 이거 화면보호기수준의 게임이",
+                  "start": 201,
+                  "end": 225
+                },
+                {
+                  "text": "시덥지않은 업데이트로 도전과제만 늘려서\n자니?",
+                  "start": 359,
+                  "end": 384
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218348379",
+          "text": "뒤늦게 시작한 뱀서유저인데 결국 모든 유료 DLC까지 구매할정도로 재미가 엄청납니다. 아니 재미라기보단 중독성? 걍 미쳤음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12918,
+          "created_at": "2026-02-15T11:36:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "212471791",
+          "text": "처음엔 30분 어떻게 넘어가지?\n\n지금은 고였습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20577,
+          "created_at": "2025-12-03T21:22:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210850825",
+          "text": "할 거 없을 때 시간 보내기 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35403,
+          "created_at": "2025-11-26T21:31:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210775416",
+          "text": "5천원으로 누릴수 있는 최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17448,
+          "created_at": "2025-11-26T15:18:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "5천원으로 누릴수 있는 최고의 게임",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206773799",
+          "text": "뱀서라이크의 시초답게 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34432,
+          "created_at": "2025-10-15T19:46:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205598789",
+          "text": "뱀서류 라는 새로운 장르를 개척했을 정도의 기념비적인 게임이다..\n처음 나왔을 때는 어디선가 본 것 같은 이미지를 마구 사용해서 뭔 표절범벅 파쿠리겜인가.. 했지만\n업뎃이 진행될수록 자기만의 정체성을 찾은 게임이 되었다.\n\n돈 값 합니다. 재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14187,
+          "created_at": "2025-10-01T15:54:04+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "했지만\n업뎃이 진행될수록 자기만의 정체성을 찾은 게임이 되었다.",
+                  "start": 88,
+                  "end": 123
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "돈 값 합니다.",
+                  "start": 125,
+                  "end": 133
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205005280",
+          "text": " 뱀파이어는 살아남았다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21194,
+          "created_at": "2025-09-23T13:44:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202046383",
+          "text": "아 이거 조합 만드는 재미가 은근 괜찮음.\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23949,
+          "created_at": "2025-08-13T23:22:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아 이거 조합 만드는 재미가 은근 괜찮음.",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201292017",
+          "text": "뱀서류 그 당사자\n\n본 게임 포함 DLC 또한 매우 저렴함\n\n매우 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20396,
+          "created_at": "2025-08-03T00:15:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "뱀서류 그 당사자\n\n본 게임 포함 DLC 또한 매우 저렴함",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195734555",
+          "text": "심심할때 간단하게 할만한 게임입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13704,
+          "created_at": "2025-05-27T09:39:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194777543",
+          "text": "할만합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15922,
+          "created_at": "2025-05-13T07:16:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194013208",
+          "text": "시간때우기 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21852,
+          "created_at": "2025-05-02T08:22:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193743324",
+          "text": "재밌는데, 이펙트 좀 줄이자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15885,
+          "created_at": "2025-04-28T08:05:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌는데, 이펙트 좀 줄이자",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192854778",
+          "text": "재미있고 시간 때우기 좋은게임이고 무기 조합맞추는 재미도있어서 할만함 근데 황금알을 일일이 계속 구매해야되서 번거로운데 한번에 돈 다쓰게 살수있게 상점에 넣었으면 좋겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13179,
+          "created_at": "2025-04-16T18:11:04+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "재미있고 시간 때우기 좋은게임이고 무기 조합맞추는 재미도있어서 할만함",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 황금알을 일일이 계속 구매해야되서 번거로운데 한번에 돈 다쓰게 살수있게 상점에 넣었으면 좋겠다",
+                  "start": 39,
+                  "end": 94
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190676028",
+          "text": "시간때우기 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35378,
+          "created_at": "2025-03-20T11:40:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189921053",
+          "text": "944시간만에 31분 보스 공략 성공\n\n과연 잡을 수 있을까 하던 31분 보스\n501레벨 이상 올리면 hp가 1씩 깍입니다.\n\n구라치지 말라고요?\n저보다 플레이 타임이 긴 플레이어라면 추천박을 수 밖에 없을걸요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56646,
+          "created_at": "2025-03-11T13:00:13+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "501레벨 이상 올리면 hp가 1씩 깍입니다.",
+                  "start": 44,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180714872",
+          "text": "진짜 시간 가는줄 모름,\r\n가격 대비 게임의 플레이타임이 길며, DLC 조차도 매우 저렴",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13187,
+          "created_at": "2024-11-29T18:06:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 시간 가는줄 모름,\r\n가격 대비 게임의 플레이타임이 길며, DLC 조차도 매우 저렴",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 11
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "132806280",
+          "text": "나 한텐 안맞네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2023-02-14T10:20:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124605193",
+          "text": "쉽고 다양한 아이템을 즐길 수 있어서 오래 즐기기가 힘드네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2022-10-30T02:49:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "쉽고 다양한 아이템을 즐길 수 있어서 오래 즐기기가 힘드네요.",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "113888285",
+          "text": "얘! 재밌단다! 한번 해보렴!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 132,
+          "created_at": "2022-04-15T20:29:28+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "112527394",
+          "text": "당장 12시간 전에 게임 사서 플레이 했었는데 왜 갑자기 다시 구매표시로 바뀌고 구매하라고 뜨는걸까요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 229,
+          "created_at": "2022-03-20T18:47:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "당장 12시간 전에 게임 사서 플레이 했었는데 왜 갑자기 다시 구매표시로 바뀌고 구매하라고 뜨는걸까요..",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112395913",
+          "text": "시간때울때 좋음 시간이 금방감",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2022-03-18T16:09:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "111946245",
+          "text": "재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 196,
+          "created_at": "2022-03-11T08:57:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "111670538",
+          "text": "최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 254,
+          "created_at": "2022-03-06T20:45:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "111182697",
+          "text": "시계보니 몇시간이 사실이었구먼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2022-02-28T03:34:53+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "111168360",
+          "text": "난 어렵네요....ㅠㅠ\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2022-02-28T00:06:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "난 어렵네요....ㅠㅠ",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "111000998",
+          "text": "중독성 쩌네요 존잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 240,
+          "created_at": "2022-02-26T03:37:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110824453",
+          "text": "삿는데 왜 또사라함 ? 뭐임 ? 버그임 ?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 135,
+          "created_at": "2022-02-23T21:46:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "삿는데 왜 또사라함 ? 뭐임 ? 버그임 ?",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110693692",
+          "text": "구매 했는데 왜 또 구매하라고 하죠?? 저만 그런건가요?? 이번에 구매하면 3번째인데.. \n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 177,
+          "created_at": "2022-02-21T21:59:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매 했는데 왜 또 구매하라고 하죠??",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "이번에 구매하면 3번째인데..",
+                  "start": 33,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110637752",
+          "text": "진짜 시간가는줄모르겠녜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2022-02-21T00:24:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110275377",
+          "text": "굿굿굿 가성비 갑 개꿀잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2022-02-15T16:06:53+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "굿굿굿 가성비 갑 개꿀잼",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110111903",
+          "text": "업그레이드와 해금을 위한 무지성 골드 노가다 노잼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2022-02-13T12:03:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업그레이드와 해금을 위한 무지성 골드 노가다 노잼",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110051699",
+          "text": "야이씨발새끼들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2022-02-12T20:10:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110025712",
+          "text": "30분동안 집중하기 딱좋은게임\n썸녀생각 밀당할때하면 딱좋을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 146,
+          "created_at": "2022-02-12T10:58:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109836020",
+          "text": "개노잼 한판하고 환불런",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2022-02-09T16:16:53+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109794130",
+          "text": "나쁘지않았어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 157,
+          "created_at": "2022-02-09T01:11:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109784787",
+          "text": "구매 했는데 왜 구매 페이지가 자꾸뜰까요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 154,
+          "created_at": "2022-02-08T22:23:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매 했는데 왜 구매 페이지가 자꾸뜰까요?",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "109722169",
+          "text": "2월 7일 새벽에 게임을 하고 자고 일어나서 다시 밤 11시에 겜을 할려니까 게임 결재하라고 뜨는데 이건 무슨 오류인가요??",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2022-02-07T23:35:55+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2월 7일 새벽에 게임을 하고 자고 일어나서 다시 밤 11시에 겜을 할려니까 게임 결재하라고 뜨는데 이건 무슨 오류인가요??",
+                  "start": 0,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "109687785",
+          "text": "잼슴\n정신차려보니 해뜸ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2022-02-07T10:43:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109487583",
+          "text": "갑자기 게임도 구매했고 라이브러리에 게임이 있는데도 실행이 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2022-02-05T01:41:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "갑자기 게임도 구매했고 라이브러리에 게임이 있는데도 실행이 안됨",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "109318320",
+          "text": "구매했는데 왜 다시 다라고 하죠?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2022-02-02T21:53:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매했는데 왜 다시 다라고 하죠?",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "109284481",
+          "text": "어제 게임을 구매해서 6시간이나 했는데 오늘 아침에 하려니까 다시 구매하라고 뜨는데 이건 뭔가요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 378,
+          "created_at": "2022-02-02T08:50:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어제 게임을 구매해서 6시간이나 했는데 오늘 아침에 하려니까 다시 구매하라고 뜨는데 이건 뭔가요?",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "109150773",
+          "text": "어...환불을 안했는데 환불되어 있어요.\n일단 그래서 다시 사보려구요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2022-01-31T11:08:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어...환불을 안했는데 환불되어 있어요.",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "108871165",
+          "text": "질리지않고 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 146,
+          "created_at": "2022-01-27T20:06:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "108866132",
+          "text": "이미 구매 하였는데 다시 들어가니 구매를 또 하라네요 오류인것같은데 고쳐주세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 141,
+          "created_at": "2022-01-27T17:51:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이미 구매 하였는데 다시 들어가니 구매를 또 하라네요",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "오류인것같은데 고쳐주세요",
+                  "start": 30,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "108750216",
+          "text": "딱 중독성 있는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 140,
+          "created_at": "2022-01-25T20:43:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "108435472",
+          "text": "어제 구매했는데 오늘 플레이를 할수가 없네요 왜그렇죠",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 911,
+          "created_at": "2022-01-21T15:09:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어제 구매했는데 오늘 플레이를 할수가 없네요",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243691916",
+          "text": "비둘기 상향좀",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 310,
+          "created_at": "2026-12-13T12:37:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "비둘기 상향좀",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243563382",
+          "text": "뇌가 녹아버리는 게임의 근본",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1589,
+          "created_at": "2026-12-12T00:17:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243553420",
+          "text": "아 시간 사라지노 레전드 미친게임~ 줴줴이야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12810,
+          "created_at": "2026-12-11T21:58:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243486083",
+          "text": "업적 깨는 재미가 쏠쏠함.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6877,
+          "created_at": "2026-12-11T00:10:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "업적 깨는 재미가 쏠쏠함.",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243260284",
+          "text": "뱀서류 게임의 뱀서를 담당하고 있습니다.\n\n근본",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 793,
+          "created_at": "2026-12-07T20:23:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243259686",
+          "text": "원류는 다르다 순수재미 goat\r\n개인적으로 스토리나 숨겨진 히든 무기 같은 낭만을 자극하는 요소들이 더 있었다면\r\n좀 더 게임을 길게 플레이할 수 있는 요소가 되지 않았을까도 싶음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3807,
+          "created_at": "2026-12-07T20:08:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "순수재미 goat\r\n개인적으로 스토리나 숨겨진 히든 무기 같은 낭만을 자극하는 요소들이 더 있었다면",
+                  "start": 8,
+                  "end": 63
+                },
+                {
+                  "text": "좀 더 게임을 길게 플레이할 수 있는 요소가 되지 않았을까도 싶음",
+                  "start": 65,
+                  "end": 101
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243105045",
+          "text": "시간 애매할 때 하기 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1650,
+          "created_at": "2026-12-05T17:22:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243015932",
+          "text": "뱀서라이크라는 장르를 만든 게임. 결국 다른 뱀서라이크를 해도 이 맛이 안나서 결국 돌고 돌아서 뱀서하러 옴.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8879,
+          "created_at": "2026-12-04T09:35:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242818635",
+          "text": "킬링타임용으로는 이거 만한게 없을듯\r\n더 발전된 뱀서류가 많이 나와버렸지만\r\n원조집의 그 맛은 여전히 있는듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2607,
+          "created_at": "2026-12-01T11:42:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242635548",
+          "text": "시간될 때 부담없이 계속 즐기게 되는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34425,
+          "created_at": "2026-11-30T02:34:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242594307",
+          "text": "아직도 할 게 남아있다니...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2928,
+          "created_at": "2026-11-29T22:12:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아직도 할 게 남아있다니...",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242543203",
+          "text": "너무 재미있어요\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 718,
+          "created_at": "2026-11-29T15:12:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242539617",
+          "text": "왜 이 장르를 뱀서류라고 하는지 알려주는 게임\n튜닝의 끝은 순정, 돌고돌아 돌아오게 만드는 게임\n영원히 업데이트 해줘 제발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39561,
+          "created_at": "2026-11-29T14:37:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242538625",
+          "text": "뱀서류 중에 가장 뱀서같음 ㅇㅅㅇ;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1841,
+          "created_at": "2026-11-29T14:26:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242295955",
+          "text": "현금유도 모바일겜보다 차라리 이런 겜 한번지르고 계속재미있게 하는게 훨씬 나음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 210,
+          "created_at": "2026-11-28T10:45:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "현금유도 모바일겜보다 차라리 이런 겜 한번지르고 계속재미있게 하는게 훨씬 나음",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242203479",
+          "text": "소소하게 재미 있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-11-28T00:47:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242080923",
+          "text": "[추천] 한 판만 하다가 밤새는 게임\n\n몰려오는 적을 버티며 성장하는 뱀서라이크 장르의 원조예요.\n23시간을 하게 만든 건 중독성이에요.\n아쉬운 점은 딱히 없었어요.\n\n이런 분께 추천: 짧게 하려다 길게 하게 되는 게임을 찾는 분\n한줄평: 뱀서라이크의 시작, 중독의 시작.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1378,
+          "created_at": "2026-11-27T08:49:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241953977",
+          "text": "조작이 가능하고 어디서든지 가능하다는게 매우 큰 장점...\n정신차려보니까 온 기기에 다운로드 되있고 밤새하고있는 내 자신을 발견할수이씀...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3708,
+          "created_at": "2026-11-26T21:02:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241637786",
+          "text": "완성도 있는 본판과 나쁘지 않은 추가 dlc",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4465,
+          "created_at": "2026-11-25T18:08:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "완성도 있는 본판과 나쁘지 않은 추가 dlc",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241291986",
+          "text": "게임이 끝나지 않는다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3557,
+          "created_at": "2026-11-24T21:21:21+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241266320",
+          "text": "재밌어요! 시간순삭",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3531,
+          "created_at": "2026-11-24T20:16:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241138931",
+          "text": "이 게임은 언제까지 재밌을 것인가. 무제한으로 즐기는 게임\r\n영원히 뱀서를 해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5133,
+          "created_at": "2026-11-24T13:39:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241104741",
+          "text": "시간 순삭으로는 최고임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22104,
+          "created_at": "2026-11-24T11:46:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240835496",
+          "text": "라식 수술 한 날 눈물 흘리면서 이악물고 플레이 했던 추억의 눈물 나는 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2933,
+          "created_at": "2026-11-23T14:01:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240713541",
+          "text": "오랜만에 하니까 잼있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2876,
+          "created_at": "2026-11-22T00:19:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240711084",
+          "text": "도트감성과 재미가 좋습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3589,
+          "created_at": "2026-11-21T23:43:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "도트감성과 재미가 좋습니다.",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240670985",
+          "text": "사라\n\n재밌다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5276,
+          "created_at": "2026-11-21T09:27:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240275855",
+          "text": "원조 그 자체",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 906,
+          "created_at": "2026-11-15T21:56:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240243895",
+          "text": "지ㄴ짜 개갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2027,
+          "created_at": "2026-11-15T11:59:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240231155",
+          "text": "도전 과제 다 깰줄은 생각도 못했네 ㄷㄷ\n\n중독성도 상당하고 걍 재밌음 개추 ㄱㄱ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6878,
+          "created_at": "2026-11-15T08:02:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

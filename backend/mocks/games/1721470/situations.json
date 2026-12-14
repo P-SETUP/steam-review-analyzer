@@ -1,0 +1,1970 @@
+{
+  "app_id": 1721470,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "sound",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238445715",
+          "text": "괴물이 무서웠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66,
+          "created_at": "2026-10-24T19:44:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "괴물이 무서웠다",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237909807",
+          "text": "돈 없어서 챕 터 1만 했는데 유 튜브로 많이 봐서 망정이지 안 그랬으면 이미 바지 흥건해졌다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-10-17T15:50:07+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "돈 없어서 챕 터 1만 했는데 유 튜브로 많이 봐서 망정이지 안 그랬으면 이미 바지 흥건해졌다",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236312320",
+          "text": "김대웅보다무서움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-09-27T19:27:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "김대웅보다무서움",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236205955",
+          "text": "파란 인형 하나가 뭐가 무섭겠냐 싶었다\n존나 무섭네요\n허기워기한테 쫓기면서 공장 한 바퀴 뛰고 나니까\n장난감은 애들한테 사주는 게 맞는 것 같다\n저는 안 살게요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2026-09-26T13:07:01+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "존나 무섭네요",
+                  "start": 22,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236181756",
+          "text": "초딩 조카들이 하자고 졸라서 했습니다 네 그 부분에서 다 울더군요 즐거웠습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-09-26T05:29:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233967139",
+          "text": "존나 어렵네 (유재석 톤으로)",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2026-08-29T16:26:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "존나 어렵네 (유재석 톤으로)",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233592689",
+          "text": "아씨 무서워",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-08-24T22:43:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아씨 무서워",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232967514",
+          "text": "내가 내 멍청한건지 이 게임이 어려운건지 모르겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-08-16T22:02:28+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "내가 내 멍청한건지 이 게임이 어려운건지 모르겠다",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229865644",
+          "text": "1챕터 한정 쌉 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2026-07-08T02:02:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1챕터 한정 쌉 갓겜",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227802360",
+          "text": "테마가 귀엽다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-06-13T01:55:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "테마가 귀엽다",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227798385",
+          "text": "잠깐이었지만 많은 희로애락을 즐겼습니다. 허기워기 개새끼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-06-13T00:56:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227000960",
+          "text": "친구가 너무 좋아해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2026-06-02T17:46:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226707560",
+          "text": "쉽노 게@ㅣ야 별로 안무섭네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-05-30T01:02:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "쉽노 게@ㅣ야 별로 안무섭네",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "쉽노 게@ㅣ야 별로 안무섭네",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223031904",
+          "text": "이지하구만 30분도 알ㄹ김ㅁ ㅋ\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-04-12T00:54:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이지하구만 30분도 알ㄹ김ㅁ ㅋ",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221586027",
+          "text": "챕터 1밖에 안 했는데 무서워요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2026-03-25T00:43:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "챕터 1밖에 안 했는데 무서워요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221469757",
+          "text": "5500원주고 샀는데 개뜬금없이 무료전환한거 개화남 진짜 \n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2026-03-23T17:30:54+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "5500원주고 샀는데 개뜬금없이 무료전환한거 개화남 진짜",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220913412",
+          "text": "재밌네요\n무료인데 퀄리티 좋음\n퍼즐 쉽고 난이도 쉽고 짧지만 무료니까",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2026-03-18T03:11:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "퍼즐 쉽고 난이도 쉽고 짧지만 무료니까",
+                  "start": 17,
+                  "end": 38
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "퍼즐 쉽고 난이도 쉽고 짧지만 무료니까",
+                  "start": 17,
+                  "end": 38
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무료인데 퀄리티 좋음",
+                  "start": 5,
+                  "end": 16
+                },
+                {
+                  "text": "퍼즐 쉽고 난이도 쉽고 짧지만 무료니까",
+                  "start": 17,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220327787",
+          "text": "추격전은 한번이지만 공포는 여러번이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-03-10T14:16:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "추격전은 한번이지만 공포는 여러번이다",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219625716",
+          "text": "야이 미친 퍼런 개구리 새꺄!!!!!!!!!!!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-03-02T20:05:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218815441",
+          "text": "이거 ㄹㅇ 재밌음 공포요소 있다고하는데 하나도없고요 \n너무 재미있어서 2345 다사서 재미있게 했어요 ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2026-02-21T07:47:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이거 ㄹㅇ 재밌음 공포요소 있다고하는데 하나도없고요",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218783279",
+          "text": "챕터5 때문에 개빡쳐서 다시 왔습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-02-21T00:55:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218768471",
+          "text": "어떤 오징어생딘거처럼 좆나못생겼고 그리고 이거 제작자 는엄마도없어가지고이지릴한다 2.ㅇㄴ시빨 제작자 어디살아시 ㅂ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2026-02-20T21:03:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어떤 오징어생딘거처럼 좆나못생겼고 그리고 이거 제작자 는엄마도없어가지고이지릴한다",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218749329",
+          "text": "파피보자마자 게임 꺼버림",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-02-20T13:31:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218713525",
+          "text": "1챕터가 가장 근본있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2026-02-20T02:49:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218629437",
+          "text": " 1 2 한국어자막 어디다 갔다버림??",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-02-19T00:38:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1 2 한국어자막 어디다",
+                  "start": 1,
+                  "end": 14
+                },
+                {
+                  "text": "갔다버림??",
+                  "start": 15,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218279752",
+          "text": "일단 너무 갓겜이고 혼자 불끄고 해보세요 진짜 힐링 ㅆㄱㄴ 꼭해보세요 썸넬보고 공포인줄 알았는데 걍 재밋게 노는 겜이에요!! 꼭 해보세요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-02-14T17:07:14+09:00",
+          "helpful_votes": 86,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217033387",
+          "text": "씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발 이 개새끼는 노래를 틀고해도 존나 무섭네 이 시발년 이거 와 게임하면서 이렇게 무서워한건 처음임 이 개새기 오늘은 엄마랑 자야겠다 팬티 갈아입어야되서 질문 못 받는다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2026-01-29T01:57:37+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발씨발 이 개새끼는 노래를 틀고해도 존나 무섭네 이 시발년 이거 와 게임하면서 이렇게 무서워한건 처음임",
+                  "start": 0,
+                  "end": 168
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216694603",
+          "text": "친구들 하는거 구겅하먄 잼ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-01-25T00:42:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215399091",
+          "text": "착한애라며 시발련아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2026-01-07T22:20:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215218490",
+          "text": "ㅇㄴ 파란색깔 손이 공중에서 분해 되는데 씹 이건 뭔 개떡같은 오륜지 :<\r\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-01-05T21:31:54+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅇㄴ 파란색깔 손이 공중에서 분해 되는데 씹 이건 뭔 개떡같은 오륜지 :<",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": 5520,
+      "top_aspects": [
+        {
+          "aspect_id": "sound",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240840419",
+          "text": "파피플래이타임에 챕터1에서 앙몽허기워기로 바꿔주세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5560,
+          "created_at": "2026-11-23T16:41:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236448821",
+          "text": "저는파피를137시간동안했는데요허기워기,릴리등등애들이귀여워요근데단점이퍼즐이너무너무많아요그래서파피6땐퍼즐말고공포요소가많았스면좋겠습니다.그래서퍼즐같은지루한것도괜찬을면깔아요또퍼즐이지루하면깔지마세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8242,
+          "created_at": "2026-09-29T14:48:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "저는파피를137시간동안했는데요허기워기,릴리등등애들이귀여워요근데단점이퍼즐이너무너무많아요그래서파피6땐퍼즐말고공포요소가많았스면좋겠습니다.그래서퍼즐같은지루한것도괜찬을면깔아요또퍼즐이지루하면깔지마세요",
+                  "start": 0,
+                  "end": 105
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "저는파피를137시간동안했는데요허기워기,릴리등등애들이귀여워요근데단점이퍼즐이너무너무많아요그래서파피6땐퍼즐말고공포요소가많았스면좋겠습니다.그래서퍼즐같은지루한것도괜찬을면깔아요또퍼즐이지루하면깔지마세요",
+                  "start": 0,
+                  "end": 105
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229310676",
+          "text": "저는 약 100시간을 플레이했는데 1장부터 5장장 까지 다 했어요\n개인적으로 아주 재밌어하는 게임이지만 공포요소가 별로없어서 지루하네요\n그래도 재밌어요 1장은 무료이니 추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5849,
+          "created_at": "2026-07-01T17:10:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개인적으로 아주 재밌어하는 게임이지만 공포요소가 별로없어서 지루하네요",
+                  "start": 37,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1장은 무료이니 추천합니다",
+                  "start": 85,
+                  "end": 99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222790406",
+          "text": "말필요없고걍다최고다 아주좋~쉽니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7197,
+          "created_at": "2026-04-08T15:26:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221880211",
+          "text": "일단 저는 좋다고 봅니다 아니 근데 퍼즐이 뒤지게 많긴 했기도 하고 그다음에 조작감이 너무 구리고 그리고 허기워기 랑 애들 추격씬으로 챕터 1부터 지금 까지 5까지 졸라 추격씬으로만 꿀빨긴 했다해도 뭐 아직 고퀄이긴 하니까 상관없긴 한데 근데 ㅅㅂ 근데 솔직히 허기워기랑 마미만 없었으면 솔직히 5까지도 못왔을거 같은데 파피 이샛키가 나한테 뭐 하내 마내 이 ㅈㄹ 떠는게 바로 뺨 한대기 개마렵긴한데 저렇게 까지 하다가 폼니 한테 얼굴 깨지고 뒤졌으면 걍 곱게 갈것이지 나중에 챕터 6,7나오면 파피 이샛키는 어떻게 꾸역꾸역 살아와서 또 키시미시랑 허기워기 뒤졌다고 졸라 찡찡 될것 같긴한데 뭐 챕터 6에는 장르 바뀐다니까 일단 중립기어 졸라 박습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5995,
+          "created_at": "2026-03-28T11:15:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 근데 퍼즐이 뒤지게 많긴 했기도 하고 그다음에 조작감이 너무 구리고 그리고 허기워기 랑 애들 추격씬으로 챕터 1부터 지금 까지 5까지 졸라 추격씬으로만 꿀빨긴 했다해도 뭐 아직 고퀄이긴 하니까",
+                  "start": 14,
+                  "end": 124
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 근데 퍼즐이 뒤지게 많긴 했기도 하고 그다음에 조작감이 너무 구리고 그리고 허기워기 랑 애들 추격씬으로 챕터 1부터 지금 까지 5까지 졸라 추격씬으로만 꿀빨긴 했다해도 뭐 아직 고퀄이긴 하니까",
+                  "start": 14,
+                  "end": 124
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "상관없긴 한데 근데 ㅅㅂ 근데 솔직히 허기워기랑 마미만 없었으면 솔직히 5까지도 못왔을거 같은데",
+                  "start": 125,
+                  "end": 178
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219173599",
+          "text": "Playtime 1편부터 해왔는데 다음편이 나올때마다 점점 퀄이 좋아져서 출시되는 것 같아 너무 좋네요\n게임 너무 잘 만들어진것 같습니다\n5편도 너무 재밌게 하고 있어요!!! 굿겜 굿겜!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8831,
+          "created_at": "2026-02-25T14:09:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218778517",
+          "text": "저 파랭이 새끼는 치과를 어디로 다녔길래 저렇게 이빨이 좋냐\n먹혀봤는데 진짜 개쩔더라 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8031,
+          "created_at": "2026-02-20T23:48:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218741355",
+          "text": "이건 공겜이 아니라 퍼즐겜이다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8624,
+          "created_at": "2026-02-20T10:41:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215952529",
+          "text": "진짜 ㄹㅇ 겁나 재밌음 돈 없으면 챕터1이라고 해보셈 공짜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6024,
+          "created_at": "2026-01-14T21:17:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "진짜 ㄹㅇ 겁나 재밌음 돈 없으면 챕터1이라고 해보셈 공짜임",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203678029",
+          "text": "이건 미친 게임이 예요!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6553,
+          "created_at": "2025-09-06T17:46:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202013752",
+          "text": "제발 대화 스킵좀 주시면 안될까요........",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29498,
+          "created_at": "2025-08-13T10:16:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제발 대화 스킵좀 주시면 안될까요........",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200168536",
+          "text": "다 좋은데 챕터2에도 한국어 더빙이랑 자막 좀 달아주셨으면 좋겠습니다 1,2,4는 다 해주셨는데 왜 2만 안해주시는지 모르겠네요ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12850,
+          "created_at": "2025-07-20T01:25:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다 좋은데 챕터2에도 한국어 더빙이랑 자막 좀 달아주셨으면 좋겠습니다",
+                  "start": 0,
+                  "end": 38
+                },
+                {
+                  "text": "1,2,4는 다 해주셨는데 왜 2만 안해주시는지 모르겠네요ㅠㅠ",
+                  "start": 39,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196952430",
+          "text": "정말 재밌음니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12240,
+          "created_at": "2025-06-11T17:56:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188832021",
+          "text": "옛날에 파피 4는 버그가 많았죠 하지만 지금은 다릅니다\n버그 고쳐졌고요 씬이 다 생겼습니다 엄청 재미있습니다\n꼭 이거 보시고 결정을 하시길 바랍니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11960,
+          "created_at": "2025-02-27T09:38:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "버그 고쳐졌고요 씬이 다 생겼습니다",
+                  "start": 31,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188252613",
+          "text": "한번씩 꼭 해보셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5891,
+          "created_at": "2025-02-19T16:38:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186975669",
+          "text": "매 새로운 괴물과 퍼즐이 나와서 지루하지 않았어요\r\n훨씬 더 재미있고 공포스러워서 너무나도 재미있어요.\r\n이 게임은 무조건 추천합니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9658,
+          "created_at": "2025-02-02T17:40:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매 새로운 괴물과 퍼즐이 나와서 지루하지 않았어요",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "훨씬 더 재미있고 공포스러워서 너무나도 재미있어요.",
+                  "start": 29,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183732701",
+          "text": "진짜 댕 재미있습니다.\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7055,
+          "created_at": "2024-12-26T18:02:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "171948369",
+          "text": "Chapter 4부터 버그가 있긴한데 퀄리티 좋은 겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6018,
+          "created_at": "2024-08-12T16:22:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "Chapter 4부터 버그가 있긴한데 퀄리티 좋은 겜",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "164290245",
+          "text": "뒤집은 수박에 파란색 물감 칠한 것 같이 생겼네요.\n무료 게임 치곤 재미있는 것 같습미다.\n\n★★★☆☆",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17998,
+          "created_at": "2024-05-04T21:04:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "163211969",
+          "text": "마지막 때문에 챕터4가 정밀로 기대됨 한번 해보삼.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9356,
+          "created_at": "2024-04-20T13:41:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "마지막 때문에 챕터4가 정밀로 기대됨",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163209492",
+          "text": "무서웠지만 재미었요 4가빨나오면좋겠어요\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10735,
+          "created_at": "2024-04-20T12:39:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무서웠지만 재미었요 4가빨나오면좋겠어요",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "161219844",
+          "text": "플레어건을 기관총으로 해주세요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8627,
+          "created_at": "2024-03-23T12:59:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160637239",
+          "text": "챕터 3 하고 싶다ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7259,
+          "created_at": "2024-03-16T13:16:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "158299857",
+          "text": "일단퀄좋음스토리아주걍겁나흥미진진!(내기준에서)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14048,
+          "created_at": "2024-02-14T21:41:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일단퀄좋음스토리아주걍겁나흥미진진!(내기준에서)",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157983552",
+          "text": "한국어 지원 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7822,
+          "created_at": "2024-02-10T17:55:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "한국어 지원 갓겜",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157972239",
+          "text": "무섭네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6831,
+          "created_at": "2024-02-10T13:53:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무섭네요",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157238115",
+          "text": "이 게임은 높은 퀄리티를 자랑하고 있으며, 여러 나라 말 지원도 해주고 더빙까지 해주는 친절한 게임이다. 게임 퀄리티의 비해 싼 가격으로 게임을 플레이 할 수있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10425,
+          "created_at": "2024-01-31T14:45:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 게임은 높은 퀄리티를 자랑하고 있으며, 여러 나라 말 지원도 해주고 더빙까지 해주는 친절한 게임이다.",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 퀄리티의 비해 싼 가격으로 게임을 플레이 할 수있다.",
+                  "start": 59,
+                  "end": 91
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156837553",
+          "text": "시발 진짜 개 존나 무섭네\n31일 빨리 와라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7427,
+          "created_at": "2024-01-26T13:02:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시발 진짜 개 존나 무섭네\n31일 빨리 와라",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "137812731",
+          "text": "분량은 아쉽지만, 여전히 허기 워기의 갑툭튀만 보면 아직도 오금이 떨림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5814,
+          "created_at": "2023-05-05T14:14:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "분량은 아쉽지만, 여전히 허기 워기의 갑툭튀만 보면 아직도 오금이 떨림",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "분량은 아쉽지만, 여전히 허기 워기의 갑툭튀만 보면 아직도 오금이 떨림",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "128420657",
+          "text": "이거 poppy play 가안됨니다 다시는 플레이하지말자",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7404,
+          "created_at": "2022-12-12T20:33:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이거 poppy play 가안됨니다",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 28,
+      "years_used": 6,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "116277098",
+          "text": "유튜브에서 공략 보고 아 내가 직접 해봐야지 하고 5500원 주고 한판 타임어택, 친구 대여까지 해줬는데도 2시간 안 넘어서 바로 환불했는데 이게 무료로 풀리네ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅌㅌㅋㅌㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2022-05-31T16:20:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "115494125",
+          "text": "끝까지 1시간만에 끝내고 환불하길 잘했당 ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2022-05-15T20:50:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "115295852",
+          "text": "음 야미고양이\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2022-05-11T20:54:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "115293558",
+          "text": "진짜 박성훈이 이 시벌럼 이 좇같은 새키야 너 때문에 존나 후회했잖아 ㅅㅂ 다시는 쳐다도 안본다 이 씨발 새퀴 박성훈 시발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2022-05-11T19:39:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "115288126",
+          "text": "아 쳅 1 깨고 환불 하길 잘했다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2022-05-11T16:07:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "112830909",
+          "text": "제 컴퓨터 사양이랑 안맞는건가? 동영상부터 늦게나오고 동작도 엄청 버벅거리네요 노트북으론 이거하지마새요 5500원  흑우됩니다 아니 챕터2 나오고 무료되면 내 5500원으디갔냐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2022-03-26T11:29:16+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "동영상부터 늦게나오고 동작도 엄청 버벅거리네요",
+                  "start": 18,
+                  "end": 43
+                },
+                {
+                  "text": "제 컴퓨터 사양이랑 안맞는건가?",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "노트북으론 이거하지마새요 5500원  흑우됩니다",
+                  "start": 44,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 챕터2 나오고 무료되면 내 5500원으디갔냐",
+                  "start": 71,
+                  "end": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112277429",
+          "text": "개무섭네\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2022-03-16T16:20:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "개무섭네",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "111837355",
+          "text": "라이트하게 즐길 수 있을만한 공포게임.\n지나치게 무섭지도 않으면서 조금씩 놀라면서, 긴장감 있게 플레이 할 수 있어서 즐거웠음.\n\n가장 중요한건 플탐이 2시간이 안돼서 무료로 엔딩 볼 수 있다는 사실",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2022-03-09T10:58:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "가장 중요한건 플탐이 2시간이 안돼서 무료로 엔딩 볼 수 있다는 사실",
+                  "start": 73,
+                  "end": 111
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "지나치게 무섭지도 않으면서 조금씩 놀라면서, 긴장감 있게 플레이 할 수 있어서 즐거웠음.",
+                  "start": 22,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "109835232",
+          "text": "아 환불했는데 무료됐다고 ㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2022-02-09T15:55:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109148882",
+          "text": "집에서 모니터 부셨습니다. 씹...팔...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2022-01-31T10:26:14+09:00",
+          "helpful_votes": 57,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "108512757",
+          "text": "시발 왜 power on 안되냐 ㄳㄱ야",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2022-01-22T14:58:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시발 왜 power on 안되냐 ㄳㄱ야",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "108142168",
+          "text": "유튜브로 하도 봐서 어디서 나오는지 다알아버려서\n놀라고싶어도 이쯤에서 나오지 하고 안놀라게됨 ㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2022-01-17T00:09:33+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "107977169",
+          "text": "나쁘지 않음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2022-01-14T20:30:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "107772644",
+          "text": "처음 나왔을때 재미가 있었는데 \n지금은 잼민이들의 게임이 됐네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2022-01-11T13:36:09+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "105960714",
+          "text": "너무 게임에 렉이 걸립니다  Poppy Playtime을 살때 제 컴퓨터응 용량이 1MG였습니다. 렉을 좀 고쳐주세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2021-12-17T16:11:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 게임에 렉이 걸립니다",
+                  "start": 0,
+                  "end": 14
+                },
+                {
+                  "text": "렉을 좀 고쳐주세요.",
+                  "start": 55,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "105906346",
+          "text": "버그를 고쳐주세요!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2021-12-16T14:58:22+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그를 고쳐주세요!",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "104069252",
+          "text": "나만....오류라고 뜨고 실행이 안되나?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2021-11-26T20:51:13+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나만....오류라고 뜨고 실행이 안되나?",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "103267592",
+          "text": "뭐야 이거 무료 됐네??\n무료되기 전에 환불해서 다행이고~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2021-11-22T20:50:03+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "103264466",
+          "text": "ㅆ 버그 떄문에 깨질 못하네\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2021-11-22T19:22:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅆ 버그 떄문에 깨질 못하네",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "103220101",
+          "text": "재밌음 퀄리티도 좋고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2021-11-22T01:23:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "103131883",
+          "text": "아프 구나??~~~어쩔티비?~~~\n\\",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2021-11-20T21:45:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "103113902",
+          "text": "잘 만들었지만 멀미 때문에 패스.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2021-11-20T16:02:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "잘 만들었지만 멀미 때문에 패스.....",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "102683562",
+          "text": "왜돈주고샀지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2021-11-13T11:51:33+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "102477282",
+          "text": "들어오는건 쉽지만 나가는건 맘대로가 아니란다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2021-11-09T19:07:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "102072672",
+          "text": "느슨해진 항문에 힘을 주는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 148,
+          "created_at": "2021-11-02T14:29:51+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "느슨해진 항문에 힘을 주는 게임",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "102054383",
+          "text": "아ㅣㅈㄴㅉ맞도라이같은게임이런ㄱㄱㅇ나ㅣㅇ진짜아아진짱 ㅏ아 5500원주고고통을샀다아,,,아으ㅏㅇ미친게임제작사미친ㄴ놈제작자미친놈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2021-11-02T06:21:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "101500957",
+          "text": "이 게임 재밌습니다 추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2021-10-24T00:39:16+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "101346948",
+          "text": "오우 싸발적 짧고 재밌는걸 원하면 하시는걸 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2021-10-21T00:06:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "오우 싸발적 짧고 재밌는걸 원하면 하시는걸 추천",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

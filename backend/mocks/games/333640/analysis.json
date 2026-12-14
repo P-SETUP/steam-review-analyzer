@@ -1,0 +1,650 @@
+{
+  "app_id": 333640,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 79,
+  "playtime_median_minutes": 2042,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1119,
+      "review_count": 26
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1119,
+      "max_minutes_exclusive": 4458,
+      "review_count": 26
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 4458,
+      "max_minutes_exclusive": null,
+      "review_count": 27
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1821,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 4982,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 17,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 특수능력과 임플란트 조합, 세력 평판과 동료 영입 등 높은 자유도와 상호작용이 돋보이는 정통 로그라이크 시스템을 호평하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#높은자유도",
+          "#능력조합"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 13721,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 4
+        }
+      ],
+      "summary": "초보자를 위한 난이도 옵션과 적당한 진입장벽을 긍정적으로 보기도 하지만, 후반에는 적이 약해 허무해진다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 5150,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 5,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 2
+        }
+      ],
+      "summary": "초반부터 강력한 적이나 포탑을 만나고 스킬 습득을 위한 세력 관계가 운에 크게 좌우된다는 점을 아쉬워하는 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1968,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 10,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "보조 퀘스트와 동료 육성, 모드 확장성 등 파고들 요소가 풍부해 오래 즐길 수 있다는 호평이 많지만, 메인 퀘스트 라인이 짧고 후반 장비 종류가 부족하다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#풍부한파고들기",
+          "#모드확장성"
+        ],
+        "negative": [
+          "#짧은메인퀘스트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 9436,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 6,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "빌드를 짜며 캐릭터를 성장시키는 과정은 즐겁지만, 화폐로 쓰이는 물이 너무 무겁고 파밍과 상점 리롤에 시간이 오래 걸린다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2880,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 11,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 2
+        }
+      ],
+      "summary": "즉석에서 구조적으로 생성되는 절차적 맵과 지하 유적, 기묘한 포스트아포칼립스 세계를 탐험하는 재미가 뛰어나다는 평이 많아요.",
+      "tags": {
+        "positive": [
+          "#탐험의재미",
+          "#절차적맵생성"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 3925,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 13,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 1
+        }
+      ],
+      "summary": "방대한 텍스트와 문학적인 묘사, 매 판 새롭게 쓰이는 역사와 아포칼립스 세계관은 매력적이지만, 메인 스토리 볼륨이 작고 미완성인 점이 아쉽다는 반응이 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#방대한텍스트",
+          "#독특한세계관"
+        ],
+        "negative": [
+          "#빈약한메인스토리"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2774,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "CRT 모니터와 도트를 살린 레트로 미학과 깔끔한 타일 그래픽이 분위기를 잘 살려준다는 의견과, 화려한 전투 이펙트가 없고 그래픽이 단순해 아쉽다는 의견이 나뉘어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2201,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2523,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 6,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "업데이트 시 세이브 파일이 손상되거나 마을과 탐사 정보가 초기화되는 버그, 메모리 누수로 인한 튕김 현상을 지적하는 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 899,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 24,
+        "evaluated_count": 28,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 14,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "인터페이스와 키맵핑 자체는 편리하다는 일부 의견도 있으나, 공식 한국어 미지원과 난해한 영문 텍스트로 인한 높은 언어 장벽과 낮은 시각적 가시성을 아쉬워하는 반응이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#편리한UI"
+        ],
+        "negative": [
+          "#한국어미지원",
+          "#높은언어장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 951,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 832,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    }
+  ]
+}

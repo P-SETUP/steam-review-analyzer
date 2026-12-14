@@ -1,0 +1,696 @@
+{
+  "app_id": 1721470,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 463,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 235,
+      "review_count": 199
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 235,
+      "max_minutes_exclusive": 836,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 836,
+      "max_minutes_exclusive": null,
+      "review_count": 201
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 881,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 15,
+        "evaluated_count": 22,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 12,
+          "info_count": 0
+        }
+      ],
+      "summary": "초반 챕터의 긴박한 추격전과 보스전을 호평하는 리뷰도 있지만, 아쉽다는 의견이 더 많으며 특히 조작감과 야나비·릴리 등의 불합리한 추격 및 보스전 디자인에 대한 불만이 커요.",
+      "tags": {
+        "positive": [
+          "#추격전",
+          "#보스전"
+        ],
+        "negative": [
+          "#조작감",
+          "#불합리한추격전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 437,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 33,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "그랩팩을 활용한 퍼즐 풀이가 재미있다는 긍정적인 평가도 있으나, 공포보다 반복적이고 억지스러운 퍼즐 비중이 지나치게 높아 지루하다는 부정적 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#퍼즐풀이",
+          "#그랩팩활용"
+        ],
+        "negative": [
+          "#과도한퍼즐",
+          "#반복적인기믹"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 471,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 21,
+        "info_count": 34
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 19
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 10,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 9,
+          "info_count": 10
+        }
+      ],
+      "summary": "퍼즐 난이도가 적당해 스토리를 즐기기 좋다는 의견과 퍼즐이 지나치게 어렵고 시야 제한 등으로 리트라이가 잦아 피로하다는 의견이 팽팽하게 갈려요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#어려운퍼즐",
+          "#시야제한"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 691,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 529,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 7,
+        "negative_count": 66,
+        "evaluated_count": 88,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 18,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 29,
+          "evaluated_count": 36,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 5,
+          "negative_count": 25,
+          "evaluated_count": 34,
+          "info_count": 1
+        }
+      ],
+      "summary": "초반 챕터의 몰입감과 이스터에그를 호평하는 반응도 있지만, 후반 챕터로 갈수록 플레이타임을 늘리기 위한 불필요한 퍼즐만 과도하게 많아졌다는 비판이 우세해요.",
+      "tags": {
+        "positive": [
+          "#초반챕터완성도",
+          "#이스터에그"
+        ],
+        "negative": [
+          "#퍼즐위주분량",
+          "#후반챕터아쉬움"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 969,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "후반부로 갈수록 맵이 불필요하게 넓고 갈림길이 많아 길을 잃기 쉬우며 지나친 구간으로 다시 돌아갈 수 없어 답답하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 862,
+      "overall": {
+        "positive_count": 27,
+        "neutral_count": 4,
+        "negative_count": 30,
+        "evaluated_count": 61,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 19,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 2,
+          "negative_count": 19,
+          "evaluated_count": 33,
+          "info_count": 0
+        }
+      ],
+      "summary": "기괴한 세계관과 캐릭터성, 떡밥을 추리하는 재미를 칭찬하는 리뷰와 후반부로 갈수록 개연성이 떨어지고 엔딩이 아쉽다는 리뷰가 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#세계관떡밥",
+          "#캐릭터성"
+        ],
+        "negative": [
+          "#개연성부족",
+          "#아쉬운엔딩"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 521,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 32,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "허기워기나 캣냅 등 개성 있고 귀여운 인형 캐릭터 디자인과 깔끔한 그래픽을 좋아하는 리뷰가 많지만, 후반부 프로토타입의 외형 디자인은 아쉽다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#캐릭터디자인",
+          "#깔끔한그래픽"
+        ],
+        "negative": [
+          "#프로토타입외형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 393,
+      "overall": {
+        "positive_count": 89,
+        "neutral_count": 2,
+        "negative_count": 49,
+        "evaluated_count": 140,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 45,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 58,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 23,
+          "neutral_count": 1,
+          "negative_count": 16,
+          "evaluated_count": 40,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 21,
+          "neutral_count": 1,
+          "negative_count": 20,
+          "evaluated_count": 42,
+          "info_count": 4
+        }
+      ],
+      "summary": "초반의 심리적 공포감과 긴장감 넘치는 분위기를 무섭고 재미있게 즐겼다는 리뷰가 많지만, 후반 챕터로 갈수록 공포 요소가 줄어 무섭지 않다는 반응도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#심리적공포",
+          "#긴장감"
+        ],
+        "negative": [
+          "#공포감부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 695,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 59,
+        "evaluated_count": 66,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 26,
+          "evaluated_count": 30,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 25,
+          "evaluated_count": 28,
+          "info_count": 0
+        }
+      ],
+      "summary": "후반부로 오면서 렉과 버그가 개선되었다는 평가도 일부 있으나, 진행 불가 버그나 물체 끼임, 프레임 저하 등 잦은 오류를 지적하는 부정적인 의견이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화개선"
+        ],
+        "negative": [
+          "#진행불가버그",
+          "#프레임드랍"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 813,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 28,
+        "evaluated_count": 31,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 15,
+          "info_count": 1
+        }
+      ],
+      "summary": "일부 상호작용 편의성과 힌트를 긍정적으로 본 의견도 소수 있지만, 전반적으로 안내가 불친절하고 체크포인트 위치가 아쉽며 한국어 자막이 누락되어 불편하다는 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#한국어미지원",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 866,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "피드백 반영과 빠른 버그 수정을 좋게 본 리뷰가 있는 반면, 출시 초기부터 있던 버그가 오랫동안 방치되고 있다는 지적도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 417,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 2,
+        "negative_count": 29,
+        "evaluated_count": 46,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 14,
+          "evaluated_count": 19,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 12,
+          "info_count": 2
+        }
+      ],
+      "summary": "챕터 1이 무료로 풀려 부담 없이 입문하기 좋다는 긍정적 평가도 있지만, 후속 DLC 챕터들의 가격이 비싸고 유료 구매자의 무료 전환 박탈감 때문에 가성비가 떨어진다는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#챕터1무료"
+        ],
+        "negative": [
+          "#비싼DLC가격",
+          "#무료전환아쉬움"
+        ]
+      }
+    }
+  ]
+}

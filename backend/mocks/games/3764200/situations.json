@@ -1,0 +1,2031 @@
+{
+  "app_id": 3764200,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243032086",
+          "text": "9070xt 쓰는데 드라이버 업데이트해도 자꾸 페이탈 에러 뜬다\r\n개병신겜 ㅈ같아서 안해",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-12-04T16:54:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "9070xt 쓰는데 드라이버 업데이트해도 자꾸 페이탈 에러 뜬다",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234766810",
+          "text": "굳이 엔딩까지 안갔더라도 게임 재밌는건 안봐도 알겠는데\n\n여태 바하하면서 갑툭튀라든지 무서운거 개많아진거같은데 기분탓인가 졸라 무섭네 씨바",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-09-08T20:59:04+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "여태 바하하면서 갑툭튀라든지 무서운거 개많아진거같은데 기분탓인가 졸라 무섭네 씨바",
+                  "start": 32,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220614072",
+          "text": "잼 없어요. \n레온이 한번차면 좀비들이 종이 날라가듯 날라감.  현실성 제로\n\n극초반 기디언이 애쉬크로포드 어깨에 들쳐매고 납치하는데도 지나가는 사람들 신경도 안 씀여 ㅋㅋㅋ\n\n겜이 이상함\n\n그리고 현존 쵝오 사양임에도 간헐적으로 끊김\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2026-03-14T10:51:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "레온이 한번차면 좀비들이 종이 날라가듯",
+                  "start": 8,
+                  "end": 29
+                },
+                {
+                  "text": "날라감.",
+                  "start": 30,
+                  "end": 34
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "현실성 제로\n\n극초반 기디언이 애쉬크로포드 어깨에 들쳐매고 납치하는데도 지나가는 사람들 신경도 안 씀여 ㅋㅋㅋ",
+                  "start": 36,
+                  "end": 97
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 현존 쵝오 사양임에도 간헐적으로 끊김",
+                  "start": 107,
+                  "end": 131
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220496197",
+          "text": "재밌는데 너무 무서워서 창모드+아이돌 음악 틀어놓고 플레이 합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118,
+          "created_at": "2026-03-12T23:52:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "재밌는데 너무 무서워서 창모드+아이돌 음악 틀어놓고 플레이 합니다",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219970083",
+          "text": "듀얼센스 완벽지원 구라임 참고하셈\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2026-03-06T20:04:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "듀얼센스 완벽지원 구라임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219551648",
+          "text": "존나무섭네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-03-02T00:08:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "존나무섭네",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219537727",
+          "text": "아니 야발 너무 무섭잖아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2026-03-01T21:15:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아니 야발 너무 무섭잖아요",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219452313",
+          "text": "쩡말 재밌구여 두 남성이 같이 보다가 오쭘 찌렷습니다 ^^",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-03-01T00:53:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219438181",
+          "text": "십펄 죠온내 무섭네.. 근데 재밌따",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2026-02-28T22:00:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "십펄 죠온내 무섭네..",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219404710",
+          "text": "스팀 환불로 플스로 해봤슴다.\n플스 개추",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-02-28T12:33:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219403287",
+          "text": "더 업그래이드 되어서 돌아온 놀라운 그래픽.\n\n바하7을 떠올리게 만드는 호러, 공포 파트,\n\n그리고 바하4를 능가하는 김레온의 화려한 액션 파트가 잘 조화를 이루면서 만들어진 수작!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-02-28T12:10:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그리고 바하4를 능가하는 김레온의 화려한 액션 파트가 잘 조화를 이루면서 만들어진 수작!",
+                  "start": 52,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "더 업그래이드 되어서 돌아온 놀라운 그래픽.",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바하7을 떠올리게 만드는 호러, 공포 파트,",
+                  "start": 26,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219398619",
+          "text": "9070xt가 5070 5070ti보다 좋다는 애들은 이게임 할 자격이 없다\n\n저기 어디냐 퀘 모사이트에서  9070xt가 게임할때 더 좋아요 하는 애들아 봐라 이게\n\n9070xt vs 5070 5070ti 비교다 \n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2026-02-28T10:50:51+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219393950",
+          "text": "스팀덱 고정45프레임 입니다 그리고 재미 있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2026-02-28T09:32:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "스팀덱 고정45프레임 입니다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219393005",
+          "text": "레온이 때문에 개쌍놈마냥 발기됐다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2026-02-28T09:17:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219358262",
+          "text": "와씨 빌리지에서 더 발전했을 줄이야..\n빌리지가 최대일 줄 알았는데\n앞부분 해보고 게임 연출 좋아서 감탄하고 내일 다시해야지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-02-28T01:26:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "앞부분 해보고 게임 연출 좋아서 감탄하고 내일 다시해야지",
+                  "start": 38,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219357482",
+          "text": "이제 한시간 정도 했는데 분위기 가 엉청납니다.. 영화 보는 기분이에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2026-02-28T01:16:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이제 한시간 정도 했는데 분위기 가 엉청납니다..",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219355952",
+          "text": "그냥 국밥같은 게임 플탐 9시간인데도 줜나 알차서 짧다는생각 1도 안듬",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-02-28T00:56:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그냥 국밥같은 게임 플탐 9시간인데도 줜나 알차서 짧다는생각 1도 안듬",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219346893",
+          "text": "그레이스 무서움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 90,
+          "created_at": "2026-02-27T22:51:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그레이스 무서움",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219345618",
+          "text": "QHD 480HZ 모니터 사용 중인데, 패스트레이싱, DLAA 환경에서 MFG 3X 기준 180FPS 정도.\r\n좋은 듯함.\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-02-27T22:33:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "QHD 480HZ 모니터 사용 중인데, 패스트레이싱, DLAA 환경에서 MFG 3X 기준 180FPS 정도.",
+                  "start": 0,
+                  "end": 60
+                },
+                {
+                  "text": "좋은 듯함.",
+                  "start": 62,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219343336",
+          "text": "공포와 액션을 오갈 수 있어서 시간 가는 줄 모르고 즐기는 중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2026-02-27T21:57:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공포와 액션을 오갈 수 있어서 시간 가는 줄 모르고 즐기는 중",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219339372",
+          "text": "믿고사는 바하 시리즈. 중년이 되서 돌아온 김레온이가 반갑지만... 냉정하게 재미없다... 극초반 1시간 플레이 했는데 난 오히려 몰입안됨... 마우스 감도 조절도 안되고, 3인칭으로 해도 시야각은 답답하고, 게임 플레이 템포는 너무 느려서 공포스러운 분위기보다 답답함이 먼저다.\n\n또 공포물 특징. 이유 없이 어디선가 소리나고, 어두운 공간 속에서 벌어지는 연출은 주변을 살피다보면 무서움을 조장한다기보다 답답하게 느린 게임 템포감을 느꼈다. 김레온은 늙었고, 새 여주는 답답하다. (캐릭터성의 문제라기보다, 4리멬에서 날라다닌 김레온의 조작감은 2를 연상케하는데 캐릭터성은 산전수전 겪은 김레온이 초보 경찰관 김레온의 느낌이라 에임조준하는 게 영 답답하다. 시원시원한 액션을 원하면 비추)\n\n3d멀미는 제작진의 배려로 줄어들엇으나 공포를 맛보라고 만든 길찾기가 새로운 멀미를 선사해준다.\n\n이게 8만원 짜리라고?? 난 솔직히 이돈씨임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-02-27T20:49:35+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마우스 감도 조절도 안되고, 3인칭으로 해도 시야각은 답답하고, 게임 플레이 템포는 너무 느려서 공포스러운 분위기보다 답답함이 먼저다.",
+                  "start": 81,
+                  "end": 156
+                },
+                {
+                  "text": "(캐릭터성의 문제라기보다, 4리멬에서 날라다닌 김레온의 조작감은 2를 연상케하는데",
+                  "start": 271,
+                  "end": 316
+                },
+                {
+                  "text": "캐릭터성은 산전수전 겪은 김레온이 초보 경찰관 김레온의 느낌이라 에임조준하는 게 영 답답하다.",
+                  "start": 317,
+                  "end": 369
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3d멀미는 제작진의 배려로 줄어들엇으나 공포를 맛보라고 만든 길찾기가 새로운 멀미를 선사해준다.",
+                  "start": 389,
+                  "end": 442
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마우스 감도 조절도 안되고, 3인칭으로 해도 시야각은 답답하고, 게임 플레이 템포는 너무 느려서 공포스러운 분위기보다 답답함이 먼저다.",
+                  "start": 81,
+                  "end": 156
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이게 8만원 짜리라고??",
+                  "start": 444,
+                  "end": 457
+                },
+                {
+                  "text": "난 솔직히 이돈씨임",
+                  "start": 458,
+                  "end": 468
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219338210",
+          "text": "그레이스 파트 넘모 무서움...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-02-27T20:28:49+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그레이스 파트 넘모 무서움...",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219330561",
+          "text": "캡콤 이놈들 아주 이를 갈고 만들었구나 \n★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투 \n\n공포적인 요소와 액션적인 요소가 적절하게 조화되어 있어서 무섭기만 한 게임이 아니라 재미까지 확실히 잡은 작품이라고 생각함.. \n\n존내 무서운 분위기인 맵 덕분에 게임하는 내내 지루할 틈이 없었고 깜놀 부분이 나올때마다 비명 지르면서 했음\n나는 이 게임을 계기로 바이오하자드 시리즈가 왜 명작 소리 듣는지 알겠더라 \n\n앞으로 남은 분량이 너무나도 기대되고 주말 내내 이거 할 생각에 존나 설렌다.. 개추",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2026-02-27T18:03:27+09:00",
+          "helpful_votes": 44,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투",
+                  "start": 23,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공포적인 요소와 액션적인 요소가 적절하게 조화되어 있어서 무섭기만 한 게임이 아니라 재미까지 확실히 잡은 작품이라고 생각함..",
+                  "start": 69,
+                  "end": 139
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투",
+                  "start": 23,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투",
+                  "start": 23,
+                  "end": 66
+                },
+                {
+                  "text": "존내 무서운 분위기인 맵 덕분에 게임하는 내내 지루할 틈이 없었고 깜놀 부분이 나올때마다 비명 지르면서 했음",
+                  "start": 142,
+                  "end": 202
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219328602",
+          "text": "바하는 바하엿다 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-02-27T17:27:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219324033",
+          "text": "레퀴엠말좆양봉호로섹스출발ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-02-27T15:57:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219323329",
+          "text": "풀프라이스로 게임 처음 구매해보는데 그만한 가치가 있는 게임인거 같아요. 추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2026-02-27T15:44:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "풀프라이스로 게임 처음 구매해보는데 그만한 가치가 있는 게임인거 같아요.",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219322964",
+          "text": "[h1] 호러 명가의 귀환 [/h1]\n\n[b] 1. 그래픽  [/b]\n- 진심 무쳤음\n- 광원, 디테일, 분위기 전반적인 비주얼라이즈 요소들 모두 최상급.\n\n[b] 2. 성우 열연  [/b]\n- 성우들의 연기력이 일품 (특히 애쉬 영어 성우는 가히 최고)\n- 지나가는 엑스트라 npc 라 할지라도 허투루 넘어가지 않음.\n\n[b] 3. 게임성  [/b]\n- 호러 라는 분위기에 충실한 특유의 조작감과 분위기 선사.\n- 애쉬 파트는 바하1 을 베이스. 레온 파트는 바하 2+4를 베이스.\n- 바하1,2 오마주 겪의 연출들이 너무나도 반가움.\n\n[b] 4. 단점  [/b]\n- 최적화 얘기가 많은데 수준급인점은 인정.\n- 9950 X3D + RTX 5090 조합인데 GPU만 570w (피크 전력) 소모.\n- DLSS를 강제하는 옵션 (레이트레이싱 이상 선택 시 강제 선택)\n- DLSS Native 선택 시 G95NC 모니터 풀해상도에선 프레임생성 4배를 사용해도 약간 버거움.\n\n단점 요약 : 고사양 PC 스펙 요구 제외 하고는 사실상 깔께 없음.\n\n26년 들어 구입한 게임들이 하나같이 초이스 에러라 똥겜 소믈리에가 되가고 있던 와중\n정말 반가운 초AAA 명작.\n\n전체 평가 요약 :  [h3] 고민하지 말고 일단 질러! [/h3]",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-02-27T15:37:09+09:00",
+          "helpful_votes": 46,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "- 호러 라는 분위기에 충실한 특유의 조작감과 분위기 선사.",
+                  "start": 197,
+                  "end": 230
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "- 진심 무쳤음\n- 광원, 디테일, 분위기 전반적인 비주얼라이즈 요소들 모두 최상급.",
+                  "start": 39,
+                  "end": 86
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "- 성우들의 연기력이 일품 (특히 애쉬 영어 성우는 가히 최고)",
+                  "start": 107,
+                  "end": 142
+                },
+                {
+                  "text": "- 지나가는 엑스트라 npc 라 할지라도 허투루 넘어가지 않음.",
+                  "start": 143,
+                  "end": 178
+                },
+                {
+                  "text": "- 호러 라는 분위기에 충실한 특유의 조작감과 분위기 선사.",
+                  "start": 197,
+                  "end": 230
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "[b] 4. 단점  [/b]\n- 최적화 얘기가 많은데 수준급인점은 인정.",
+                  "start": 302,
+                  "end": 342
+                },
+                {
+                  "text": "단점 요약 : 고사양 PC 스펙 요구 제외 하고는 사실상 깔께 없음.",
+                  "start": 491,
+                  "end": 529
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "- 9950 X3D + RTX 5090 조합인데 GPU만 570w (피크 전력) 소모.",
+                  "start": 343,
+                  "end": 391
+                },
+                {
+                  "text": "- DLSS를 강제하는 옵션 (레이트레이싱 이상 선택 시 강제 선택)",
+                  "start": 392,
+                  "end": 430
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219322273",
+          "text": "게임을 샀는데 영화를 만들어놨네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-02-27T15:23:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219322088",
+          "text": "에이다는 없지만 레온이 있는 초갓겜\n\nRE엔진은 역시 바하나 데메크에 어울린다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-02-27T15:19:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "에이다는 없지만 레온이 있는 초갓겜",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "RE엔진은 역시 바하나 데메크에 어울린다",
+                  "start": 21,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219320688",
+          "text": "캡콤 진짜 이번에 열일했구나..\n\nre4나 빌리지보다 최적화 훨씬 좋아졌다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2026-02-27T14:51:30+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "re4나 빌리지보다 최적화 훨씬 좋아졌다..",
+                  "start": 19,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 28,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": 5760,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243323382",
+          "text": "재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7615,
+          "created_at": "2026-12-08T20:24:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241641881",
+          "text": "이겜 레온머스트다이에서 폴리곤 깨지는 애가 3마리 있었는데 오늘 갑자기 그녀석들이 안보임 특히 조준하려고 마우스 우클릭 누르는 순간 암것도 안보였는데 갑자기 뭐지???? 화면 안보여서 난사로 잡는 재미가 있는 애들이었는데 갑자기 사라지니 뭔가 아쉬움  11월 25일 뭐 패치댔나???스트리트에 1 요양병원에 2 잊지못할거야 뭐 요양병원에선 하나는 처음 두마리 잡고 내려오는 빨강이 요리사일땐 안깨지는데 빨강이 둘 파랑이 하나일땐 깨지는데 이게 잘 안걸려서 솔직히 두마리긴 함 요양병원 센터 거기 한마리도 깨지고 여튼 나만 이런가 싶네...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5762,
+          "created_at": "2026-11-25T18:30:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이겜 레온머스트다이에서 폴리곤 깨지는 애가 3마리 있었는데 오늘 갑자기 그녀석들이 안보임",
+                  "start": 0,
+                  "end": 49
+                },
+                {
+                  "text": "특히 조준하려고 마우스 우클릭 누르는 순간 암것도 안보였는데 갑자기 뭐지????",
+                  "start": 50,
+                  "end": 94
+                },
+                {
+                  "text": "빨강이 둘 파랑이 하나일땐 깨지는데 이게 잘 안걸려서 솔직히 두마리긴 함 요양병원 센터 거기 한마리도 깨지고 여튼 나만 이런가 싶네...",
+                  "start": 225,
+                  "end": 301
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236773073",
+          "text": "좋아요 Leon Must Die도 재밌어서 Veronica 기다리며 돌리는 중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7695,
+          "created_at": "2026-10-03T19:44:45+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좋아요 Leon Must Die도 재밌어서 Veronica 기다리며 돌리는 중",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236480340",
+          "text": "전작인 7,8과 같은 1인칭 시점에서 3인칭으로 설정 할수 있어서  좋았고 다만 3인칭 시점에서 조작할때 \r\n불편함이 있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9459,
+          "created_at": "2026-09-30T01:13:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전작인 7,8과 같은 1인칭 시점에서 3인칭으로 설정 할수 있어서  좋았고 다만 3인칭 시점에서 조작할때",
+                  "start": 0,
+                  "end": 58
+                },
+                {
+                  "text": "불편함이 있음",
+                  "start": 61,
+                  "end": 68
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "전작인 7,8과 같은 1인칭 시점에서 3인칭으로 설정 할수 있어서  좋았고 다만 3인칭 시점에서 조작할때",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232175285",
+          "text": "화려한 액션 컨트롤에 대한 손맛과 손 떨리는 마음을 느끼는 공포의 맛을 느낄 수 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6363,
+          "created_at": "2026-08-06T17:10:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화려한 액션 컨트롤에 대한 손맛과 손 떨리는 마음을 느끼는 공포의 맛을 느낄 수 있습니다.",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화려한 액션 컨트롤에 대한 손맛과 손 떨리는 마음을 느끼는 공포의 맛을 느낄 수 있습니다.",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231211661",
+          "text": "과거의 바이오 팬들에 대한 가장 강력한 선물. 스토리는 엉망이지만 게임적으로는 진짜로 잘 만들었음. 바이오 4편처럼 지나치게 길지도 않아서 가볍게 여러 번 반복하기도 좋음.\n\n그런데 레온 머스트 다이 포에버는 좀 더 친절했어야 했음. \n\nDLC 언제 나오냐고.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7077,
+          "created_at": "2026-07-25T01:25:56+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바이오 4편처럼 지나치게 길지도 않아서 가볍게 여러 번 반복하기도 좋음.",
+                  "start": 56,
+                  "end": 96
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리는 엉망이지만 게임적으로는 진짜로 잘 만들었음.",
+                  "start": 26,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그런데 레온 머스트 다이 포에버는 좀 더 친절했어야 했음.",
+                  "start": 98,
+                  "end": 130
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230110748",
+          "text": "바하 시리즈는 무조건 강추~!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6517,
+          "created_at": "2026-07-10T19:23:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229942819",
+          "text": "소름끼치게 압박해들어오는 음향효과 고어하고 어두운 분위기의 맵과 몬스터들은 플레이어를 손쉽게 공포에 몰아넣으나 그속에서  찰진 액션 타격또한 놓치지않았다.바이오하자드 씨리즈 28년의 응집된 결정체,팬들에게 보내는 헌정작품.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7171,
+          "created_at": "2026-07-08T23:39:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그속에서  찰진 액션 타격또한 놓치지않았다.바이오하자드 씨리즈 28년의 응집된 결정체,팬들에게 보내는 헌정작품.",
+                  "start": 62,
+                  "end": 124
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "소름끼치게 압박해들어오는 음향효과 고어하고 어두운 분위기의 맵과 몬스터들은 플레이어를 손쉽게 공포에 몰아넣으나",
+                  "start": 0,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228411238",
+          "text": "레온 사랑해.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24898,
+          "created_at": "2026-06-20T22:55:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레온 사랑해.....",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227634273",
+          "text": "FOV설정 없앤거와 그레이스 이속 기어가듯이 느리게 설정한건은 개빡칩니다.  무슨 1인칭 위주로 편의를 만들어 버렸네요.  김레온 거북목은 좀 존윅을 연상캐하는 포즈인데.  근육 크리스를 보는듯한 뭐.  그외에는 깔게 없습니다.  잘 만들었습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6254,
+          "created_at": "2026-06-10T20:53:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "FOV설정 없앤거와 그레이스 이속 기어가듯이 느리게 설정한건은 개빡칩니다.",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "FOV설정 없앤거와 그레이스 이속 기어가듯이 느리게 설정한건은 개빡칩니다.",
+                  "start": 0,
+                  "end": 41
+                },
+                {
+                  "text": "무슨 1인칭 위주로 편의를 만들어 버렸네요.",
+                  "start": 43,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227026421",
+          "text": "시리즈 중 본편 초회차는 GOAT 다회차는 비추천\r\n\r\n일단 첫번째 DLC 레머다는 무료아니엇으면 욕먹을 요소 한가득이지만\r\n\r\n다음에 나올 DLC들때메 일단 참는 중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7176,
+          "created_at": "2026-06-03T01:56:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 첫번째 DLC 레머다는 무료아니엇으면 욕먹을 요소 한가득이지만",
+                  "start": 31,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226848493",
+          "text": "갓겜인데 스런하면 망겜됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5775,
+          "created_at": "2026-05-31T18:04:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226237765",
+          "text": "바이오하자드 시리즈를 이번에 레퀴엠으로 입문했는데 그레이스 파트의 공포와 레온 파트의 액션이 조화를 잘 이루어서 너무 재밌었습니다.  지금 120 시간 정도 하면서 5회차 진행하고 모든 도전과제 마무리했네요. 리메이크 트릴로지도 할인하길래 구매해서 이제 RE2 진행하러 갑니다. 다른 시리즈들도 너무 기대되요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7285,
+          "created_at": "2026-05-24T01:56:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바이오하자드 시리즈를 이번에 레퀴엠으로 입문했는데 그레이스 파트의 공포와 레온 파트의 액션이 조화를 잘 이루어서 너무 재밌었습니다.",
+                  "start": 0,
+                  "end": 73
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바이오하자드 시리즈를 이번에 레퀴엠으로 입문했는데 그레이스 파트의 공포와 레온 파트의 액션이 조화를 잘 이루어서 너무 재밌었습니다.",
+                  "start": 0,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224560534",
+          "text": "바하 시리즈 게임 몇 개 가지고는 있지만 플레이조차 안 함. 하긴 해야 함 ㅠㅠ\n처음으로 바하 시리즈 중 가장 최근에 나온 따끈따끈한 최신 신작 게임 바하 레퀴엠을 했습니다.\n처음 플레이를 표준(모던) 난이도로 3.3시간 하다가 뭔가 어렵다는 느낌이 없지 않아 있어서 난이도를 낮춰서 캐주얼로 다 깨고, 후에는 도전 과제 클리어 목적으로 플레이 함.\n\n그레이스는 1인칭 + 공포 장르가 엄청나고, 레온 3인칭 + 액션이 엄청나다 까지는 아니지만 그래도 괜찮았다.\n공포와 액션이 서로 잘 맞춰진 느낌이 들었고, 스토리 내용이 확실히 재밌고 좋습니다.\n\n2026년 05월 16일 기준 모든 도전 과제 100% 완료 함.\n\n챌린지는 기존에 있던 것들은 달성했지만, 최근에 생긴 레온 미니 게임인 레온 머스트 다이 포에버 관련 챌린지는 미달성 상태.\n\n아무튼 간에 강력 추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8823,
+          "created_at": "2026-05-02T12:08:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그레이스는 1인칭 + 공포 장르가 엄청나고, 레온 3인칭 + 액션이 엄청나다",
+                  "start": 197,
+                  "end": 239
+                },
+                {
+                  "text": "공포와 액션이 서로 잘 맞춰진 느낌이 들었고, 스토리 내용이 확실히 재밌고 좋습니다.",
+                  "start": 259,
+                  "end": 306
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "처음 플레이를 표준(모던) 난이도로 3.3시간 하다가 뭔가 어렵다는 느낌이 없지 않아 있어서",
+                  "start": 98,
+                  "end": 149
+                },
+                {
+                  "text": "난이도를 낮춰서 캐주얼로 다 깨고, 후에는 도전 과제 클리어 목적으로 플레이 함.",
+                  "start": 150,
+                  "end": 195
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공포와 액션이 서로 잘 맞춰진 느낌이 들었고, 스토리 내용이 확실히 재밌고 좋습니다.",
+                  "start": 259,
+                  "end": 306
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그레이스는 1인칭 + 공포 장르가 엄청나고, 레온 3인칭 + 액션이 엄청나다",
+                  "start": 197,
+                  "end": 239
+                },
+                {
+                  "text": "공포와 액션이 서로 잘 맞춰진 느낌이 들었고, 스토리 내용이 확실히 재밌고 좋습니다.",
+                  "start": 259,
+                  "end": 306
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223982788",
+          "text": "그래픽카드50시리즈 구매하면서 이벤트로 레퀴엠도받았는데\n150시간 플레이 하면서 진짜 너무 재밌네요~\n모든바하시리즈 외전포함 싹다구매해서 다해본입장에서 RE4,다음\n레퀴엠이 진짜재밌네요~개인적으로 그레이스파트가 진짜 재밌었어요~\n후반가서도 그레이스파트를 좀더 늘려줬으면 얼마나 좋았을까하는 바램도있네요~\n디엘시도 곧 나오겠죠?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8783,
+          "created_at": "2026-04-24T23:37:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레퀴엠이 진짜재밌네요~개인적으로 그레이스파트가 진짜 재밌었어요~",
+                  "start": 92,
+                  "end": 127
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221840393",
+          "text": "무슨말이 더 필요할까\r\n인생겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6466,
+          "created_at": "2026-03-28T01:29:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221768877",
+          "text": "그만 넘어지라고 ㅅㅂ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6878,
+          "created_at": "2026-03-27T04:10:12+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221691882",
+          "text": "젠장 캡콤 또 명작을 내놓은거니 플레이하면서 정말 재미있어서 한 5회차까지 하고있습니다 이번작은 고민을 안하시고 사시는것도 추천합니다 하지만 하면서 좀 귀찮은 부분도있지만 그것마저도 재밌게 해서 강력히 추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6683,
+          "created_at": "2026-03-26T05:20:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221590703",
+          "text": "컨텐츠 분량이 좀 적지만\r\n재미 하나는 충분하다고 생각함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8398,
+          "created_at": "2026-03-25T01:42:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컨텐츠 분량이 좀 적지만\r\n재미 하나는 충분하다고 생각함",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220801966",
+          "text": "스토리 짧은것 말곤 그냥 역대급^^ 사셔도 후회 안하실거에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8303,
+          "created_at": "2026-03-16T14:29:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리 짧은것 말곤 그냥 역대급^^ 사셔도 후회 안하실거에요",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220737124",
+          "text": "다음 게임 언제나와요? 빨리 만들어주세요\nI hope Leon and Ada continue to lead the Resident Evil series for a long time. It's so much fun.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6695,
+          "created_at": "2026-03-15T21:28:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220066014",
+          "text": "평점 98점입니다. 스릴러느낌  심리적공포느낌 박와다습니다.  시원한 공격성 편한게임.입니다.\n본편이후 내용 추가 스토리 DLC  본편비슷한 시간 총시간 플레이시간 또같듬면좋겠습니다.  출시 및 기대됩니다..\n레온기반에 스토리에 질 , 크리스 , 그레이스, 클레어 레드필드 \n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6809,
+          "created_at": "2026-03-07T18:57:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시원한 공격성 편한게임.입니다.",
+                  "start": 35,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스릴러느낌  심리적공포느낌 박와다습니다.",
+                  "start": 11,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219647852",
+          "text": "짬짜면 느낌인데 유명한 맛집에서 만든 거라 먹을 만 하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5863,
+          "created_at": "2026-03-03T02:17:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219617080",
+          "text": "바하는 다회차부터",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5780,
+          "created_at": "2026-03-02T16:34:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219456014",
+          "text": "일단 CPU x3D 시리즈가 아닌데도 깡성능으로 70 ~ 80 프레임 나오고\nDLSS + 프레임 제너레이션 기능 활성화 하면 4k 기준 120 프레임 (품질 기준)까지 나옴.\n\n스토리 / 엔딩은 맘에 들었고\n\n문제는 난이도인데 이제 나이가 들어서 그런가\n\n표준 난이도로 했는데 너무 오래걸린거 같은 느낌이 드네\n\n그리고 뒤로 갈 수록 레온 왜 그렇게 물몸이 되는지.\n\n아니면 애들이 쎄지는건가? 몹들 딜이 너무 아프게 들어옴.\n\n\n---------------------------------------------------------------------------------------------------\n\n빡빡이 문제 많네. 다회차 개념이란게 없나봐!!\n(방탄조끼?? 착용해도 그럼)",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5917,
+          "created_at": "2026-03-01T01:35:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "표준 난이도로 했는데 너무 오래걸린거 같은 느낌이 드네",
+                  "start": 143,
+                  "end": 173
+                },
+                {
+                  "text": "그리고 뒤로 갈 수록 레온 왜 그렇게 물몸이 되는지.",
+                  "start": 175,
+                  "end": 204
+                },
+                {
+                  "text": "몹들 딜이 너무 아프게 들어옴.",
+                  "start": 221,
+                  "end": 238
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리 / 엔딩은 맘에 들었고",
+                  "start": 99,
+                  "end": 115
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "일단 CPU x3D 시리즈가 아닌데도 깡성능으로 70 ~",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "80 프레임",
+                  "start": 32,
+                  "end": 38
+                },
+                {
+                  "text": "제너레이션 기능 활성화 하면 4k 기준 120 프레임",
+                  "start": 54,
+                  "end": 83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219385571",
+          "text": "겁나 카리스마 있어 김레온.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9690,
+          "created_at": "2026-02-28T07:24:38+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "겁나 카리스마 있어 김레온.",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219364006",
+          "text": "레온 특: 어딜가나 ㅈㄴ 예쁜 여캐들 꼬임 시팔 형 하으응... 나도 넣어줘",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5998,
+          "created_at": "2026-02-28T02:41:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219336220",
+          "text": "레퀴엠도 그렇고 베로니카도 그렇고 헝크 서사 리워크 하려는 건가",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6620,
+          "created_at": "2026-02-27T19:52:47+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 11,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "232992047",
+          "text": "현실감 있는 그래픽이었는데 너무 무서워서 환불했어요.\n처음 방에서 잘못 도망가서.. 무서운 게임 좋아하시는 분은 잘 맞으실듯해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-08-17T03:38:58+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "현실감 있는 그래픽이었는데 너무 무서워서 환불했어요.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "현실감 있는 그래픽이었는데 너무 무서워서 환불했어요.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230955343",
+          "text": "공포 파트와 액션 파트의 분배가 적절하다\n다회차 돌리면 돌릴수록 빠져드는 매력이 있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3706,
+          "created_at": "2026-07-21T13:32:20+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "공포 파트와 액션 파트의 분배가 적절하다",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221019616",
+          "text": "처음 여주 퀘스트할때 심한 멀미를 느껴서 환불 했어요 1인칭 시점으로 시야가 너무제한적이라 재미 있음에도 멀리가 올라와 환불 했는데 시점은 변경 했으면 됬을것을 ... 다시 구입 합니다. 재이 있기는 진짜 재미 있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-03-19T10:35:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음 여주 퀘스트할때 심한 멀미를 느껴서 환불 했어요",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "1인칭 시점으로 시야가 너무제한적이라 재미 있음에도 멀리가 올라와 환불 했는데 시점은 변경 했으면 됬을것을 ...",
+                  "start": 30,
+                  "end": 93
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220059927",
+          "text": "듀얼센스 100% 미지원",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-03-07T17:18:30+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "듀얼센스 100% 미지원",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219970083",
+          "text": "듀얼센스 완벽지원 구라임 참고하셈\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2026-03-06T20:04:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "듀얼센스 완벽지원 구라임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219625298",
+          "text": "무서워서 환불함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-03-02T19:56:25+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "무서워서 환불함",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219557725",
+          "text": "크래쉬 몇번 나오노 씨발\n\n크래쉬 고치니까 갓겜이노",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 786,
+          "created_at": "2026-03-02T01:16:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "크래쉬 몇번 나오노 씨발\n\n크래쉬 고치니까 갓겜이노",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219515907",
+          "text": "이블위딘, 바하4를 느꼇고 캡콤 제작진들이 왜 미카미의 작품이 재밋지? 라는 느낌을 많이 갖고 있는듯하다. 그래서 흉내는 냈지만, 본질은 접근하지 못하고 겉핥기만 한다. 구닥다리 보관함 시스템하고 타자기는 그만 버릴때가 되지 않았는가 시대상도 안맞고 바하4의 놀이공원 을 즐기는 듯한 레벨디자인은 힘들다 흉내도 못내겠고 그러니까 그 액션에 중점을 맞추자 다리 돌리기 하며 기믹같은거. 결국 바하6의 오류를 또 범하고 만다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 225,
+          "created_at": "2026-03-01T15:29:35+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "흉내도 못내겠고 그러니까 그 액션에 중점을 맞추자 다리 돌리기 하며 기믹같은거.",
+                  "start": 170,
+                  "end": 214
+                },
+                {
+                  "text": "결국 바하6의 오류를 또 범하고 만다.",
+                  "start": 215,
+                  "end": 236
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구닥다리 보관함",
+                  "start": 95,
+                  "end": 103
+                },
+                {
+                  "text": "시스템하고 타자기는 그만 버릴때가 되지 않았는가 시대상도 안맞고 바하4의 놀이공원 을 즐기는 듯한 레벨디자인은 힘들다",
+                  "start": 104,
+                  "end": 169
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시스템하고 타자기는 그만 버릴때가 되지 않았는가 시대상도 안맞고 바하4의 놀이공원 을 즐기는 듯한 레벨디자인은 힘들다",
+                  "start": 104,
+                  "end": 169
+                },
+                {
+                  "text": "흉내도 못내겠고 그러니까 그 액션에 중점을 맞추자 다리 돌리기 하며 기믹같은거.",
+                  "start": 170,
+                  "end": 214
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219505298",
+          "text": "스위치2로 엔딩보고 또 샀습니다 진짜 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 143,
+          "created_at": "2026-03-01T12:29:57+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219404710",
+          "text": "스팀 환불로 플스로 해봤슴다.\n플스 개추",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-02-28T12:33:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219334813",
+          "text": "시야각 모드 쓰니깐 굿!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1349,
+          "created_at": "2026-02-27T19:26:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "시야각 모드 쓰니깐 굿!!",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

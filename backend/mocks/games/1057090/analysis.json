@@ -1,0 +1,714 @@
+{
+  "app_id": 1057090,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1049,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 883,
+      "review_count": 199
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 883,
+      "max_minutes_exclusive": 1276,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1276,
+      "max_minutes_exclusive": null,
+      "review_count": 201
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1114,
+      "overall": {
+        "positive_count": 99,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 124,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 30,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 39,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 35,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 40,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 34,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 45,
+          "info_count": 5
+        }
+      ],
+      "summary": "전작보다 발전한 타격감과 다채로운 무기 액션, 보스전을 긍정적으로 평가하지만, 키보드·마우스 조작감이나 일부 기술의 판정 및 조작 난해함을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#보스전"
+        ],
+        "negative": [
+          "#키마조작감",
+          "#기술판정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1181,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 23,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "적절한 수준의 퍼즐과 정밀 플랫포머 기믹, 정령 조각 조합 시스템을 호평하며, 기술 장착 슬롯 부족이나 일부 스킬의 낮은 활용도를 아쉽게 보는 시각도 있어요.",
+      "tags": {
+        "positive": [
+          "#퍼즐기믹",
+          "#정령조각"
+        ],
+        "negative": [
+          "#슬롯부족",
+          "#스킬활용도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1121,
+      "overall": {
+        "positive_count": 44,
+        "neutral_count": 5,
+        "negative_count": 16,
+        "evaluated_count": 65,
+        "info_count": 87
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 16,
+          "info_count": 25
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 25,
+          "info_count": 27
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 4,
+          "negative_count": 4,
+          "evaluated_count": 24,
+          "info_count": 35
+        }
+      ],
+      "summary": "전작보다 순화된 적당한 난이도와 난이도 조절 기능을 반기는 리뷰가 많지만, 추격전이나 정령 레이스 구간의 높은 피지컬 요구와 즉사 요소를 부담스러워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도",
+          "#난이도조절"
+        ],
+        "negative": [
+          "#추격전난이도",
+          "#정령레이스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 1182,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "정령 조각이나 무기·스킬 중 일부만 주로 쓰이고 나머지는 버려져 밸런스가 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1118,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 49,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 23,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 4
+        }
+      ],
+      "summary": "전작보다 늘어난 수집 요소와 서브 퀘스트, 스릴 있는 추격전을 즐기는 평가가 많지만, 짧은 플레이타임과 엔딩 이후 콘텐츠 부족을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#수집요소",
+          "#서브퀘스트"
+        ],
+        "negative": [
+          "#짧은플레이타임",
+          "#엔딩후콘텐츠"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 963,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 2,
+        "negative_count": 3,
+        "evaluated_count": 17,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "이단 점프와 대시 등 이동 기술을 빠르게 해금해 못 가던 구역을 개척하는 성장 쾌감을 높게 평가해요.",
+      "tags": {
+        "positive": [
+          "#이동기술해금",
+          "#능력성장"
+        ],
+        "negative": [
+          "#진행속도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 957,
+      "overall": {
+        "positive_count": 40,
+        "neutral_count": 2,
+        "negative_count": 33,
+        "evaluated_count": 75,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 18,
+          "evaluated_count": 28,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 23,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 24,
+          "info_count": 3
+        }
+      ],
+      "summary": "유기적인 맵 디자인과 숨겨진 공간을 탐험하는 재미를 호평하는 반면, 맵이 넓고 목표 안내가 부족해 길 찾기가 어렵다는 불만도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#맵디자인",
+          "#탐험의재미"
+        ],
+        "negative": [
+          "#길찾기",
+          "#레벨디자인"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1086,
+      "overall": {
+        "positive_count": 112,
+        "neutral_count": 5,
+        "negative_count": 12,
+        "evaluated_count": 129,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 39,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 43,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 31,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 36,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 42,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 50,
+          "info_count": 1
+        }
+      ],
+      "summary": "전작과 이어지는 깊은 감성과 여운을 남기는 엔딩, 매력적인 캐릭터 서사에 대한 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#감동적인엔딩",
+          "#캐릭터서사"
+        ],
+        "negative": [
+          "#빌런서사",
+          "#결말아쉬움"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1054,
+      "overall": {
+        "positive_count": 221,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 227,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 67,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 71,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 83,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 84,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 71,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 72,
+          "info_count": 0
+        }
+      ],
+      "summary": "동화 같은 아름다운 배경과 섬세한 캐릭터 애니메이션, 뛰어난 비주얼 연출에 대해 극찬이 이어져요.",
+      "tags": {
+        "positive": [
+          "#아름다운배경",
+          "#애니메이션연출"
+        ],
+        "negative": [
+          "#화면눈부심",
+          "#벌레묘사"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1157,
+      "overall": {
+        "positive_count": 134,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 136,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 41,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 42,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 39,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 39,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 54,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 55,
+          "info_count": 0
+        }
+      ],
+      "summary": "웅장한 오케스트라 사운드트랙과 배경 음악이 게임의 몰입감과 분위기를 한층 끌어올린다는 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#오케스트라음악",
+          "#몰입감"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1054,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 28,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양에서도 구동된다는 의견이 일부 있으나, 맵 끼임이나 추락, 진행 불가 등 각종 버그와 프레임 저하, 발열 문제를 지적하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#저사양구동"
+        ],
+        "negative": [
+          "#진행버그",
+          "#맵끼임"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 934,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 30,
+        "evaluated_count": 49,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 21,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 17,
+          "info_count": 2
+        }
+      ],
+      "summary": "전작보다 개선된 자동 세이브와 수집품 위치 표시 등 편의 기능을 긍정적으로 보지만, 어색한 한국어 번역과 전투·보스전 시 시인성 부족, 불친절한 퀘스트 안내를 비판하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#자동세이브",
+          "#수집품표시"
+        ],
+        "negative": [
+          "#한국어번역",
+          "#전투가시성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 1050,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 735,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 19,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "할인 시 저렴한 가격으로 즐길 수 있는 뛰어난 가성비를 극찬하는 리뷰가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#할인가성비",
+          "#돈값하는게임"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

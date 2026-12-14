@@ -1,0 +1,154 @@
+{
+  "app_id": 1222670,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "The Sims™ 4",
+  "name_en": "The Sims™ 4",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
+  "genres": [
+    "어드벤처",
+    "캐주얼",
+    "시뮬레이션",
+    "무료 플레이"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": true,
+    "amount": 0,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "64 비트 필요. Windows 10 / 3.3 GHz Intel Core i3-3220 (2 코어, 4 스레드), AMD Ryzen 3 1200 3.1 GHz (4 코어) 이상 / 4 GB RAM / NVIDIA GeForce 6600 이상, ATI Radeon X1300 이상, Intel GMA X4500 이상 / 26 GB 사용 가능 공간",
+    "recommended": "64 Bit Windows 10 / Intel core i5 (4 코어), AMD Ryzen 5 이상 / 8 GB RAM / 1 GB 비디오 램, NVIDIA GTX 650, AMD Radeon HD 7750 이상 / 51 GB 사용 가능 공간"
+  },
+  "headline": "가상 세계에서 심들의 외모와 일상을 설계하고 다채로운 인생을 만들어 나가는 인생 시뮬레이션 게임",
+  "description": "제약 없는 가상 세계에서 심들의 외모와 성격을 꾸미고 집을 건설하며 원하는 삶의 이야기를 써 내려가는 게임이에요. 활기 넘치는 마을을 탐사해 다른 심들과 관계를 맺고 커리어와 인생의 야망을 추구하며 일상의 다양한 사건을 경험해요. 기본 게임을 무료로 즐길 수 있으며, 확장팩을 통해 직업적 가능성 등을 더욱 넓힐 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 800,
+    "years_used": 3,
+    "oldest_review_at": "2023-12-24T09:49:54+09:00",
+    "newest_review_at": "2026-12-11T19:23:53+09:00",
+    "collected_at": "2026-12-14T05:00:05+09:00"
+  },
+  "reference_update": {
+    "date": "2026-03-20T10:14:17+09:00",
+    "title": "March 2026 Quality of Life Base Game Update",
+    "before_count": 489,
+    "after_count": 111,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 2388,
+      "negative_count": 382,
+      "total_count": 2770,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 176375,
+      "negative_count": 27905,
+      "total_count": 204280,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "rules",
+      "positive_count": 57,
+      "evaluated_count": 65,
+      "playtime_median_minutes": 4766,
+      "summary": "높은 자유도를 바탕으로 심과 집을 꾸미며 원하는 인생을 살아보는 재미에 대한 호평이 압도적이에요.",
+      "representative_review": {
+        "review_id": "155554321",
+        "text": "게임은 기본적으로 재밌음\n\n근데 이 게임은 비유하자면 백반집에서 나오는 하얀 공기밥임\n\n백반 정식을 주문했는데 공기밥만 덩그러니 나옴\n\n나머지는 추가요금 내고 반찬이랑 국을 주문해야함\n\n근데 맛있게 해주면 돈줘도 상관없는데 자꾸 양도 적고 부실하게 나옴\n\n그래서 안가게 되는 식당임\n\n\nEA는 심즈3에서 돈맛을 보고 DLC콜렉팅 시뮬레이터를 만들기로 작정하고 심즈4를 출시한게 틀림없음\n\n심즈는 여성 유저들이 더 많이 즐기는 게임인데 더 이쁘고 더 귀엽게 만들면 지갑을 잘 연다는걸 얘네가 알아버렸음\n\n그래서 점점 게임 플레이에 변화를 주는 확장팩을 안만들고\n패션 아이템이나 가구만 있는 아이템 팩, 키트를 팔아먹으려는게 보여서 극혐임\n\n\n그래도 GTA처럼 현실에서 따라하기 힘든 상황들을 해보며 대리만족하게 할 수 있게 해주는 것이 큰 장점인 게임임\n\n돈에 눈이 멀어 저품질, 버그덩어리의 DLC장사질이 아쉬울 뿐",
+        "evidence": [
+          {
+            "text": "그래도 GTA처럼 현실에서 따라하기 힘든 상황들을 해보며 대리만족하게 할 수 있게 해주는 것이 큰 장점인 게임임",
+            "start": 358,
+            "end": 420
+          }
+        ],
+        "playtime_at_review_minutes": 10263,
+        "helpful_votes": 116
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 49,
+      "evaluated_count": 98,
+      "playtime_median_minutes": 5867,
+      "summary": "건축과 커스터마이징, 풍부한 모드와 CC템 덕분에 즐길 거리가 다양하다는 호평과 확장팩 없이는 기본 콘텐츠가 부족하다는 아쉬움이 비슷하게 나타나요.",
+      "representative_review": {
+        "review_id": "200682927",
+        "text": "하 재밌긴한데 모드며 cc며 까는게 더 재밌기도 하고 근데 깔았다가 게임이랑 충돌생겨서 버그생기면 진짜 골머리 썩어버림 그게 너무 짜증남 근데 재밌어서 못끊겠음 그게 더 열받게함",
+        "evidence": [
+          {
+            "text": "하 재밌긴한데 모드며 cc며 까는게 더 재밌기도 하고 근데 깔았다가",
+            "start": 0,
+            "end": 37
+          }
+        ],
+        "playtime_at_review_minutes": 6244,
+        "helpful_votes": 7
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 70,
+      "evaluated_count": 74,
+      "playtime_median_minutes": 7983,
+      "summary": "저사양에서도 쾌적하게 돌아간다는 의견은 극소수이며, 잦은 튕김과 업데이트 후 발생하는 버그, 모드 충돌 문제를 지적하는 목소리가 압도적이에요.",
+      "representative_review": {
+        "review_id": "155554321",
+        "text": "게임은 기본적으로 재밌음\n\n근데 이 게임은 비유하자면 백반집에서 나오는 하얀 공기밥임\n\n백반 정식을 주문했는데 공기밥만 덩그러니 나옴\n\n나머지는 추가요금 내고 반찬이랑 국을 주문해야함\n\n근데 맛있게 해주면 돈줘도 상관없는데 자꾸 양도 적고 부실하게 나옴\n\n그래서 안가게 되는 식당임\n\n\nEA는 심즈3에서 돈맛을 보고 DLC콜렉팅 시뮬레이터를 만들기로 작정하고 심즈4를 출시한게 틀림없음\n\n심즈는 여성 유저들이 더 많이 즐기는 게임인데 더 이쁘고 더 귀엽게 만들면 지갑을 잘 연다는걸 얘네가 알아버렸음\n\n그래서 점점 게임 플레이에 변화를 주는 확장팩을 안만들고\n패션 아이템이나 가구만 있는 아이템 팩, 키트를 팔아먹으려는게 보여서 극혐임\n\n\n그래도 GTA처럼 현실에서 따라하기 힘든 상황들을 해보며 대리만족하게 할 수 있게 해주는 것이 큰 장점인 게임임\n\n돈에 눈이 멀어 저품질, 버그덩어리의 DLC장사질이 아쉬울 뿐",
+        "evidence": [
+          {
+            "text": "돈에 눈이 멀어 저품질, 버그덩어리의 DLC장사질이 아쉬울 뿐",
+            "start": 422,
+            "end": 456
+          }
+        ],
+        "playtime_at_review_minutes": 10263,
+        "helpful_votes": 116
+      }
+    },
+    {
+      "aspect_id": "price",
+      "negative_count": 126,
+      "evaluated_count": 146,
+      "playtime_median_minutes": 4546,
+      "summary": "기본 게임이 무료로 전환되어 부담 없이 즐길 수 있다는 호평도 있지만, 비싼 가격의 DLC를 지나치게 쪼개어 판매하는 과금 구조에 대한 불만이 압도적이에요.",
+      "representative_review": {
+        "review_id": "155554321",
+        "text": "게임은 기본적으로 재밌음\n\n근데 이 게임은 비유하자면 백반집에서 나오는 하얀 공기밥임\n\n백반 정식을 주문했는데 공기밥만 덩그러니 나옴\n\n나머지는 추가요금 내고 반찬이랑 국을 주문해야함\n\n근데 맛있게 해주면 돈줘도 상관없는데 자꾸 양도 적고 부실하게 나옴\n\n그래서 안가게 되는 식당임\n\n\nEA는 심즈3에서 돈맛을 보고 DLC콜렉팅 시뮬레이터를 만들기로 작정하고 심즈4를 출시한게 틀림없음\n\n심즈는 여성 유저들이 더 많이 즐기는 게임인데 더 이쁘고 더 귀엽게 만들면 지갑을 잘 연다는걸 얘네가 알아버렸음\n\n그래서 점점 게임 플레이에 변화를 주는 확장팩을 안만들고\n패션 아이템이나 가구만 있는 아이템 팩, 키트를 팔아먹으려는게 보여서 극혐임\n\n\n그래도 GTA처럼 현실에서 따라하기 힘든 상황들을 해보며 대리만족하게 할 수 있게 해주는 것이 큰 장점인 게임임\n\n돈에 눈이 멀어 저품질, 버그덩어리의 DLC장사질이 아쉬울 뿐",
+        "evidence": [
+          {
+            "text": "나머지는 추가요금 내고 반찬이랑 국을 주문해야함",
+            "start": 76,
+            "end": 102
+          },
+          {
+            "text": "패션 아이템이나 가구만 있는 아이템 팩, 키트를 팔아먹으려는게 보여서 극혐임",
+            "start": 313,
+            "end": 355
+          },
+          {
+            "text": "돈에 눈이 멀어 저품질, 버그덩어리의 DLC장사질이 아쉬울 뿐",
+            "start": 422,
+            "end": 456
+          }
+        ],
+        "playtime_at_review_minutes": 10263,
+        "helpful_votes": 116
+      }
+    }
+  ]
+}

@@ -1,0 +1,1652 @@
+{
+  "app_id": 632470,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243690105",
+          "text": "한 권의 대서사시 책을 읽는 기분...그은데 너무 자주 튕김 그게 가장 큰 단점ㅠㅜㅜㅜㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2026-12-13T11:59:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "한 권의 대서사시 책을 읽는 기분...그은데 너무 자주 튕김 그게 가장 큰 단점ㅠㅜㅜㅜㅠㅠ",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한 권의 대서사시 책을 읽는 기분...그은데 너무 자주 튕김 그게 가장 큰 단점ㅠㅜㅜㅜㅠㅠ",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232110735",
+          "text": "소설 읽는거 싫어하면 하지마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-08-05T20:38:00+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "소설 읽는거 싫어하면 하지마세요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230727984",
+          "text": "RPG의 신지평을 열었다는 '평론'을 들었는데 직접해보니 신지평은 아니고 그냥 전투없는 토먼트임. 기억상실 주인공이 휘적휘적 돌아다니며 대화로 진실찾기 하는거, 대화 선택지에 D&D식 주사위굴림 하는거, 대화로 퀘스트 해결되고 대화로 경험치 받고 등등 똑같음. 전투가 빠졌으니 RPG보단 어드벤쳐에 가깝고, 어드벤쳐라기엔 아이템 사용도 거의 없고 퍼즐도 없고 텍스트읽기가 전부여서 비주얼노벨에 가까움. 캐릭터 이동 있는 비주얼노벨인데, 이동이 매우 매우 느려서 답답한게 문제임. 그래픽도 별거 없는데 문 지나갈 때마다 로딩화면 봐야함. 느린 이동과 로딩에 낭비되는 시간이 많음. 세계관과 아트가 전혀 매력적이지 않다는 것도 문제임. 별로 좋은 게임이 아님.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2026-07-18T12:12:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캐릭터 이동 있는 비주얼노벨인데, 이동이 매우 매우 느려서 답답한게 문제임.",
+                  "start": 225,
+                  "end": 267
+                }
+              ]
+            },
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "전투가 빠졌으니 RPG보단 어드벤쳐에 가깝고, 어드벤쳐라기엔 아이템 사용도 거의 없고 퍼즐도 없고 텍스트읽기가 전부여서 비주얼노벨에 가까움.",
+                  "start": 146,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "대화 선택지에 D&D식 주사위굴림 하는거, 대화로 퀘스트 해결되고 대화로 경험치 받고 등등 똑같음.",
+                  "start": 90,
+                  "end": 145
+                },
+                {
+                  "text": "전투가 빠졌으니 RPG보단 어드벤쳐에 가깝고, 어드벤쳐라기엔 아이템 사용도 거의 없고 퍼즐도 없고 텍스트읽기가 전부여서 비주얼노벨에 가까움.",
+                  "start": 146,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "세계관과 아트가 전혀 매력적이지 않다는 것도 문제임.",
+                  "start": 324,
+                  "end": 353
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래픽도 별거 없는데 문 지나갈 때마다 로딩화면 봐야함.",
+                  "start": 268,
+                  "end": 299
+                },
+                {
+                  "text": "세계관과 아트가 전혀 매력적이지 않다는 것도 문제임.",
+                  "start": 324,
+                  "end": 353
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래픽도 별거 없는데 문 지나갈 때마다 로딩화면 봐야함.",
+                  "start": 268,
+                  "end": 299
+                },
+                {
+                  "text": "느린 이동과 로딩에 낭비되는 시간이 많음.",
+                  "start": 300,
+                  "end": 323
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230588292",
+          "text": "가독성이 안좋음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-07-16T16:15:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "가독성이 안좋음",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230284652",
+          "text": "존나재밌다 이거생각존나해서 게임킴\r\n내 안경 파트너는 첨본애가 갑자기 나타나서 니애야 이지랄해도 존나 키워줄거같은 책임감이 있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-07-12T18:52:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이거생각존나해서 게임킴\r\n내 안경 파트너는 첨본애가 갑자기 나타나서 니애야 이지랄해도 존나 키워줄거같은 책임감이 있다",
+                  "start": 6,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226248620",
+          "text": "워낙 명작이라고 추천받아서 일단 받음 해보고 나중에 평가 바꿀수도 있지만\n일단 회사 로고 나오는데서부터 감명받긴 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-05-24T04:26:37+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221751857",
+          "text": "활자 중독자에게 최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2026-03-27T00:27:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "활자 중독자에게 최고의 게임",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216684794",
+          "text": "이 게임의 문제는 딱 하나 밖에 없다. 많은 사람들이 경고한 내용을 미루어 볼 때 내 취향이 아닌 게 뻔함에도 불구하고, 뭔가 굉장히 매력적으로 느껴져서 결국 할인할 때 사보게 된다는 것.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2026-01-24T22:20:26+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216141628",
+          "text": "근첩들의 근들갑게임 존나재미없음. 걍 책을 읽고말지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-01-17T16:10:38+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215219374",
+          "text": "글이 너무 많아요 \n뇌 빼고 하는 게임 좋아하는 저 같은 사람에겐 맞지 않은 게임...\n나중에 시간되면 더 제대로 즐겨보고 다시 리뷰 남길게요\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-01-05T21:45:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "글이 너무 많아요",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207082067",
+          "text": "...리뷰보고 대충 뭔 게임인지 파악하고 내 취향일 것 같아서 산거였는데 뭔가...뭔가...좀 내 생각과는 다름...뭐 할인할때 싸게 사서 다행...나중에 눈이 덜 아플때 다시 재도전 해봐야겠음...텍스트 많은거 좋은데 이런 식의 전개는 예상못함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-10-19T20:01:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201988356",
+          "text": "첫 사건에서 동네 꼬마 한테 말 싸움에서 지고 참지 못해 주먹을 날렸다.\n실패해서 자빠지고 꼬마는 나를 비웃었다. 너무 처참해서 게임을 껐고\n게임을 다시 켜보려 해도 그때의 처참함이 떠오르면 눈물이 난다. \n아마 앞으로도 게임을 키지 못할거 같아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2025-08-13T01:45:14+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198544520",
+          "text": "토먼트는 재밌게 했었는데 얘는 왠지 모르겠지만 안 먹힘\r\n\r\n시도가 참신하고 잘 만든 것 같지만 뱉게 됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2025-06-30T20:44:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198440372",
+          "text": "미묘하게 느껴지는 번역체때문인가 쉽게 써도 될 문장을 어렵게 돌려서 듣는 느낌이 들어 쓸데없이 무게감만 느껴지고...\n확실히 취향차이인거 같네요. trpg를 게임으로 만든느낌이라 그래도 참고 꾸역꾸역 했는데 잼민이가 야리돌림 오지게 하는거 듣고 앞으로도 이런 분위기가 계속 되겠구나 싶어서 할 생각 없어짐.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2025-06-29T18:20:24+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "잼민이가 야리돌림 오지게 하는거 듣고 앞으로도 이런 분위기가 계속 되겠구나 싶어서 할 생각 없어짐.",
+                  "start": 116,
+                  "end": 171
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "미묘하게 느껴지는 번역체때문인가 쉽게 써도 될 문장을 어렵게 돌려서 듣는 느낌이 들어 쓸데없이 무게감만 느껴지고...",
+                  "start": 0,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183386442",
+          "text": "주인공의 지나친 망상이 감정이입에 매우 방해가 되어 게임에 집중하기가 힘들었습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2024-12-22T23:26:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "주인공의 지나친 망상이 감정이입에 매우 방해가 되어 게임에 집중하기가 힘들었습니다.",
+                  "start": 0,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "179278767",
+          "text": "액션성 조작성은 전혀 없습니다 그냥 게임으로 손으로 시청하는 드라마라고 해야하나\n평들이 매우좋지만 저는 노잼이군요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2024-11-18T12:07:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "액션성 조작성은 전혀 없습니다",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "177429183",
+          "text": "옆에서 훈수넣는 잼민이 족치고싶은데 에임이 구려서 겜이 터졌음 더 해보고 쓰러옴",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2024-10-21T05:30:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "173443099",
+          "text": "어우;;; 난 이런류의 게임이 잘 안맞나 보다,,,그래도 첨에 본 금발 누나한테 따먹고싶다 발언은 좀 웃기긴 했음 ㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-08-26T23:02:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "169413905",
+          "text": "맨날 게임한다고 등짝 스메싱을 하는 엄마 조차도 내가 이 게임을 할 때만큼은 칭찬을 하신다.\n\"에구 우리 아들이 독서를 하고 있네!\"",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2024-07-09T22:37:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "169309676",
+          "text": "누군가에겐 갓겜일것 같다는 느낌은 오는데 그 누군가가 나는 아닌거 같음...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2024-07-08T16:17:53+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168587439",
+          "text": "진짜 진지하게 이 새끼들이 뭐라고 하는지 모르겠음\n머리가 너무 어지러워;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2024-06-30T19:12:36+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 진지하게 이 새끼들이 뭐라고 하는지 모르겠음",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "머리가 너무 어지러워;;",
+                  "start": 28,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168531977",
+          "text": "시작하자마자 손 뻗다가 심장마비로 사망했다 지리네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2024-06-30T06:07:45+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167406524",
+          "text": "게임의 최대 단점이라면 평가를 하라고 자리를 만들었더니 문학을 창작하는 아주 대단한 사람들이 많다는 것, 대한민국 문돌이들의 종착지이자 지식을 뽐내기 위한 장치로 사용하는 것, 구역질이 나온다는 것",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2024-06-15T19:11:18+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156594756",
+          "text": "어? 이게 뭐지? 게임이라고? 근데 왤케 많이 읽냐? 무작정 읽고 읽고 또 읽고 읽고 읽고 읽고 읽어서 또 읽고 읽고 이거 뭐 마냥 읽어\n\n국어 시간이야?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-01-23T11:18:54+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무작정 읽고 읽고 또 읽고 읽고 읽고 읽고 읽어서 또 읽고 읽고 이거 뭐 마냥 읽어",
+                  "start": 30,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155853525",
+          "text": "IF 근대사의 역사공부를 하는 기분\n\n조작도 간단하고, 흥미롭기도 한데 이래저래 진입장벽이 높은듯.\n\n글 읽는데에는 거부감이 없다고 생각했는데, 게임에 익숙해지기 전에 머리가 너무 아픔",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2024-01-13T10:14:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "조작도 간단하고, 흥미롭기도 한데 이래저래 진입장벽이 높은듯.",
+                  "start": 21,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "글 읽는데에는 거부감이 없다고 생각했는데, 게임에 익숙해지기 전에 머리가 너무 아픔",
+                  "start": 57,
+                  "end": 103
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155011448",
+          "text": "아직 초반이긴 하지만 길 너무 많이 잃어버리는데...\n딴데로 새려고 할 때마다 적어도 옆에 있는 형사가 \"거기로 갈 시간이 없습니다. 우선은 매달려 있다는 시체부터 검시하러 가보는 게 우선입니다.\" \n라고 막아라도 줬으면 길 덜 잃었을 거 같음.\n\nI get lost so much in this game...\nIf only every time I tried to go somewhere else, the glasses-wearing detective next to me would say, \"We don't have time to go there, we've got a hanging body to examine first.\" I would have gotten less lost.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2024-01-02T07:11:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직 초반이긴 하지만 길 너무 많이 잃어버리는데...",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "라고 막아라도 줬으면 길 덜 잃었을 거 같음.",
+                  "start": 112,
+                  "end": 137
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153047343",
+          "text": "이거 취향 많이 탐.. 일정 수준을 넘어서 좀 과한 면이 있음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2023-12-07T23:24:10+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "146213912",
+          "text": "쿠노가 너무 열받아서 주먹 날렸더니 실패해서 자빠지드마 30분만에 게임 오버됐어 뭐야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2023-09-13T18:28:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "134946249",
+          "text": "굉장히 퇴폐적이고, 템포가 느리고, 텍스트가 방대함.\n\n취향 제대로 불호다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2023-03-19T16:08:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "굉장히 퇴폐적이고, 템포가 느리고, 텍스트가 방대함.",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "취향 제대로 불호다.",
+                  "start": 31,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "굉장히 퇴폐적이고, 템포가 느리고, 텍스트가 방대함.",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "취향 제대로 불호다.",
+                  "start": 31,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "굉장히 퇴폐적이고, 템포가 느리고, 텍스트가 방대함.",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "취향 제대로 불호다.",
+                  "start": 31,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "130107149",
+          "text": "하...걍 킴이랑 미연시하고 싶다...,,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2023-01-04T22:20:19+09:00",
+          "helpful_votes": 23,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 20,
+      "years_used": 7,
+      "is_short": true,
+      "threshold_minutes": 7620,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "234624924",
+          "text": "게임 내 가장 많이 돌아다닐 때 따라오는 조력자 겸 파트너 킴 키츠라기랑 대화하는 재미가 있음 마치 참을성 있는 성인군자를 끝까지 화나게 하는 말이나 행동을 하면 보답으로 주인공을 말로 줘패버리는 선택지가 많아서 만족스러움 (샌드위치 비행기 슈우웅ㅇ웅ㅇ, 어촌 멍청이 퀘스트할 때 옷 다 벗고 알몸으로 킴에게 스타일 검증 받는다거나) 생각보다 추리에 관해서는 그다지 복잡하진 않고 스토리 복선의 뼈대와 살을 덧붙인 것 같은 느낌 가장 진중하게 다뤄지는 건 오히려 레바숄 국가 지역 중 마르티네즈의 동네에서 벌어지는 사람 간의 관계 속 대화인 것 같다 전쟁의 여파로 건물 곳곳에 무너져내린 모습과 함께 비참하게라도 그곳에서 살아가는 현실을 가장 적나라한 모습을 보여주므로 게임하는 내내 많은 생각을 일으키게 만들어 줌 그리고 킴에게 씹호모 재킷 꼭 입히는 걸 추천함(제안 스킬 8이상) 그리고 인문학 책을 평소에 잘 읽으시는 분들에게는 꼭 추천할만한 걸작같은 게임임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12402,
+          "created_at": "2026-09-06T23:39:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "만족스러움 (샌드위치 비행기 슈우웅ㅇ웅ㅇ, 어촌 멍청이 퀘스트할 때 옷 다 벗고 알몸으로 킴에게 스타일 검증 받는다거나) 생각보다 추리에 관해서는 그다지 복잡하진 않고 스토리 복선의 뼈대와 살을 덧붙인 것 같은 느낌 가장 진중하게 다뤄지는 건 오히려 레바숄 국가 지역 중 마르티네즈의 동네에서 벌어지는 사람 간의 관계 속 대화인 것 같다",
+                  "start": 119,
+                  "end": 307
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 내 가장 많이 돌아다닐 때 따라오는 조력자 겸 파트너 킴 키츠라기랑 대화하는 재미가 있음",
+                  "start": 0,
+                  "end": 52
+                },
+                {
+                  "text": "전쟁의 여파로 건물 곳곳에 무너져내린 모습과 함께 비참하게라도 그곳에서 살아가는 현실을 가장 적나라한 모습을 보여주므로 게임하는 내내 많은 생각을 일으키게 만들어 줌 그리고 킴에게 씹호모 재킷 꼭 입히는 걸 추천함(제안 스킬 8이상) 그리고 인문학 책을 평소에 잘 읽으시는 분들에게는 꼭 추천할만한 걸작같은 게임임",
+                  "start": 308,
+                  "end": 483
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227968882",
+          "text": "8/10\r\n\r\n글의 품질과 캐릭터의 매력이 대단한 작품.\r\n\r\n얼떨결에 2회차나 해버림. 이런 경우는 정말 흔하지 않은데...\r\n텍스트의 수준이 최상위권 수준. 글을 정말 잘쓰는 작가들이 모인 제작진이라고 생각 됨.\r\n시스템도 독특함. 스킬 하나하나가 하나의 캐릭터처럼 여겨짐. 어디서도 본 적 없는 스킬 시스템을 가지고 있음.\r\n상당히 깊게 파고들 요소가 충만한 작품. 문학적으로.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7884,
+          "created_at": "2026-06-15T02:47:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시스템도 독특함.",
+                  "start": 122,
+                  "end": 131
+                },
+                {
+                  "text": "어디서도 본 적 없는 스킬 시스템을 가지고 있음.",
+                  "start": 156,
+                  "end": 183
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "8/10\r\n\r\n글의 품질과 캐릭터의 매력이 대단한 작품.",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "텍스트의 수준이 최상위권 수준.",
+                  "start": 72,
+                  "end": 89
+                },
+                {
+                  "text": "글을 정말 잘쓰는 작가들이 모인 제작진이라고 생각 됨.",
+                  "start": 90,
+                  "end": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221355713",
+          "text": "플레이 방식을 다양하게 선택할 수 있는 만큼 게임의 스케일도 더 커졌으면 좋겠지만 여전히 최고라고 생각하는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8831,
+          "created_at": "2026-03-22T15:45:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "플레이 방식을 다양하게 선택할 수 있는 만큼 게임의 스케일도 더 커졌으면 좋겠지만 여전히 최고라고 생각하는 게임",
+                  "start": 0,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206466691",
+          "text": "형사님의 정신분열증에 휘말려 버려서 이제 자기 자신과 대화하게 되었습니다.\n\n어스름:\n차거운 밤의 바람이 열린 창문을 통해 들어온다. 그는 구 위에 놓여져 있다. 그 구는 너무나 작고 그도 너무 작다. 하늘을 향해 솟은 산업혁명의 산물인 콘크리트 벽 속에 여러 버튼이 모여있는 어떤 장치를 다다다 치고있다.\n\n백과사전:\n산업혁명(産業革命, 영어: Industrial Revolution)은 18세기 중반에서부터 19세기 초반까지, 약 1760년에서 1820년 사이에 영국에서 시작된 기술의 혁신과 새로운 제조 공정(manufacturing process)으로의 전환, 이로 인해 일어난 사회, 경제 등의 큰 변화를 일컫는다.\n\n내면세계:\n그 버튼의 집합 속에서 울려져 나오는 내면의 영혼이 느껴진다. 그것을 \"직관적\"으로 알 수 있다. 이 리뷰를 쓰는 건 어떤 영적인 \"의미\"를 담고있다. 바로 커뮤니티를 위한 거지. 다른 사람도 볼 수 있잖아?\n\n당신(디스코를 플래이한):\n뭐? 켜뮤니티? 코뮤니티? 코뮨? 그래 사적소유는 없는 거야. 내 플레이하고 난 생각은 공동소유 되어야만 해.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10212,
+          "created_at": "2025-10-12T02:39:54+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201864285",
+          "text": "디스코 엘리시움™은 게임이 아니다. 이건 책, 그 중에서도 복잡한 이야기와 감정이 담긴 소설책이라는 매체가 진화하고 발전한 형태인 *소설책 2™* 이라고 할 수 있다. \n\n만약 *모든* 훌륭한 작가들이 이게 역사책인가? 싶은 수준의 배경 설정과 수많은 인물들이 촘촘하게 얽히는 관계도, 반지의 제왕을 상회하는 분량의 텍스트를 작성할수 있는 집중력과 탄탄한 엉덩이를 가진다면 소설책은 역사의 뒤안편으로 사라지고, 디스코 라이크®가 그 자리를 대체할 것이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9361,
+          "created_at": "2025-08-11T04:24:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이건 책, 그 중에서도 복잡한 이야기와 감정이 담긴 소설책이라는 매체가 진화하고 발전한 형태인 *소설책 2™* 이라고 할 수 있다.",
+                  "start": 20,
+                  "end": 93
+                },
+                {
+                  "text": "만약 *모든* 훌륭한 작가들이 이게 역사책인가? 싶은 수준의 배경 설정과 수많은 인물들이 촘촘하게 얽히는 관계도,",
+                  "start": 96,
+                  "end": 159
+                },
+                {
+                  "text": "반지의 제왕을 상회하는 분량의 텍스트를 작성할수 있는 집중력과 탄탄한 엉덩이를 가진다면 소설책은 역사의 뒤안편으로 사라지고,",
+                  "start": 160,
+                  "end": 229
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188986662",
+          "text": "최근에 '디스코' 가 라틴어로 '배우다' 라는 뜻인 것을 알게 되었다. \n\n이전에 엘리시움의 뜻은 알고 있어서 이 게임의 제목의 의미가 대략 '디스코 천국' 쯤 되는 줄 알았는데, 나는 틀렸다. 아니면 중의적인 의미이거나. \n\n게임을 시작하면 여러분은 이 게임의 설정이나 배경을 하나도 모른 상태로 주인공을 조작하게 된다. \n그리고 작중 설정을 친절하게 정리해서 알려주지 않고 존나게 파편화해서 게임 여기저기에 뿌려놓았다.\n\n주인공의 '스킬' 이자 그 하나 하나가 각자의 '인격' 을 가지고 있는 24개의 스킬은 온갖 알지도 못할 고유명사와 개소리를 지껄여될 것이다.\n\n작중에서 정보 (작중 설정) 를 얻어나가다 보면 지식인 한명을 만난다. 그녀에게서는, 이 세계를 구성하고 있는 행성은 우리의 지구와는 다른, '회색 빛에 둘러싸인 평평한 원반의 형태' 라는 정보를 얻을 수 있다. 그리고, 그 행성의 이름은 '엘리시움' 이다.\n\n그렇다, '디스코 엘리시움', 이 게임을 하며, 당신은 엘리시움이라는 세계를 배워나가는 것이다. \n우리는 엘리시움을 배웠고, 디스코를 배웠으며, 레바숄을 배웠다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10124,
+          "created_at": "2025-03-01T05:07:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "주인공의 '스킬' 이자 그 하나 하나가 각자의 '인격' 을 가지고 있는 24개의 스킬은 온갖 알지도 못할 고유명사와 개소리를 지껄여될 것이다.",
+                  "start": 238,
+                  "end": 317
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그리고 작중 설정을 친절하게 정리해서 알려주지 않고 존나게 파편화해서 게임 여기저기에 뿌려놓았다.",
+                  "start": 182,
+                  "end": 236
+                },
+                {
+                  "text": "그녀에게서는, 이 세계를 구성하고 있는 행성은 우리의 지구와는 다른, '회색 빛에 둘러싸인 평평한 원반의 형태' 라는 정보를 얻을 수 있다.",
+                  "start": 359,
+                  "end": 437
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "179177514",
+          "text": "21세기 최고의 게임. 이걸 할 수 있었던것만으로도 21세기에 태어날 가치가 있었다.\n모든 게임의 기준은 BD / AD로 나뉘지 않을까 감히 생각해봤다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29910,
+          "created_at": "2024-11-17T05:18:53+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176455063",
+          "text": "생각보다 심도있는 사회학과 생각보다 피상적으로만 다룬 심리학을 담은, RPG 태그가 붙어있지만 포인트 앤 클릭 장르에 가까운 게임. 발매 당시에는 파격적인 갓겜이었을 수 있으나, 현재로써는 애매한 포지션에 위치한다 생각하는 게임. \n\n초반 스탯 빌드에 따라 분기가 다양해진다는 점과, 스토리 진행과는 관계없이 다양한 사람들의 이해관계에 따른 공산주의에 대한 생각이 NPC들의 성격을 풍부하게 해준다는 점에서 몰입감을 높이는 게임입니다. 그런 점에서 텍스트가 길다는 점은 호불호 요소일 수는 있으나 이 게임의 장점이라고 생각합니다. (오히려 긴 텍스트에 대한 경고는 많은 분들이 하기에 실제로 이 게임을 플레이하는 사람 중에 텍스트가 진입장벽인 사람은 극소수일 것이라는 생각이 듭니다.)\n하지만 처음에는 인간의 심리에 대한 부분도 다룬다고 생각헀으나, 나중으로 갈수록 지문의 미사여구가 많을 뿐 심리에 대한 묘사는 피상적이고 겉핥기 식의 묘사임을 느끼게 됩니다. 또한 RPG 태그를 달고 있기에 롤플레잉, 즉 쌓아올린 빌드에 따라 스토리에 변화가 생기는 식으로 몰입감을 제공하고 어떤 역할을 수행한다는 느낌을 주는 발더스게이트3과 같은 식의 전개를 떠올리게 되는데, 디스코 엘리시움은 스토리가 특정 분기를 지나고부터는 점점 그 폭이 좁아지며 정해진 결말로 간다는 느낌을 받게합니다. \n\n상세\n 1. 사회학과 공산주의에 대한 텍스트는 심도있다는 느낌을 주는 반면, 심리묘사에 대해서는 깊이 있는 척을 하고 있는, 미사여구로 가득찬 텍스트를 제공한다는 느낌을 주기에 그 두 분야가 합쳐지며 오묘한 느낌을 줍니다. 텍스트가 길기에 사람간의 상호작용과 교감, 심리변화의 묘사 등을 예상하지만 실제로 정서적 교감이나 상호작용이 일어나는 인물은 킴 키츠라기 경위가 전부라 해도 무방하며, 본인 내면과의 대화를 제외한 다른 대화들은 보통 일상적이지 않은 공산주의, 인종주의 등에 대한 학술적 토론이 주를 이룹니다. 이는 마치 어린이 학습용 만화에서 '아! 그러니까 공산주의는 ~~한거구나!' 같은 대사를 본 기분이 들게합니다. 즉 게임을 위한 도구로써 '공산주의와 그에 대한 견해'를 집어넣은 것이 아니라 '공산주의와 그에 대한 견해'에 대해 생각해보게 하기 위해 학습용 게임을 만들어 등장인물들이 정보를 줄줄 내뱉는 느낌을 받았습니다.\n 2. 스토리가 중간에 총 맞아 객사하지 않는 이상 정해진 결말을 향해 달려간다는 점에서, 제가 느끼기에는 초반 분기가 다양한 그림 판당고에 가까웠다는 생각이 듭니다. 다양한 스탯과 스토리 초기 분기점이 많기에 다회차를 생각하게 되지만, 나중에 갈수록 긴 지문과 더불어 좁혀지는 스토리는 다회차에 긍정적이었던 생각을 재고하게 만듭니다. (분기가 초반에만 존재하는 것은 일방향성 온라인 RPG와 비교했을 때 더 낫다고 판단할 수도 있지만, 줬다 뺐어간다고 느낄 수도 있습니다.)\n 3. 카메라 시점 버그나, 상호작용 시 이동이 불가능해지는 버그 등이 존재합니다. 특정한 조건(스토리라인상 선행퀘스트를 진행하지 않고 이 후 스토리에 필요한 퀘스트를 먼저 진행한 후 주사위 판정에서 실패하여 경험치 수급이 막힐 경우)에서 임무목록도 없고 백색판정도 모두 막히기에 세이브&로드를 이용해 백색판정을 성공할 때까지 시도하거나, 새로운 게임을 진행해야 할 수도 있습니다. 이 경우 모든 NPC에게 발품을 팔아 대화를 하고 모든 백색판정을 맵을 돌아다니며 진행한 후에야 더 이상 진행할 수 없음을 알게 되기에 시간낭비가 심하고 굉장히 스트레스를 유발합니다.\n\n결론적으로 공산주의에 대해 나와 다른 의견이 어떤 식으로 발현되었는가에 대한 고찰을 하고 싶거나, 포인트 앤 클릭 장르를 좋아하시는 분들에게 추천드립니다. 그러나 \"텍스트 길고 심리묘사 잘 되어있는 선택지 있는 게임, 내 취향이고 재밌겠는데?\"라고만 생각하고 구매하시는 분들은 저도 그랬기에 한번 재고해보시는 걸 추천드립니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8434,
+          "created_at": "2024-10-06T09:16:47+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "초반 스탯 빌드에 따라 분기가 다양해진다는 점과, 스토리 진행과는 관계없이 다양한 사람들의 이해관계에 따른 공산주의에 대한 생각이 NPC들의 성격을 풍부하게 해준다는 점에서 몰입감을 높이는 게임입니다.",
+                  "start": 131,
+                  "end": 243
+                },
+                {
+                  "text": "디스코 엘리시움은 스토리가 특정 분기를 지나고부터는 점점 그 폭이 좁아지며 정해진 결말로 간다는 느낌을 받게합니다.",
+                  "start": 596,
+                  "end": 660
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그런 점에서 텍스트가 길다는 점은 호불호 요소일 수는 있으나 이 게임의 장점이라고 생각합니다.",
+                  "start": 244,
+                  "end": 296
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "특정한 조건(스토리라인상 선행퀘스트를 진행하지 않고 이 후 스토리에 필요한 퀘스트를 먼저 진행한 후 주사위 판정에서 실패하여 경험치 수급이 막힐 경우)에서 임무목록도 없고 백색판정도 모두 막히기에 세이브&로드를 이용해 백색판정을 성공할 때까지 시도하거나,",
+                  "start": 1447,
+                  "end": 1589
+                },
+                {
+                  "text": "이 경우 모든 NPC에게 발품을 팔아 대화를 하고 모든 백색판정을 맵을 돌아다니며 진행한 후에야 더 이상 진행할 수 없음을 알게 되기에 시간낭비가 심하고 굉장히 스트레스를 유발합니다.",
+                  "start": 1614,
+                  "end": 1716
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "초반 스탯 빌드에 따라 분기가 다양해진다는 점과, 스토리 진행과는 관계없이 다양한 사람들의 이해관계에 따른 공산주의에 대한 생각이 NPC들의 성격을 풍부하게 해준다는 점에서 몰입감을 높이는 게임입니다.",
+                  "start": 131,
+                  "end": 243
+                },
+                {
+                  "text": "나중으로 갈수록 지문의 미사여구가 많을 뿐 심리에 대한 묘사는 피상적이고 겉핥기 식의 묘사임을 느끼게 됩니다.",
+                  "start": 420,
+                  "end": 481
+                },
+                {
+                  "text": "상세\n 1. 사회학과 공산주의에 대한 텍스트는 심도있다는 느낌을 주는 반면,",
+                  "start": 663,
+                  "end": 705
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3. 카메라 시점 버그나, 상호작용 시 이동이 불가능해지는 버그 등이 존재합니다.",
+                  "start": 1401,
+                  "end": 1446
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169583029",
+          "text": "3번이나 올플레이 했어도 뭔가 찜찜하고 부족한게 많았던 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12288,
+          "created_at": "2024-07-11T19:57:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "144092730",
+          "text": "인생겜이 되었어요 후속작이 안나올거같다는게 너무 슬픔",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11325,
+          "created_at": "2023-08-13T22:37:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "122234416",
+          "text": "키츠라기가 너무 선정적이에요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9560,
+          "created_at": "2022-09-15T00:42:45+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "117999691",
+          "text": "내가 원했던것: 개쩌는 디스코 형사와 파트너가 같이 주사위를 굴리며 멋지게 사건을 해결한다. 존나 쩌는 세계관과 미학적인 게임\n\n진짜로 한것: 시발 난 잘못 선택한 선택지로 인해 공산주의자에 자본주의,자유주의에 점철된 알콜 쓰레기, 슈퍼스타, 예술가, 평범한 경찰 에다가 주사위는 개 뭐같이 굴려지면서 토하고 술먹고 마약하고 담배피며 옆자리 대인배 파트너의 뒷골을 실시간으로 땡기게 할수있는걸 *감각적*으로 느끼게 해주는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9447,
+          "created_at": "2022-07-01T23:59:06+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "토하고 술먹고 마약하고 담배피며 옆자리 대인배 파트너의 뒷골을 실시간으로 땡기게 할수있는걸 *감각적*으로 느끼게 해주는 게임",
+                  "start": 169,
+                  "end": 238
+                },
+                {
+                  "text": "진짜로 한것: 시발 난 잘못 선택한 선택지로 인해 공산주의자에 자본주의,자유주의에 점철된 알콜 쓰레기,",
+                  "start": 72,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "113087699",
+          "text": " Liminal (니미럴).. 문턱, 이 게임에 대해 설명해야 한다면 절로 떠오르는 말이에요. 문지방을 넘는 것이 힘든 판데믹의 시대에서 문턱이 높은 게임을 재미있게 즐기기란 쉽지가 않은 거 같아요. 사실 아이러니하게도 아웃도어파 보다는 인도어파일수록 더 취향에 맞을 수 있어요. 참 오묘하고 모순적인 게임이여서 호불호가 더 극명하게 갈리는 거 같아요. \n\n 이 게임은 이미지 시대에서 굳이 텍스트라는 미디어를 강조했어요. 하지만, 동시에 책이라는 물리적인 형태에서 탈피하여 게임이라는 이미지 시대의 매체로 옮겨왔어요. 쉽게 말해볼게요. '소설로 내면 안 팔리니까, 게임으로 내보자.' 물론, 단순히 이런 의도만이 전부는 아니라고 생각해요. 이 게임은 게임사의 이름인 '자움'처럼 언어를 통한 실험적인 운동의 일환으로 볼 수도 있어요. 언어의 한계가 곧 사고의 한계일까? 만약 그렇다면 이미지나 소리, 논리적인 구조의 상징과 기호들을 서사과정에서 섞어 보면 어떨까?\n\n 이 게임은 독특하고 미래지향적인 새로운 매체의 효용가능성을 제쳐두어도, 어드벤처장르에도 알피지장르에도 걸쳐져 있는 많은 장점들이 있어요. 무엇보다 '가장 효율적인 선택'에 메여있던 해당 장르의 수 많은 게임들 사이에서 남다른 개성을 가지고 있어요. 실패한 선택이 오히려 성공한 선택보다 나은 보상의 길을 제공해주기도 하고, 성공에 집착하지 않아도 선택지의 갈래가 편향되어 있지 않다는 점이 좋은 거 같아요.\n\n 디스코 엘리시움은 또한, 그림책과 같은 서사적 즐거움도 흥미로워요. 그림과 그림사이의 간극을 상상하여 읽거나, 그림과 텍스트의 서사가 서로 다르게 이루어져서 재미를 주는 것 처럼 촘촘한 텍스트로 이루어진 싸이코 드라마의 전개 과정과 실제로 게임화면에서 이루어지는 그래픽서사가 따로 놀기도 해요. 물론 표면적인 서사와 심층서사의 액자식 구성도 자주 등장해요. 가장 두드러지는 큰 부분은 추리 수사물을 낚싯대에 미끼로 걸어두고서는 사실은 다른 이야기를 낚아 올리려고 자꾸 깊이 찌를 내리곤 해요.\n\n 그러니까 표면서사에 낚여서 우리가 딕 멀렌이야기의 결말을 궁금하도록 흥미를 유발해놓고서는 결국, 추리소설의 결말은 알 수 없게 날려버리는 것 처럼 사실은 수사극의 범인은 중요하지 않다는 식으로 대놓고 말해주기도 해요. 호불호가 갈리는 큰 분기점이 바로 이 부분이 아닐까 생각해요.\n\n 현대사회의 읽기패턴은 파편화되고 호흡이 짧아지며 가성비를 중요시하게 되었죠. 편집능력이 중요해졌으며, 검색하여 정보에 접근 하는 편의성은 눈부시게 발달했어요. 이러한 흐름에 맞추어 암기하는 형태의 효용성은 권위를 차츰 내려놓게 되었고, 우리는 머릿속에 최소한의 키워드만 저장해두고 그때 그떄 네트워크에 접근하는 것이 현명한 방법으로 보편화 되었죠. 이것의 영향으로 우리 사회에서는 더 이상 '상식'이라는 사회에서 보편적으로 요구되는 일정수준의 정보범주값이 권력을 휘두르기 어려워져 가고 있다고 생각해요. 다원화 개성화 개인주의 사회는 많은 장점이 있죠. 관심사에 따라 정보의 갈래가 천차만별이고, 그 정보를 통한 믿음으로 이루어진 세계관들은 각각이 서로에게 흥미로운 별세계로 다가오게 되었죠.\n\n  오늘날에는 컨텐츠의 생산자와 소비자로 이원화된, 수직적인 작가의 권세가 유일무이한 독재를 하지 못하게 되었어요. 읽는 사람들은 동시에 읽히기도 하면서 사용자들의 수평적이고 다양한 생각들이 서로 끈임없이 교류하는 환경으로 자리잡았죠. 과거, 작가의 의도만 떠받드는 시대에서 다채로운 관점이 고루 목소리를 내는 시대가 도래했어요. 그러나 아무리 좋은 것이라도 과하면 독이 된다고 생각해요. 제가 상호텍스트성 하이퍼 텍스트에 대하여 배우던 새내기시절과 지금의 분위기는 사뭇 달라진 거 같아요.\n\n 긍정적인 부분 낙관적인 전망으로 가득차있었던 11년도의 대학생이 이제 아저씨가 되어서 네트워크 속을 살펴보니, 우려되는 마음이 자라나는 것은 '틀딱꼰대훈수'일 뿐이라면 좋겠어요. 우리 시대는 지적허영심이나, 인내심이 고갈되어가는 사회현상이 극명하게 나타나는 것 같아요. 반 지성주의의 긍정적인 효과가 부정적인 면에 덮힐 정도로 과격해져가는 것은 아닌가 생각해요.\n\n 지적허영심이라는 어휘를 접한 많은 분들은 부정적인 관념의 어휘임에도 왜 고갈되어가는 것이 문제점이라고 지적되는가 의아하게 생각할 수도 있어요. 지루한 영화를 이악물고 하품을 참아가며 끝까지 보는 일, 무슨 소린지도 모르겠는 철학서적을 두눈 부릅뜨고 완독해버리는 것, 아무런 의미도 없어보이는 회화를 수시간동안 바라보며 감상하는 행위, 길고 긴 클래식 음악을 허리아프도록 듣고 앉아 있는 모습...이런 것이 가능하려면 무엇이 필요하겠어요? 바로 지적 허영심이라고 생각해요.\n\n 저는 취향의 영역을 들어 이야기를 하곤해요. 왜 저 사람은 십만원 대의 음향기기면 그 위로는 미미한 차이밖에 없는데도 수천 수억의 돈을 소모해가며 진공관 앰프니 뭐니 낭비할까? 왜 블라인드 테스트하면 구별도 못 할 거면서 음료에 수천 수억을 쏟으며 소비할까? 왜 성능차이는 미미한데 저런 전자제품을 고집할까? 저 오타쿠는 왜 저런 애니메이션에 미쳐서 피규어니 브로마이드니 쓸데도 없는 것을 잔뜩 전시해둘까?\n\n  취향이라는 것은 어느 사소한 분야여도 깊게 파고들면 그 끝을 헤아릴 수 없는 것 같아요. 그래서 어느 것을 이해하고자하면 진입장벽이라는 최소한의 문턱이 존재하는 것은 필연인데, 바로 이 진입장벽 때문에 가성비의 시대에 사는 현대인들은 너무나 쉽게 타인에 대한 몰이해를 범할 수 밖에 없는 것 같아요. 진입장벽을 뚫고 그 세계에 대한 이해로 나아가서 얻는 쾌락보다 더 즉각적이고 손 쉽게 취득가능한 즐거움이 널려있다는 것이죠. 자극적이고 수용하기 편하게 편집된 컨텐츠들.. 웹소설, 모바일게임, 리뷰영상... 그 밖에도 많은 편의성과 가성비에 효율적인 미디어들이 넘쳐나죠.\n\n 왜 디스코 엘리시움이라는 게임이야기를 하는데 이런 딴소리를 길게 쓰고 있을까요. 디스코 엘리시움은 처음에 말씀드렸다시피, 문턱으로 설명할 수 밖에 없는 게임이라고 생각해요. 일종의 힙스터감성을 갖춘분들에게 좀 더 재미있게 다가올 게임이라고 말하고싶어요.\n\n 기호의 경제에서 남들과는 다르다는 차이에서 오는 감각 그 느낌에 아낌없이 소비를 하는 현대인들이 먹는 것, 입는 것, 타는 것등의 물질적인 쾌락에는 자본을 아끼지 않으며 기꺼이 진입장벽에 부딪히는 고역도 마다않는데 정신적인부분에 대한 문턱에는 가성비를 빌미로 너무나 쉽게 담넘기에 대한 흥미를 놓아버리는 것이 씁쓸해요.\n\n 제가 느낀 울림은 실패의 이야기에 대한 공감으로 부터 일어난 거 같아요. 실존주의나 플레인스케이프 토먼트같은 이야기보다도, 누구나 힘든 시기를 겪고 있거나, 경험해볼 수 있는 삶을 사는 사람이라면 깊이 공유할 수 있는 보편적인 감성. 실패로 점철되었지만, 그럼에도 막연히 희망이나 삶의 아이러니에 마주하는 모습들을 직접 게임세계속에서 체험하면서 엔딩에 이르러 마주하는 의외의 만남을 통해 절정을 달리면서 여운이 오래가는 게임이였어요. 많은 분들이 제작사의 정치 성향을 통해 정치적인 해석을 중점적으로 하시지만 저는 오히려 인간의 보편속성에 대한 공감에 더 큰 설득력을 얻었어요.\n\n 게임을 추천하는 것에 일말의 주저함이 없다면 거짓말이겠죠. 호불호가 갈릴 수 있는 게임이라고 생각하면 더욱 그렇겠죠. 하지만 그럼에도 불구하고 추천하고 싶은 게임이라면 어떻게 생각하세요? 저는 디스코 엘리시움에 인내심을 가지고 취향을 길들여 보는 것을 권해요. 힙스터이시거나 지적허영심을 긍정적으로 검토할 수 있는 포용력있는 분이라면 가성비가 좋지 않아도 만족하실만한 즐거움을 얻게 되실 거라고 믿어요.\n\n 틀, 근, 찐, 메, 던, 급 등등 가성비의 시대에서 다른 생각을 한 글자로 재단하여 몰이해로 대하지 않도록 광적인 읽기를 통해 다른 세계관을 마주했을때 이해하는 자세를 함양할 수 있는 독해력을 키워보면 어떨까요. 여기 읽는 게임, 체험 소설 한 권 추천해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10275,
+          "created_at": "2022-03-31T06:10:45+09:00",
+          "helpful_votes": 66,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "실패한 선택이 오히려 성공한 선택보다 나은 보상의 길을 제공해주기도 하고,",
+                  "start": 626,
+                  "end": 667
+                },
+                {
+                  "text": "성공에 집착하지 않아도 선택지의 갈래가 편향되어 있지 않다는 점이 좋은 거 같아요.",
+                  "start": 668,
+                  "end": 714
+                },
+                {
+                  "text": "무엇보다 '가장 효율적인 선택'에 메여있던 해당 장르의 수 많은 게임들 사이에서 남다른 개성을 가지고 있어요.",
+                  "start": 564,
+                  "end": 625
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "제가 느낀 울림은 실패의 이야기에 대한 공감으로 부터 일어난 거 같아요.",
+                  "start": 3169,
+                  "end": 3209
+                },
+                {
+                  "text": "여운이 오래가는 게임이였어요.",
+                  "start": 3395,
+                  "end": 3411
+                },
+                {
+                  "text": "디스코 엘리시움은 또한, 그림책과 같은 서사적 즐거움도 흥미로워요.",
+                  "start": 717,
+                  "end": 754
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "111651229",
+          "text": "10/10\n금세기 최고의 이야기",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8215,
+          "created_at": "2022-03-06T14:09:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "10/10\n금세기 최고의 이야기",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "105468234",
+          "text": "최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8558,
+          "created_at": "2021-12-09T00:18:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "100084151",
+          "text": "잼록을 상상하는 순간 게임이 끝났다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15856,
+          "created_at": "2021-09-28T20:30:18+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "96571501",
+          "text": "본인이 세줄요약 아니면 글을 못읽는다 = 비추\n\n롤플레잉 좋아하면 추천함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11836,
+          "created_at": "2021-07-29T21:33:32+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "본인이 세줄요약 아니면 글을 못읽는다",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "82689983",
+          "text": "할 때마다 새로운 게 나와서 재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8532,
+          "created_at": "2020-12-19T22:46:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "할 때마다 새로운 게 나와서 재밌습니다.",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "76419451",
+          "text": "내 손으로 일군 패치.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62831,
+          "created_at": "2020-09-23T18:45:12+09:00",
+          "helpful_votes": 491,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "75572612",
+          "text": "왜 완전판은 자꾸 실행이 안되냐고요 ㅠㅠㅠㅠㅠㅠㅠ 나만 안되는거냐고요ㅛㅛㅛㅛㅛㅛㅛ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7646,
+          "created_at": "2020-09-07T10:24:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왜 완전판은 자꾸 실행이 안되냐고요 ㅠㅠㅠㅠㅠㅠㅠ",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "나만 안되는거냐고요ㅛㅛㅛㅛㅛㅛㅛ",
+                  "start": 28,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 12,
+      "years_used": 7,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "232574995",
+          "text": "진짜 재미없음 내가원하는 다양한 이야기를 만들어가는게 아니라 그냥 소설을 따라가는거임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 123,
+          "created_at": "2026-08-11T20:57:16+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내가원하는 다양한 이야기를 만들어가는게 아니라 그냥 소설을 따라가는거임",
+                  "start": 8,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232110735",
+          "text": "소설 읽는거 싫어하면 하지마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-08-05T20:38:00+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "소설 읽는거 싫어하면 하지마세요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216141628",
+          "text": "근첩들의 근들갑게임 존나재미없음. 걍 책을 읽고말지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-01-17T16:10:38+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "169309676",
+          "text": "누군가에겐 갓겜일것 같다는 느낌은 오는데 그 누군가가 나는 아닌거 같음...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2024-07-08T16:17:53+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124825335",
+          "text": "왠만한 장편소설 보다 글씨가 더많음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2022-11-02T21:20:52+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "왠만한 장편소설 보다 글씨가 더많음",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "115163361",
+          "text": "자간 행간 극혐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2022-05-09T01:39:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "자간 행간 극혐",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "113070442",
+          "text": "호불호가 분명하게 갈릴만한게임 \n나는 불호여서 별로였음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2022-03-30T23:22:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "101023683",
+          "text": "뭐만 하면 섹시, 뭐만 하면 육체적으로 탐함...\n불쾌해서 환불했습니다.\n재밌고 좋은 게임...? 전 잘 모르겠음...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2021-10-14T13:23:44+09:00",
+          "helpful_votes": 7,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭐만 하면 섹시, 뭐만 하면 육체적으로 탐함...",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "불쾌해서 환불했습니다.",
+                  "start": 28,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "77861268",
+          "text": "다회차가 있을것 같지만 없다는말에 실망\n\n글 읽는걸 좋아하는 사람임에도 감당안되는 택스트수\n\n비쌈\n\nwa!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2020-10-20T17:56:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다회차가 있을것 같지만 없다는말에 실망",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "글 읽는걸 좋아하는 사람임에도 감당안되는 택스트수",
+                  "start": 23,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "비쌈\n\nwa!",
+                  "start": 52,
+                  "end": 59
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "77643584",
+          "text": "나한테 게임은 휴식이야.. 다신 내게 오지마",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2020-10-16T21:03:05+09:00",
+          "helpful_votes": 32,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "75367546",
+          "text": "니가 사회주의고 공산주의고 안 궁금해 시발년아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2020-09-03T19:19:48+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "니가 사회주의고 공산주의고 안 궁금해 시발년아",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "75273850",
+          "text": "본인이 압도적인 텍스트양에 떠밀려나갈 때 그걸 즐기는 타입인지 질식해가는 타입인지 잘 생각해보고 구매하세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 217,
+          "created_at": "2020-09-01T22:55:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "본인이 압도적인 텍스트양에 떠밀려나갈 때 그걸 즐기는 타입인지 질식해가는 타입인지 잘 생각해보고 구매하세요.",
+                  "start": 0,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

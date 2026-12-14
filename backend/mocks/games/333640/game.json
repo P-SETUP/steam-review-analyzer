@@ -1,0 +1,62 @@
+{
+  "app_id": 333640,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "Caves of Qud",
+  "name_en": "Caves of Qud",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+  "genres": [
+    "어드벤처",
+    "인디",
+    "RPG",
+    "전략"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 31000,
+    "currency": "KRW"
+  },
+  "korean_supported": false,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 21H1, Windows 11 21H2 / 1GHz or faster. SSE2 instruction set support. / 4 GB RAM / Graphics card: DX10, DX11, DX12 capable / 2 GB 사용 가능 공간",
+    "recommended": null
+  },
+  "headline": "천년의 문명이 쌓인 사이언스 판타지 세계를 탐험하는 샌드박스 로그라이크 RPG",
+  "description": "생태계와 물리 법칙이 정교하게 구현된 세계 '쿼드(Qud)'에서 토착 돌연변이나 순수 혈통 후손이 되어 살아남는 게임이에요. 백여 가지의 변이와 사이버네틱스, 각종 유물과 기술을 조합하고 70개 이상의 세력과 관계를 맺으며 턴제 탐험과 전투를 펼쳐요.",
+  "stats_sample": {
+    "review_count": 79,
+    "population_count": 79,
+    "years_used": 12,
+    "oldest_review_at": "2015-08-15T14:56:35+09:00",
+    "newest_review_at": "2026-11-24T18:19:05+09:00",
+    "collected_at": "2026-12-14T05:07:04+09:00"
+  },
+  "reference_update": {
+    "date": "2026-12-09T23:59:05+09:00",
+    "title": "Caves of Qud: Diaspora is out now in Early Access",
+    "before_count": 79,
+    "after_count": 0,
+    "display": false,
+    "hidden_reason": "too_few_after"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 89,
+      "negative_count": 4,
+      "total_count": 93,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 12383,
+      "negative_count": 651,
+      "total_count": 13034,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [],
+  "cautions": []
+}

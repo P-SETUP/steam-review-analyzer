@@ -1,0 +1,678 @@
+{
+  "app_id": 1794680,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1602,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 942,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 942,
+      "max_minutes_exclusive": 2842,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2842,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 897,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 17,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 2
+        }
+      ],
+      "summary": "방향키 이동만으로 즐기는 간단한 조작과 수많은 몬스터를 쓸어버리는 타격감 및 쾌감을 긍정적으로 평가해요.",
+      "tags": {
+        "positive": [
+          "#간단한조작",
+          "#핵앤슬래시쾌감"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1386,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 2,
+        "negative_count": 8,
+        "evaluated_count": 35,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 13,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 4
+        }
+      ],
+      "summary": "다양한 무기와 아이템을 조합해 빌드를 만드는 전략적 재미를 높게 평가하지만, 단순한 플레이 루프가 반복되어 금방 질리거나 목표가 부족하다는 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#무기조합",
+          "#빌드다양성"
+        ],
+        "negative": [
+          "#단순한루프",
+          "#목표부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1333,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4,
+        "info_count": 13
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 4
+        }
+      ],
+      "summary": "어려움 없이 가볍게 즐기기 좋다는 의견이 있는 반면, 초반 진행이 막막하거나 후반에는 너무 강해져 시시해진다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 433,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "일부 무기와 아이템 간의 성능 차이가 커서 다양성이 떨어지고 확률 요소가 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2335,
+      "overall": {
+        "positive_count": 53,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 63,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 23,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 28,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 21,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 26,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 볼륨과 다양한 캐릭터, 무기, 도전과제, DLC 등 풍부한 즐길 거리를 크게 호평하지만, 추가 요소가 너무 많아 진입장벽이 되거나 해금이 막막하다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#도전과제"
+        ],
+        "negative": [
+          "#과도한추가요소"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1271,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 28,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 9,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 5
+        }
+      ],
+      "summary": "짧은 시간 안에 강해지는 성취감과 캐릭터·아이템을 하나씩 잠금 해제하는 파밍의 재미를 좋아하지만, 한 판의 소요 시간이 길고 후반에는 해금과 골드 파밍이 지루한 작업처럼 느껴진다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#잠금해제재미",
+          "#빠른성장체감"
+        ],
+        "negative": [
+          "#긴플레이타임",
+          "#후반지루함"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1672,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "맵이 다양하고 곳곳에 숨겨진 요소와 기믹이 있어 좋다는 의견이 있는 반면, 레벨 디자인의 깊이가 다소 부족하다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1994,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "서사나 스토리 요소가 부족해 플레이 도중 허무함을 느낀다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2831,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 2,
+        "negative_count": 13,
+        "evaluated_count": 23,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "정감 있는 도트 그래픽과 화려한 이펙트를 좋아하는 반응도 있지만, 투박한 픽셀 스타일에 대한 거부감과 후반부의 과도한 번쩍임으로 인한 눈의 피로를 호소하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#도트그래픽"
+        ],
+        "negative": [
+          "#눈의피로",
+          "#투박한그래픽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2830,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "맵과 캐릭터마다 달라지는 신나는 배경음악과 OST가 좋다는 의견이 있는 반면, 단조로운 BGM과 효과음이 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1474,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "빠른 실행 속도와 낮은 사양에서도 잘 돌아가는 최적화를 긍정적으로 보기도 하지만, 세이브 파일 초기화나 해금 불가 버그, 잔렉을 겪었다는 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#세이브초기화",
+          "#진행버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2651,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 26,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "크로스 세이브나 일시정지 기능은 편리하지만, 후반부 공격 이펙트로 인한 극심한 시야 방해와 불친절한 해금·조합 안내, 한국어 번역 오류가 아쉽다는 평가가 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#이펙트시야방해",
+          "#번역오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 1178,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 7,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": "친구 또는 커플과 함께 리모트 플레이나 온라인 멀티로 즐기기 좋다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 2967,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 20,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "출시 이후에도 무료 콘텐츠와 DLC를 꾸준히 선보이는 지속적인 업데이트와 관리를 매우 긍정적으로 평가해요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트",
+          "#무료콘텐츠"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2669,
+      "overall": {
+        "positive_count": 61,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 62,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 30,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 30,
+          "info_count": 1
+        }
+      ],
+      "summary": "저렴한 가격 대비 압도적인 플레이 타임과 볼륨을 갖춘 최고의 가성비 게임이라고 입을 모아 호평해요.",
+      "tags": {
+        "positive": [
+          "#압도적가성비",
+          "#저렴한가격"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

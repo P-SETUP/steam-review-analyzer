@@ -387,6 +387,133 @@
     ]
   },
   {
+    "app_id": 264710,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "서브노티카",
+    "name_en": "Subnautica",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1777456112",
+    "price": {
+      "is_free": false,
+      "amount": 33700,
+      "currency": "KRW"
+    },
+    "genres": [
+      "어드벤처",
+      "인디"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 19,
+        "evaluated_count": 24
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 29,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 35
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 19,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 22,
+        "neutral_count": 3,
+        "negative_count": 30,
+        "evaluated_count": 55
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 57,
+        "neutral_count": 0,
+        "negative_count": 17,
+        "evaluated_count": 74
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 32,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 35
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 36,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 39
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 72,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 76
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 5,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 30
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 60,
+        "evaluated_count": 64
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 7,
+        "neutral_count": 1,
+        "negative_count": 13,
+        "evaluated_count": 21
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 9
+      }
+    ]
+  },
+  {
     "app_id": 268910,
     "analysis_status": "ready",
     "last_published_at": "2026-12-14T03:19:03+09:00",
@@ -511,6 +638,263 @@
         "neutral_count": 1,
         "negative_count": 3,
         "evaluated_count": 8
+      }
+    ]
+  },
+  {
+    "app_id": 333640,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Caves of Qud",
+    "name_en": "Caves of Qud",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+    "price": {
+      "is_free": false,
+      "amount": 31000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "어드벤처",
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 17
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 10
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 6
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 11
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 13
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 6
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 24,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2
+      }
+    ]
+  },
+  {
+    "app_id": 367520,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Hollow Knight",
+    "name_en": "Hollow Knight",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+    "price": {
+      "is_free": false,
+      "amount": 16500,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 45,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 57
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 46,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 68
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 29
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 47,
+        "neutral_count": 2,
+        "negative_count": 46,
+        "evaluated_count": 95
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 39,
+        "neutral_count": 2,
+        "negative_count": 2,
+        "evaluated_count": 43
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 53,
+        "neutral_count": 2,
+        "negative_count": 4,
+        "evaluated_count": 59
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 34,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 36
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 10
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 22,
+        "evaluated_count": 25
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 30,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 31
       }
     ]
   },
@@ -901,6 +1285,132 @@
     ]
   },
   {
+    "app_id": 632470,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Disco Elysium - The Final Cut",
+    "name_en": "Disco Elysium - The Final Cut",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
+    "price": {
+      "is_free": false,
+      "amount": 41000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "RPG"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 25
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 72,
+        "neutral_count": 5,
+        "negative_count": 27,
+        "evaluated_count": 104
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 27,
+        "evaluated_count": 42
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 9
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 178,
+        "neutral_count": 17,
+        "negative_count": 74,
+        "evaluated_count": 269
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 31,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 33
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 28,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 32
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 15
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 23,
+        "evaluated_count": 32
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 16
+      }
+    ]
+  },
+  {
     "app_id": 646570,
     "analysis_status": "ready",
     "last_published_at": "2026-12-14T03:19:03+09:00",
@@ -1028,6 +1538,133 @@
     ]
   },
   {
+    "app_id": 683320,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "GRIS",
+    "name_en": "GRIS",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg?t=1759429603",
+    "price": {
+      "is_free": false,
+      "amount": 16500,
+      "currency": "KRW"
+    },
+    "genres": [
+      "어드벤처",
+      "인디"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 13,
+        "neutral_count": 3,
+        "negative_count": 22,
+        "evaluated_count": 38
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 19,
+        "neutral_count": 3,
+        "negative_count": 19,
+        "evaluated_count": 41
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 31,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 41
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 15,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 32
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 26,
+        "evaluated_count": 41
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 68,
+        "neutral_count": 5,
+        "negative_count": 29,
+        "evaluated_count": 102
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 338,
+        "neutral_count": 4,
+        "negative_count": 7,
+        "evaluated_count": 349
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 221,
+        "neutral_count": 2,
+        "negative_count": 2,
+        "evaluated_count": 225
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 16
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 13,
+        "neutral_count": 0,
+        "negative_count": 34,
+        "evaluated_count": 47
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 30,
+        "neutral_count": 7,
+        "negative_count": 11,
+        "evaluated_count": 48
+      }
+    ]
+  },
+  {
     "app_id": 814380,
     "analysis_status": "ready",
     "last_published_at": "2026-12-14T03:19:03+09:00",
@@ -1151,6 +1788,132 @@
         "neutral_count": 0,
         "negative_count": 1,
         "evaluated_count": 11
+      }
+    ]
+  },
+  {
+    "app_id": 1057090,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Ori and the Will of the Wisps",
+    "name_en": "Ori and the Will of the Wisps",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg?t=1759530749",
+    "price": {
+      "is_free": false,
+      "amount": 29900,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 99,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 124
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 16,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 23
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 44,
+        "neutral_count": 5,
+        "negative_count": 16,
+        "evaluated_count": 65
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 31,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 49
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 12,
+        "neutral_count": 2,
+        "negative_count": 3,
+        "evaluated_count": 17
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 40,
+        "neutral_count": 2,
+        "negative_count": 33,
+        "evaluated_count": 75
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 112,
+        "neutral_count": 5,
+        "negative_count": 12,
+        "evaluated_count": 129
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 221,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 227
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 134,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 136
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 3,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 30,
+        "evaluated_count": 49
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 17,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 19
       }
     ]
   },
@@ -1407,6 +2170,264 @@
         "neutral_count": 3,
         "negative_count": 3,
         "evaluated_count": 41
+      }
+    ]
+  },
+  {
+    "app_id": 1158310,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Crusader Kings III",
+    "name_en": "Crusader Kings III",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+    "price": {
+      "is_free": false,
+      "amount": 55000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "RPG",
+      "시뮬레이션",
+      "전략"
+    ],
+    "play_modes": [
+      "싱글플레이",
+      "온라인 멀티"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 53,
+        "neutral_count": 2,
+        "negative_count": 28,
+        "evaluated_count": 83
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 6
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 37,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 58
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 9
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 56,
+        "evaluated_count": 57
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 26,
+        "evaluated_count": 35
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 8,
+        "neutral_count": 2,
+        "negative_count": 22,
+        "evaluated_count": 32
+      }
+    ]
+  },
+  {
+    "app_id": 1222670,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "The Sims™ 4",
+    "name_en": "The Sims™ 4",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
+    "price": {
+      "is_free": true,
+      "amount": 0,
+      "currency": "KRW"
+    },
+    "genres": [
+      "어드벤처",
+      "캐주얼",
+      "시뮬레이션",
+      "무료 플레이"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 10
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 57,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 65
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 49,
+        "neutral_count": 4,
+        "negative_count": 45,
+        "evaluated_count": 98
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 17
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 70,
+        "evaluated_count": 74
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 9
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 19
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 17,
+        "neutral_count": 3,
+        "negative_count": 126,
+        "evaluated_count": 146
       }
     ]
   },
@@ -1668,6 +2689,264 @@
     ]
   },
   {
+    "app_id": 1721470,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Poppy Playtime",
+    "name_en": "Poppy Playtime",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721470/00ca34a0c863a8d86c6582904249216d6aa263bd/header.jpg?t=1791907814",
+    "price": {
+      "is_free": true,
+      "amount": 0,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 15,
+        "evaluated_count": 22
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 33
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 21
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 15,
+        "neutral_count": 7,
+        "negative_count": 66,
+        "evaluated_count": 88
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 27,
+        "neutral_count": 4,
+        "negative_count": 30,
+        "evaluated_count": 61
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 21,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 32
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 89,
+        "neutral_count": 2,
+        "negative_count": 49,
+        "evaluated_count": 140
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 59,
+        "evaluated_count": 66
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 28,
+        "evaluated_count": 31
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 15,
+        "neutral_count": 2,
+        "negative_count": 29,
+        "evaluated_count": 46
+      }
+    ]
+  },
+  {
+    "app_id": 1794680,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Vampire Survivors",
+    "name_en": "Vampire Survivors",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+    "price": {
+      "is_free": false,
+      "amount": 5000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디",
+      "RPG"
+    ],
+    "play_modes": [
+      "싱글플레이",
+      "온라인 협동"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 15,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 17
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 25,
+        "neutral_count": 2,
+        "negative_count": 8,
+        "evaluated_count": 35
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 53,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 63
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 18,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 8,
+        "neutral_count": 2,
+        "negative_count": 13,
+        "evaluated_count": 23
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 11
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 26
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 7
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 20
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 61,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 62
+      }
+    ]
+  },
+  {
     "app_id": 2246340,
     "analysis_status": "ready",
     "last_published_at": "2026-12-14T03:19:03+09:00",
@@ -1925,6 +3204,386 @@
     ]
   },
   {
+    "app_id": 2668510,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Red Dead Redemption",
+    "name_en": "Red Dead Redemption",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_koreana.jpg?t=1781132266",
+    "price": {
+      "is_free": false,
+      "amount": 62000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 33,
+        "evaluated_count": 42
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 14,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 26
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 8
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 66,
+        "neutral_count": 8,
+        "negative_count": 13,
+        "evaluated_count": 87
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 19,
+        "neutral_count": 7,
+        "negative_count": 31,
+        "evaluated_count": 57
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 14
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 28
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 13,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 27
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 104,
+        "evaluated_count": 108
+      }
+    ]
+  },
+  {
+    "app_id": 3764200,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "BIOHAZARD requiem",
+    "name_en": "Resident Evil Requiem",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_koreana.jpg?t=1779840172",
+    "price": {
+      "is_free": false,
+      "amount": 79800,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 113,
+        "neutral_count": 6,
+        "negative_count": 23,
+        "evaluated_count": 142
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 44,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 59
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 12
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 34,
+        "neutral_count": 6,
+        "negative_count": 44,
+        "evaluated_count": 84
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 27
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 24
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 79,
+        "neutral_count": 10,
+        "negative_count": 29,
+        "evaluated_count": 118
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 84,
+        "neutral_count": 4,
+        "negative_count": 3,
+        "evaluated_count": 91
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 118,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 128
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 32,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 53
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 23
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 41,
+        "neutral_count": 2,
+        "negative_count": 9,
+        "evaluated_count": 52
+      }
+    ]
+  },
+  {
+    "app_id": 4019220,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Dressmaker",
+    "name_en": "Dressmaker",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796732691",
+    "price": {
+      "is_free": false,
+      "amount": 16000,
+      "currency": "KRW"
+    },
+    "genres": [
+      "캐주얼",
+      "시뮬레이션"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 20
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 57,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 72
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 15,
+        "neutral_count": 1,
+        "negative_count": 39,
+        "evaluated_count": 55
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 11
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 32,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 34
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 19
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 13,
+        "evaluated_count": 16
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 9,
+        "neutral_count": 2,
+        "negative_count": 50,
+        "evaluated_count": 61
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 8
+      }
+    ]
+  },
+  {
     "app_id": 4115450,
     "analysis_status": "ready",
     "last_published_at": "2026-12-14T03:19:03+09:00",
@@ -2048,6 +3707,263 @@
         "neutral_count": 0,
         "negative_count": 4,
         "evaluated_count": 33
+      }
+    ]
+  },
+  {
+    "app_id": 4225980,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "하늘의 궤적 the 2nd",
+    "name_en": "Trails in the Sky 2nd Chapter",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/bbb125533001618ca3cc9f3d1f56041a50411b3d/header_koreana.jpg?t=1790979567",
+    "price": {
+      "is_free": false,
+      "amount": 85900,
+      "currency": "KRW"
+    },
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "play_modes": [
+      "싱글플레이"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 20,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 27
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 8
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 10
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 6
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 14
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 10
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 5
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 36,
+        "neutral_count": 3,
+        "negative_count": 12,
+        "evaluated_count": 51
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 20,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 24
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 9
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 8
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 8
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 9
+      }
+    ]
+  },
+  {
+    "app_id": 4530370,
+    "analysis_status": "ready",
+    "last_published_at": "2026-12-14T09:31:12+09:00",
+    "name_ko": "Football Manager 27",
+    "name_en": "Football Manager 27",
+    "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+    "price": {
+      "is_free": false,
+      "amount": 69800,
+      "currency": "KRW"
+    },
+    "genres": [
+      "시뮬레이션",
+      "스포츠",
+      "전략"
+    ],
+    "play_modes": [
+      "싱글플레이",
+      "온라인 멀티"
+    ],
+    "aspects": [
+      {
+        "aspect_id": "control_combat",
+        "positive_count": 3,
+        "neutral_count": 2,
+        "negative_count": 28,
+        "evaluated_count": 33
+      },
+      {
+        "aspect_id": "rules",
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 11
+      },
+      {
+        "aspect_id": "difficulty",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "balance",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 20,
+        "evaluated_count": 20
+      },
+      {
+        "aspect_id": "content",
+        "positive_count": 18,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 20
+      },
+      {
+        "aspect_id": "progression",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1
+      },
+      {
+        "aspect_id": "world",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "story",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "art",
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3
+      },
+      {
+        "aspect_id": "sound",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "tech",
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 18
+      },
+      {
+        "aspect_id": "ui",
+        "positive_count": 13,
+        "neutral_count": 2,
+        "negative_count": 19,
+        "evaluated_count": 34
+      },
+      {
+        "aspect_id": "multiplayer",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0
+      },
+      {
+        "aspect_id": "ops",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 19,
+        "evaluated_count": 19
+      },
+      {
+        "aspect_id": "price",
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4
       }
     ]
   },

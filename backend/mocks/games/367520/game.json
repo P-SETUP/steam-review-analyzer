@@ -1,0 +1,122 @@
+{
+  "app_id": 367520,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "Hollow Knight",
+  "name_en": "Hollow Knight",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+  "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 16500,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 version 21H1 (build 19043) or newer / Intel Core i3-3240, AMD FX-4300 / 4 GB RAM / GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB) / 9 GB 사용 가능 공간",
+    "recommended": "Windows 10 version 21H1 (build 19043) or newer / Intel Core i5-3470 / 8 GB RAM / GeForce GTX 1050 (2GB), Radeon R9 380 (2GB) / 9 GB 사용 가능 공간"
+  },
+  "headline": "폐허가 된 고대 곤충 왕국을 탐험하는 클래식 2D 액션 어드벤처",
+  "description": "몰락한 더트마우스 타운 아래 잠든 고대 왕국 할로우니스트를 탐험하며 왕국 중심부의 미스터리를 해결하는 게임이에요. 정교한 2D 컨트롤로 오염된 생물과 거대 보스에 맞서고, 새로운 스킬과 능력을 얻어 자신만의 경로를 개척해요. 유적인 부적을 장착해 능력을 변형하고 지도 제작 도구로 광대한 세계를 기록하며 여정을 이어가요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 713,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-14T17:42:36+09:00",
+    "newest_review_at": "2026-12-13T00:53:35+09:00",
+    "collected_at": "2026-12-14T02:48:47+09:00"
+  },
+  "reference_update": {
+    "date": null,
+    "title": null,
+    "before_count": null,
+    "after_count": null,
+    "display": false,
+    "hidden_reason": "no_major_update"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 12262,
+      "negative_count": 569,
+      "total_count": 12831,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 555324,
+      "negative_count": 17704,
+      "total_count": 573028,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "price",
+      "positive_count": 30,
+      "evaluated_count": 31,
+      "playtime_median_minutes": 3483,
+      "summary": "방대한 볼륨과 높은 완성도에 비해 가격이 매우 저렴하고 할인율도 높아 가성비가 뛰어나다는 호평이 압도적이에요.",
+      "representative_review": {
+        "review_id": "238825392",
+        "text": "엘든링, 세키로, 검은 신화 오공 등 소울라이크 스토리 있고 명작이라는 말이 자자한 게임을 많이 해봤지만, 내가 인디게임에서 더한 감동을 느낄 줄은 몰랐음. 스토리, 타격감, 여러 가지 엔딩 등 거기에 dlc까지. 솔직히 dlc는 스토리보단 눈이 즐겁다고 보기 편함. 스토리도 물론 좋음. 진짜 이 가격에 이만한 게임은 할나밖에 없는 것 같음. 할나때문에 살면서 처음으로 글 써봄. 나를 글 쓰게 만든 할나. 그러니 게이머라면 바로 신성둥지로 가길 바람. ㅇㅇ.",
+        "evidence": [
+          {
+            "text": "진짜 이 가격에 이만한 게임은 할나밖에 없는 것 같음.",
+            "start": 162,
+            "end": 192
+          }
+        ],
+        "playtime_at_review_minutes": 4663,
+        "helpful_votes": 4
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 34,
+      "evaluated_count": 36,
+      "playtime_median_minutes": 1952,
+      "summary": "몽환적이고 웅장한 OST와 효과음이 음울한 세계관의 몰입감을 높여준다는 평가가 대부분이에요.",
+      "representative_review": {
+        "review_id": "220254684",
+        "text": "똑같이 게임을 만드는 사람의 입장에서 플레이했을 때, 엄청난 퀄리티와 병적인 디테일들에 감탄 밖에 안나옴. 음향, 이펙트, 게임 구성까지... 진짜 존경스럽다... 근데 왜 90분 밖에 안했냐고? 솔직히 플랫포머는 내 취향이 아니라서...ㅋㅋㅋ 유명한 게임은 해보긴 해야지",
+        "evidence": [
+          {
+            "text": "음향, 이펙트, 게임 구성까지...",
+            "start": 60,
+            "end": 79
+          }
+        ],
+        "playtime_at_review_minutes": 90,
+        "helpful_votes": 7
+      }
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 39,
+      "evaluated_count": 43,
+      "playtime_median_minutes": 3268,
+      "summary": "귀엽고 개성 있는 캐릭터들과 깊이 있고 여운이 남는 비극적 세계관에 대한 호평이 주를 이뤄요.",
+      "representative_review": {
+        "review_id": "216537082",
+        "text": "기회가 5번뿐인 나약한 기사에서, 가장 찬란한 공허로 나아가는 과정. 그 사이 숨겨져 있는 세세한 이야기들 까지. 그 누가 이 기사를 막을 수 있을까.",
+        "evidence": [
+          {
+            "text": "그 사이 숨겨져 있는 세세한 이야기들 까지.",
+            "start": 39,
+            "end": 63
+          }
+        ],
+        "playtime_at_review_minutes": 7999,
+        "helpful_votes": 7
+      }
+    }
+  ],
+  "cautions": []
+}

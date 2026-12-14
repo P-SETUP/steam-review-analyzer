@@ -1,0 +1,1203 @@
+{
+  "app_id": 2668510,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 14
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "230762867",
+          "text": "스토리 도입부나 다른 부분들이 너무 좋았다\n그렇지만 내가 레데리2를 먼저한 다음에 플레이해서 그런지 그래픽 차이 및 동작 부분들이 어색해서\n도저히 게임을 진행하지는 못하겠다.\n그렇지만 너무 좋긴좋았다.\n할인할때 구매했고, 좋아하는 개발사이니 환불은 안하고 그냥 소장만 할 생각이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2026-07-19T00:04:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그렇지만 내가 레데리2를 먼저한 다음에 플레이해서 그런지 그래픽 차이 및 동작 부분들이 어색해서",
+                  "start": 24,
+                  "end": 77
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리 도입부나 다른 부분들이 너무 좋았다",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그렇지만 내가 레데리2를 먼저한 다음에 플레이해서 그런지 그래픽 차이 및 동작 부분들이 어색해서",
+                  "start": 24,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227932166",
+          "text": "우리의 시대는 끝났어, 존",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2026-06-14T17:12:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221901546",
+          "text": "GTA 5하고 GTA 4하는 기분으로 해보려 했는데 솔직히 31,000원이어도 그닥 해볼만한지는... 그냥 유튜브나 나무위키로 스토리만 빠르게 훑어보렵니다. 2편이 프리퀄이지만 1편 제작 당시 2편 스토리를 상정하지 않고 만들어서 아서의 이야기가 없습니다. 아서의 스토리에 매료됐던 사람한테는 1편을 굳이 비싼 가격으로 살 이유가 없네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-03-28T18:09:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2편이 프리퀄이지만 1편 제작 당시 2편 스토리를 상정하지 않고 만들어서 아서의 이야기가 없습니다.",
+                  "start": 88,
+                  "end": 143
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "GTA 5하고 GTA 4하는 기분으로 해보려 했는데 솔직히 31,000원이어도 그닥 해볼만한지는...",
+                  "start": 0,
+                  "end": 56
+                },
+                {
+                  "text": "아서의 스토리에 매료됐던 사람한테는 1편을 굳이 비싼 가격으로 살 이유가 없네요.",
+                  "start": 144,
+                  "end": 189
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218012599",
+          "text": "레데리, 레데리2 모두 구매했지만 1 먼저 플레이한다... 왜냐 gta4 했었던 기억으로 그 다음해에 나온게 이 레데리1 이었으니까~ 초반부 진행중인데 역시 1먼저하길 잘한것 같다 명작이 왜 명작으로 남았는가를 증명하는듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-02-11T01:27:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215131540",
+          "text": "락스타 런처 쓰레기\n실행도 안되고 런처에서 무한 인증뜨고 플레이타임만 24분 잡힘\n런처 종료해도 종료 똑바로 안되서 프로세스 관리에서 찾아서 종료해야되고\n런처 지우고 폴더 지우고 레지스트리도 혹시 있나 찾아보고\n환장의 돈고쇼를 해도 뭔가 보여주는게 없고 그저 똑같은 현상만 반복됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-01-05T00:18:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "락스타 런처 쓰레기\n실행도 안되고 런처에서 무한 인증뜨고 플레이타임만 24분 잡힘",
+                  "start": 0,
+                  "end": 45
+                },
+                {
+                  "text": "런처 종료해도 종료 똑바로 안되서 프로세스 관리에서 찾아서 종료해야되고",
+                  "start": 46,
+                  "end": 85
+                },
+                {
+                  "text": "환장의 돈고쇼를 해도 뭔가 보여주는게 없고 그저 똑같은 현상만 반복됨",
+                  "start": 118,
+                  "end": 156
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "210004887",
+          "text": "조작감 joat",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2025-11-24T20:58:02+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 joat",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208475648",
+          "text": "아서가 보고싶다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2025-11-05T22:52:40+09:00",
+          "helpful_votes": 17,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206701653",
+          "text": "이 게임이 명작인건 맞지만 이 가격은 이해가 안 되는 가격임 \n심지어 자막 폰트도 조금 깨짐\n근데 그냥 구매했다 gta6 개발비에 보태라..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2025-10-14T19:44:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "심지어 자막 폰트도 조금 깨짐",
+                  "start": 35,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임이 명작인건 맞지만 이 가격은 이해가 안 되는 가격임",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205770351",
+          "text": "다른 기기에서 하다가 스팀도 삼\n2랑 1 다 해봄\n저사양이라도 옵션 타협을 많이 하면 적당히 돌아가긴 해서 좋다\n2가 현실주의 웨스턴 라이프 시뮬레이터이라면\n1는 그냥 웨스턴 액션 어드벤쳐\n현실적인 부분이나 비밀스러운 요소 등은 2가 압도적으로 좋지만\n1이 더 게임스럽게 단순한 면이 있어서 간단하게 즐긴다면 1이 좀 더 나은 부분도 있다\n\n이 시리즈를 할 때 추천하는 플레이 방식은\n급하게 퀘스트를 밀지 말고 힐링게임 하는 방식으로 접근하는 것임(이게 극대화 된게 2)\n하나의 서부극 속 인물의 삶을 천천히 즐긴다고 생각해야 게임 속 여러가지 디테일을 경험할 수 있을 것이다\n\n시리즈를 제대로 한다면 1->2로 하는걸 추천한다\n시스템이나 그래픽의 역체감이 심하다\n\n시스템적으로 큰 변화가 있는 것도 아니고\n특유의 리얼하면서도 이상한 움직임은 여전히 별로지만\n힐링 한다고 생각하면... 살짝은 눈감아 줄 수 있다\n햇빛 쨍쨍한 푸른 하늘 아래 말을 달려 높은 고원에서 바라보는 자연의 경치는\n무엇에도 얽매이지 않는 해방감을 느끼게 해준다\n\n근데 힐링게임으론 가격이 좀 그렇긴 해...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2025-10-03T22:19:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "특유의 리얼하면서도 이상한 움직임은 여전히 별로지만",
+                  "start": 396,
+                  "end": 424
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1이 더 게임스럽게 단순한 면이 있어서 간단하게 즐긴다면 1이 좀 더 나은 부분도 있다",
+                  "start": 141,
+                  "end": 189
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "햇빛 쨍쨍한 푸른 하늘 아래 말을 달려 높은 고원에서 바라보는 자연의 경치는",
+                  "start": 455,
+                  "end": 497
+                },
+                {
+                  "text": "무엇에도 얽매이지 않는 해방감을 느끼게 해준다",
+                  "start": 498,
+                  "end": 523
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "2랑 1 다 해봄\n저사양이라도 옵션 타협을 많이 하면 적당히 돌아가긴 해서 좋다",
+                  "start": 18,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 힐링게임으론 가격이 좀 그렇긴 해...",
+                  "start": 525,
+                  "end": 549
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204605886",
+          "text": "모두가 아서모건을 좋아할때 난 여전히 존 마스턴이 좋다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-09-18T17:43:03+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모두가 아서모건을 좋아할때 난 여전히 존 마스턴이 좋다",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190716329",
+          "text": "[h1]엄청난 명성, 그러나 시대를 타버린 걸작[/h1]",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-03-21T00:34:14+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187157928",
+          "text": "그 진짜 미안한데 레데리2로 높아진 눈으로 1하니까 진짜 조작감 좃구리고 가격은 가격대로 좃내비싸서 걍 환불 때렸습니다 스토리 하나 보려고 5만원태우면서 조작감이랑 다운그레이드된것들 플레이하는거 너무 씨234발임 근데 그래픽 리마스터랑 전체적으로 레데리2수준으로 올리면 다시 살 의향은 있음 근데 지금 당장 사는건 개 씻팔스러움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-02-05T01:49:02+09:00",
+          "helpful_votes": 37,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 진짜 미안한데 레데리2로 높아진 눈으로 1하니까 진짜 조작감 좃구리고 가격은 가격대로 좃내비싸서 걍 환불 때렸습니다",
+                  "start": 0,
+                  "end": 66
+                },
+                {
+                  "text": "스토리 하나 보려고 5만원태우면서 조작감이랑 다운그레이드된것들 플레이하는거 너무 씨234발임",
+                  "start": 67,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 진짜 미안한데 레데리2로 높아진 눈으로 1하니까 진짜 조작감 좃구리고 가격은 가격대로 좃내비싸서 걍 환불 때렸습니다",
+                  "start": 0,
+                  "end": 66
+                },
+                {
+                  "text": "스토리 하나 보려고 5만원태우면서 조작감이랑 다운그레이드된것들 플레이하는거 너무 씨234발임",
+                  "start": 67,
+                  "end": 118
+                },
+                {
+                  "text": "근데 지금 당장 사는건 개 씻팔스러움",
+                  "start": 163,
+                  "end": 183
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186429808",
+          "text": "아 플레이 스토리 연출은 좋지만 가격이 너무 쎄다 \n할인율 40%이상은 해야 나 같은 서민들은 살 만 하지 않을 까 싶다 그냥 찍먹하고 반품했다. 하지만 참지 못했다\n20% 할인이라도 5만원 가까이 되는 가격이지만 나는 참지 못햇다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-01-26T14:10:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아 플레이 스토리 연출은 좋지만 가격이 너무 쎄다",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아 플레이 스토리 연출은 좋지만 가격이 너무 쎄다",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "할인율 40%이상은 해야 나 같은 서민들은 살 만 하지 않을 까 싶다",
+                  "start": 29,
+                  "end": 67
+                },
+                {
+                  "text": "20% 할인이라도 5만원 가까이 되는 가격이지만 나는 참지 못햇다...",
+                  "start": 93,
+                  "end": 132
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185781201",
+          "text": "왠만한 게임하면서 가격운운 안하는 성격인데, 할인가에 4만원 후반대로 구매했지만 플레이 내내 계속 가격이 떠오름.. 아무리 그래도 그렇지 5만원..? 개열받아서 결국 존버.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-01-17T22:31:38+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왠만한 게임하면서 가격운운 안하는 성격인데, 할인가에 4만원 후반대로 구매했지만 플레이 내내 계속 가격이 떠오름..",
+                  "start": 0,
+                  "end": 64
+                },
+                {
+                  "text": "아무리 그래도 그렇지 5만원..?",
+                  "start": 65,
+                  "end": 83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183123310",
+          "text": "스토리만 보는 게임\n리마해도 느껴지는 2010년 감성",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2024-12-20T01:20:58+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180765916",
+          "text": "아니 할인 뭔데;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2024-11-29T22:15:28+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180665145",
+          "text": "Red Dead Revolver 도 내 주세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2024-11-29T12:38:28+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "179127295",
+          "text": "걍 세일할때 사는게 나을뜻",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2024-11-16T17:06:43+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 세일할때 사는게 나을뜻",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178755211",
+          "text": "할인할때 사는 게임같다.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2024-11-10T21:36:31+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인할때 사는 게임같다.",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178270588",
+          "text": "고전 게임을 6만2천원에 팔아먹네 그래픽도 존나 좋아진것도 아니면서;; 락스타 이 미친새끼들",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2024-11-03T07:18:39+09:00",
+          "helpful_votes": 67,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고전 게임을 6만2천원에 팔아먹네 그래픽도 존나 좋아진것도 아니면서;;",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고전 게임을 6만2천원에 팔아먹네 그래픽도 존나 좋아진것도 아니면서;;",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178091190",
+          "text": "예구한 흑우의 소감으로 일단 갓겜은 맞음ㅇㅇ\n\n하지만 6만원은 좀..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2024-10-31T20:28:55+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 6만원은 좀..",
+                  "start": 26,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178022390",
+          "text": "레데리2를 굉장히 재밌게해서 그런지 1도 상당히 기대많았는데 \n\n락스타야 아무리 그타 6가 우선이라지만 적어도 리마스터라도 해주고 내주면 안되냐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2024-10-30T17:05:46+09:00",
+          "helpful_votes": 13,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178020322",
+          "text": "14년전 겜인데 6만원에 팔다니;; 그래도 재미는있네..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2024-10-30T15:55:40+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "14년전 겜인데 6만원에 팔다니;;",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178014014",
+          "text": "시작부터 재밋다 그래서 할인할떄 사야될지 고민\n레데리2는 2만원에사서 해서 더 고민...\n\n이게 14년된 게임이라고 그당시 얼마나 개쩔던거냐 ..\n\n하지만 결국은 6만원대 가격은 아니라고봄 그당시면몰라도 지금은..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2024-10-30T12:20:41+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 결국은 6만원대 가격은 아니라고봄 그당시면몰라도 지금은..",
+                  "start": 83,
+                  "end": 119
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178005464",
+          "text": "고전겜 그대로 복붙했는데, 가격이 62000? 서부 시대 게임 만들다가 단체로 대가리에 총 맞음?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2024-10-30T08:25:56+09:00",
+          "helpful_votes": 65,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고전겜 그대로 복붙했는데, 가격이 62000?",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "177988875",
+          "text": "사양 13년정도인데도  pc사양이 많이는 안타는것 같아요 레드데드리뎀션2은  사양이 초고사양 및 고사양 pc만돌리수 있는것 같은데 이번 한글패치및 그대로 나온 레드데드리뎀션1은 사양설정이 그렇게 많아보이진 않더라구요 콘솔로 플레이 못한 유저는 스팀으로 즐겨보셔요 저도 이제 처음으로 해봐요 가격은 좀 비싸더라구요 ㅋㅋ  그래도 게임은 재미있으니  비싸더라도 미리 예구로 할맛은 나니  추천 일단 넣을게요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2024-10-30T02:51:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사양 13년정도인데도  pc사양이 많이는 안타는것 같아요",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "이번 한글패치및 그대로 나온 레드데드리뎀션1은 사양설정이 그렇게 많아보이진 않더라구요 콘솔로 플레이 못한 유저는 스팀으로 즐겨보셔요 저도 이제 처음으로 해봐요 가격은 좀 비싸더라구요 ㅋㅋ",
+                  "start": 73,
+                  "end": 177
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이번 한글패치및 그대로 나온 레드데드리뎀션1은 사양설정이 그렇게 많아보이진 않더라구요 콘솔로 플레이 못한 유저는 스팀으로 즐겨보셔요 저도 이제 처음으로 해봐요 가격은 좀 비싸더라구요 ㅋㅋ",
+                  "start": 73,
+                  "end": 177
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "177984000",
+          "text": "말 할 필요가 있나? 최고의 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2024-10-30T01:17:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177982591",
+          "text": "몇분안해봤는데 벌써 재밌다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2024-10-30T00:52:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177982359",
+          "text": "PS3시절 메스이펙트2랑 나왔을때 재밌게했던 GTA4 엔진으로 만든 GOTY초갓겜\n\nPC이식이 너무오래걸렸지만 레데리2보다 스토리연출만큼은 훨씬 좋았고 특히 엔딩이 여운남고 서부시대의 모습을 잘 그려낸 초갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2024-10-30T00:47:58+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "PC이식이 너무오래걸렸지만 레데리2보다 스토리연출만큼은 훨씬 좋았고 특히 엔딩이 여운남고 서부시대의 모습을 잘 그려낸 초갓겜",
+                  "start": 47,
+                  "end": 116
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "177978721",
+          "text": "내 추억 존 마스턴과 뉴 오스틴, 다시 만나 반가워",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2024-10-29T23:47:17+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내 추억 존 마스턴과 뉴 오스틴, 다시 만나 반가워",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 2,
+      "years_used": 3,
+      "is_short": true,
+      "threshold_minutes": 9720,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "205361207",
+          "text": "게임이 최고입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9746,
+          "created_at": "2025-09-28T09:39:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "179122510",
+          "text": "선넘는 가격 하지만 보장된 스토리.\n한국인에겐 사실상 한글화 비용같은 느낌.\n2가 아서 모건의 일대기 같은 느낌이라면 1은 전형적인 서부극.\n서부의 느낌은 오히려 1이 더 잘살림.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20553,
+          "created_at": "2024-11-16T15:35:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "선넘는 가격 하지만 보장된 스토리.",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2가 아서 모건의 일대기 같은 느낌이라면 1은 전형적인 서부극.",
+                  "start": 43,
+                  "end": 78
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "서부의 느낌은 오히려 1이 더 잘살림.",
+                  "start": 79,
+                  "end": 100
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "선넘는 가격 하지만 보장된 스토리.",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 7,
+      "years_used": 3,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243452682",
+          "text": "딱히 개선한게 없는 게임, 과거 콘솔로 이미 플레이 한 유저 입장에서 실망스럽다\n*아니 원본에서는 내 말을 훔친 놈을 죽였는데 명예 점수가 깍이고 언데드 나이트메어에서는 내가 아무짓도 안했는데 총을 든 NPC들이 날 공격한다 이런 상태에서 게임을 팔았냐 록스타 직원놈들아??\nhttps://youtu.be/zLrOS5oz6IQ?si=gIst6H_drbOB7tsd",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1498,
+          "created_at": "2026-12-10T12:17:57+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "*아니 원본에서는 내 말을 훔친 놈을 죽였는데 명예 점수가 깍이고 언데드 나이트메어에서는 내가 아무짓도 안했는데 총을 든 NPC들이 날 공격한다",
+                  "start": 45,
+                  "end": 125
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "210004887",
+          "text": "조작감 joat",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2025-11-24T20:58:02+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 joat",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204605886",
+          "text": "모두가 아서모건을 좋아할때 난 여전히 존 마스턴이 좋다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-09-18T17:43:03+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모두가 아서모건을 좋아할때 난 여전히 존 마스턴이 좋다",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187157928",
+          "text": "그 진짜 미안한데 레데리2로 높아진 눈으로 1하니까 진짜 조작감 좃구리고 가격은 가격대로 좃내비싸서 걍 환불 때렸습니다 스토리 하나 보려고 5만원태우면서 조작감이랑 다운그레이드된것들 플레이하는거 너무 씨234발임 근데 그래픽 리마스터랑 전체적으로 레데리2수준으로 올리면 다시 살 의향은 있음 근데 지금 당장 사는건 개 씻팔스러움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-02-05T01:49:02+09:00",
+          "helpful_votes": 37,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 진짜 미안한데 레데리2로 높아진 눈으로 1하니까 진짜 조작감 좃구리고 가격은 가격대로 좃내비싸서 걍 환불 때렸습니다",
+                  "start": 0,
+                  "end": 66
+                },
+                {
+                  "text": "스토리 하나 보려고 5만원태우면서 조작감이랑 다운그레이드된것들 플레이하는거 너무 씨234발임",
+                  "start": 67,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 진짜 미안한데 레데리2로 높아진 눈으로 1하니까 진짜 조작감 좃구리고 가격은 가격대로 좃내비싸서 걍 환불 때렸습니다",
+                  "start": 0,
+                  "end": 66
+                },
+                {
+                  "text": "스토리 하나 보려고 5만원태우면서 조작감이랑 다운그레이드된것들 플레이하는거 너무 씨234발임",
+                  "start": 67,
+                  "end": 118
+                },
+                {
+                  "text": "근데 지금 당장 사는건 개 씻팔스러움",
+                  "start": 163,
+                  "end": 183
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186429808",
+          "text": "아 플레이 스토리 연출은 좋지만 가격이 너무 쎄다 \n할인율 40%이상은 해야 나 같은 서민들은 살 만 하지 않을 까 싶다 그냥 찍먹하고 반품했다. 하지만 참지 못했다\n20% 할인이라도 5만원 가까이 되는 가격이지만 나는 참지 못햇다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-01-26T14:10:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아 플레이 스토리 연출은 좋지만 가격이 너무 쎄다",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아 플레이 스토리 연출은 좋지만 가격이 너무 쎄다",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "할인율 40%이상은 해야 나 같은 서민들은 살 만 하지 않을 까 싶다",
+                  "start": 29,
+                  "end": 67
+                },
+                {
+                  "text": "20% 할인이라도 5만원 가까이 되는 가격이지만 나는 참지 못햇다...",
+                  "start": 93,
+                  "end": 132
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185781201",
+          "text": "왠만한 게임하면서 가격운운 안하는 성격인데, 할인가에 4만원 후반대로 구매했지만 플레이 내내 계속 가격이 떠오름.. 아무리 그래도 그렇지 5만원..? 개열받아서 결국 존버.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-01-17T22:31:38+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왠만한 게임하면서 가격운운 안하는 성격인데, 할인가에 4만원 후반대로 구매했지만 플레이 내내 계속 가격이 떠오름..",
+                  "start": 0,
+                  "end": 64
+                },
+                {
+                  "text": "아무리 그래도 그렇지 5만원..?",
+                  "start": 65,
+                  "end": 83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178755211",
+          "text": "할인할때 사는 게임같다.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2024-11-10T21:36:31+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인할때 사는 게임같다.",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
