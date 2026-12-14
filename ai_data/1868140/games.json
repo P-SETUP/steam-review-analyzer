@@ -1,0 +1,406 @@
+[
+  {
+    "appid": 1868140,
+    "name": "데이브 더 다이버",
+    "headline": "신비한 블루홀에서 낮에는 물고기를 사냥하고 밤에는 초밥집을 운영하는 해양 어드벤처 게임",
+    "description": "신비로운 블루홀 바닷속을 탐험하며 위협적인 해양 생물을 피해 싱싱한 식재료를 얻어요. 밤에는 직접 잡은 재료로 특별한 초밥을 만들어 판매하고, 모은 자금으로 장비를 강화해 더 깊은 바다와 미지의 거대 생물에 도전해요.",
+    "collected_at": 1797234534,
+    "steam_score": {
+      "korean": {
+        "positive": 12144,
+        "negative": 390,
+        "total": 12534,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 161707,
+        "negative": 5941,
+        "total": 167648,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "간편한 조작과 물고기를 잡는 손맛이 좋다는 의견도 있지만, 느린 이동 속도와 불합리한 보스전 판정이 답답하다는 불만이 조금 더 많아요.",
+        "tags": {
+          "positive": [
+            "#간편한조작",
+            "#사냥손맛"
+          ],
+          "negative": [
+            "#느린이동속도",
+            "#보스전판정"
+          ]
+        },
+        "n": 38,
+        "counts": {
+          "positive": 15,
+          "neutral": 0,
+          "negative": 23,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "낮에는 해양 탐사를 하고 밤에는 초밥집을 운영하는 루프가 중독성 있다는 호평이 많지만, 짧은 영업시간과 강제 미니게임 등이 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#탐험경영루프",
+            "#초밥집운영"
+          ],
+          "negative": [
+            "#짧은영업시간",
+            "#강제미니게임"
+          ]
+        },
+        "n": 38,
+        "counts": {
+          "positive": 27,
+          "neutral": 1,
+          "negative": 10,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "초보자도 부담 없이 즐길 수 있는 적당한 난이도라는 호평이 대부분이지만, 일부 보스전이나 미니게임의 난이도 조절이 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도",
+            "#초보자추천"
+          ],
+          "negative": [
+            "#보스난이도"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 18,
+          "neutral": 2,
+          "negative": 3,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "장비 밸런스를 좋게 본 리뷰도 있지만, 특정 어종이나 미니게임의 운 요소와 밸런스가 아쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#운빨요소",
+            "#미니게임밸런스"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "메인 스토리부터 미니게임, 양식장, DLC까지 즐길 거리가 풍부하다는 호평이 많지만, 어인족 파트와 반복적인 퀘스트, 과도한 미니게임에 피로감을 느낀다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#풍부한콘텐츠",
+            "#미니게임"
+          ],
+          "negative": [
+            "#어인족파트",
+            "#반복퀘스트"
+          ]
+        },
+        "n": 181,
+        "counts": {
+          "positive": 123,
+          "neutral": 10,
+          "negative": 48,
+          "info": 13
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "장비와 가게를 업그레이드하며 성장하는 재미가 있다는 의견과, 후반부 반복 노가다와 느린 템포로 성장 체감이 떨어진다는 의견이 비슷해요.",
+        "tags": {
+          "positive": [
+            "#장비업그레이드",
+            "#가게성장"
+          ],
+          "negative": [
+            "#반복노가다",
+            "#느린템포"
+          ]
+        },
+        "n": 21,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 11,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "아름다운 바닷속과 심해를 탐험하는 재미가 좋다는 호평과, 랜덤 맵 구조로 인한 길 찾기의 어려움이나 어인족 마을 이동이 지루하다는 불만이 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#심해탐험",
+            "#바다구경"
+          ],
+          "negative": [
+            "#랜덤맵구조",
+            "#어인족마을이동"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 12,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "유쾌하고 탄탄한 스토리와 개성 있는 캐릭터가 매력적이라는 호평이 많지만, 어인족 구간에서 흐름이 늘어지고 결말이나 일부 인물 설정이 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#탄탄한스토리",
+            "#개성있는캐릭터"
+          ],
+          "negative": [
+            "#어인족스토리",
+            "#결말아쉬움"
+          ]
+        },
+        "n": 74,
+        "counts": {
+          "positive": 51,
+          "neutral": 4,
+          "negative": 19,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "아기자기한 도트 그래픽과 유쾌한 컷씬 연출이 뛰어나다는 호평이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#도트그래픽",
+            "#유쾌한연출"
+          ],
+          "negative": [
+            "#캐릭터외형",
+            "#도트호불호"
+          ]
+        },
+        "n": 65,
+        "counts": {
+          "positive": 56,
+          "neutral": 0,
+          "negative": 9,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "잔잔하고 평화로운 배경음악과 바다 물소리가 힐링된다는 호평이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#힐링BGM",
+            "#평화로운분위기"
+          ],
+          "negative": []
+        },
+        "n": 26,
+        "counts": {
+          "positive": 24,
+          "neutral": 0,
+          "negative": 2,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "스팀덱이나 저사양 환경에서도 잘 돌아가는 최적화를 칭찬하는 의견과, 잦은 로딩 및 세이브·진행 불가 버그를 지적하는 의견이 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#저사양최적화",
+            "#스팀덱호환"
+          ],
+          "negative": [
+            "#잦은로딩",
+            "#진행불가버그"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 7,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "한국어 지원과 안전장치를 긍정적으로 본 의견도 있지만, 스킵 불가능한 컷씬과 미니맵·레이더 부재, 수동 작업 등 편의성이 부족하다는 불만이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#한국어지원"
+          ],
+          "negative": [
+            "#컷씬스킵불가",
+            "#편의성부족"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 19,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "꾸준한 업데이트와 DLC 출시, 빠른 피드백을 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#꾸준한업그레이드",
+            "#빠른피드백"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "가격 대비 콘텐츠 분량과 퀄리티가 뛰어나 정가나 할인 시 모두 구매할 가치가 충분하다는 호평이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#풍부한분량"
+          ],
+          "negative": []
+        },
+        "n": 39,
+        "counts": {
+          "positive": 37,
+          "neutral": 0,
+          "negative": 2,
+          "info": 4
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765701266,
+      "period_to": 1797106279,
+      "window_from": 1765698534,
+      "window_to": 1797234534,
+      "years_used": 1,
+      "population_count": 1235,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 2,
+        "short": false,
+        "threshold_minutes": 10080
+      },
+      "refunded": {
+        "count": 18,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 5,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 12533,
+      "invalid_short": 2361,
+      "invalid_spam": 16,
+      "kept_short_with_keyword": 35,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

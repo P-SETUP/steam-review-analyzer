@@ -1,0 +1,415 @@
+[
+  {
+    "appid": 2344520,
+    "name": "디아블로® IV",
+    "headline": "릴리트의 귀환으로 위협받는 성역을 배경으로 악마와 맞서 싸우는 오픈 월드 액션 RPG",
+    "description": "끝없는 전투가 이어지는 성역의 타락한 땅을 탐험하며 수많은 악마를 물리치는 게임이에요. 5개 직업 중 하나를 선택해 기술 트리와 정복자 보드로 캐릭터를 육성하고, 악몽 같은 던전과 지옥물결을 헤쳐 나가며 전설적인 전리품을 획득해요. 혼자서 또는 동료 모험가들과 함께 캠페인을 진행하고, 나락과 야외 우두머리 같은 게임 종반 활동에 도전해요.",
+    "collected_at": 1797239652,
+    "steam_score": {
+      "korean": {
+        "positive": 1200,
+        "negative": 556,
+        "total": 1756,
+        "desc": "Mixed"
+      },
+      "all": {
+        "positive": 53361,
+        "negative": 28132,
+        "total": 81493,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "수많은 몬스터를 한 번에 쓸어버리는 시원시원한 전투와 편리한 패드 지원에는 호평이 이어지지만, 부족한 타격감과 제한된 스킬 슬롯 및 시야, 불합리한 보스 패턴에 아쉽다는 의견도 비슷하게 나와요.",
+        "tags": {
+          "positive": [
+            "#일대다학살",
+            "#패드지원"
+          ],
+          "negative": [
+            "#타격감",
+            "#보스패턴"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 19,
+          "neutral": 0,
+          "negative": 18,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "부담 없이 스킬을 초기화하고 다양한 빌드와 장비 옵션을 조합하는 재미를 좋게 보지만, 일부는 초반 시스템이 복잡하고 강제되는 진행 구조가 아쉽다고 해요.",
+        "tags": {
+          "positive": [
+            "#빌드다양성",
+            "#옵션커스텀"
+          ],
+          "negative": [
+            "#초반복잡도",
+            "#반복강제"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "크게 어렵지 않게 즐길 수 있다는 의견이 있는 반면, 보스의 일격사 구조나 너무 쉬워서 허무하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도"
+          ],
+          "negative": [
+            "#일격사"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 3,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "직업과 빌드 간 밸런스가 무너져 특정 메타 빌드만 강요되고, 핵심 아이템의 드랍률이 지나치게 낮아 아쉽다는 반응이 주를 이뤄요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#직업밸런스",
+            "#낮은드랍률"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 10,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "캠페인과 시즌제 및 신규 직업 추가 등 즐길 거리가 풍부하다는 평가도 많지만, 만렙 이후 반복되는 엔드 콘텐츠가 단조롭고 부실하다는 불만도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#시즌콘텐츠",
+            "#신규직업"
+          ],
+          "negative": [
+            "#엔드콘텐츠",
+            "#반복파밍"
+          ]
+        },
+        "n": 66,
+        "counts": {
+          "positive": 36,
+          "neutral": 4,
+          "negative": 26,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "빠른 레벨업과 장비를 하나씩 맞춰가며 강해지는 파밍의 재미를 긍정적으로 보면서도, 시즌마다 반복되는 초기화와 과도한 파밍 노가다에 피로감을 느끼는 유저도 많아요.",
+        "tags": {
+          "positive": [
+            "#파밍재미",
+            "#빠른육성"
+          ],
+          "negative": [
+            "#시즌초기화",
+            "#반복노가다"
+          ]
+        },
+        "n": 58,
+        "counts": {
+          "positive": 30,
+          "neutral": 5,
+          "negative": 23,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "아름다운 오픈 월드 탐험을 좋게 본 반응도 소수 있지만, 필드 구성이 무성의하고 던전 동선과 구조가 단조로워 지루하다는 아쉬움이 커요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#오픈월드구성",
+            "#단조로운던전"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 9,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "몰입감 있는 연출과 확장팩의 짜임새 있는 전개를 호평하는 유저가 많지만, 일부 등장인물의 답답한 행보와 개연성 부족을 비판하는 의견도 나와요.",
+        "tags": {
+          "positive": [
+            "#스토리연출",
+            "#확장팩서사"
+          ],
+          "negative": [
+            "#캐릭터성",
+            "#개연성부족"
+          ]
+        },
+        "n": 54,
+        "counts": {
+          "positive": 32,
+          "neutral": 2,
+          "negative": 20,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "뛰어난 그래픽과 영화 같은 시네마틱 연출에 대한 만족도가 높은 반면, 매력적이지 않은 캐릭터 외형과 밋밋한 스킬 이펙트에는 불만이 비슷하게 제기돼요.",
+        "tags": {
+          "positive": [
+            "#시네마틱연출",
+            "#환경그래픽"
+          ],
+          "negative": [
+            "#캐릭터외형",
+            "#스킬이펙트"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 18,
+          "neutral": 0,
+          "negative": 19,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "시리즈 특유의 어둡고 그로테스크한 분위기와 웅장한 배경 음악을 긍정적으로 평가하는 리뷰가 많아요.",
+        "tags": {
+          "positive": [
+            "#다크분위기",
+            "#배경음악"
+          ],
+          "negative": [
+            "#지루한음악"
+          ]
+        },
+        "n": 14,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "원활한 최적화를 언급한 소수의 의견도 있으나, 잦은 클라이언트 튕김과 프리징, 서버 렉 및 각종 버그로 정상적인 플레이가 어렵다는 불만이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#최적화"
+          ],
+          "negative": [
+            "#클라이언트튕김",
+            "#서버불안정"
+          ]
+        },
+        "n": 74,
+        "counts": {
+          "positive": 3,
+          "neutral": 2,
+          "negative": 69,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "입문자도 편하게 즐길 수 있도록 개선된 편의성과 한국어 더빙은 긍정적이지만, 답답한 시야각과 불친절한 시스템 안내, 부족한 보관함 등에 불편을 호소하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#게임편의성",
+            "#한국어더빙"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#답답한시야"
+          ]
+        },
+        "n": 35,
+        "counts": {
+          "positive": 14,
+          "neutral": 0,
+          "negative": 21,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구와 함께하는 파티 플레이나 크로스플레이 지원을 좋게 본 리뷰가 있는 반면, 필드에서 다른 유저를 보기 힘들어 멀티플레이가 활성화되지 않았다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#파티플레이"
+          ],
+          "negative": [
+            "#유저부족"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "꾸준한 사후 지원과 패치 방향성을 반기는 목소리도 일부 있지만, 방치되는 버그와 성의 없는 운영, 잦은 업데이트 불편을 지적하는 비판이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#꾸준한패치"
+          ],
+          "negative": [
+            "#버그방치",
+            "#운영불만"
+          ]
+        },
+        "n": 51,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 43,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "할인가에 구매하면 돈값을 한다는 평가도 있으나, 비싼 정가와 기존 구매자를 배려하지 않는 확장팩 합본 판매 정책에 대한 반감이 매우 커요.",
+        "tags": {
+          "positive": [
+            "#할인가성비"
+          ],
+          "negative": [
+            "#확장팩상술",
+            "#비싼가격"
+          ]
+        },
+        "n": 86,
+        "counts": {
+          "positive": 29,
+          "neutral": 4,
+          "negative": 53,
+          "info": 5
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1734321551,
+      "period_to": 1797143421,
+      "window_from": 1734167652,
+      "window_to": 1797239652,
+      "years_used": 2,
+      "population_count": 668,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 14,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": true,
+        "threshold_minutes": 71460
+      },
+      "refunded": {
+        "count": 16,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 4,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 1756,
+      "invalid_short": 360,
+      "invalid_spam": 2,
+      "kept_short_with_keyword": 4,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

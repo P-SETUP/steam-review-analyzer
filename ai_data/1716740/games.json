@@ -1,0 +1,391 @@
+[
+  {
+    "appid": 1716740,
+    "name": "Starfield",
+    "headline": "2330년 광활한 우주를 배경으로 인류의 가장 큰 의문을 풀기 위해 떠나는 오픈월드 액션 RPG",
+    "description": "태양계 너머로 진출한 인류의 우주 탐험가 모임 Constellation에 합류해 1000개가 넘는 행성과 다양한 세력을 탐험하는 게임이에요. 나만의 우주선을 건조하고 선원을 이끌며 행성 기지를 세우거나, 자원을 수집해 무기와 장비를 제작하고 무중력 전투를 치러요.",
+    "collected_at": 1797239824,
+    "steam_score": {
+      "korean": {
+        "positive": 607,
+        "negative": 1286,
+        "total": 1893,
+        "desc": "Mostly Negative"
+      },
+      "all": {
+        "positive": 100569,
+        "negative": 76057,
+        "total": 176626,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "총기 타격감이나 무중력 전투를 호평하는 의견도 일부 있지만, 단조로운 전투 방식과 답답한 함선전, 떨어지는 적 AI를 아쉽다는 리뷰가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#총기타격감"
+          ],
+          "negative": [
+            "#단조로운전투",
+            "#함선전투"
+          ]
+        },
+        "n": 43,
+        "counts": {
+          "positive": 11,
+          "neutral": 2,
+          "negative": 30,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "함선 및 거점 제작이나 대화 선택지를 즐기는 리뷰도 소수 있으나, 전작보다 퇴보한 자유도와 부족한 콘텐츠 연계성, 불편한 상점·이동 시스템을 지적하는 의견이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#함선커스터마이징",
+            "#거점제작"
+          ],
+          "negative": [
+            "#전작대비퇴보",
+            "#불편한시스템"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 7,
+          "neutral": 1,
+          "negative": 29,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "총기 성능 편중으로 파밍의 재미가 반감되고 근접 공격의 효용성이 떨어진다는 소수의 부정적인 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#총기밸런스"
+          ]
+        },
+        "n": 4,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "방대한 퀘스트 분량과 팩션 스토리, 우주선 꾸미기를 긍정적으로 보는 시각과, 반복적인 복붙 던전과 부실한 메인 퀘스트를 비판하는 시각이 팽팽하게 맞서요.",
+        "tags": {
+          "positive": [
+            "#방대한분량",
+            "#팩션퀘스트"
+          ],
+          "negative": [
+            "#복붙던전",
+            "#반복적인구성"
+          ]
+        },
+        "n": 65,
+        "counts": {
+          "positive": 31,
+          "neutral": 6,
+          "negative": 28,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "불편한 선행 조건을 요구하는 퍽 시스템과 성취감 없는 다회차 구조, 비효율적인 상점·경제 시스템을 부정적으로 평가하는 의견이 대다수예요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#불편한퍽시스템",
+            "#다회차구조"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 16,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "다양한 행성과 도시의 분위기를 즐기는 소수의 의견도 있지만, 텅 빈 행성과 복붙된 구역, 잦은 로딩과 빠른 이동 위주의 분절된 탐험을 비판하는 리뷰가 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#행성탐험"
+          ],
+          "negative": [
+            "#잦은로딩",
+            "#텅빈행성"
+          ]
+        },
+        "n": 106,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 96,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "다중우주 소재와 일부 팩션 퀘스트를 흥미롭게 본 리뷰도 있으나, 동기부여가 부족하고 몰입감이 떨어지는 메인 스토리와 매력 없는 NPC를 지적하는 의견이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#팩션스토리"
+          ],
+          "negative": [
+            "#몰입도저하",
+            "#매력없는NPC"
+          ]
+        },
+        "n": 64,
+        "counts": {
+          "positive": 12,
+          "neutral": 5,
+          "negative": 47,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "전작 대비 일취월장한 그래픽과 우주 및 함선 아트 디자인을 호평하는 리뷰가 많지만, 어색한 캐릭터 모션과 경직된 NPC 얼굴 표정을 아쉬워하는 의견도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#뛰어난그래픽",
+            "#아트디자인"
+          ],
+          "negative": [
+            "#어색한모션",
+            "#NPC표정"
+          ]
+        },
+        "n": 44,
+        "counts": {
+          "positive": 27,
+          "neutral": 3,
+          "negative": 14,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "SF 분위기를 살리는 배경음악과 사운드 효과를 칭찬하는 리뷰와, 기억에 남지 않고 공허한 BGM 및 총기 사운드를 지적하는 리뷰가 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#SF분위기"
+          ],
+          "negative": [
+            "#공허한BGM"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "전작에 비해 치명적 버그가 줄었다는 소수의 반응도 있으나, 심각한 최적화 문제와 잦은 버그, 끊임없이 이어지는 로딩을 비판하는 리뷰가 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#버그감소"
+          ],
+          "negative": [
+            "#최적화문제",
+            "#잦은로딩"
+          ]
+        },
+        "n": 83,
+        "counts": {
+          "positive": 8,
+          "neutral": 2,
+          "negative": 73,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "유저 한글 패치로 불편을 덜었다는 소수의 의견 외에는, 공식 한국어 미지원과 직관적이지 않고 불편한 UI, 지역 지도 부재를 지적하는 리뷰가 대다수예요.",
+        "tags": {
+          "positive": [
+            "#유저한글패치"
+          ],
+          "negative": [
+            "#한국어미지원",
+            "#불편한UI"
+          ]
+        },
+        "n": 79,
+        "counts": {
+          "positive": 5,
+          "neutral": 1,
+          "negative": 73,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "공식 한국어 지원 배제와 미흡한 사후 관리, 유저 모드에 의존하는 듯한 개발사의 태도와 소통 부재를 강하게 비판하는 의견이 주를 이뤄요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#한국어미지원",
+            "#사후관리부족"
+          ]
+        },
+        "n": 54,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 54,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "게임의 완성도에 비해 정가가 너무 비싸서 대폭 할인할 때 구매해야 한다는 의견과 유료 크레디트 및 DLC 판매 방식을 비판하는 리뷰가 압도적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#비싼정가",
+            "#유료DLC논란"
+          ]
+        },
+        "n": 107,
+        "counts": {
+          "positive": 1,
+          "neutral": 2,
+          "negative": 104,
+          "info": 0
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1693958447,
+      "period_to": 1797131874,
+      "window_from": 1671095824,
+      "window_to": 1797239824,
+      "years_used": 4,
+      "population_count": 1615,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 17,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 4,
+        "short": true,
+        "threshold_minutes": 22080
+      },
+      "refunded": {
+        "count": 8,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 4,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 1893,
+      "invalid_short": 276,
+      "invalid_spam": 2,
+      "kept_short_with_keyword": 13,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

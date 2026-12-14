@@ -1,0 +1,404 @@
+[
+  {
+    "appid": 2208920,
+    "name": "Assassin's Creed Valhalla",
+    "headline": "암흑시대 잉글랜드에서 바이킹 전사 에이보르가 되어 정착지를 개척하는 오픈월드 액션 RPG",
+    "description": "노르웨이와 잉글랜드의 광활한 오픈 월드를 항해하며 바이킹 클랜을 이끄는 게임이에요. 양손 도끼와 검, 암살검을 활용해 무자비한 근접전과 은밀한 처치를 펼치고, 정치적 동맹과 장비 업그레이드를 직접 결정해요. 다양한 건물을 짓고 새 클랜원을 소집해 정착지를 발전시키며 영광을 쟁취해요.",
+    "collected_at": 1797239913,
+    "steam_score": {
+      "korean": {
+        "positive": 392,
+        "negative": 482,
+        "total": 874,
+        "desc": "Mixed"
+      },
+      "all": {
+        "positive": 32634,
+        "negative": 14453,
+        "total": 47087,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "쌍수 무기와 처형 모션을 활용한 시원한 바이킹 액션은 호평받지만, 무겁고 엉성한 조작감과 스태미나 시스템, 존재감이 옅은 암살 플레이에 대한 아쉬움도 커요.",
+        "tags": {
+          "positive": [
+            "#쌍수무기",
+            "#처형모션"
+          ],
+          "negative": [
+            "#조작감",
+            "#암살시스템"
+          ]
+        },
+        "n": 117,
+        "counts": {
+          "positive": 48,
+          "neutral": 12,
+          "negative": 57,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "정착지 발전과 세분화된 능력 트리, 수배 시스템 삭제는 좋은 반응을 얻었지만, 바이킹 설정과 맞지 않는 민간인 살해 패널티와 반복적인 문·상자 열기 방식에 불만이 많아요.",
+        "tags": {
+          "positive": [
+            "#정착지시스템",
+            "#능력트리"
+          ],
+          "negative": [
+            "#민간인살해패널티",
+            "#강제습격기믹"
+          ]
+        },
+        "n": 20,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 12,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "실력으로 레벨 차이를 극복할 수 있다는 긍정적 시각도 있으나, 퀘스트 권장 전투력 설정의 불균형과 지나치게 쉬워지는 중후반 보스전, 고난도 숙련 챌린지에 대한 부정적 의견이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#권장전투력",
+            "#숙련챌린지"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 10,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "완벽한 밸런스라는 소수 의견도 있지만, 창과 활 등 특정 무기에 치우친 성능과 잠입보다 정면 돌파가 훨씬 유리한 구조에 대한 지적이 대부분이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#무기밸런스",
+            "#정면돌파편중"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 11,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "방대한 게임 볼륨과 습격·수집 요소는 장점으로 꼽히지만, 반복적인 퍼즐과 돌쌓기, 상자 찾기 등으로 플레이 타임을 억지로 늘렸다는 부정적 평가가 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#약탈습격"
+          ],
+          "negative": [
+            "#반복퍼즐",
+            "#돌쌓기"
+          ]
+        },
+        "n": 130,
+        "counts": {
+          "positive": 20,
+          "neutral": 13,
+          "negative": 97,
+          "info": 11
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "장비 업그레이드와 스킬 재분배 시스템을 긍정적으로 보는 시각도 있으나, 지나친 재료 파밍 노가다와 부실한 상자 보상, 강제 동맹 퀘스트로 인해 진행이 지루하다는 비판이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#스킬재분배",
+            "#장비업그레이드"
+          ],
+          "negative": [
+            "#파밍노가다",
+            "#부실한보상"
+          ]
+        },
+        "n": 72,
+        "counts": {
+          "positive": 10,
+          "neutral": 3,
+          "negative": 59,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "광대한 맵과 탐험 요소 자체를 즐기는 리뷰도 있지만, 황량한 배경과 부족한 빠른 이동 지점, 과도하게 숨겨진 보물상자로 탐험이 피로하다는 의견이 우세해요.",
+        "tags": {
+          "positive": [
+            "#광활한오픈월드",
+            "#숨겨진길탐험"
+          ],
+          "negative": [
+            "#황량한배경",
+            "#상자찾기피로"
+          ]
+        },
+        "n": 55,
+        "counts": {
+          "positive": 12,
+          "neutral": 1,
+          "negative": 42,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "북유럽 신화와 바이킹 역사 배경, 매력적인 등장인물은 호평받지만, 지역별로 흩어진 옴니버스식 전개와 어색한 PC 요소, 허무한 엔딩에 대한 아쉽다는 평가가 더 많아요.",
+        "tags": {
+          "positive": [
+            "#북유럽신화",
+            "#바이킹역사"
+          ],
+          "negative": [
+            "#산만한전개",
+            "#PC요소"
+          ]
+        },
+        "n": 138,
+        "counts": {
+          "positive": 45,
+          "neutral": 18,
+          "negative": 75,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "북유럽과 설원 풍경을 생생하게 담아낸 뛰어난 배경 그래픽과 환경 묘사는 호평받지만, 아쉽다는 평가를 받는 NPC 외형 디자인과 모션, 빛번짐 등에 대한 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#배경그래픽",
+            "#북유럽풍경"
+          ],
+          "negative": [
+            "#NPC외형",
+            "#부자연스러운모션"
+          ]
+        },
+        "n": 59,
+        "counts": {
+          "positive": 42,
+          "neutral": 1,
+          "negative": 16,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "시대적 분위기를 살린 배경음악과 성우 연기, 시원한 타격음을 좋게 본 리뷰가 있지만, 먹먹한 오디오 음질을 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#배경음악",
+            "#성우연기"
+          ],
+          "negative": []
+        },
+        "n": 11,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "최적화가 잘 되었다는 소수 의견도 있으나, 시도 때도 없이 발생하는 게임 튕김 현상과 진행 불가 버그에 대한 불만이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#최적화"
+          ],
+          "negative": [
+            "#잦은튕김",
+            "#진행버그"
+          ]
+        },
+        "n": 239,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 232,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "난이도 세부 옵션과 마커 시스템을 긍정적으로 본 리뷰도 있지만, 전작보다 퇴보한 까마귀 정찰 기능과 불편한 오딘의 시야, 불친절한 길 안내에 대한 비판이 대부분이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#까마귀기능퇴보",
+            "#불친절한안내"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 29,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "스팀 도전과제 추가를 반기는 의견도 있지만, 출시 후 오랜 시간이 지나도록 튕김과 치명적 버그를 방치하는 사후 관리에 대한 불만이 지배적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#버그방치",
+            "#미흡한사후지원"
+          ]
+        },
+        "n": 22,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 20,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "대폭 할인 기간에 구매하면 방대한 분량 대비 가성비가 훌륭하다는 긍정적 평가와, 정가 구매는 돈이 아깝고 싱글 게임 내 유료 스킨 상술이 과하다는 부정적 평가가 팽팽하게 맞서요.",
+        "tags": {
+          "positive": [
+            "#할인가성비",
+            "#방대한분량"
+          ],
+          "negative": [
+            "#정가비추천",
+            "#유료스킨상술"
+          ]
+        },
+        "n": 40,
+        "counts": {
+          "positive": 19,
+          "neutral": 2,
+          "negative": 19,
+          "info": 21
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1671105643,
+      "period_to": 1797236909,
+      "window_from": 1671095913,
+      "window_to": 1797239913,
+      "years_used": 4,
+      "population_count": 729,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 4,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 8,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 4,
+        "short": true,
+        "threshold_minutes": 22200
+      },
+      "refunded": {
+        "count": 7,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 5,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 874,
+      "invalid_short": 101,
+      "invalid_spam": 0,
+      "kept_short_with_keyword": 8,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

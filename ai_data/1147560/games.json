@@ -1,0 +1,396 @@
+[
+  {
+    "appid": 1147560,
+    "name": "Skul: The Hero Slayer",
+    "headline": "머리를 갈아끼우며 능력을 바꾸는 꼬마 스켈레톤의 2D 로그라이트 액션 플랫포머",
+    "description": "인간들에게 초토화된 마왕성을 뒤로하고 잡혀간 마왕을 구하기 위해 꼬마 스켈레톤 '스컬'이 홀로 싸우는 게임이에요. 다른 스컬을 착용해 새로운 콤보와 스킬을 얻고, 모험가 파티와 검은마석에 침식된 강력한 보스들에 맞서 싸워요.",
+    "collected_at": 1797250770,
+    "steam_score": {
+      "korean": {
+        "positive": 14025,
+        "negative": 659,
+        "total": 14684,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 54023,
+        "negative": 3903,
+        "total": 57926,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "시원한 타격감과 손맛을 호평하는 의견이 많지만, 기본 키 세팅이나 일부 보스와 도적의 까다로운 공격 패턴에 불만을 느끼는 리뷰도 비슷하게 있어요.",
+        "tags": {
+          "positive": [
+            "#타격감",
+            "#보스전"
+          ],
+          "negative": [
+            "#보스패턴",
+            "#키세팅"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 21,
+          "neutral": 1,
+          "negative": 17,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "다양한 스컬과 아이템, 각인을 조합해 나만의 빌드를 완성하는 재미가 뛰어나다는 평가가 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#빌드조합",
+            "#머리교체"
+          ],
+          "negative": [
+            "#아이템운",
+            "#반복성"
+          ]
+        },
+        "n": 64,
+        "counts": {
+          "positive": 57,
+          "neutral": 0,
+          "negative": 7,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "루키 모드 등 적당한 난이도로 성취감을 느낀다는 의견과 하드모드인 검은 거울의 높은 난이도가 불합리하다는 불만이 팽팽하게 갈려요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도",
+            "#루키모드"
+          ],
+          "negative": [
+            "#검은거울",
+            "#고난이도"
+          ]
+        },
+        "n": 47,
+        "counts": {
+          "positive": 24,
+          "neutral": 1,
+          "negative": 22,
+          "info": 69
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "일부 운 요소를 즐기는 리뷰도 있지만, 원하는 스컬이나 아이템이 나오지 않는 지나친 운 의존도와 성능 격차를 아쉬워하는 의견이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#업그레이드",
+            "#스탯밸런스"
+          ],
+          "negative": [
+            "#아이템운",
+            "#성능격차"
+          ]
+        },
+        "n": 35,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 30,
+          "info": 11
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 스컬과 다회차 엔드 콘텐츠로 즐길 거리가 풍부하다는 평이 많지만, 엔딩 이후 할 거리가 부족하다는 지적도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#다회차플레이",
+            "#다양한스컬"
+          ],
+          "negative": [
+            "#엔드콘텐츠",
+            "#반복성"
+          ]
+        },
+        "n": 52,
+        "counts": {
+          "positive": 37,
+          "neutral": 1,
+          "negative": 14,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "저등급 스컬을 진화시키고 성장시키는 재미가 있다는 의견과 초반 반복 플레이 및 마석 노가다가 지루하다는 의견이 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#스컬진화",
+            "#성장체감"
+          ],
+          "negative": [
+            "#마석노가다",
+            "#초반반복"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 11,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "마왕군 시점에서 용사들과 맞서는 색다른 설정과 탄탄한 서사, 결말을 호평하는 리뷰가 대다수예요.",
+        "tags": {
+          "positive": [
+            "#탄탄한서사",
+            "#마왕군시점"
+          ],
+          "negative": []
+        },
+        "n": 54,
+        "counts": {
+          "positive": 51,
+          "neutral": 1,
+          "negative": 2,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "아기자기하고 개성 넘치는 2D 도트 그래픽과 화려한 스킬 이펙트, 매력적인 캐릭터 디자인에 대한 만족도가 매우 높아요.",
+        "tags": {
+          "positive": [
+            "#도트그래픽",
+            "#개성있는스컬"
+          ],
+          "negative": []
+        },
+        "n": 28,
+        "counts": {
+          "positive": 27,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "몰입감을 높이는 배경음악과 나레이션 성우 연기, 맛깔나는 타격음을 긍정적으로 평가한 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#배경음악",
+            "#성우연기"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "적은 용량과 낮은 사양에서도 쾌적하게 돌아간다는 칭찬과 특정 구간 멈춤이나 사운드 오류 같은 버그를 겪었다는 불만이 반반으로 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#저사양최적화",
+            "#적은용량"
+          ],
+          "negative": [
+            "#진행불가버그",
+            "#사운드오류"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 6,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "튜토리얼 안내를 좋게 본 의견도 있으나, 시너지와 빌드 설명이 불친절하고 화려한 연출 탓에 전투 중 가시성이 떨어진다는 지적이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#가시성부족",
+            "#불친절한설명"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "초기 사후 지원을 반긴 일부 리뷰를 제외하면, 현재 추가 업데이트와 패치가 끊긴 점을 아쉬워하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#업데이트중단",
+            "#패치부재"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 16,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가와 할인가 모두 가격 대비 분량이 훌륭하고 DLC까지 구매할 가치가 있다는 가성비 호평이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#DLC추천"
+          ],
+          "negative": [
+            "#DLC아쉬움",
+            "#할인추천"
+          ]
+        },
+        "n": 34,
+        "counts": {
+          "positive": 28,
+          "neutral": 0,
+          "negative": 6,
+          "info": 4
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1734183464,
+      "period_to": 1797228310,
+      "window_from": 1734178770,
+      "window_to": 1797250770,
+      "years_used": 2,
+      "population_count": 1156,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 2,
+        "short": false,
+        "threshold_minutes": 27960
+      },
+      "refunded": {
+        "count": 26,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 7,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 14683,
+      "invalid_short": 4753,
+      "invalid_spam": 31,
+      "kept_short_with_keyword": 98,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

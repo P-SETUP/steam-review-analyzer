@@ -1,0 +1,380 @@
+[
+  {
+    "appid": 271590,
+    "name": "Grand Theft Auto V 레거시",
+    "headline": "로스 산토스와 블레인 카운티의 무자비한 범죄 세계에서 위험한 습격을 펼치는 오픈월드 액션 어드벤처 게임",
+    "description": "동네 건달과 은퇴한 은행 강도, 사이코패스가 어두운 범죄 세계와 정부 기관, 엔터테인먼트 회사와 얽히며 살아남기 위해 위험한 습격에 뛰어드는 게임이에요. 1인칭 시점과 세분화된 PC 그래픽·조작 설정, Rockstar 편집기를 지원하며 최대 30명이 함께하는 Grand Theft Auto 온라인의 습격과 대적 모드도 즐길 수 있어요.",
+    "collected_at": 1797233624,
+    "steam_score": {
+      "korean": {
+        "positive": 49081,
+        "negative": 8340,
+        "total": 57421,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 1837770,
+        "negative": 256102,
+        "total": 2093872,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "총격전과 드라이브가 재미있다는 호평이 있는 반면, 비행기나 수중 조작이 불편하고 멀미가 난다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#총격전",
+            "#드라이브"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 3,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "세 주인공을 오가며 진행하는 구조와 높은 자유도, 경찰 추격전을 긍정적으로 평가하는 리뷰가 있는 한편, 경찰의 지명수배 판정과 일부 디테일·도전과제 구조를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#자유도",
+            "#주인공전환"
+          ],
+          "negative": [
+            "#디테일아쉬움"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 5,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "리뷰에서 난이도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 4
+        },
+        "sample_short": true
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "스토리와 습격, 경찰 추격전, 모드 등 즐길 거리가 매우 풍부하다는 호평이 주를 이루지만, 한국 버전의 카지노 이용 제한이나 스토리 후반부 반복감을 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#풍부한즐길거리",
+            "#습격미션"
+          ],
+          "negative": [
+            "#카지노제한"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 34,
+          "neutral": 0,
+          "negative": 5,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "돈을 벌어 차량과 총기를 구매하는 재미가 있다는 의견도 있으나, 초기 자금과 돈을 모으는 과정의 노가다가 힘들다는 반응이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#돈벌기노가다"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 4,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "광활하고 살아 숨 쉬는 로스 산토스의 오픈월드 분위기와 자유로운 탐험 경험을 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#오픈월드",
+            "#로스산토스"
+          ],
+          "negative": []
+        },
+        "n": 7,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "트레버를 비롯한 개성 넘치는 세 주인공과 블랙 코미디·풍자가 어우러진 탄탄한 서사에 대한 호평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#개성있는캐릭터",
+            "#탄탄한서사"
+          ],
+          "negative": []
+        },
+        "n": 24,
+        "counts": {
+          "positive": 23,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "뛰어난 그래픽과 차량·인물 표현을 칭찬하는 리뷰가 있는 반면, 출시된 지 오래되어 그래픽 업그레이드가 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#뛰어난그래픽"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "할로윈 이벤트 등의 긴장감 있는 분위기가 좋다는 의견과 운전 중 대사가 너무 많다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양 PC에서도 원활히 돌아가는 최적화를 칭찬하는 의견도 있지만, 긴 로딩 시간과 잦은 버그·튕김, 큰 저장 용량에 대한 불만이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양최적화"
+          ],
+          "negative": [
+            "#긴로딩",
+            "#버그와튕김"
+          ]
+        },
+        "n": 55,
+        "counts": {
+          "positive": 12,
+          "neutral": 1,
+          "negative": 42,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "모드 적용 편의성과 자막·채팅 기능을 긍정적으로 보는 리뷰가 있는 반면, 초보자를 위한 온라인 튜토리얼과 안내가 부족해 막막하다는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#자막과채팅"
+          ],
+          "negative": [
+            "#초보자가이드부족"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 8,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 함께하는 온라인 습격과 자유로운 플레이가 매우 즐겁다는 호평도 많지만, 만연한 핵 유저와 뉴비에게 가혹한 고인물 환경에 대한 불만이 더 크게 나타나요.",
+        "tags": {
+          "positive": [
+            "#협동플레이",
+            "#습격콘텐츠"
+          ],
+          "negative": [
+            "#핵유저문제",
+            "#고인물환경"
+          ]
+        },
+        "n": 58,
+        "counts": {
+          "positive": 24,
+          "neutral": 2,
+          "negative": 32,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "오랜 기간 이어진 무료 대형 업데이트를 긍정적으로 보는 시각도 있으나, 방치된 핵 문제와 부당한 계정 정지, 후속작 개발로 인한 관리 소홀을 비판하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#무료대형업데이트"
+          ],
+          "negative": [
+            "#핵방치",
+            "#계정정지불만"
+          ]
+        },
+        "n": 16,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 13,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "싱글 스토리와 온라인 콘텐츠의 분량을 고려할 때 충분히 제값을 한다는 긍정적 평가가 주를 이루지만, 정가가 비싸 할인을 노려야 한다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#충분한가성비"
+          ],
+          "negative": [
+            "#비싼정가"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 3,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765715100,
+      "period_to": 1797060203,
+      "window_from": 1765697624,
+      "window_to": 1797233624,
+      "years_used": 1,
+      "population_count": 648,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 2,
+        "short": false,
+        "threshold_minutes": 103260
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 4,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 15696,
+      "invalid_short": 8323,
+      "invalid_spam": 30,
+      "kept_short_with_keyword": 114,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
