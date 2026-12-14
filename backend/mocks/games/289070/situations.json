@@ -1,0 +1,1876 @@
+{
+  "app_id": 289070,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "239488861",
+          "text": "게임 타이틀에 본편만 사면 문명이라고 부를수도 없는 개 빙신 버러지게임이라고 적어놓기라도 하던가 뒤늦게 알아서 그나마 싼 플레티넘 에디션\n살라했더니 얜 본편 있으면 무슨수를 써도 안사지고 앤솔로지는 사지네 돈에 파뭍혀 뒤질라그러나?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2026-11-06T17:01:49+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 타이틀에 본편만 사면 문명이라고 부를수도 없는 개 빙신 버러지게임이라고 적어놓기라도 하던가 뒤늦게 알아서 그나마 싼 플레티넘 에디션",
+                  "start": 0,
+                  "end": 76
+                },
+                {
+                  "text": "살라했더니 얜 본편 있으면 무슨수를 써도 안사지고 앤솔로지는 사지네 돈에 파뭍혀 뒤질라그러나?",
+                  "start": 77,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229678817",
+          "text": "뭔가 굉장히 많은데\n문명5가 더 쉽고, 직관적이고 그래픽,UI가 한눈에 들어와서 문명6는 좀 그렇다. 너무 피곤했음. 카툰풍 그래픽도 시인성이 영 안좋았다. 자원아이콘이랑 비슷하니까 더 보기가 피곤하다. 초반부터 이것저것 터지는데 쓸데없이 양이 많았다. 시민관리도 굳이 도시에서 클릭한번 더 해야하는것도 피곤했고",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-07-05T22:12:25+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "초반부터 이것저것 터지는데 쓸데없이 양이 많았다.",
+                  "start": 114,
+                  "end": 141
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "카툰풍 그래픽도 시인성이 영 안좋았다.",
+                  "start": 66,
+                  "end": 87
+                },
+                {
+                  "text": "자원아이콘이랑 비슷하니까 더 보기가 피곤하다.",
+                  "start": 88,
+                  "end": 113
+                },
+                {
+                  "text": "시민관리도 굳이 도시에서 클릭한번 더 해야하는것도 피곤했고",
+                  "start": 142,
+                  "end": 174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223542496",
+          "text": "재미있음\n내스탈 아님",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-04-19T00:24:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223440272",
+          "text": "호불호가 확실하다던데 난 불호..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-04-17T21:12:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221306621",
+          "text": "유명한 고트게임 할인세일하길래 한번 해봤는데 게임이 취향 호불호가 확실한 게임인거 같다.. 1시간도못넘기고환불함\n\n온라인 NPC 게임 이나 싱글류는 타격감 있는 게임 스텔라블레이드 , 다크소울 등의 게임을 좋아하는 사람과는 절대 맞지 않는 게임임.\n\n위에 내가 설명한 장르의 게임은 안좋아하고 자신이 직접플레이 하는것보다 3인칭 시점으로 자신이 선택하는것에 따라 상황이 변하는 약간 드라마보는거 같은느낌을 좋아하며 시간적여유 있는사람들이 좋아할만한 게임인거 같음\n\n예를들면 인터랙티브 장르의 드라마나 스팀게임중에 그런식으로 출시된 ' 비주얼 노벨 ' 이라 불리는 게임들 좋아하는 사람들한테는 정말 잘맞을거 같고 실제로 이 게임을 플레이하는 유저층도 그런쪽으로만 구성되어 있을거라 확신함. 그게아니라면 이게임의 리뷰나 평점이 좋은방향으로 갈수가 없을것이고...\n\n나는 이런게 취향이 아니라 못하겠음 차라리 붉은사막을 하는게 더 낫지.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-03-22T04:28:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "온라인 NPC 게임 이나 싱글류는 타격감 있는 게임 스텔라블레이드 , 다크소울 등의 게임을 좋아하는 사람과는 절대 맞지 않는 게임임.",
+                  "start": 64,
+                  "end": 138
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나는 이런게 취향이 아니라 못하겠음",
+                  "start": 426,
+                  "end": 445
+                },
+                {
+                  "text": "위에 내가 설명한 장르의 게임은 안좋아하고 자신이 직접플레이 하는것보다 3인칭 시점으로 자신이 선택하는것에 따라 상황이 변하는 약간 드라마보는거 같은느낌을 좋아하며 시간적여유 있는사람들이 좋아할만한 게임인거 같음",
+                  "start": 140,
+                  "end": 258
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198742417",
+          "text": "게임이 너무 어려움 뭐해야 하는지 1도 모르겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-07-02T23:38:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 너무 어려움 뭐해야 하는지 1도 모르겠음",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197685523",
+          "text": "뭐 10년 넘게 하고 있으니 대단한 게임인거 같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-06-20T18:21:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196601708",
+          "text": "어려워요\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2025-06-07T16:40:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려워요",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195401809",
+          "text": "갓겜, 시간가는줄 모르고 함. \n조금만 해보면 문명5보다 더 발전 한 겜인걸 알 수 있다.\n시간이 순삭되는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2025-05-22T20:20:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "195093623",
+          "text": "안녕? 문명7 개처말아먹고있다 해서 다시 왔어",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2025-05-18T03:34:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191678391",
+          "text": "재미는 있는데 저랑은 취향에 안맞네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2025-04-01T06:27:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189186499",
+          "text": "게임이 너무 복잡하고 어려움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2025-03-03T00:51:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 너무 복잡하고 어려움",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188941746",
+          "text": "어후 유튜브 봐도 어떻게 하는지 모르겠다 5분 하고 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-02-28T21:10:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어후 유튜브 봐도 어떻게 하는지 모르겠다",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187207316",
+          "text": "ui더러움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-02-05T17:40:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ui더러움",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185457650",
+          "text": "많이는 안했지만 느끼는거는 이게임은 시간이 빨라기는건 맞는데 재미는 모르겠다는거임 용량이 없어서 2시간도 못했는데 2시간 하는동안 시간가는줄 몰랐음 아무튼 할인할떄 사거나 시간 빌게이츠면 살것!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-01-13T03:12:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "용량이 없어서 2시간도 못했는데 2시간 하는동안 시간가는줄 몰랐음 아무튼 할인할떄 사거나 시간 빌게이츠면 살것!",
+                  "start": 46,
+                  "end": 108
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185360020",
+          "text": "continue 버튼에서 왜안넘어가는건데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-01-12T00:59:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "continue 버튼에서 왜안넘어가는건데",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183988429",
+          "text": "성현준 그만해~!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-12-28T22:40:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183898015",
+          "text": "이제 마약인지 게임인지 구분도 못하겠음 내가 했던 겜중에서 이겜이 최고인듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2024-12-28T02:35:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183850935",
+          "text": "권장사양 다 갖췄는데 2턴마다 로딩화면이 계속 떠서 흥미를 잃음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2024-12-27T15:45:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "권장사양 다 갖췄는데 2턴마다 로딩화면이 계속 떠서 흥미를 잃음",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183638959",
+          "text": "아니 이거 너무 어려워;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-12-25T19:19:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아니 이거 너무 어려워;;",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182888982",
+          "text": "10분  한 것 같은대 보니까 1시간 한턴만 더 하면 또 1시간 중독성 엄청남 시험 기간에 절대 하지마세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2024-12-16T21:27:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "173887947",
+          "text": "1시간 넘게 했는데 첫 판의 반도 안 끝난 걸 보고 뭔가 잘못되었음을 느꼈다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2024-08-31T20:32:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167775337",
+          "text": "재미가 없어도 너무 없음..\n튜토리얼만 플레이했는데도 질림.\n웬만해서 게임 환불 잘 안 하는 데다가 할인가로 엄청나게 싸게 구매했지만 다시 안 켜볼 것 같아 환불\n오랫동안 할 게임 찾고 있었는데, 결국 실패...\n결 맞는 사람들이 부럽네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2024-06-21T02:31:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167454152",
+          "text": "어캐 게임에서 95프로나 할인해서 3천원이노 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-06-16T08:43:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "어캐 게임에서 95프로나 할인해서 3천원이노 ㅋㅋ",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167075106",
+          "text": "환불했지만 많은사람들이해서 추천!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-06-10T17:59:43+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167020061",
+          "text": "주말이 없질것 같아서 정신차리고 삭제하고 환불함 tlqkf 다시 구매함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2024-06-09T23:52:55+09:00",
+          "helpful_votes": 56,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161113044",
+          "text": "리뷰에 재밌다는 사람들이 많아서 해봤는데 예상한 것과 다르고 잘 모르다보니 재미가 하나도 없네요. 20분 만에 환불 요청",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2024-03-22T11:50:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "159973610",
+          "text": "잘 모르게땅 클레오파트라 귀찮게 찝적거려",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2024-03-07T00:05:04+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157411040",
+          "text": "게임 시qkf 왤캐 어려움 ?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2024-02-02T23:13:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "게임 시qkf 왤캐 어려움 ?",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154046806",
+          "text": "평화롭게 살면 안 싸운다고 지랄 전쟁하면 전쟁광이라고 지랄 아 어쩌란말이냐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2023-12-21T16:39:22+09:00",
+          "helpful_votes": 30,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "평화롭게 살면 안 싸운다고 지랄 전쟁하면 전쟁광이라고 지랄 아 어쩌란말이냐",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": 114540,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242924213",
+          "text": "전작의 장점(특히 4)들 사소한 부분. 예를 들어 한눈에 들어오는 도시 정렬 기능(무엇을 생산중인지), 일꾼 자동화 기능, 외교 상태, 그리고 끝까지 압박감을 주는 AI 등 이런 점을 왜 계속 배제하는지 의문.  \n\n그리고 게임 내에서 유저가 손이가는 일이 많은데 특수지구짓기, 유닛의 이동과 전투, 일꾼과 공병의 시설 도로 건설, 위인 활성화 등등  여기에 캐러밴까지 ... 맵이 작으면 괜찮은데 맵이 넓어질수록 너무 할일이 많아지고 쓸데없이 피로해지는데 전투를 자동화 시키던지, 아니면 일꾼 자동화 기능을 넣던지, 캐러밴을 자동화시키던지 너무 쓸데없이 손가는 일이 많음. \n\n어쨌든 제값주기에는 아깝고 할인해서 사면 괜찮은겜이라고 생각.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 127976,
+          "created_at": "2026-12-03T01:13:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일꾼 자동화 기능, 외교 상태, 그리고 끝까지 압박감을 주는 AI 등 이런 점을 왜 계속 배제하는지 의문.",
+                  "start": 58,
+                  "end": 117
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일꾼 자동화 기능, 외교 상태, 그리고 끝까지 압박감을 주는 AI 등 이런 점을 왜 계속 배제하는지 의문.",
+                  "start": 58,
+                  "end": 117
+                },
+                {
+                  "text": "맵이 작으면 괜찮은데 맵이 넓어질수록 너무 할일이 많아지고 쓸데없이 피로해지는데",
+                  "start": 211,
+                  "end": 255
+                },
+                {
+                  "text": "캐러밴을 자동화시키던지 너무 쓸데없이 손가는 일이 많음.",
+                  "start": 290,
+                  "end": 321
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어쨌든 제값주기에는 아깝고 할인해서 사면 괜찮은겜이라고 생각.",
+                  "start": 324,
+                  "end": 358
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240596254",
+          "text": "역사를 좋아하거나,턴제 시뮬레이션을 좋아한다면 주저 없이 강추 합니다.저의 플레이타임이 그것을 대신 말해주고 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 558426,
+          "created_at": "2026-11-20T06:28:05+09:00",
+          "helpful_votes": 29,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240485395",
+          "text": "클래식 그 자체. 그러나 고전은 항상 기억되는 이유가 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 120351,
+          "created_at": "2026-11-18T15:11:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240076809",
+          "text": "문명시리즈느낌은 각 시리즈마다 호불호가 많이 갈리는듯 한데 개인적으론 6이 제일맘에들었습니다.\r\n문명5에 비해 컴퓨터와 비교해 불합리한 느낌이 없는게 큰것같습니다. 5는 너무 난이도에 따른 제약이 컸거든요\r\n대신 직관성이 조금 떨어진다는것과 다른 시뮬레이션류 게임처럼 어느정도 공부가 필요해 진입장벽이 있다는게\r\n6 시리즈의 단점으로 생각되나 예시로 스텔라리스와 비교하면 쉬운편이니 한번 드셔볼만은 합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131537,
+          "created_at": "2026-11-13T14:38:32+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "문명5에 비해 컴퓨터와 비교해 불합리한 느낌이 없는게 큰것같습니다.",
+                  "start": 54,
+                  "end": 91
+                },
+                {
+                  "text": "5는 너무 난이도에 따른 제약이 컸거든요",
+                  "start": 92,
+                  "end": 114
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "대신 직관성이 조금 떨어진다는것과 다른 시뮬레이션류 게임처럼 어느정도 공부가 필요해 진입장벽이 있다는게",
+                  "start": 116,
+                  "end": 173
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236792654",
+          "text": "금방 질리는거 보니까 하실분은 참고하셔요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 221113,
+          "created_at": "2026-10-04T00:12:09+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235259551",
+          "text": "마음에 안 드는 친구는 핵으로 다스리라는 큰 교훈을 주는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 120337,
+          "created_at": "2026-09-14T21:16:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234471780",
+          "text": "재미있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 133366,
+          "created_at": "2026-09-05T04:05:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234284953",
+          "text": "문명 5와 더불어 문명 시리즈의 마지막을 책임진 명작",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 237648,
+          "created_at": "2026-09-02T14:41:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228233469",
+          "text": "다좋은데 슈발 AI 능지상태좀 어떻게 안되니? AI가 뭔 성인자폐 날뛰는거마냥 초반에만 신난이도 보정받고 날뛰다가 르네상스때쯤에 뇌정지와서 자살하는것도 한두번이지 이게 맨날 그러니깐 이게 안짜치게 생겼냐?\n\n애시당초 확장팩 2개에 리더패스까지 다 내놓은시점에서 두툰ai나 RomanHolyday ai모드 없으면 ai능지가 답도없는거 이딴겜에 1만시간 꼴아박은 내 능지도 만만찮긴하네...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 607412,
+          "created_at": "2026-06-18T15:03:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "AI가 뭔 성인자폐 날뛰는거마냥 초반에만 신난이도 보정받고 날뛰다가",
+                  "start": 26,
+                  "end": 63
+                },
+                {
+                  "text": "애시당초 확장팩 2개에 리더패스까지 다 내놓은시점에서 두툰ai나 RomanHolyday ai모드 없으면 ai능지가 답도없는거 이딴겜에 1만시간 꼴아박은 내 능지도 만만찮긴하네...",
+                  "start": 116,
+                  "end": 216
+                },
+                {
+                  "text": "르네상스때쯤에 뇌정지와서 자살하는것도 한두번이지 이게 맨날 그러니깐 이게 안짜치게 생겼냐?",
+                  "start": 64,
+                  "end": 114
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226361181",
+          "text": "하면할수록 재밌는 문명6 강추!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 327343,
+          "created_at": "2026-05-25T12:50:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221986692",
+          "text": "슬슬 질린다. 다른 거 하러가유",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 132267,
+          "created_at": "2026-03-29T14:40:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219953383",
+          "text": "하다보면 물리는 게임.\n-약 4200시간 플레이 하며-",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 250004,
+          "created_at": "2026-03-06T14:58:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217844997",
+          "text": "유튜브보면서 하면 이보다 좋은 게임이 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 153662,
+          "created_at": "2026-02-08T17:57:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216067618",
+          "text": "에휴 내 인생...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 226485,
+          "created_at": "2026-01-16T17:06:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215817277",
+          "text": "문명7 출시하고 시리즈 자체에 정이 떨어져서 한참 안했는데, 또 생각나서 다시옴",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 215880,
+          "created_at": "2026-01-12T20:46:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214241445",
+          "text": "언제나 내 시간을 앗아가는 악마같은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 151753,
+          "created_at": "2025-12-26T22:57:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "209542710",
+          "text": "6 너무 재미있게 했음. 그러다 7이 나오길래 얼른 삼.\n7안하게됨. 6도 이상하게 손이 안가게 됨. 지금은 그래서 둘 다 안함.\n음... 뭐랄까. 7을 맞고 문명에서 손 뗌.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 120765,
+          "created_at": "2025-11-18T22:55:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207504063",
+          "text": "단순 재미나 게임성만 따질 거면 문명 5하는 게 맞다고 본다. 그런데 나는 게임의 그래픽이나 눈이 즐거운 것도 매우 크게 치기 때문에 6을 더 많이 플레이함.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 241296,
+          "created_at": "2025-10-25T09:00:14+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그런데 나는 게임의 그래픽이나 눈이 즐거운 것도 매우 크게 치기 때문에 6을 더 많이 플레이함.",
+                  "start": 35,
+                  "end": 88
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206194419",
+          "text": "생각할 거리가 많고 그만큼 뽕맛이 큽니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 155701,
+          "created_at": "2025-10-08T23:40:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "생각할 거리가 많고 그만큼 뽕맛이 큽니다",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205375053",
+          "text": "7을보니 이건 더 명작입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 144203,
+          "created_at": "2025-09-28T14:55:05+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203746665",
+          "text": "우울하고 불안할 때 한 80턴 까지 하면 조금 괜찮아짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 123457,
+          "created_at": "2025-09-07T09:51:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203726116",
+          "text": "분명 2000시간 이었는데",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 200942,
+          "created_at": "2025-09-07T04:25:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203197870",
+          "text": "5보다 생각할게 많아서 재미있게 잘 했습니다\nAI 전투 인공지능 부실한거랑 DLC가 다 나와서야 완성된 게임이 된 점만 아쉬울 뿐\n충분히 오랜 시간 할 가치가 있는 게임입니다\n7이랑 비교하면 더더욱 말이죠",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 169149,
+          "created_at": "2025-08-31T02:50:31+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "AI 전투 인공지능 부실한거랑 DLC가 다 나와서야 완성된 게임이 된 점만 아쉬울 뿐",
+                  "start": 25,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "5보다 생각할게 많아서 재미있게 잘 했습니다",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "AI 전투 인공지능 부실한거랑 DLC가 다 나와서야 완성된 게임이 된 점만 아쉬울 뿐",
+                  "start": 25,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196035606",
+          "text": "턴제전략 용 타임 머신 v6\n\n카툰 그래픽과 빠진 문명이나 기술제도 등, 역사 게임처럼 깊은 고증과 재현은 아니지만 \n\n'문명' 이라는 이름 그 자체로 인류 문명의 성장 과정 그 자체에 의의를 둔 인류 역사 전반을 다루는 게임 입니다 \n\n벨런스등 여러단점이 존재하지만, 튜토리얼도 있고 DLC도 다 나왔기 때문에 싱글로 하신다면 괜찮게 하실 수 있습니다 \n\n\nps.\n도전과제 달성하실분들께\n[spoiler]\n방대한 도전과제양은 재쳐두고서라도 , \n도전과제 달성 방법이 구체적으로 써있지 않거나 방법이 아에 다른데 적혀있는 경우가 꽤나 됩니다 . \n예를들어 그리스문명으로 정책 갯수 12개 채우는 도전과제는 어떤방법이든 12개 이상 만들면 되는게아니라 , \n정책을 주는 불가사의 4개를 전부 지은 후 민주주의로 해야만 달성 가능합니다.\n [/spoiler]",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 195947,
+          "created_at": "2025-05-31T12:01:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "벨런스등 여러단점이 존재하지만, 튜토리얼도 있고 DLC도 다 나왔기 때문에 싱글로 하신다면 괜찮게 하실 수 있습니다 \n\n\nps.",
+                  "start": 133,
+                  "end": 204
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "벨런스등 여러단점이 존재하지만, 튜토리얼도 있고 DLC도 다 나왔기 때문에 싱글로 하신다면 괜찮게 하실 수 있습니다 \n\n\nps.",
+                  "start": 133,
+                  "end": 204
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "'문명' 이라는 이름 그 자체로 인류 문명의 성장 과정 그 자체에 의의를 둔 인류 역사 전반을 다루는 게임 입니다",
+                  "start": 67,
+                  "end": 130
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "턴제전략 용 타임 머신 v6\n\n카툰 그래픽과 빠진 문명이나 기술제도 등, 역사 게임처럼 깊은 고증과 재현은 아니지만",
+                  "start": 0,
+                  "end": 64
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "벨런스등 여러단점이 존재하지만, 튜토리얼도 있고 DLC도 다 나왔기 때문에 싱글로 하신다면 괜찮게 하실 수 있습니다 \n\n\nps.",
+                  "start": 133,
+                  "end": 204
+                },
+                {
+                  "text": "도전과제 달성 방법이 구체적으로 써있지 않거나 방법이 아에 다른데 적혀있는 경우가 꽤나 됩니다 .",
+                  "start": 250,
+                  "end": 304
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194497010",
+          "text": "존나재미없네 쓰레기겜 하지마셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 307259,
+          "created_at": "2025-05-09T05:33:44+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194395554",
+          "text": "다양한 요소와 음악이 마음에 듭니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 362246,
+          "created_at": "2025-05-07T16:05:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다양한 요소와 음악이 마음에 듭니다",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다양한 요소와 음악이 마음에 듭니다",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186461185",
+          "text": "자꾸 일정 쿨타임 돌면 다시 게임 하게 되네여..   이게임 끝내는 날은 다음 버전 출시되면 일듯..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119916,
+          "created_at": "2025-01-26T23:52:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185700744",
+          "text": "재밌습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 151077,
+          "created_at": "2025-01-16T19:02:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167028563",
+          "text": "이딴 병신겜도 겜이라고 내가 한다.........",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 149452,
+          "created_at": "2024-06-10T01:52:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162967870",
+          "text": "이제 어떻게 하는지 좀 알 것 같네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 170942,
+          "created_at": "2024-04-16T13:53:13+09:00",
+          "helpful_votes": 85,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 25,
+      "years_used": 10,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "223542496",
+          "text": "재미있음\n내스탈 아님",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-04-19T00:24:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189186499",
+          "text": "게임이 너무 복잡하고 어려움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2025-03-03T00:51:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 너무 복잡하고 어려움",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188941746",
+          "text": "어후 유튜브 봐도 어떻게 하는지 모르겠다 5분 하고 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-02-28T21:10:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어후 유튜브 봐도 어떻게 하는지 모르겠다",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185360020",
+          "text": "continue 버튼에서 왜안넘어가는건데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-01-12T00:59:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "continue 버튼에서 왜안넘어가는건데",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183988429",
+          "text": "성현준 그만해~!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-12-28T22:40:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183638959",
+          "text": "아니 이거 너무 어려워;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-12-25T19:19:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아니 이거 너무 어려워;;",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167075106",
+          "text": "환불했지만 많은사람들이해서 추천!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-06-10T17:59:43+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167020061",
+          "text": "주말이 없질것 같아서 정신차리고 삭제하고 환불함 tlqkf 다시 구매함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2024-06-09T23:52:55+09:00",
+          "helpful_votes": 56,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "150347229",
+          "text": "좋은 게임입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2023-11-18T19:36:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "141095648",
+          "text": "나랑은 너무 안맞아서 환불..\n보는건 재밌었는데 하는건 달랐다..\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2023-07-02T10:48:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "139101033",
+          "text": "솔직히 나는 존내 노잼이었음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2023-05-28T03:07:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "130248827",
+          "text": "이미 문명 시리즈에 익숙한 사람이라면 모를까, 뉴비에겐 벽일 뿐. 시리즈의 입구가 될 수 없다. 뉴비로선 도대체 어디서 재미를 느껴야할지 알 수 없다. 바로 환불.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2023-01-06T15:45:49+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이미 문명 시리즈에 익숙한 사람이라면 모를까, 뉴비에겐 벽일 뿐.",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "시리즈의 입구가 될 수 없다.",
+                  "start": 37,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "125567763",
+          "text": "난 게임하나 하기 위해 2시간 짜리 인강을 보기는 싫다고....",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2022-11-16T20:51:53+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "난 게임하나 하기 위해 2시간 짜리 인강을 보기는 싫다고....",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120838052",
+          "text": "이런 DLC팔이에도 끄떡 없는 나\n유로파에 얼마나 절여진걸까..?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2022-08-19T00:10:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이런 DLC팔이에도 끄떡 없는 나",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "114922551",
+          "text": "뭐 좀만 하다보면 턴 넘어갈때 응답없음 응답없음 응답없음\n3070에 램 32기가를 달고도 사양을 타는거면 미친거고\n뭔가 오류가 있는거라고 해도 미친거지 게임 진행이 안되는데 하...\n빡쳐서 환불 걍 ㅃㅇ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 130,
+          "created_at": "2022-05-04T15:35:42+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭐 좀만 하다보면 턴 넘어갈때 응답없음",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "뭔가 오류가 있는거라고 해도 미친거지 게임 진행이 안되는데 하...",
+                  "start": 64,
+                  "end": 101
+                },
+                {
+                  "text": "3070에 램 32기가를 달고도 사양을 타는거면 미친거고",
+                  "start": 32,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112744881",
+          "text": "재밌습니다 ㅈㅇ말로",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2022-03-24T21:19:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "109180046",
+          "text": "최악입니다. 구매를 하고 게임을 실행을 못하고 있습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2022-01-31T22:45:00+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매를 하고 게임을 실행을 못하고 있습니다.",
+                  "start": 7,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "105905647",
+          "text": "왜 구매를 했는데 또 구매를 하라는거야",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 124,
+          "created_at": "2021-12-16T14:29:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왜 구매를 했는데 또 구매를 하라는거야",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "94812986",
+          "text": "초보는 뭐가뭔지  좀  어렵긴하네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2021-07-01T23:25:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "초보는 뭐가뭔지  좀  어렵긴하네요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "55582313",
+          "text": "사지말라는 게임을 사버렸습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2019-10-13T18:37:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "50534714",
+          "text": "맵 가리는거 다시 구름으로 해주면 안될까.......\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2019-05-08T09:14:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "맵 가리는거 다시 구름으로 해주면 안될까.......",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "43259508",
+          "text": "어려유ㅗ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2018-07-03T11:30:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려유ㅗ",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "40091820",
+          "text": "너무 어렵습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2018-02-15T12:31:55+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어렵습니다.",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "35634125",
+          "text": "헐... InGameEditor 나 World Builder 기능이 없다니...\n위 기능을 이용해서 게임을 즐기시는 분들은 구입을 하지 마십시요...\n나중에라도 위 기능이 포함된 다음에 게임을 구입을 하시는 것이...\n게임이 판매된지 1년이나 지났는데... 아직도 위 기능을 지원하지 않는다니...\n당연히 위 기능이 포함된 제품인줄 알고 구매했다가... 완전... 당황... ㅡㅡ;;;\n짬짬이 게임하는 사람인데... 위 기능이 없으면... 완전 노가다 게임... @@;;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2017-10-11T17:27:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "InGameEditor 나 World Builder 기능이 없다니...",
+                  "start": 5,
+                  "end": 44
+                },
+                {
+                  "text": "위 기능이 없으면...",
+                  "start": 233,
+                  "end": 245
+                },
+                {
+                  "text": "완전 노가다",
+                  "start": 246,
+                  "end": 252
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 판매된지 1년이나 지났는데...",
+                  "start": 122,
+                  "end": 143
+                },
+                {
+                  "text": "아직도 위 기능을 지원하지 않는다니...",
+                  "start": 144,
+                  "end": 166
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "32835791",
+          "text": "문명5 지금 8천원에 세일중이니까 그걸 사서 하세요\n전작과 다른점이 없네요 \n한판 하기도 전에 질려버리는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2017-06-27T09:11:17+09:00",
+          "helpful_votes": 30,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

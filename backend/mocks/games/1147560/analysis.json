@@ -1,0 +1,704 @@
+{
+  "app_id": 1147560,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2551,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1295,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1295,
+      "max_minutes_exclusive": 4764,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 4764,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2367,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 39,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 14,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "시원한 타격감과 손맛을 호평하는 의견이 많지만, 기본 키 세팅이나 일부 보스와 도적의 까다로운 공격 패턴에 불만을 느끼는 리뷰도 비슷하게 있어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#보스전"
+        ],
+        "negative": [
+          "#보스패턴",
+          "#키세팅"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2476,
+      "overall": {
+        "positive_count": 57,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 64,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 23,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 24,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 19,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 20,
+          "info_count": 2
+        }
+      ],
+      "summary": "다양한 스컬과 아이템, 각인을 조합해 나만의 빌드를 완성하는 재미가 뛰어나다는 평가가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#빌드조합",
+          "#머리교체"
+        ],
+        "negative": [
+          "#아이템운",
+          "#반복성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 3125,
+      "overall": {
+        "positive_count": 24,
+        "neutral_count": 1,
+        "negative_count": 22,
+        "evaluated_count": 47,
+        "info_count": 69
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 29
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 21,
+          "info_count": 17
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 14,
+          "info_count": 23
+        }
+      ],
+      "summary": "루키 모드 등 적당한 난이도로 성취감을 느낀다는 의견과 하드모드인 검은 거울의 높은 난이도가 불합리하다는 불만이 팽팽하게 갈려요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도",
+          "#루키모드"
+        ],
+        "negative": [
+          "#검은거울",
+          "#고난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3140,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 30,
+        "evaluated_count": 35,
+        "info_count": 11
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 11,
+          "evaluated_count": 13,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 13,
+          "info_count": 4
+        }
+      ],
+      "summary": "일부 운 요소를 즐기는 리뷰도 있지만, 원하는 스컬이나 아이템이 나오지 않는 지나친 운 의존도와 성능 격차를 아쉬워하는 의견이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#업그레이드",
+          "#스탯밸런스"
+        ],
+        "negative": [
+          "#아이템운",
+          "#성능격차"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3855,
+      "overall": {
+        "positive_count": 37,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 52,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 10,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 21,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 21,
+          "info_count": 0
+        }
+      ],
+      "summary": "다양한 스컬과 다회차 엔드 콘텐츠로 즐길 거리가 풍부하다는 평이 많지만, 엔딩 이후 할 거리가 부족하다는 지적도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#다회차플레이",
+          "#다양한스컬"
+        ],
+        "negative": [
+          "#엔드콘텐츠",
+          "#반복성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1446,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 23,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 1
+        }
+      ],
+      "summary": "저등급 스컬을 진화시키고 성장시키는 재미가 있다는 의견과 초반 반복 플레이 및 마석 노가다가 지루하다는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#스컬진화",
+          "#성장체감"
+        ],
+        "negative": [
+          "#마석노가다",
+          "#초반반복"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 8012,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2117,
+      "overall": {
+        "positive_count": 51,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 54,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 16,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 21,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 17,
+          "info_count": 1
+        }
+      ],
+      "summary": "마왕군 시점에서 용사들과 맞서는 색다른 설정과 탄탄한 서사, 결말을 호평하는 리뷰가 대다수예요.",
+      "tags": {
+        "positive": [
+          "#탄탄한서사",
+          "#마왕군시점"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2617,
+      "overall": {
+        "positive_count": 27,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 28,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "아기자기하고 개성 넘치는 2D 도트 그래픽과 화려한 스킬 이펙트, 매력적인 캐릭터 디자인에 대한 만족도가 매우 높아요.",
+      "tags": {
+        "positive": [
+          "#도트그래픽",
+          "#개성있는스컬"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2367,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 0,
+        "evaluated_count": 9,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "몰입감을 높이는 배경음악과 나레이션 성우 연기, 맛깔나는 타격음을 긍정적으로 평가한 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1354,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "적은 용량과 낮은 사양에서도 쾌적하게 돌아간다는 칭찬과 특정 구간 멈춤이나 사운드 오류 같은 버그를 겪었다는 불만이 반반으로 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#저사양최적화",
+          "#적은용량"
+        ],
+        "negative": [
+          "#진행불가버그",
+          "#사운드오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1380,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "튜토리얼 안내를 좋게 본 의견도 있으나, 시너지와 빌드 설명이 불친절하고 화려한 연출 탓에 전투 중 가시성이 떨어진다는 지적이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 10683,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 6329,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 16,
+        "evaluated_count": 18,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "초기 사후 지원을 반긴 일부 리뷰를 제외하면, 현재 추가 업데이트와 패치가 끊긴 점을 아쉬워하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#업데이트중단",
+          "#패치부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2491,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 34,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 1
+        }
+      ],
+      "summary": "정가와 할인가 모두 가격 대비 분량이 훌륭하고 DLC까지 구매할 가치가 있다는 가성비 호평이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#DLC추천"
+        ],
+        "negative": [
+          "#DLC아쉬움",
+          "#할인추천"
+        ]
+      }
+    }
+  ]
+}

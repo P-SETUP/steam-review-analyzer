@@ -1,0 +1,1747 @@
+{
+  "app_id": 1868140,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241954954",
+          "text": "시간을 생각하지 않고 계속 즐기게됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-11-26T21:07:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237771620",
+          "text": "16분 했는데 재미 없다 이게 뭔 겜인지 모르겠다 걍 노가다 게임이냐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-10-15T21:58:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 노가다",
+                  "start": 28,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237342325",
+          "text": "진짜 잘만든 게임. 고증은 아니지만...다이빙 취미로 하는 사람으로서 적극 추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-10-10T13:58:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237182989",
+          "text": "가볍게 킬링타임 용으로 좋을 것 같아요. 내 취향은 아님",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2026-10-08T14:25:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236234496",
+          "text": "진짜 좋은 게임. 너무 너무 잘만들었다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-09-26T21:55:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236015198",
+          "text": "유튜브 보고 찾아서 해봤는데 진짜 재밌어요 ㅎㅎ \n한국 최고의 게임이라고 말해도 과언이 아닙니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-09-24T17:05:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235007527",
+          "text": "낮에는 해저탐험 해야하고 저녁엔 장사해야하고 바쁘다 바빠\r\n그렇다고 해저탐험이 매력적으로 다가오진 않았음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2026-09-11T21:58:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바빠\r\n그렇다고 해저탐험이 매력적으로 다가오진 않았음",
+                  "start": 29,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234023474",
+          "text": "괜찮긴했는데 나름 제취향은아닌거같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-08-30T06:15:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229228481",
+          "text": "답답하고재미가없어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-06-30T19:11:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228868772",
+          "text": "인방으로도 플레이를 봤다 실제 플레이는 조금했다 하지만 최고의 게임라고 생각한다 처음 느낌에서 느낀다 아직 플레이 안한 뇌를 간직하고 싶다 정말 시간이 여유있을때 플레이하고싶다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-06-26T21:48:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228813365",
+          "text": "옛날에 이 계정으로 게임 샀었는데 잃어버린줄 알고 새로 만들어서 계정이 총 두 개임. 샀던 게임 또 사긴 아까워서 가족으로 설정해두고 다른 계정으로 게임했음. 딴 계정으로 정확히 [u] 26.9시간 [/u] 하고 리뷰 남기려니까 가족계정으론 리뷰 못 남긴대서 데더다 구매 계정(현 계정)으로 10분정도 하고 리뷰 남김. \n\n일단 물고기들 귀엽고 바다 풍경이 ㄹㅇ굿임. 물고기를 잡아서 초밥집을 운영하는 간단한 게임이지만 중간중간 여러 이벤트와 스토리가 있어서 지루하지 않음! 빨리 엔딩보고 여유롭게 초밥만 팔고싶어서 스토리 퀘스트부터 처리하려는데 '수왐' <-얘 말하는게 개빡쳐서 스토리 진행하기가 싫음... 그래서 일부러 해파리나 참치 이벤트 먼저 하고,,, 말 좀만 싸가지 있게 하면 좋겠는데 죽빵 마렵다. 그리고 스킵 안되는 되도않는 환경지킴? 존왓슨 이거 대체 왜 넣은건지 모르겠음...  동굴 임무 완수하고 피곤해서 끄고싶은데 바다속에선 저장이 불가능하니까 빨리 육지 올라가려해도 자꾸 존왓슨 나옴. 걍 내가 졌다고 치고 죽고싶은데 죽으면 강제로 재도전임ㅋㅋㅋ 빌런도 좀 개성이 있어야지 그냥 답정너로 지가 미사일 쏴놓고 바다속 바위 부서지니까 \"환경파괴!! 용서할 수 없다!!\"  이러는데 뭐 어떡하라는거임. 이거빼곤 다 만족스러운 힐링게임.\n\n-> 그냥 스토리+물고기사냥+초밥+간간이 VIP 이벤트 이렇게만 해도 게임 깔끔할 듯.\n-> 수왐 말하는 싸가지랑 스킵 안되는 쓸데없는 장면과 빌런 때문에 엔딩까지 갈 마음이 안든다. (시간 개 잡아먹음)\n돌고래를 도와주는건 좋아, 좋은데 도와줬으면 가면 되지 한바퀴 돌면서 감사를 표하는게 너무 긺. 심지어 그런 이벤트가 한 번이 아니라 초반 10일? 동안 세번인가 있음. \n스토리랑 연관되는 보스전은 들어가기전에 '입장하시겠습니까?'하고 떠서 시간 날 때 접속하면 되니 괜찮은데 존왓슨 이거는 뭐 갑자기 나오고;;;;; \n퀘스트 생기면 해야하는 성격이라 스토리는 최대한 진행해도 또 존왓슨 나올까봐 두렵다. 제발 존왓슨 그만나와.\n\n\n이 게임을 추천해야할지 말아야할지 모르겠음. 좀 시간 많고 힐링하고싶고 신경 긁는 대사 괜찮으면 추천.\n스토리에 정말 1도 관여하지 않는 장면들과 강제 이벤트들 생겨도 스킵 불가해서 빡칠만한 사람이면 비추천. 아 그래도 초반엔 괜찮음. 10시간? 정도하면 슬슬 스킵 불가에 빡치는거임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-06-26T04:17:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "물고기를 잡아서 초밥집을 운영하는 간단한 게임이지만 중간중간 여러 이벤트와 스토리가 있어서 지루하지 않음!",
+                  "start": 206,
+                  "end": 265
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "빨리 엔딩보고 여유롭게 초밥만 팔고싶어서 스토리 퀘스트부터 처리하려는데 '수왐' <-얘 말하는게 개빡쳐서 스토리 진행하기가 싫음...",
+                  "start": 266,
+                  "end": 340
+                },
+                {
+                  "text": "그래서 일부러 해파리나 참치 이벤트 먼저 하고,,, 말 좀만 싸가지 있게 하면 좋겠는데 죽빵 마렵다.",
+                  "start": 341,
+                  "end": 397
+                },
+                {
+                  "text": "빌런도 좀 개성이 있어야지 그냥 답정너로 지가 미사일 쏴놓고 바다속 바위 부서지니까 \"환경파괴!!",
+                  "start": 543,
+                  "end": 597
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일단 물고기들 귀엽고 바다 풍경이 ㄹㅇ굿임.",
+                  "start": 181,
+                  "end": 205
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "동굴 임무 완수하고 피곤해서 끄고싶은데 바다속에선 저장이 불가능하니까 빨리 육지 올라가려해도 자꾸 존왓슨 나옴.",
+                  "start": 446,
+                  "end": 508
+                },
+                {
+                  "text": "-> 수왐 말하는 싸가지랑 스킵 안되는 쓸데없는 장면과 빌런 때문에 엔딩까지 갈 마음이 안든다.",
+                  "start": 696,
+                  "end": 749
+                },
+                {
+                  "text": "스토리에 정말 1도 관여하지 않는 장면들과 강제 이벤트들 생겨도 스킵 불가해서 빡칠만한 사람이면 비추천.",
+                  "start": 1062,
+                  "end": 1120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228646936",
+          "text": "잘 만들었고 재밌다\n\n근데 왜 미소녀 다이버 스킨은 없냐고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-06-24T00:03:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228495919",
+          "text": "다 보지 않으면 모른다지만 벌써부터 난 이 게임에 대해서 주접을 100대는 떨 수 있을 것 같다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2026-06-21T23:33:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228381929",
+          "text": "해보는 중인데 재밌음 ㅋㅋ 좀 더 해봐야징",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-06-20T13:31:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224381658",
+          "text": "다른거 다좋은데 판정개븅신같네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2026-04-30T05:25:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다른거 다좋은데 판정개븅신같네",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221297174",
+          "text": "봄 할인도 하고 6월에 추가 DLC가 나온다길래 구입함.\r\n출시한지 좀 됐는데 추가로 나온다? 이것 하나만으로도 박수받을만 함.\r\n앞으로도 계속 나오길 바란다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-03-22T02:50:08+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "출시한지 좀 됐는데 추가로 나온다?",
+                  "start": 33,
+                  "end": 52
+                },
+                {
+                  "text": "이것 하나만으로도 박수받을만 함.",
+                  "start": 53,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218973143",
+          "text": "해나갈 일은 많아보이고 좋은데, 내 취향이 아니라서 아쉽..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-02-23T02:26:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "해나갈 일은 많아보이고 좋은데, 내 취향이 아니라서 아쉽..",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218049054",
+          "text": "이미 짜여져 있는 일직선상 스토리라인에 어거지로 따라가야 하는 느낌. 이런 느낌 싫어하는 사람이면 비추천임. 잠 와서 30분만에 환불,",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2026-02-11T11:54:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이미 짜여져 있는 일직선상 스토리라인에 어거지로 따라가야 하는 느낌.",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216612353",
+          "text": "위에서만 안 건들면 넥슨도 할 수 있다는 걸 보여준 증거.\n\n하지만 한정된 개발 자원 안에서 본인들의 노오오력을 더하기 보단 꼼수로 컨텐츠 수명을 늘리려 한 흔적이 불쾌하다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2026-01-23T23:41:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 한정된 개발 자원 안에서 본인들의 노오오력을 더하기 보단 꼼수로 컨텐츠 수명을 늘리려 한 흔적이 불쾌하다.",
+                  "start": 34,
+                  "end": 97
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213350375",
+          "text": "넥슨냄새가너무남 으",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2025-12-15T21:59:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "211319044",
+          "text": "어디서 본듯한 재미들을 한데 잘 버무린 비빔밥 같은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-11-28T11:35:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "209937926",
+          "text": "장사하자 먹고살자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2025-11-23T23:49:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205780847",
+          "text": "재밌다 근데 등장인물들이 미소녀였으면 갓겜이었을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2025-10-04T00:43:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌다 근데 등장인물들이 미소녀였으면 갓겜이었을듯",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198530084",
+          "text": "샌각보다 재미이따...★",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2025-06-30T16:16:20+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197441032",
+          "text": "Hmmm 그정도인가?.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2025-06-17T17:43:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193175088",
+          "text": "재밌네요 굿 민트로켓 파이팅",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2025-04-20T19:15:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192850678",
+          "text": "they sell time‑limited DLC repeatably!\n\n게임은 초반부부터 아주 흡입력이 있습니다. \n그러나 고질러dlc부터 시작해서 계속해서 판매기간 제한을 둔 dlc를 발매하고 있습니다.\n당장 플레이하기 싫어도, 지금 구매안하면 영영 플레이를 못하게 되니. 추가dlc를 당장 사게 만듭니다.\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2025-04-16T16:07:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그러나 고질러dlc부터 시작해서 계속해서 판매기간 제한을 둔 dlc를 발매하고 있습니다.",
+                  "start": 65,
+                  "end": 114
+                },
+                {
+                  "text": "추가dlc를 당장 사게 만듭니다.",
+                  "start": 154,
+                  "end": 172
+                },
+                {
+                  "text": "they sell time‑limited DLC repeatably!",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190261983",
+          "text": "개꿀잼 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2025-03-15T23:16:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188514019",
+          "text": "화면 이쁘고 귀여운데 진득하게는 못하겠음 시간때울때 좋은듯\n시스템 정비된 저장 가능한 플래시게임하는거같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2025-02-23T02:56:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화면 이쁘고 귀여운데 진득하게는 못하겠음",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187619423",
+          "text": "나도 몰래 미소짓는 GAME",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-02-10T18:19:10+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": 10080,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243466946",
+          "text": "바다 풍경 BGM 힐링임 난이도가 낮아서 도전 좋아하는 사람들은 좀 심심해할 수 있지만 겜초보에게는 추천함\n그리고 제작사가 유저 의견 잘 수렴하고 피드백도 부지런히 해주는 편이라 겜할 맛이 남",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46645,
+          "created_at": "2026-12-10T18:15:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "난이도가 낮아서 도전 좋아하는 사람들은 좀 심심해할 수 있지만 겜초보에게는 추천함",
+                  "start": 14,
+                  "end": 59
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바다 풍경 BGM 힐링임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바다 풍경 BGM 힐링임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그리고 제작사가 유저 의견 잘 수렴하고 피드백도 부지런히 해주는 편이라 겜할 맛이 남",
+                  "start": 60,
+                  "end": 107
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241902083",
+          "text": "업데이트랑 패치 자주 하면서 퀄리티도 좋고 재미있는 게임. 미니게임이 너무 잡다한 것만 빼면 완벽한데 말이지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14881,
+          "created_at": "2026-11-26T14:54:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "미니게임이 너무 잡다한 것만 빼면 완벽한데 말이지",
+                  "start": 33,
+                  "end": 60
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "업데이트랑 패치 자주 하면서 퀄리티도 좋고 재미있는 게임.",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241718984",
+          "text": "이제야 평가를 쓰는 것도 웃기지만....\n\n게임 잘 만들어서 잘 즐겼습니다. 바다 속에서 벌어지는 해양 생물들과의 사투\n올라가서는 여러 사람과 만나고 식사를 만들고 운영을 하고.\n\n기본은 그런데 조금 아쉬웠던 건 식당 운영이 좀 더 타이쿤 게임 류 느낌이 나길 바랬다 정도네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35136,
+          "created_at": "2026-11-25T23:17:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "기본은 그런데 조금 아쉬웠던 건 식당 운영이 좀 더 타이쿤 게임 류 느낌이 나길 바랬다",
+                  "start": 101,
+                  "end": 149
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "바다 속에서 벌어지는 해양 생물들과의 사투",
+                  "start": 43,
+                  "end": 66
+                },
+                {
+                  "text": "올라가서는 여러 사람과 만나고 식사를 만들고 운영을 하고.",
+                  "start": 67,
+                  "end": 99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241075325",
+          "text": "환상적인 해양 대 탐험!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13312,
+          "created_at": "2026-11-24T10:14:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "환상적인 해양 대 탐험!",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240150980",
+          "text": "첨에는 나를 노예 부리듯이 몰아치는 부탁과 요구에 정신이 혼미하지만 꾹 참고 하다보면 매일매일 일 거리가 필요한 한국인들에게 늘 할 것을 제공해주는 재밌는 겜. 스타듀밸리 재밌게 했으면 얘도 잼있을 듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10296,
+          "created_at": "2026-11-14T11:59:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾹 참고 하다보면 매일매일 일 거리가 필요한 한국인들에게 늘 할 것을 제공해주는 재밌는 겜.",
+                  "start": 38,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238398018",
+          "text": "재미있어요 여름에 하면 눈이 시원해지는것같아여",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24018,
+          "created_at": "2026-10-24T03:53:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여름에 하면 눈이 시원해지는것같아여",
+                  "start": 6,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236938597",
+          "text": "톱상어 못생긴 게 너무 자주 나옴 다 재밌어요ㅎㅎ 굿",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11208,
+          "created_at": "2026-10-05T12:09:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "톱상어 못생긴 게 너무 자주 나옴 다 재밌어요ㅎㅎ 굿",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236740813",
+          "text": "파밍, 타이쿤 게임을 좋아하는 나로서는 정말 재밌게 플레이 했습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16891,
+          "created_at": "2026-10-03T09:22:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234278506",
+          "text": "간만에 집중해서 재밌게 했습니다 :-)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11651,
+          "created_at": "2026-09-02T11:45:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233416828",
+          "text": "200시간 넘게 즐겨봄/ 매우만족 / \n블루홀 쪽 음식이나 업적부분 모두다깨서..할게없음...정글쪽은 바다들어갔을때 재료 뭐뭐필요한지 안내하는 내용이 좀 부족함 그래서 메모장에 적어서 그것만 잡아서 음식최고렙찍으려고했음 \n\n저는 정말 할게 많다고생각했는데 200시간넘게 해보니까.,.더있었음 좋겠어용 ㅠㅠ 아쉬워..이게임을 처음하던 그 때로 돌아가고싶음... 너무재밋어용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15383,
+          "created_at": "2026-08-22T20:32:26+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "블루홀 쪽 음식이나 업적부분 모두다깨서..할게없음...정글쪽은 바다들어갔을때 재료 뭐뭐필요한지 안내하는 내용이 좀 부족함 그래서 메모장에 적어서",
+                  "start": 22,
+                  "end": 102
+                },
+                {
+                  "text": "저는 정말 할게 많다고생각했는데 200시간넘게 해보니까.,.더있었음",
+                  "start": 125,
+                  "end": 162
+                },
+                {
+                  "text": "좋겠어용 ㅠㅠ",
+                  "start": 163,
+                  "end": 170
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "블루홀 쪽 음식이나 업적부분 모두다깨서..할게없음...정글쪽은 바다들어갔을때 재료 뭐뭐필요한지 안내하는 내용이 좀 부족함 그래서 메모장에 적어서",
+                  "start": 22,
+                  "end": 102
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233114428",
+          "text": "노가다를 사랑하는 사람으로서 모두100퍼 만들어서 행복합니다 꼭 노가다해서 요리 만렙찍어보세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12547,
+          "created_at": "2026-08-18T19:51:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노가다를 사랑하는 사람으로서 모두100퍼 만들어서 행복합니다",
+                  "start": 0,
+                  "end": 33
+                },
+                {
+                  "text": "꼭 노가다해서 요리 만렙찍어보세요",
+                  "start": 34,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230698064",
+          "text": "으앙 너무 재밌어요 명작임 진자루",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10498,
+          "created_at": "2026-07-18T03:08:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229819762",
+          "text": "힐링(브금너무 좋아요)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11793,
+          "created_at": "2026-07-07T12:21:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "힐링(브금너무 좋아요)",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229240567",
+          "text": "너무 재밌어요 진짜 구라없이 진심으로 너무 재밌는데 식당운영시간이 너무 짧은거같아요 솔직히 너무 길어져도 루즈해져서 문제가 생길수도 있긴한데 제가 느끼기로는 데이브가 서빙하고 이동하는 속도에 비해 식당 운영시간도 너무 짧고 템포가 치나치게 빠른것같아요 그리고 보스 식재료가 1회용인게 살작 아쉬울때가 있어요 솔직히 보스 재출몰하는 이벤트가 생기면 좋은것 같습니다 그래도 데이브 더 다이버라는 이 게임만의 가진 개성,연출,게임성은 너무 재밌어요 앞으로 더욱 많은 DLC가 출시되서 즐기고싶은 게임입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12759,
+          "created_at": "2026-06-30T22:27:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 구라없이 진심으로 너무 재밌는데 식당운영시간이 너무 짧은거같아요",
+                  "start": 8,
+                  "end": 46
+                },
+                {
+                  "text": "솔직히 너무 길어져도 루즈해져서 문제가 생길수도 있긴한데 제가 느끼기로는 데이브가 서빙하고 이동하는 속도에 비해 식당 운영시간도 너무 짧고 템포가 치나치게 빠른것같아요",
+                  "start": 47,
+                  "end": 140
+                },
+                {
+                  "text": "그리고 보스 식재료가 1회용인게 살작 아쉬울때가 있어요",
+                  "start": 141,
+                  "end": 171
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래도 데이브 더 다이버라는 이 게임만의 가진 개성,연출,게임성은 너무 재밌어요",
+                  "start": 203,
+                  "end": 247
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228697831",
+          "text": "이 가격에 이런 혜자 볼륨이라니 감사할 따름",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12321,
+          "created_at": "2026-06-24T16:57:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 가격에 이런 혜자 볼륨이라니 감사할 따름",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 가격에 이런 혜자 볼륨이라니 감사할 따름",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228464397",
+          "text": "가격이 아깝지 않게, 재밌게 했던 게임. dlc 계속 추가되도, 계속 구매의사 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10175,
+          "created_at": "2026-06-21T13:51:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가격이 아깝지 않게, 재밌게 했던 게임.",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228354451",
+          "text": "나 이제 작살 개잘쏜다 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11090,
+          "created_at": "2026-06-20T04:26:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228305075",
+          "text": "분명 다이브 게임인데 어인족 마을에서 발라트로만 하고있는 나를 발견했다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14615,
+          "created_at": "2026-06-19T13:24:12+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228238631",
+          "text": "실행이 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11222,
+          "created_at": "2026-06-18T17:21:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "실행이 안됨",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227783136",
+          "text": "이제 곧 인생의 절반을 맞이할 너에게 나에게 막연한 이런 버킷리스트 하나는 있어야하지 않겠니?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12903,
+          "created_at": "2026-06-12T20:56:39+09:00",
+          "helpful_votes": 26,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226370754",
+          "text": "진짜 개 지립니다. 후반부에 에피소드 전부 클리어 하면 좀 지루한 감도 있는데 이건 뭐 여느 게임이나 같으니 이건 그러려니 하고 무엇보다 도트로 이렇게 정성스럽게 찍어낸 그래픽이 쩔고 다양한 콜라보 DLC! 오시한 손맛! 슈퍼 울트라 초초 강추임!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24527,
+          "created_at": "2026-05-25T16:57:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오시한 손맛!",
+                  "start": 116,
+                  "end": 123
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이건 뭐 여느 게임이나 같으니 이건 그러려니 하고 무엇보다 도트로 이렇게 정성스럽게 찍어낸 그래픽이 쩔고 다양한 콜라보 DLC!",
+                  "start": 44,
+                  "end": 115
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이건 뭐 여느 게임이나 같으니 이건 그러려니 하고 무엇보다 도트로 이렇게 정성스럽게 찍어낸 그래픽이 쩔고 다양한 콜라보 DLC!",
+                  "start": 44,
+                  "end": 115
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225906620",
+          "text": "바다에 입수하기만 해도 힐링됨.\n빙하바다 빼고, 어두컴컴한 심해보다 빙하쪽이 더 무섭게 느껴지더라.\n빨리 정글도 나왔으면... 사랑해요 데더다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11037,
+          "created_at": "2026-05-19T19:02:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바다에 입수하기만 해도 힐링됨.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225699551",
+          "text": "자발적 노예가 되어 초밥집을 운영하는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13341,
+          "created_at": "2026-05-17T05:47:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220620547",
+          "text": "넥슨에서 이런류 게임 많이만들었으면 좋겠어여!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11317,
+          "created_at": "2026-03-14T12:57:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215177697",
+          "text": "아 괜히 샀네 취향 ㅈㄴ 안맞음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 87119,
+          "created_at": "2026-01-05T08:51:55+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203148303",
+          "text": "저에겐 인생 게임 입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22860,
+          "created_at": "2025-08-30T09:49:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200497724",
+          "text": "올도전과제 : 쉬움\n모든 직원 20렙: 할만함.\n모든 무기 풀강: 살짝 빡셈.\n모든 요리 풀업: 다른거 다 합친 거 보다 빡셈.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14325,
+          "created_at": "2025-07-24T16:12:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "올도전과제 : 쉬움\n모든 직원 20렙: 할만함.",
+                  "start": 0,
+                  "end": 26
+                },
+                {
+                  "text": "모든 무기 풀강: 살짝 빡셈.",
+                  "start": 27,
+                  "end": 43
+                },
+                {
+                  "text": "모든 요리 풀업: 다른거 다 합친 거 보다 빡셈.",
+                  "start": 44,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198270236",
+          "text": "내 인생 최고의 갓겜!!!\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19488,
+          "created_at": "2025-06-27T22:14:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192427188",
+          "text": "할때마다 초밥 먹고싶어지는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17421,
+          "created_at": "2025-04-10T21:55:59+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183764392",
+          "text": "짧긴 한데 양작임 모바일 사양이랄까",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12565,
+          "created_at": "2024-12-27T00:51:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "짧긴 한데 양작임",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "모바일 사양이랄까",
+                  "start": 10,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 18,
+      "years_used": 5,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "progression",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "237182989",
+          "text": "가볍게 킬링타임 용으로 좋을 것 같아요. 내 취향은 아님",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2026-10-08T14:25:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234023474",
+          "text": "괜찮긴했는데 나름 제취향은아닌거같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-08-30T06:15:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229228481",
+          "text": "답답하고재미가없어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-06-30T19:11:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "182021136",
+          "text": "처음했을땐 노가다가 심하고 좀 불편하다 생각해서 환불했지만\n넥슨에서 이만한 수작을 냈다는게 대단하다싶고 \n다른사람들이 하는걸 보니 처음이랑 많이 달라진것같아 추천줄만해보인다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2024-12-06T17:48:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다른사람들이 하는걸 보니 처음이랑 많이 달라진것같아 추천줄만해보인다.",
+                  "start": 59,
+                  "end": 97
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다른사람들이 하는걸 보니 처음이랑 많이 달라진것같아 추천줄만해보인다.",
+                  "start": 59,
+                  "end": 97
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169540654",
+          "text": "노가다를 안 좋아해서 환불을 했지만 게임은 정말 잘 만들었더군요.\n바다 탐험, 스시 가게 운영이 주된 게임성인 것 같습니다.\n취향에 안 맞아 환불했지만 긍정을 줬습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-07-11T06:41:30+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "바다 탐험, 스시 가게 운영이 주된 게임성인 것 같습니다.",
+                  "start": 37,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노가다를 안 좋아해서 환불을 했지만 게임은 정말 잘 만들었더군요.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168970530",
+          "text": "? 우ㅐ구매하라뜨지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2024-07-04T22:08:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161689153",
+          "text": "평대로 좋다. 하지만 할 게임이 많은 나로선 구지?\n나중에 다시 오기로...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2024-03-29T09:33:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160579789",
+          "text": "민트로켓 존나 잘만드네!  이제 낙원도 존나 잘만들 차례다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2024-03-15T21:15:26+09:00",
+          "helpful_votes": 8,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "155047051",
+          "text": "음... 맛있네요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2024-01-02T18:57:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "146219900",
+          "text": "아...그떄 왜 환불했지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2023-09-13T21:25:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "144222133",
+          "text": "알바새기들인가 드럽게 재미없는 이걸 잼있다고 참나\n한시간하고 환불",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2023-08-15T10:04:32+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "141956687",
+          "text": "이게 진짜 재밌다고?..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2023-07-13T11:41:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "141604485",
+          "text": "굉장히 힐링되네요 추천!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2023-07-08T23:32:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "138382624",
+          "text": "재미있습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126,
+          "created_at": "2023-05-16T23:42:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "130779383",
+          "text": "그렇게 재밌진 않음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 148,
+          "created_at": "2023-01-14T04:26:12+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "127328148",
+          "text": "내 기준에 압긍할 게임정도는 아님.\n만원 이하면 딱 적당하다고 봅니다.\n고기잡고 장사하고 그냥 그거 반복에 약간의 미니게임 들어가있는 수준인데\n그 반복이 재미가 있다..? 글쎄 재미는 있지만 어릴때부터 게임해오던 사람한테는 하다보면 좀 현타옴\n거의 모든게임에 새로움을 못느끼는 나같은 사람한테는 비추",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2022-11-28T11:49:35+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고기잡고 장사하고 그냥 그거 반복에 약간의 미니게임 들어가있는 수준인데",
+                  "start": 40,
+                  "end": 79
+                },
+                {
+                  "text": "글쎄 재미는 있지만 어릴때부터 게임해오던 사람한테는 하다보면 좀 현타옴",
+                  "start": 96,
+                  "end": 135
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "만원 이하면 딱 적당하다고 봅니다.",
+                  "start": 20,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "126255296",
+          "text": "참신하면서도 넥슨의 미래를 책임질 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2022-11-23T18:18:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124708956",
+          "text": "압긍이 모두를 만족시키는 것은 아니더라..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2022-10-31T18:19:55+09:00",
+          "helpful_votes": 10,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

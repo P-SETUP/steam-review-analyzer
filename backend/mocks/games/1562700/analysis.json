@@ -1,0 +1,678 @@
+{
+  "app_id": 1562700,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 698,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 603,
+      "review_count": 198
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 603,
+      "max_minutes_exclusive": 833,
+      "review_count": 202
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 833,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 757,
+      "overall": {
+        "positive_count": 71,
+        "neutral_count": 8,
+        "negative_count": 8,
+        "evaluated_count": 87,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 17,
+          "neutral_count": 3,
+          "negative_count": 3,
+          "evaluated_count": 23,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 25,
+          "neutral_count": 4,
+          "negative_count": 4,
+          "evaluated_count": 33,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 29,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 31,
+          "info_count": 2
+        }
+      ],
+      "summary": "사슬팔을 활용한 빠르고 시원한 로프 액션과 찰진 타격감, 조작 손맛을 호평하는 리뷰가 많지만, 물리 판정의 일관성 부족이나 패드 조작감, 일부 피로한 구간을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#사슬액션",
+          "#속도감"
+        ],
+        "negative": [
+          "#조작피로도",
+          "#패드조작감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 584,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 761,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 32,
+        "info_count": 33
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 8
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 12,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 13,
+          "info_count": 15
+        }
+      ],
+      "summary": "단계별 난이도 선택 배려와 보스 및 도전과제를 깰 때의 성취감을 좋게 평가하는 리뷰와, 특정 구간과 보스전에서 난이도가 급격히 올라 어렵다는 리뷰가 함께 있어요.",
+      "tags": {
+        "positive": [
+          "#난이도선택",
+          "#보스성취감"
+        ],
+        "negative": [
+          "#구간난이도편차",
+          "#보스난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 713,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 19,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 4
+        }
+      ],
+      "summary": "완성도 높은 무료 외전 DLC '귀신 씌인 날'과 스피드런 모드의 재미를 긍정적으로 보는 리뷰가 있는 반면, 후반부 분량 늘리기와 반복되는 퍼즐·전투 구간을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#무료DLC",
+          "#스피드런"
+        ],
+        "negative": [
+          "#분량늘리기",
+          "#반복구간"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 602,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "불필요한 수집 요소나 노가다 없이 빠르고 시원하게 진행되는 템포를 좋게 본 리뷰가 있는 반면, 후반부 내러티브와 액션의 템포 불균형을 지적하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 637,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 15,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "길찾기 혼선과 기믹 재탕, 반복적인 후반부 스테이지 및 공장 구역 레벨 디자인의 피로감을 아쉬워하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#레벨디자인"
+        ],
+        "negative": [
+          "#반복맵구성",
+          "#길찾기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 701,
+      "overall": {
+        "positive_count": 236,
+        "neutral_count": 3,
+        "negative_count": 7,
+        "evaluated_count": 246,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 82,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 86,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 74,
+          "neutral_count": 3,
+          "negative_count": 2,
+          "evaluated_count": 79,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 80,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 81,
+          "info_count": 0
+        }
+      ],
+      "summary": "탄탄한 빌드업과 떡밥 회수, 반전으로 깊은 여운과 눈물을 자아내는 감동적인 서사와 매력적인 캐릭터를 극찬하는 리뷰가 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#감동서사",
+          "#떡밥회수"
+        ],
+        "negative": [
+          "#신파전개",
+          "#대사연출"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 660,
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 41,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 15,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "조선 사이버펑크 세계관을 정교하고 섬세하게 구현한 고품질 도트 그래픽과 연출을 호평하는 리뷰가 많지만, 엔딩 컷신 일러스트나 히트박스 시인성을 아쉬워하는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#도트그래픽",
+          "#조선사이버펑크"
+        ],
+        "negative": [
+          "#엔딩일러스트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 778,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 25,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "사이버펑크 조선 분위기와 절묘하게 어우러지는 고품질 BGM과 깊은 여운을 남기는 엔딩 OST, 사슬팔 효과음을 극찬하는 리뷰가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#엔딩OST",
+          "#배경음악"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2783,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양 PC에서도 원활하게 구동되는 점을 좋게 본 리뷰와 DLC의 공격 연계 캔슬 및 대사 출력 버그를 언급한 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 575,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "미니맵 부재, 먼 세이브 포인트 배치, 빠른 자동 대사 속도, 길 열림 안내 부족 등 편의성 디테일이 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 498,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 692,
+      "overall": {
+        "positive_count": 45,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 47,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 22,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 23,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 12,
+          "info_count": 1
+        }
+      ],
+      "summary": "정가 대비 압도적인 게임 완성도와 무료로 제공되는 외전 DLC 덕분에 가성비가 매우 뛰어나다는 호평이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#무료DLC",
+          "#뛰어난가성비"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

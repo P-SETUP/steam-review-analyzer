@@ -1,0 +1,154 @@
+{
+  "app_id": 1868140,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "데이브 더 다이버",
+  "name_en": "DAVE THE DIVER",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
+  "genres": [
+    "어드벤처",
+    "캐주얼",
+    "RPG",
+    "시뮬레이션"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 24000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 64 bit / Intel Core i3 Dual Core / 8 GB RAM / NVIDIA Geforce GTS 450 / AMD Radeon HD 5570 / 10 GB 사용 가능 공간",
+    "recommended": "Windows 10 64 bit / Intel Core i5 (Hexa Core) / i7 (Quad Core) / 16 GB RAM / NVIDIA GTX 1060 3GB / AMD RX 480 / 10 GB 사용 가능 공간"
+  },
+  "headline": "신비한 블루홀에서 낮에는 물고기를 사냥하고 밤에는 초밥집을 운영하는 해양 어드벤처 게임",
+  "description": "신비로운 블루홀 바닷속을 탐험하며 위협적인 해양 생물을 피해 싱싱한 식재료를 얻어요. 밤에는 직접 잡은 재료로 특별한 초밥을 만들어 판매하고, 모은 자금으로 장비를 강화해 더 깊은 바다와 미지의 거대 생물에 도전해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1235,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-14T17:34:26+09:00",
+    "newest_review_at": "2026-12-13T05:11:19+09:00",
+    "collected_at": "2026-12-14T16:48:54+09:00"
+  },
+  "reference_update": {
+    "date": "2024-10-24T16:06:37+09:00",
+    "title": "Dave & Friends – Collaboration Update",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 12144,
+      "negative_count": 390,
+      "total_count": 12534,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 161707,
+      "negative_count": 5941,
+      "total_count": 167648,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "price",
+      "positive_count": 37,
+      "evaluated_count": 39,
+      "playtime_median_minutes": 2523,
+      "summary": "가격 대비 콘텐츠 분량과 퀄리티가 뛰어나 정가나 할인 시 모두 구매할 가치가 충분하다는 호평이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "230189782",
+        "text": "내가 죽기 전에 현질요소 없는 넥슨겜을 보게 될 줄이야\n\n낮에는 바다에 들어가 물고기를 잡고 밤에는 잡은 물고기로 초밥집을 운영하는 단순한 힐링 인디게임 감성이지만 중간중간 나오는 도트그래픽 모션, 미니게임, 보스전, 컷씬, 퀘스트 구성의 디테일에서는 대기업의 짬바가 살짝 느껴진다\n\n코믹한 연출이나 중반부 진입하는 인어마을의 포커형식 미니게임은 꽤나 재밌지만 퀘스트나 수집요소는 넥슨 특유의 반복 노가다 감성도 첨가돼있다, 뇌빼고 물고기잡고 초밥팔고 설렁설렁 하기엔 괜찮다",
+        "evidence": [
+          {
+            "text": "내가 죽기 전에 현질요소 없는 넥슨겜을 보게 될 줄이야",
+            "start": 0,
+            "end": 30
+          }
+        ],
+        "playtime_at_review_minutes": 2754,
+        "helpful_votes": 8
+      }
+    },
+    {
+      "aspect_id": "art",
+      "positive_count": 56,
+      "evaluated_count": 65,
+      "playtime_median_minutes": 2483,
+      "summary": "아기자기한 도트 그래픽과 유쾌한 컷씬 연출이 뛰어나다는 호평이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "230189782",
+        "text": "내가 죽기 전에 현질요소 없는 넥슨겜을 보게 될 줄이야\n\n낮에는 바다에 들어가 물고기를 잡고 밤에는 잡은 물고기로 초밥집을 운영하는 단순한 힐링 인디게임 감성이지만 중간중간 나오는 도트그래픽 모션, 미니게임, 보스전, 컷씬, 퀘스트 구성의 디테일에서는 대기업의 짬바가 살짝 느껴진다\n\n코믹한 연출이나 중반부 진입하는 인어마을의 포커형식 미니게임은 꽤나 재밌지만 퀘스트나 수집요소는 넥슨 특유의 반복 노가다 감성도 첨가돼있다, 뇌빼고 물고기잡고 초밥팔고 설렁설렁 하기엔 괜찮다",
+        "evidence": [
+          {
+            "text": "중간중간 나오는 도트그래픽 모션, 미니게임, 보스전, 컷씬,",
+            "start": 92,
+            "end": 125
+          },
+          {
+            "text": "퀘스트 구성의 디테일에서는 대기업의 짬바가 살짝 느껴진다",
+            "start": 126,
+            "end": 157
+          }
+        ],
+        "playtime_at_review_minutes": 2754,
+        "helpful_votes": 8
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 27,
+      "evaluated_count": 38,
+      "playtime_median_minutes": 2032,
+      "summary": "낮에는 해양 탐사를 하고 밤에는 초밥집을 운영하는 루프가 중독성 있다는 호평이 많지만, 짧은 영업시간과 강제 미니게임 등이 아쉽다는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "216377766",
+        "text": "다이브하고 초밥집 운영하는 게 뇌 비우고 즐기기 좋음. 잔잔하면서도 스릴 있고 모든 면에서 상반되는 점들이 들어가 있다.",
+        "evidence": [
+          {
+            "text": "다이브하고 초밥집 운영하는 게 뇌 비우고 즐기기 좋음.",
+            "start": 0,
+            "end": 30
+          }
+        ],
+        "playtime_at_review_minutes": 393,
+        "helpful_votes": 3
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "control_combat",
+      "negative_count": 23,
+      "evaluated_count": 38,
+      "playtime_median_minutes": 1422,
+      "summary": "간편한 조작과 물고기를 잡는 손맛이 좋다는 의견도 있지만, 느린 이동 속도와 불합리한 보스전 판정이 답답하다는 불만이 조금 더 많아요.",
+      "representative_review": {
+        "review_id": "217153313",
+        "text": "기본적인 타이쿤의 짜임새를 갖춰서 평균적인 재미는 보장하지만 딱 그 정도\n명작게임이 가져야 할 그 어떤 깊은 철학이나 아이덴티티같은 그 이상은 없었음\n\n-스토리, 등장인물 설정등이 다소 올드함\n-전체적으로 아재감성+씹덕+왜색이 짙음\n-어인섬 스토리가 진지하게 너무 재미없음\n-uiux가 미흡함 너무 크거나 작거나 인터페이스가 일관성이 없어 짜증남\n-자유도를 침범하고 강제적으로 진행을 하게끔 함\n-자잘한 미니게임 수준이 너무 유치함 옛날 모바일로 타이쿤 하던 시절엔 조작이 한정돼있으니 그 시절엔 심플하게 만들수밖에 없었다지만 요즘 시대엔 너무 구식임\n-경영요소 거의 전무함 타이쿤 게임 특유의 성장 체감/전략요소가 없어서 패턴이 단조로움 \n-스킵 안되는 컷씬들, 농장과 어장 속 이동속도등 편의성 X\n-마치 그린워싱같은 에피소드들.. 환경에 관심 존나 없어보이는데 표면적으로만 대강 건드린듯한 어설픔\n-보스전 같은 것도 특정 공략법이 있다거나 파훼하는 손맛 내가 성장한걸 느끼면서 스테이지 깨가는 쾌감이 중요한데 대부분 1차원적이고 엣날 플래시게임처럼 졸라맨 피하기 똥 피하기 이런 수준이라서 짜증만 남\n\n호평일색이길래 너무 기대했던 탓인지 생각보다 아쉬웠음\n초반에는 정말 몰입하고 재밌었으나 갈수록\n타이쿤류의 단조로움을 덜어내려고 여러가지 요소를 가미했지만 모든 요소가 어중간해서 금방 루즈해진다\n다이브에 특화하던가 경영에 특화하던가 뭔가뭔가 다 애매하게 건드려놓음\n스토리 자체도 20년 전 모바일로 하던 타이쿤류 클리셰를 그대로 답습함\n배 나온 주인공이랑 더프는 누굴위한 캐디일까 개발진 자화상일까\n딱히 정이 가는 캐릭터들이 없음\n넥슨의 역작이라는 평가가 있는데 나는 오히려 이래서 발전을 못하는구나 하는 한계가 느껴졌음\n왜 국내게임시장이 죽어가는지 알겠음 게임사는 절대 모르겠지만ㅋㅋㅋㅋ..\n타이쿤 매니아로써 좋은 평가를 주기는 어려웠던 게임\n\n정작 게임보다 콜라보로 내놓은 발라트로 미니게임이 더 재밌어서 돈주고 플레이 하고있음",
+        "evidence": [
+          {
+            "text": "-보스전 같은 것도 특정 공략법이 있다거나 파훼하는 손맛 내가 성장한걸 느끼면서",
+            "start": 449,
+            "end": 493
+          },
+          {
+            "text": "스테이지 깨가는 쾌감이 중요한데 대부분 1차원적이고 엣날 플래시게임처럼 졸라맨 피하기 똥 피하기 이런 수준이라서 짜증만 남",
+            "start": 494,
+            "end": 562
+          }
+        ],
+        "playtime_at_review_minutes": 6557,
+        "helpful_votes": 8
+      }
+    }
+  ]
+}

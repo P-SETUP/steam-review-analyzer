@@ -1,0 +1,684 @@
+{
+  "app_id": 489830,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 8178,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 4199,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 4199,
+      "max_minutes_exclusive": 16229,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 16229,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 6266,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 2,
+        "negative_count": 22,
+        "evaluated_count": 27,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "용과의 전투나 은신 활 플레이를 좋게 본 의견도 있지만, 전반적으로 전투 모션이 어색하고 공방이 단조로우며 타격감이 부족하다는 아쉬움이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#전투모션",
+          "#타격감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 8657,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 12,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "높은 자유도를 바탕으로 원하는 직업을 육성하고 선택에 따라 달라지는 컨셉 플레이를 즐기는 재미가 뛰어나지만, 강제되는 퀘스트나 불합리한 NPC 처벌 시스템에 대한 불만도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#높은자유도",
+          "#컨셉플레이"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 6266,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 11782,
+      "overall": {
+        "positive_count": 38,
+        "neutral_count": 2,
+        "negative_count": 7,
+        "evaluated_count": 47,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 21,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 메인·사이드 퀘스트와 수많은 모드를 통한 무궁무진한 즐길 거리가 큰 호평을 받지만, 순정 상태의 분량이 부족하거나 서브 퀘스트가 빈약하다는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#모드확장성",
+          "#방대한볼륨"
+        ],
+        "negative": [
+          "#순정콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 4003,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "약자에서 시작해 장비를 맞추고 능력을 개방하며 드래곤을 토벌하는 성장 과정을 좋게 본 리뷰가 있는 반면, 후반부의 단조로움과 노가다 요소를 지적하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 7167,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 27,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "광활하고 생동감 넘치는 중세 판타지 오픈월드를 자유롭게 여행하며 던전과 유적을 탐험하는 몰입감이 압도적인 호평을 받아요.",
+      "tags": {
+        "positive": [
+          "#오픈월드탐험",
+          "#판타지분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 7167,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 2,
+        "negative_count": 2,
+        "evaluated_count": 25,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 2,
+          "negative_count": 0,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "흥미로운 메인 서사와 방대한 세계관 설정, 종족과 상황에 따라 달라지는 입체적인 NPC 대사가 높은 몰입감을 준다는 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#방대한세계관",
+          "#입체적NPC"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3876,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 27,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "오로라와 밤하늘, 갑옷의 디테일한 풍경을 호평하는 의견도 있으나, 출시된 지 오래되어 투박한 그래픽과 캐릭터 외형, 어색한 모션이 아쉽다는 평이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#배경풍경"
+        ],
+        "negative": [
+          "#구식그래픽",
+          "#캐릭터외형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 6246,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "지역과 드래곤 전투에 어울리는 웅장한 배경음악과 풀더빙이 게임의 몰입감을 높여 준다는 긍정적인 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 7947,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 55,
+        "evaluated_count": 61,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 23,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 15,
+          "evaluated_count": 17,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 19,
+          "info_count": 1
+        }
+      ],
+      "summary": "저사양 PC에서도 무난히 구동되는 호환성을 좋게 본 의견이 일부 있으나, 잦은 튕김 현상과 진행이 막히는 퀘스트 버그, 모드 충돌 문제가 매우 심각하다는 불만이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#최적화호환성"
+        ],
+        "negative": [
+          "#잦은튕김",
+          "#퀘스트버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2859,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 31,
+        "evaluated_count": 36,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 22,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 2
+        }
+      ],
+      "summary": "직관적인 맵 마커 디자인과 유저 한글 패치 덕분에 쾌적했다는 의견도 있지만, 공식 한국어 미지원으로 인해 번거롭게 모드를 설치해야 하고 구식 UI와 시스템이 불친절하다는 비판이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#유저한글패치"
+        ],
+        "negative": [
+          "#한국어미지원",
+          "#불편한UI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 13472,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 80,
+        "evaluated_count": 82,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 25,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 22,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 34,
+          "evaluated_count": 35,
+          "info_count": 0
+        }
+      ],
+      "summary": "무료 모딩 툴 공개를 긍정적으로 본 의견도 있으나, 잦은 업데이트로 기존 유저 모드를 망가뜨리고 한국어 지원 외면 및 지역락, 반복적인 에디션 재출시를 이어가는 운영에 대한 비판이 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#모드파괴업데이트",
+          "#한국홀대"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 3429,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "할인 기간에 구매하면 충분히 돈값을 한다는 의견도 있지만, 오래된 게임의 정가가 비싸고 애드온 추가 판매 및 유료 모드 정책에 반감을 표하는 리뷰가 더 많아요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#비싼정가",
+          "#유료모드판매"
+        ]
+      }
+    }
+  ]
+}

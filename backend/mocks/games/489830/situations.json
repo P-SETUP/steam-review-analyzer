@@ -1,0 +1,1825 @@
+{
+  "app_id": 489830,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243184317",
+          "text": "선택받은 자가 용들의 머리를 깨뜨림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2026-12-06T18:15:26+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238789371",
+          "text": "괜히 지금까지 울궈먹는게 아닌듯한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-10-29T11:58:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232244982",
+          "text": "토드 개새끼가 돈독이 너무 올랐네요 지금 이게 게임이 맞나 싶어요 모드 깔러 갈게요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2026-08-07T14:17:39+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "토드 개새끼가 돈독이 너무 올랐네요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226945986",
+          "text": "사람같이 생겼고 사람 말 하는 대부분의 것을 함부로 때리지 말 것\n\n빨간색으로 텍스트가 뜨는 모든 행위(ex소매치기, 훔치기 등)를 하지 말 것\n\n한손무기를 쓸 때는 무조건 방패와 같이 쓸 것\n\n스태미나 박살나니까 강공격 함부로 쓰지 말 것\n\n이것들만 잘 지킨다면 꽤 재밌고 자유도 높은 잘 만든 게임\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-06-01T23:44:21+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "한손무기를 쓸 때는 무조건 방패와 같이 쓸 것",
+                  "start": 82,
+                  "end": 107
+                },
+                {
+                  "text": "스태미나 박살나니까 강공격 함부로 쓰지 말 것",
+                  "start": 109,
+                  "end": 134
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "사람같이 생겼고 사람 말 하는 대부분의 것을 함부로 때리지 말 것",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "빨간색으로 텍스트가 뜨는 모든 행위(ex소매치기, 훔치기 등)를 하지 말 것",
+                  "start": 38,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "209305935",
+          "text": "이거 초반부에 거미가 너무 크고 징그럽게 생겨서 눈감고 해보려다가도 안되겠어서 유기했음요\n그래도 나 숲 파트너 스트리머 끠끼처럼 이름값 뛰어난 네임드니까 추천드립니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2025-11-16T02:31:42+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이거 초반부에 거미가 너무 크고 징그럽게 생겨서 눈감고 해보려다가도 안되겠어서 유기했음요",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206906747",
+          "text": "혐한두꺼비",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-10-17T15:27:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199260706",
+          "text": "시발 섹카이림 할려 했는데 빙띈이여서 모드 적용이 안된다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2025-07-08T14:23:05+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시발 섹카이림 할려 했는데 빙띈이여서 모드 적용이 안된다",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195338599",
+          "text": "특정 지역, 특정 민족에 대해 혐오감을 표현하고 고의적으로 패싱하는 게임사의 게임을 가지고 있던 내가 혐오스럽다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-05-21T19:26:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "특정 지역, 특정 민족에 대해 혐오감을 표현하고 고의적으로 패싱하는 게임사의 게임을 가지고 있던 내가 혐오스럽다",
+                  "start": 0,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194934731",
+          "text": "압도적으로 긍정적",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2025-05-15T19:56:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193654100",
+          "text": "뭐야 한국을 만만하게 봐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2025-04-27T04:59:13+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭐야 한국을 만만하게 봐?",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193492452",
+          "text": "니들이 먼저 한국 게이머들을 무시했으니, 니들도 좀 엿좀 드셔보셔요.\n온라인 빼고 모든 엘더스크롤 보유자인데, 이제 니들 겜 안산다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2025-04-25T01:57:21+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "니들이 먼저 한국 게이머들을 무시했으니, 니들도 좀 엿좀 드셔보셔요.",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193419121",
+          "text": "꺼저라 베데스다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2025-04-24T01:15:17+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193312867",
+          "text": "제 20대 초반의 인생 게임 중 하나인 스카이림.\n지금 다시 플레이 해도 전혀 부족함 없는 게임 내 밀도와 구성이 단연 압도적이네요.\n\n즐거이 잘 플레이 했습니다, 감사합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2025-04-22T12:30:32+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "지금 다시 플레이 해도 전혀 부족함 없는 게임 내 밀도와 구성이 단연 압도적이네요.",
+                  "start": 28,
+                  "end": 74
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191718296",
+          "text": "Tㅣ발 모드를 ?깔았는데 실행이 안되여 전 바보벙슨인가봐여..\n잏ㄹ단 갓겜은 맞음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-04-01T21:05:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191150482",
+          "text": "우선 한글패치해주신 말미르님 감사드립니다.\n역시나 재밌다. 과거에 한지 꽤나 오래되었지만.\n그때 추억이 나기도하고 버그도 역시 그대로다.\n스카이림 물리엔진 이랄까?\n다만 안타까움이 있는데 바로 그래픽이다.\n위쳐나 사펑한 사람으로 스카이림 그래픽을 보자니...\n심정이 참으로 처참하고 슬프다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2025-03-25T23:01:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 안타까움이 있는데 바로 그래픽이다.",
+                  "start": 92,
+                  "end": 114
+                },
+                {
+                  "text": "심정이 참으로 처참하고 슬프다.",
+                  "start": 145,
+                  "end": 162
+                },
+                {
+                  "text": "위쳐나 사펑한 사람으로 스카이림 그래픽을 보자니...",
+                  "start": 115,
+                  "end": 144
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그때 추억이 나기도하고 버그도 역시 그대로다.",
+                  "start": 51,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190254279",
+          "text": "오늘 구매함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2025-03-15T21:45:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188433167",
+          "text": "이건... 그냥 명작이야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-02-22T04:13:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187281367",
+          "text": "키보드에서 콘솔키, 방향키, 엔터만 먹히고 마우스, 패드는 다 씹힘\n쓰레기 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2025-02-06T17:39:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "키보드에서 콘솔키, 방향키, 엔터만 먹히고 마우스, 패드는 다 씹힘",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184321433",
+          "text": "엘더스크롤 스카이림은 출시한지 10년이상 된 게임이지만, 2024년인 현재에 와서도 들리우는 많은 명성덕에 이 게임에 대한 저의 기대는 예나 지금이나 크다고 말 할 수 있었습니다.\r\n\r\n특정게임이 유명하다면 10년, 설령 20년이 된, 똥인지 된장인지 구분이 안갈정도로 오래된 게임이 있다하더라도 꼭 먹어봐야 적성이 풀리는 똥물리에로써, 세상엔 예상보다 유통기한이 길어 100년이 지나도 똥물리에사이에서 아름다운 똥이라고 거론될 된장같은 귀중한 게임이 있는걸 직접 확인한 저로써는 스카이림이라는 게임은 유통기한이 상당히 짧았던, 즉 이미 10년이상 지나버린 이 게임은 구수하지도 꼬소하지도 않은 똥내를 맡으란듯이 열심히 풍기고 있는 '똥' 덩어리 그자체가 되어버린 음식 쓰레기보다 못한 맛과 향기였습니다.\r\n\r\n광활한 판타지 세계에서 새로운 똥냄새를 찾아 여정을 떠나며 흥분하는 변태 모험가가 아닌이상에야 여타할 판타지 소설 혹은 최신 판타지 게임이 여러분의 욕구를 채워줄것이라고 단언합니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2024-12-31T21:00:13+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "174617216",
+          "text": "명성에 이끌려 샀지만 영어의 드높은 벽을 체감하고 환불 했습니다. 아쉽지만 기다릴게요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2024-09-10T03:49:42+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "명성에 이끌려 샀지만 영어의 드높은 벽을 체감하고 환불 했습니다.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "171816599",
+          "text": "할인해서 샀다\n오프닝만 몇번 보다가 껐다\n모드 설치하다 빡쳐서 지웠다\n분명 버전 낮추기도 성공했고 다른 게임 넥서스 모드도 써봤는데 이건 너무 많다\n지웠다 깔았다 반복하다 도저히 하기 싫어 접는다\n게임은 갓겜이다\n그래서 할인할 때 산다면 추천한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2024-08-10T19:18:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "분명 버전 낮추기도 성공했고 다른 게임 넥서스 모드도 써봤는데 이건 너무 많다\n지웠다 깔았다",
+                  "start": 39,
+                  "end": 90
+                },
+                {
+                  "text": "빡쳐서 지웠다",
+                  "start": 31,
+                  "end": 38
+                },
+                {
+                  "text": "도저히 하기 싫어 접는다",
+                  "start": 96,
+                  "end": 109
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그래서 할인할 때 산다면 추천한다",
+                  "start": 119,
+                  "end": 137
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "161767731",
+          "text": "예전에 5000원 주고 구매했는데 모드 설치해서 하려고 하니까\n\nyou have updated to the anniversary edition (ae) of skyrim. please download the ae version of skse64 from https://skse.silverlock.org.\n\n이거 오지게 뜨면서 안돼가지고 포기",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2024-03-30T09:48:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "예전에 5000원 주고 구매했는데 모드 설치해서 하려고 하니까",
+                  "start": 0,
+                  "end": 34
+                },
+                {
+                  "text": "이거 오지게 뜨면서 안돼가지고 포기",
+                  "start": 172,
+                  "end": 191
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159965201",
+          "text": "스카이림은 모드 게임인데 .... skse64가 버젼이 틀려 작동이 안되고 있는데 ... 3일동안 한 8시간 이것저것 다 해봤는데 안된다 차라리 복돌이로 이전 버젼 다운 받아서 모드 설치후 실행하는게 정신건강에 좋다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2024-03-06T21:35:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "skse64가 버젼이 틀려 작동이 안되고 있는데 ...",
+                  "start": 19,
+                  "end": 49
+                },
+                {
+                  "text": "3일동안 한 8시간 이것저것 다 해봤는데 안된다",
+                  "start": 50,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159691851",
+          "text": "SE는 안했지만 오리지널이 설명 필요없는 명작이라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-03-02T23:54:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157706458",
+          "text": "용가리 다운! 알두인 나와!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2024-02-06T19:54:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157452819",
+          "text": "영어를 ㅈㄴ못해서 뭔말을 하는지 이해가안됀다..일단 조금해보니 재밌긴한데\n한국어가 없어서 진행이힘들다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2024-02-03T10:12:18+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어가 없어서 진행이힘들다..",
+                  "start": 41,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155117683",
+          "text": "스타필드는 그렇다치고 이거 한글패치 못 찾아서 한글지원해줘 웅앵웅 하는 애들은 진짜 능지가 딸리는거임? 아님 걍 핑프새끼라 검색할 줄 모르는거임?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2024-01-03T13:28:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "스타필드는 그렇다치고 이거 한글패치 못 찾아서 한글지원해줘 웅앵웅 하는 애들은 진짜 능지가 딸리는거임?",
+                  "start": 0,
+                  "end": 57
+                },
+                {
+                  "text": "아님 걍 핑프새끼라 검색할 줄 모르는거임?",
+                  "start": 58,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154363653",
+          "text": "뭐야 10년만에 맘잡고 해보려고 구매 했더니 한글 왜 안되있냐\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2023-12-25T20:56:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭐야 10년만에 맘잡고 해보려고 구매 했더니 한글 왜 안되있냐",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154327539",
+          "text": "장난치나 모드 설치만 ㅈㄴ게 하다가 지쳐서 접는다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2023-12-25T07:05:35+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "장난치나 모드 설치만 ㅈㄴ게 하다가 지쳐서 접는다.",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153916603",
+          "text": "비추나 먹어라 베데스다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2023-12-19T21:43:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 6,
+      "is_short": false,
+      "threshold_minutes": 118020,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "228464147",
+          "text": "결국엔 돌고 돌아 스카이림으로 또 돌아온다.\n\n바닐라로 한번 뜯고 다른 게임\n통팩으로 한번 뜯고 다른 게임\n다른 통팩으로 한번 뜯고 다른 게임\n섹카이림으로 한번 빨고.. \n\n몇번이나 알두인을 죽였는지 모르겠는데, 이제는 그냥 깽판치게 내버려두고 스카이림에서의 슬로우 라이프를 즐긴다.\n스카이림에서 \"이런거 못하나?\" 하는 모든 상상은 이미 모드로 구현되어 있을 확률이 높다. 단지 설치하면서 충돌이나 버그가 좀 걱정된다는 단점은 있지만.. 가벼운 모드로도 충분히 즐길 것들이 많다.\n\n마법책을 처먹어서 마법을 배우는게 아니라, 실제로 시간을 소비해서 천천히 습득해야 하고, 습득한지 얼마 안돼서 미숙한 상태에서는 항상 왼손에 마법책을 직접 들고있어야 마법이 시전되고, 수십번을 반복 시전해야 양손 시전이 가능하도록 세팅하고, 낮에는 던전에서 온갖 방식으로 도적을 사냥하고, 밤에는 Ai 대화모드를 키고 여관에서 NPC들과 대화하며 triple triad 카드게임으로 돈 걸고 도박하면서 카드 컬렉팅도 하고, 낚시 미니게임으로 물고기 수집도 하고, 주점을 경영하면서 골드 수급하고, bannerlord 처럼 나만의 군대를 모집해서 스카이림의 high king 도 되어보고 그 지위를 남용해서 마을의 지나가는 아무 여자나 ㄱㄱ해도 아무 제재가 없고ㅎㅎ, 넘쳐나는 골드를 콜로세움 모드로 수십만 셉팀을 내가 베팅한 팀이 패배하면서 한번에 싹다 날려보기도 하고, 새로운 탐험이 필요하면 대형 퀘스트모드로 새로운 세상에도 가보고, 온갖 섹시한 의상으로 룩딸도 하고, LOTD로 온갖 희귀 장비템 수집한 후 성장하는 전시관을 보면서 뿌듯해하고, 존예 동료들과 하렘으로 연애도 하고 ㅅㅅ도 하면서 임신시키고 애도 낳고, 고양이도 키워보고, 하우징도 해보고.. \n\n뭘 했는지 하나하나 적는게 이렇게 오래 걸리는 게임은 스카이림 밖에 없다. 다른 대작 게임도 많이 했지만, 플탐 1등은 여전히 이 게임이고 앞으로도 뒤집어질 일은 없을거같다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 189421,
+          "created_at": "2026-06-21T13:45:43+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스카이림에서 \"이런거 못하나?\" 하는 모든 상상은 이미 모드로 구현되어 있을 확률이 높다.",
+                  "start": 159,
+                  "end": 209
+                },
+                {
+                  "text": "가벼운 모드로도 충분히 즐길 것들이 많다.",
+                  "start": 246,
+                  "end": 269
+                },
+                {
+                  "text": "뭘 했는지 하나하나 적는게 이렇게 오래 걸리는 게임은 스카이림 밖에 없다.",
+                  "start": 868,
+                  "end": 909
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단지 설치하면서 충돌이나 버그가 좀 걱정된다는 단점은 있지만..",
+                  "start": 210,
+                  "end": 245
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228123675",
+          "text": "언제 접을 수 있을까.. 엘더스크롤6 언제나오냐고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131300,
+          "created_at": "2026-06-17T04:03:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219396156",
+          "text": "제 플레이 타임이 모든걸 증명합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 446440,
+          "created_at": "2026-02-28T10:10:19+09:00",
+          "helpful_votes": 27,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214045558",
+          "text": "한글 패치는 죽어도 안 해주네... 개새끼들이...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 503336,
+          "created_at": "2025-12-24T09:52:11+09:00",
+          "helpful_votes": 32,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글 패치는 죽어도 안 해주네...",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213781873",
+          "text": "여태껏 모드라고는 한글 패치만 해본 게 전부이고, 애니버서리 에디션까지 사서 오로지 순정으로만 갖고 놀았는데, 생각보다 할 게 별로 없어요. 그래도 현 시점에서는 판타지 rpg의 교과서이니 한 번쯤 해보시는 거 추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 130383,
+          "created_at": "2025-12-21T10:55:50+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "여태껏 모드라고는 한글 패치만 해본 게 전부이고, 애니버서리 에디션까지 사서 오로지 순정으로만 갖고 놀았는데, 생각보다 할 게 별로 없어요.",
+                  "start": 0,
+                  "end": 78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207504007",
+          "text": " 스카이림이 원판인 만큼 당연히 재미있고 모드 설치 안 하고 패드로 해도 개재밌다. 레전더리 에디션을 즐겨왔던 플레이어라면 그냥 구매해서 플레이할 것을 추천함. 모드도 이제 풍성해져서 레전더리 에디션하는 사람을 보기 힘들 정도임.\n\n 그러나 개인적으로 베데스다의 무책임함과 개발능력이 엿보이는 게임이라고 생각함. 레전더리 에디션에 비해 장족의 발전 그런 게 없기 때문임. 스페셜 에디션인데도 불구하고 유저들은 여전히 버그패치와 모드 오거나이저에 의존하고 있음. 당연히 애니버서리 에디션이나 스타필드, 오블리비언 리마스터도 개떡락한 개발력으로 만드니 컨텐츠가 부실하거나 버그가 난무하기 마련임 그냥 베데스다는 이 작품을 끝으로 내 안에서도 끝나버렸다. 아 후속작 절대 안 나올 거니까 기대하지 말 것.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 125417,
+          "created_at": "2025-10-25T08:59:08+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드도 이제 풍성해져서 레전더리 에디션하는 사람을 보기 힘들 정도임.",
+                  "start": 90,
+                  "end": 128
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스페셜 에디션인데도 불구하고 유저들은 여전히 버그패치와 모드 오거나이저에 의존하고 있음.",
+                  "start": 208,
+                  "end": 257
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그러나 개인적으로 베데스다의 무책임함과 개발능력이 엿보이는 게임이라고 생각함.",
+                  "start": 131,
+                  "end": 174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202696567",
+          "text": "새로운 경험, 탐험의 즐거움, 여행의 여유, 찌들은 스트레스로부터 완존 해방되는 힐링 게임입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 154276,
+          "created_at": "2025-08-23T15:18:11+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "새로운 경험, 탐험의 즐거움, 여행의 여유, 찌들은 스트레스로부터 완존 해방되는 힐링 게임입니다.",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197054284",
+          "text": "그냥 저냥 할만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 181472,
+          "created_at": "2025-06-13T00:09:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194512807",
+          "text": "씨발 2000시간 플레이 했다. 뭘 더 바라는데 그냥 해봐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 168355,
+          "created_at": "2025-05-09T11:43:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192484088",
+          "text": "나한텐 이게 현실이야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 133584,
+          "created_at": "2025-04-11T16:59:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185074281",
+          "text": "모드매니저가 진짜 실행파일인 망겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 172988,
+          "created_at": "2025-01-08T12:51:32+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "153091876",
+          "text": "아니 내 1.5.97 버전이!!!!!!!!!!!!!!!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 146605,
+          "created_at": "2023-12-08T12:45:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 내 1.5.97 버전이!!!!!!!!!!!!!!!!",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "152736283",
+          "text": "애증의 모드 설치 .",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 135120,
+          "created_at": "2023-12-03T02:06:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "애증의 모드 설치 .",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148749751",
+          "text": "스타필드 덕분에 우리 10년 더 한다!!!!!!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 154307,
+          "created_at": "2023-10-24T04:09:59+09:00",
+          "helpful_votes": 13,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "147027984",
+          "text": "똥겜이네요 이거",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 127200,
+          "created_at": "2023-09-26T07:18:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "146983238",
+          "text": "응애 아직도 모드질은 잘 모르겠서오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 153605,
+          "created_at": "2023-09-25T13:59:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "145122322",
+          "text": "[strike] 스카이림의 탈을 쓴 RPG 메이커\n\n모드를 어떻게 커스텀하느냐에 따라 가챠, 생활 시뮬, 소울류, 클래식 액션 RPG, 미니게임에 턴제까지 모든 장르가 가능하게 됨.\n\n최근에 스림 시작하게 되면 모드팩 받아서 할 텐데, 아무리 많아봐야 200~300시간 정도 하면 모드팩에 있는 기본 모드 시스템만으로는 만족 못하게 될거임. 특히 신작 모드 나오는거 보면서 하면 더더욱.\n\n그쯤 되면 슬슬 더함을 시작함. 물론 특정 모드 보고 꼴려서 스림 산 사람은 처음부터 더함뺌 하고 있겠지만, 보통은 이렇더라.\n\n그렇게 더함뺌을 하기 시작하면 게임 터지고 고치고 반복하게 될 텐데, 그게 한 1000시간 넘어가고 20회차정도 넘어가면 모드 배열이라던가 세이브 관리라던가 그게 점점 익숙해질거임.\n\n그럼 또 욕심이 생김.\n\n이젠 기존 모드를 수정해서 내 멋대로 커스텀하고 싶어짐.\n\n왜냐? 흥미로운 주 컨텐츠는 100시간 즈음에, 기존 모드팩의 추가 모드로 할 수 있는 컨셉질은 전부 끝났을테고, 이제 또 다른 자극을 위해서는 내 취향의 모드를 내가 스스로 찾거나 만들어야하거든.\n\n처음에는 SEEdit으로 간단하게 무기 데미지, 가격, 마법 데미지나 지속시간 같은 딱 봐도 쉬운것만 건들임\n\n근데 SEEdit 좀 건들이다 보면 또 욕심이 생김. 이젠 또 연구하든 검색하든 질문하든 어떤 방법을 쓰건 어빌리티랑 퍽을 만드는 법을 깨닫고 적용하기 시작함.\n\n이 정도 까지 왔으면 플레이타임은 2000대를 넘어섰거나 근접했을 시기까지 왔을거임.\n\n이젠 꼬접하긴 글렀고,  다른 겜 끄적이다가 며칠에서 한달 정도는 쉬더라도 완전히 놓지는 못할거임.\n\n왜냐? 퍽이랑 스펠, 어빌리티 만드는 법만 알아도 웬만한 컨셉질은 다 되는데, 이 게임만큼 모드질 정보 많고 만들기 쉬우면서 퀄까지 좋은 액션 게임이 없거든.\n\n그렇게 하다 접다 하다 접다 반복하다보면 어느샌가 또 매너리즘이 옴.\n\n그럼 이제 진짜 접게 되냐고?\n\n그럴리가. 이젠 스크립트 건들기 시작해서 더 복잡한 컨셉질을 하기 시작함.\n\n그거 끝나면 퀘스트 만들기 시작하고.\n\n그 전에 또 모션 만들기 시작할 수도 있고.\n\n아예 구식 게임 엔진을 보수해서 성능을 끌어올리는 굇수 모더들까지 있음. 더 오래하면 여기까지 건들지 않을까?\n\n뭔가 엘더 6 나오더라도 나는 1~2년 동안은 스림하고 있을듯. [/strike]\n\n\n\n\n\n아니 업데이트 좀 그만하라고\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 236440,
+          "created_at": "2023-08-27T20:08:14+09:00",
+          "helpful_votes": 24,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드를 어떻게 커스텀하느냐에 따라 가챠, 생활 시뮬, 소울류, 클래식 액션 RPG, 미니게임에 턴제까지 모든 장르가 가능하게 됨.",
+                  "start": 29,
+                  "end": 101
+                },
+                {
+                  "text": "이 게임만큼 모드질 정보 많고 만들기 쉬우면서 퀄까지 좋은 액션 게임이 없거든.",
+                  "start": 855,
+                  "end": 899
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "[/strike]\n\n\n\n\n\n아니 업데이트 좀 그만하라고",
+                  "start": 1149,
+                  "end": 1179
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141288566",
+          "text": "좀 나온지 된 겜이라 유입도 99퍼센트는 모드 때문에 유입 되긴하는데 모드 아니여도 정말 재밌으니 바닐라로도 즐기고 그 뒤에 모드 깔아보삼 모드로 평가받을 게임이 아님",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 122094,
+          "created_at": "2023-07-04T21:35:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "138554728",
+          "text": "플탐이 증명하는 갓겜\n근데 아직도 재밌다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 185745,
+          "created_at": "2023-05-20T00:49:34+09:00",
+          "helpful_votes": 27,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "135366154",
+          "text": "좀 해봤는데 재미있네요.다음편도 기대되요.그러니 어서 다음편을 내주세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 145087,
+          "created_at": "2023-03-25T15:02:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "134368181",
+          "text": "조금만 해봤는데 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126841,
+          "created_at": "2023-03-10T05:03:57+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "130015807",
+          "text": "아직 많이 해보진 않았는데 재미있는거 같습니다.\n할 때 마다 질리지 않고 새롭네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128836,
+          "created_at": "2023-01-03T19:07:44+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "122317713",
+          "text": "게임에 컨텐츠가 너무 없어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 118027,
+          "created_at": "2022-09-16T20:15:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임에 컨텐츠가 너무 없어요",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "121089265",
+          "text": "망겜 할게없네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 162038,
+          "created_at": "2022-08-23T10:34:39+09:00",
+          "helpful_votes": 35,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "120049786",
+          "text": "또 하려고 왔고 보려고 왔다 내 삶의 야동이여\n그리고 토드 하워드는 병신이 맞다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 199379,
+          "created_at": "2022-08-04T22:35:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "118630330",
+          "text": "컨텐츠가 없네 똥겜이네 후속작 대체 언제나옴?\n\n\n\n\n\n\n진짜로 언제나옴? 토드야 이게 맞냐?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 133457,
+          "created_at": "2022-07-11T22:55:16+09:00",
+          "helpful_votes": 13,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "115128546",
+          "text": "길었던 게임플레이를 마무리하면서 감상을 말하면 이 스카이림이라는 게임은 이미 훌륭하게 만들어져있는 세계속에 내가 들어가 나만의 무언가를 만들어 넣어 그 세계를 경험하는 것이 가능하도록 하는 게임이었다.\n\n그 세계속에 나만의 무언가를 계속 추가하고 변화되는 모습을 즐기다보니 정말로 시간가는 줄 모르고 했었고 그곳에서 살고 있는 내 캐릭터와 동화되는 경험을 했다. \n\n다만 이제는 현실로 돌아와 현실을 살아야하는 입장에서 이렇게 마지막 평가를 하고 이 게임은 삭제하려고 한다. 아마도 앞으로도 이렇게까지 플레이하는 게임은 인생이 없을거 같아 여전히 아쉬운 마음도 있지만 여기서 마무리 하려고 한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 127812,
+          "created_at": "2022-05-08T11:25:27+09:00",
+          "helpful_votes": 56,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "길었던 게임플레이를 마무리하면서 감상을 말하면 이 스카이림이라는 게임은 이미 훌륭하게 만들어져있는 세계속에 내가 들어가 나만의 무언가를 만들어 넣어 그 세계를 경험하는 것이 가능하도록 하는 게임이었다.",
+                  "start": 0,
+                  "end": 112
+                },
+                {
+                  "text": "그 세계속에 나만의 무언가를 계속 추가하고 변화되는 모습을 즐기다보니 정말로 시간가는 줄 모르고 했었고 그곳에서 살고 있는 내 캐릭터와 동화되는 경험을 했다.",
+                  "start": 114,
+                  "end": 202
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "길었던 게임플레이를 마무리하면서 감상을 말하면 이 스카이림이라는 게임은 이미 훌륭하게 만들어져있는 세계속에 내가 들어가 나만의 무언가를 만들어 넣어 그 세계를 경험하는 것이 가능하도록 하는 게임이었다.",
+                  "start": 0,
+                  "end": 112
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "96563497",
+          "text": "섹스가능한 모드 통팩 쓰면 진짜 꿀잼임, 늘 새로워. 진짜 인생 겜이다. 스카이림의 모드는 계속 진화하고 발전한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 133768,
+          "created_at": "2021-07-29T17:57:53+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "섹스가능한 모드 통팩 쓰면 진짜 꿀잼임, 늘 새로워.",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "스카이림의 모드는 계속 진화하고 발전한다.",
+                  "start": 41,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "94765944",
+          "text": "아직도 재밌게 하고 있습니다.\n다음부터 한글화 안하면 불법다운로드할겁니다.\n토드 하워드씨 한글화는 예의입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 137717,
+          "created_at": "2021-07-01T07:00:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다음부터 한글화 안하면 불법다운로드할겁니다.",
+                  "start": 17,
+                  "end": 41
+                },
+                {
+                  "text": "토드 하워드씨 한글화는 예의입니다.",
+                  "start": 42,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "83033529",
+          "text": "건전한 통팩추천좀!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126301,
+          "created_at": "2020-12-24T20:37:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 16,
+      "years_used": 10,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "232244982",
+          "text": "토드 개새끼가 돈독이 너무 올랐네요 지금 이게 게임이 맞나 싶어요 모드 깔러 갈게요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2026-08-07T14:17:39+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "토드 개새끼가 돈독이 너무 올랐네요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "209351837",
+          "text": "64비트로 인해 모드를 더 설치할 수 있게 됐다는 거 빼곤 장점이 없는 차세대 버전.\n여전히 유저가 없으면 게임을 할 수 없는 건 여전한 게으른 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 20656,
+          "created_at": "2025-11-16T12:56:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "64비트로 인해 모드를 더 설치할 수 있게 됐다는 거 빼곤 장점이 없는 차세대 버전.",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172229607",
+          "text": "전투 재미없음. 여캐 모드질하는 씹덕들만 좋아하는 게임\n자유도가 높다고 좋아하는데 NPC 죽였다가 나중에 퀘완료 못해서 게임 빠가되거나\n경비병한테 맞아죽음 \n이게 무슨 자유도 높은거임 GTA 는 감빵갔다오면 되는데 이건 그냥 체크포인트 다시 시작하거나 새 게임해야함\n그 당시에 재미있었다는 사람들도 있는데 지금은 그 당시가 아님\n바닐라로 즐기려는 사람들은 절대 구매 해선 안됨\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2024-08-16T16:09:19+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전투 재미없음.",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "자유도가 높다고 좋아하는데 NPC 죽였다가 나중에 퀘완료 못해서 게임 빠가되거나",
+                  "start": 31,
+                  "end": 75
+                },
+                {
+                  "text": "경비병한테 맞아죽음 \n이게 무슨 자유도 높은거임",
+                  "start": 76,
+                  "end": 102
+                },
+                {
+                  "text": "GTA 는 감빵갔다오면 되는데 이건 그냥 체크포인트 다시 시작하거나 새 게임해야함",
+                  "start": 103,
+                  "end": 148
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154327539",
+          "text": "장난치나 모드 설치만 ㅈㄴ게 하다가 지쳐서 접는다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2023-12-25T07:05:35+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "장난치나 모드 설치만 ㅈㄴ게 하다가 지쳐서 접는다.",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "130819854",
+          "text": "한글 지원을 안합니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2023-01-14T19:44:40+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글 지원을 안합니다",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "96627570",
+          "text": "중국인 제 계정을 해킹해서 환불요청을 해놨습니다 \n환불취소부탁드립니다 ㅠㅠ....\n너무화가나요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2021-07-30T20:36:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "85533461",
+          "text": "[그저 탈옥수인줄 알았던 내가 알고보니 세계를 구할 최강의 용사?!] 놀랍게도 저게 게임의 스토리입니다. 여러분들은 게임을 하는 내내 이게 된다고? 이게 안된다고? 이 2가지를 셀수없이 많이 겪을것이며,  그 과정이 재밌습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3214,
+          "created_at": "2021-01-29T11:06:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여러분들은 게임을 하는 내내 이게 된다고?",
+                  "start": 59,
+                  "end": 82
+                },
+                {
+                  "text": "이게 안된다고?",
+                  "start": 83,
+                  "end": 91
+                },
+                {
+                  "text": "이 2가지를 셀수없이 많이 겪을것이며,  그 과정이 재밌습니다",
+                  "start": 92,
+                  "end": 126
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "[그저 탈옥수인줄 알았던 내가 알고보니 세계를 구할 최강의 용사?!]",
+                  "start": 0,
+                  "end": 38
+                },
+                {
+                  "text": "놀랍게도 저게 게임의 스토리입니다.",
+                  "start": 39,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "75642666",
+          "text": "모든 RPG 게임의 요소들을 넣어 놓은것처럼 재밌으며 타 게임의 비해 퀘스트를 접근하는 방식이나 해결방안은 플레이어의 선택에 따라 많이 갈리는 편 하지만 모두가 말했듯 모드를 깔지 않으면 구려지는 타격감과 더불어 어느정도 익숙해지면 반복되는 퀘스트들은 살짝 질려 삭제를 하게된다.\n\n(삭제후 울며 모드들을 복구해볼려고 하나 배열이 엉켜 결국 포기한 사람)",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 131,
+          "created_at": "2020-09-08T20:41:26+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "모드를 깔지 않으면 구려지는 타격감과 더불어 어느정도 익숙해지면 반복되는 퀘스트들은 살짝 질려 삭제를 하게된다.",
+                  "start": 94,
+                  "end": 156
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모든 RPG 게임의 요소들을 넣어 놓은것처럼 재밌으며 타 게임의 비해 퀘스트를 접근하는 방식이나 해결방안은 플레이어의 선택에 따라 많이 갈리는 편 하지만 모두가 말했듯",
+                  "start": 0,
+                  "end": 93
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "모드를 깔지 않으면 구려지는 타격감과 더불어 어느정도 익숙해지면 반복되는 퀘스트들은 살짝 질려 삭제를 하게된다.",
+                  "start": 94,
+                  "end": 156
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "74492951",
+          "text": "한글화나 해줘라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2020-08-18T16:34:46+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글화나 해줘라",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "62793572",
+          "text": "모드 하나 받으면 둘을 받는게임.\n오후2시부터 현재 오후10시23분 까지도 모드 를 받고있다.\n\n내가 보기엔 섹카이림 하는사람들의 컴퓨터 는 300GB 는 넘게 남아돌는것 같다.\n나만 용량 딸려서 못해 ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2020-02-01T22:24:15+09:00",
+          "helpful_votes": 11,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "54676448",
+          "text": "바닐라도 갓겜인데 모드팩넣어서 하면 더 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 129,
+          "created_at": "2019-08-18T15:48:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바닐라도 갓겜인데 모드팩넣어서 하면 더 재밌음",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "49401048",
+          "text": "헤헤 정가주고 샀더니 플레이 버튼 눌러도 둥 투 두둥 하는 시작음만 들리더니 시작이 안된다! 모드도 안깔았는데 실행 안되는 게임은 처음본다 헤헤!\n\n플레이 한 번 해보겠다고 1시간을 구글링하고 5시간 동안 하라는대로 했는데 안된다!\n비쥬얼 c++ 삭제했다 다시 깔아도 안되고, 컴 껐다가 다시 켜도 안되고, 스카이림을 아예 삭제했다 다시 깔아도 안되고, dll 없다는거 깔아도 안된다!\n\n 지금 환불하고 스듀벨이나 해야지!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2019-03-07T05:19:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "헤헤 정가주고 샀더니 플레이 버튼 눌러도 둥 투 두둥 하는 시작음만 들리더니 시작이 안된다!",
+                  "start": 0,
+                  "end": 51
+                },
+                {
+                  "text": "모드도 안깔았는데 실행 안되는 게임은 처음본다 헤헤!",
+                  "start": 52,
+                  "end": 81
+                },
+                {
+                  "text": "다시 깔아도 안되고, dll 없다는거 깔아도 안된다!",
+                  "start": 186,
+                  "end": 215
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "41494257",
+          "text": "갓갓 오리지널을 사세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2018-04-15T12:19:30+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "40577155",
+          "text": "지금 시점에선 LE 보단 할만함. 모드팩들도 잘 갖춰져있고 LE에 비해 튕김이.거의없음\n사실 이 리뷰 보는 사람들은 다 고인물이잖아?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2123,
+          "created_at": "2018-03-05T11:25:46+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드팩들도 잘 갖춰져있고 LE에 비해 튕김이.거의없음",
+                  "start": 19,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드팩들도 잘 갖춰져있고 LE에 비해 튕김이.거의없음",
+                  "start": 19,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "38752094",
+          "text": "모드들을 주로 플레이하는 사람에겐 추천 \n그러나 레인보우식스나 그타5같은 고퀄 그래픽에 익숙한 사람들에겐 암유발 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2017-12-28T05:16:06+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그러나 레인보우식스나 그타5같은 고퀄 그래픽에 익숙한 사람들에겐 암유발 게임",
+                  "start": 23,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "35011081",
+          "text": "모드에 의한 모드를 위한! 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2017-09-17T10:14:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

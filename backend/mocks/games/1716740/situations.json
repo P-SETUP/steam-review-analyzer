@@ -1,0 +1,2830 @@
+{
+  "app_id": 1716740,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "237670083",
+          "text": "최적화 좀 제발",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-10-14T10:54:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 좀 제발",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230279197",
+          "text": "한글도 안해줘, 겜 자체도 별로야, 근데 AMD 스폰인데 FSR4 지원 안하는건 너무하다고 본다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-07-12T17:04:58+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글도 안해줘, 겜 자체도 별로야, 근데 AMD 스폰인데 FSR4 지원 안하는건 너무하다고 본다",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글도 안해줘, 겜 자체도 별로야, 근데 AMD 스폰인데 FSR4 지원 안하는건 너무하다고 본다",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228774576",
+          "text": "제가 이걸 왜 디지털 프리미엄 에디션으로 샀을까요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-06-25T17:32:07+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228164926",
+          "text": "이게임을 구매한 2023년의 내게로 간다면 난 내얼굴에 죽빵을 갈길 자신이 있다..ㅅㅂ..ㅜㅜ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2026-06-17T18:14:20+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228081123",
+          "text": "앞으로 베데스다 게임은 절대!!!!!!!!! 사지 않겠습니다\n\n한글패싱 잘 봤습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2026-06-16T15:26:58+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글패싱 잘 봤습니다",
+                  "start": 35,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223500702",
+          "text": "베데스타 처돌이인 저에게도 너무나도 별로인 게임이었습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-04-18T13:00:34+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197481169",
+          "text": "베데스다를 믿은 내가 병신이지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2025-06-18T03:57:34+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187379278",
+          "text": "한글화가 그리 어렵더냐??\n우주 스카이림이라는 말에 속아 이노무걸... 내가 에구...된장~~!\n어여 지금이라도...어흑~~~!!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2025-02-07T22:15:42+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글화가 그리 어렵더냐??",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "177519823",
+          "text": "타격감 이런건 잘 모르겠는데 렉은 도시에서 4060ti 기준 90프레임 정도 나옴 진짜 게임 출시때보다 최적화 개잘되어있네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2024-10-22T21:46:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "타격감 이런건 잘 모르겠는데 렉은 도시에서 4060ti 기준 90프레임",
+                  "start": 0,
+                  "end": 39
+                },
+                {
+                  "text": "정도 나옴 진짜 게임 출시때보다 최적화 개잘되어있네요",
+                  "start": 40,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176144384",
+          "text": "아직 해보진 않았지만 한국어 미지원으로 비추부터 시작하자.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2024-10-01T19:10:28+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직 해보진 않았지만 한국어 미지원으로 비추부터 시작하자.",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172519704",
+          "text": "120기가 쓰레기 지우면 맘편하지만 설치할까 생각하면 한없이 망설여짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2024-08-20T15:05:27+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "120기가 쓰레기 지우면 맘편하지만 설치할까 생각하면 한없이 망설여짐",
+                  "start": 0,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172325807",
+          "text": "와...존나재미없어.. 근데 나만 당할수는 없지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2024-08-18T00:37:11+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "171348678",
+          "text": "100% 한글패치 감사합니다\n\nhttps://m.blog.naver.com/dhrgusdlrns4/223532045871",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2024-08-03T20:04:48+09:00",
+          "helpful_votes": 47,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "100% 한글패치 감사합니다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169580983",
+          "text": "네이버에서 시디키로 사서 거의45프로 가격이면 나쁘지는 않음 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2024-07-11T19:21:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "네이버에서 시디키로 사서 거의45프로 가격이면 나쁘지는 않음 ㅋㅋ",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169034092",
+          "text": "이전 평가\n군대에서 예구했는데 이게 말이 됨? 이딴걸 11만원에 구매한 내가 ㅄ이다\n-------------------------------------\n\n처음 나왔을때는 욕하면서 바로 껐는데 다시 해보니깐 나쁘지는 않음. 한패도 나오고 하니까 다시 해봤음.\n근데 하려면\n-SF 좋아한다\n-베데스다겜 해보았고 즐겨 했었거나 좋아한다\n이거 2개 둘다 해당되면 사보는게 좋음.\n\n\n개인적으로 느낀 단점\n-똑같은 구역 복붙 존재\n-빠른 이동 딸깍으로 실제 우주를 잘 돌아다니지는 않음.\n-퍽을 찍으려면 하위 티어를 몇개 찍어야 개방 가능. 소총 퍽이나 중화기 퍽 등을 바로 찍을 수 없음.\n-퍽 조건을 찍으려면 노가다를 해야 하는 경우가 있음. 스테미나(산소) 증가를 찍으려면 전력 질주를 해야 하는데 전력질주 50번을 보면 뭔가 하기 싫어지는게 있음.\n-행성에서 주요 지점 거리가 상당히 긴 편.\n\n이런 장점들 제외하면 그럭저럭 할만한 SF 배경 슈팅 RPG 정도인데  취향 많이갈려서 솔직히 남들에겐 추천하지는 못할듯\n근데 개인적으론 재미있어서 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2024-07-05T15:31:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "-퍽을 찍으려면 하위 티어를 몇개 찍어야 개방 가능.",
+                  "start": 268,
+                  "end": 297
+                },
+                {
+                  "text": "-퍽 조건을 찍으려면 노가다를 해야 하는 경우가 있음.",
+                  "start": 326,
+                  "end": 356
+                },
+                {
+                  "text": "스테미나(산소) 증가를 찍으려면 전력 질주를 해야 하는데 전력질주 50번을 보면 뭔가 하기 싫어지는게 있음.",
+                  "start": 357,
+                  "end": 417
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개인적으로 느낀 단점\n-똑같은 구역 복붙 존재",
+                  "start": 210,
+                  "end": 235
+                },
+                {
+                  "text": "-빠른 이동 딸깍으로 실제 우주를 잘 돌아다니지는 않음.",
+                  "start": 236,
+                  "end": 267
+                },
+                {
+                  "text": "-행성에서 주요 지점 거리가 상당히 긴 편.",
+                  "start": 418,
+                  "end": 442
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167720526",
+          "text": "레알 사면 후해함,, 사지마라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2024-06-20T06:17:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167470292",
+          "text": "사양 존나 먹는다 게임 제데로 플레이 할려먼 RTX 4070이상 시리즈 꼭 필요합니다 \n- 게임사 기술력 부족..... \n이제 한글패치 되서 게임할려고 하는데 ....\n게임이 버퍽거려서 못하겠다 \n나중에 그래픽 카드 바꾸면 해야겠다\n - 그러면서 할부 ㅋㅋㅋㅋ\n나는 3060ti 버벅버겁겁적법거벅벅벅버거벅버겁\n게임 안함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2024-06-16T14:49:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사양 존나 먹는다",
+                  "start": 0,
+                  "end": 9
+                },
+                {
+                  "text": "- 게임사 기술력 부족.....",
+                  "start": 49,
+                  "end": 66
+                },
+                {
+                  "text": "게임이 버퍽거려서 못하겠다",
+                  "start": 94,
+                  "end": 108
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167195140",
+          "text": "그래픽 = 나쁨\n조작감 = 나쁨\n유저친화 = 나쁨\n전투 = 재미없음\n스토리 = 재미없음\n돈 = 아까움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2024-06-12T14:23:41+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래픽 = 나쁨\n조작감 = 나쁨",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "유저친화 = 나쁨\n전투 = 재미없음",
+                  "start": 18,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리 = 재미없음",
+                  "start": 38,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래픽 = 나쁨\n조작감 = 나쁨",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유저친화 = 나쁨\n전투 = 재미없음",
+                  "start": 18,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "돈 = 아까움",
+                  "start": 49,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166853417",
+          "text": "이 겜을 하면서 제일 뿌듯했던 순간은 빠른 판단으로 환불에 성공한 것이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2024-06-07T17:44:42+09:00",
+          "helpful_votes": 54,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162671169",
+          "text": "토도키 하워드는 김창섭이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2024-04-12T01:32:43+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162261250",
+          "text": "12만원짜리 이 겜보다 5천원짜리 뱀서가 더 재밌음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2024-04-05T23:00:08+09:00",
+          "helpful_votes": 24,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "12만원짜리 이 겜보다 5천원짜리 뱀서가 더 재밌음",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "161061680",
+          "text": "난 환불했지롱",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2024-03-21T21:04:23+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160747568",
+          "text": "cpu 사고 무료로 받았다. \n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2024-03-17T18:42:01+09:00",
+          "helpful_votes": 28,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160510646",
+          "text": "똥보다 못한 스타필드 \n똥은 거름이 되어 땅의 영양분이 되는데 스타필드는 데어티 쪼가리 관상용 조차도 가치없는게임이다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2024-03-14T22:19:26+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "159194134",
+          "text": "핵노잼 노한글 망겜.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2024-02-25T08:25:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵노잼 노한글 망겜.",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156851344",
+          "text": "지금 생각해보면 폴아웃4도 무한로딩 게임이었다! 문열면 로딩로딩~~~!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2024-01-26T17:56:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "지금 생각해보면 폴아웃4도 무한로딩 게임이었다!",
+                  "start": 0,
+                  "end": 26
+                },
+                {
+                  "text": "문열면 로딩로딩~~~!",
+                  "start": 27,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156255490",
+          "text": "핵 폐기물 쓰래기",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2024-01-19T06:05:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154438191",
+          "text": "너무 실망 스러워서 사놓고 실행하기 싫어지는 게임은 처음이다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2023-12-26T18:25:56+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154364644",
+          "text": "이 게임을 하면서 영어실력이 늘었습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2023-12-25T21:15:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임을 하면서 영어실력이 늘었습니다",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154190476",
+          "text": "하지 마세요 사지 마세요\nNo bethesda more\nNo Todd more",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2023-12-23T15:52:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 17,
+      "years_used": 4,
+      "is_short": true,
+      "threshold_minutes": 22080,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "235626166",
+          "text": "게임에 대한 완성도가 떨어져서 포기하고 접은지 1년여 된거 같고 얼마나 달라졌는지 확인하러 와봄.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 129190,
+          "created_at": "2026-09-20T02:25:41+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227617272",
+          "text": "한글지원 안하는 똥겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22861,
+          "created_at": "2026-06-10T14:40:26+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글지원 안하는 똥겜",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225842972",
+          "text": "졸작까지는 아닌데 스카이림이나 폴4 재미있게 했던 기억을 가지고 해서 그런지 여러모로 아쉬운 점이 많은 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57078,
+          "created_at": "2026-05-18T22:49:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225624714",
+          "text": "2회차 로 진행을 하다가 버그가 걸려 진행이 안되어 게임이 강제 종료되었음.... 시간을 많이 투자해서 자원모으고 온갖 노가다를 다해서 조금 쉬었다 왔는데 , 여전히 한글패치는 안되어 있네..  중국어, 일본어는 있는데 한국어는 아직도 없어 실망이 많아요..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29095,
+          "created_at": "2026-05-16T11:42:11+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2회차 로 진행을 하다가 버그가 걸려 진행이 안되어 게임이 강제 종료되었음....",
+                  "start": 0,
+                  "end": 45
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왔는데 , 여전히 한글패치는 안되어 있네..",
+                  "start": 83,
+                  "end": 107
+                },
+                {
+                  "text": "중국어, 일본어는 있는데 한국어는 아직도 없어 실망이 많아요..",
+                  "start": 109,
+                  "end": 144
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194791165",
+          "text": "트리플 A급 게임이 아님 그저 보통의 게임이면서 우주시뮬레이션이라고 보기힘든, 조잡한 게임 다른사람 사는것에 비추천 이거 사느니 스타시티즌 스타터팩 8만원짜리 사서 하는게 더 좋음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44312,
+          "created_at": "2025-05-13T13:00:11+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180087088",
+          "text": "업데이트 후 편의성 대폭 개선됨.\n여전히 노한글",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 43920,
+          "created_at": "2024-11-28T06:38:38+09:00",
+          "helpful_votes": 22,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "업데이트 후 편의성 대폭 개선됨.",
+                  "start": 0,
+                  "end": 18
+                },
+                {
+                  "text": "여전히 노한글",
+                  "start": 19,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176470887",
+          "text": "저에게는 취향이 맞아서 굉장히 즐겁게 플레이했지만 과한기대가 독이 된 것인지 호불호가 갈리는 것 같습니다. 게임 디자인적으로 아쉬운점이 있긴 하지만 컨텐츠나 전투, 탐험이 제가 원하는 기대를 충분히 충족시켜줬습니다.\r\n다만 여론에 휩쓸려서 악의적으로 이 게임을 평가절하하는 분들이 많다는 것이 안타깝습니다.\r\n한글화 미지원으로 이미 미운털이 박혔으니 어쩔 수 없겠지만 그래도 좀 불합리하다고 생각됩니다.\r\n종합해서, 호불호가 갈릴지언정 저에겐 굉장히 재밌는 게임이었습니다.\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27199,
+          "created_at": "2024-10-06T15:37:09+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 디자인적으로 아쉬운점이 있긴 하지만 컨텐츠나 전투, 탐험이 제가 원하는 기대를 충분히 충족시켜줬습니다.",
+                  "start": 60,
+                  "end": 120
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 디자인적으로 아쉬운점이 있긴 하지만 컨텐츠나 전투, 탐험이 제가 원하는 기대를 충분히 충족시켜줬습니다.",
+                  "start": 60,
+                  "end": 120
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 디자인적으로 아쉬운점이 있긴 하지만 컨텐츠나 전투, 탐험이 제가 원하는 기대를 충분히 충족시켜줬습니다.",
+                  "start": 60,
+                  "end": 120
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "한글화 미지원으로 이미 미운털이 박혔으니 어쩔 수 없겠지만 그래도 좀 불합리하다고 생각됩니다.",
+                  "start": 173,
+                  "end": 225
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "170266815",
+          "text": "[h3]게임플레이 ★★★☆☆[/h3]\n게임 플레이는 일부분은 꽤 괜찮지만 일부분은 꽤 안좋습니다.\n예를 들어, 자유롭게 돌아다니며 탐사할수있는 범위와 각종 오브젝트의 수량, 각각의 POI 규모는 커졌지만, 제법 다양한 POI를 만들어두고도 같은 POI가 랜덤 생성되는 시스템 때문에 쉽게 지루해집니다.\n전투 AI도 적극적으로 엄폐물을 찾고, 많은 피해를 입었을때 도망치려 하는 식의 매커니즘을 추가해 보다 신경써야 하는 요소가 늘었지만, 단순한 총쏘기 외에는 [spoiler]스타본[/spoiler] 파워를 사용하는것이 전부입니다. 폴아웃 시리즈의 파워아머나 VATS 시스템, 스카이림의 근접 전투와 마법을 기억하는 입장에선 상대적으로 단조로워진 느낌을 받았습니다.\n게임플레이의 자유도 면에서도 전작들에 비해 제한된 지점이나 생략된 지점이 많아 아쉬운 느낌이 들곤 하는데, 그 대신 함선 전투와 자유로운 우주선 제작 컨텐츠가 추가되어 장르에 맞는 즐길거리를 제공했다는 점은 장점이라고 볼 수 있을 것 같습니다.\n\n참고로 우주 전초기지 건설은 폴아웃4의 정착지 건설과 거의 같은 시스템인데도 불구하고 생산요소를 어설프게 추가하는 바람에 오히려 복잡해지고, 버그(로 느껴질 정도의 시스템 미비)가 심각해 베데스다식 건설과 버그에 웬만큼 익숙한 사람이 아니라면 그냥 건들지 않는 것을 추천하고 싶을 정도입니다.\n\n이런 수많은 아쉬운점들에도 불구하고 여전히 별점 4점을 매긴 이유는, 1인칭 시점으로 디테일하게 구현된 가상의 세계 속에서 전투든 탐험이든 소꿉놀이든 원하는 것을 자유롭게 플레이할 수 있다는 베데스다식 게임의 근간 자체가 다른 게임들로는 대체하기 어려우며, 그게 SF세계관이라면 더더욱 어렵다고 느꼈기 때문입니다. 실제로 1회차 플레이를 마치고는 큰 실망감을 느껴 다양한 장르의 SF 기반 게임들을 찾아 시도해봤지만, 스타필드만큼 복합적으로 우주 세계 자체에 뛰어들 수 있는 게임을 찾기는 어려웠습니다.\n\n(추가) 위 단락까지 다 쓰고 나서야 [spoiler]무한반복 스타본 사원[/spoiler] 컨텐츠가 생각나서 그냥 다시 별점 3점으로 깎았습니다. 대체할 게임만 나오면 진짜...\n\n[h3]그래픽과 아트워크 ★★★★★[/h3]\n그래픽은 정말정말 많이많이 좋아졌습니다. 다만 여전히 '베데스다식'이기 때문에 어색한 얼굴 표정과 애니메이션, 다양하다고 하기에는 뭔가 요상한 커스터마이징 옵션과 헤어스타일 따위 문제가 있습니다만...\n우주+우주선+행성+사진모드 의 존재로 이 부분에 대해선 만점을 주지 않을 수 없었습니다. 사람에 따라서는 여러모로 취향을 타겠지만, 우선 커스터마이징이 더 의미있어지고, 바닐라 그래픽의 사양이 올라가니 각종 비주얼 모드 설치의 부담이 가벼워지는 효과가 있었습니다.\n\n[h3]스토리 ★☆☆☆☆ [/h3]\n원래도 베데스다 게임의 스토리가 특별히 강력하진 않았지만 아쉬운 부분이 정말 많습니다. 호불호가 많이 갈렸다는 폴아웃4의 메인 스토리도 개인적으로 상당히 재미있게 즐겼던 편이기 때문에 그와 비슷한 정도만 되어도 만족했을 것 같은데, 스타필드는 새 시리즈라 세계관부터 맨땅에서 시작해서 그랬는지 오랜 개발 기간에도 불구하고 많은 이야기들이 전체적으로 급하게 쓴 것 같았습니다. 게임이라는 스토리텔링 방식을 활용한 인상적인 연출은 커녕, 설명하는데조차 실패한게 아닌가 싶은 부분이 많았고, 중간에 이야기를 바꾸었거나 급히 마무리하며 정돈하지 못한게 아닌가 싶은 앞뒤 안 맞는 스크립트를 생각보다 자주 마주칠 수 있었습니다.\n\n메인 퀘스트의 스토리라인과 연출에는 비교적 공을 들인 느낌이 있지만, 가장 근본적인 출발의 [b]동기부여[/b]와 결말의 [b]갈등 해소[/b]가 굉장히 빈약합니다. 덕분에 스토리 전반의 핵심이 되는 주요 안타고니스트들이 [spoiler]NG+(뉴게임플러스: 같은 캐릭터를 유지하며 월드를 리셋해 다시 플레이하는 것. ex 엘든링의 n주차 세계)[/spoiler]요소만을 위해 다급히 만든 것 같다는 인상을 받았고, 스타필드 세계관의 과거와 현재를 다채롭게 보여주는 흥미로운 팩션 퀘스트들에 비해 메인퀘스트만 혼자 붕 떠서 종교와 판타지에 기반한 이야기로 채워지니 합리적인 납득도 감동적인 몰입도 불가능한 애매한 쓰레기가 되었습니다. 메인퀘스트에 [spoiler]NG+[/spoiler]요소를 넣느라고 스토리를 수정할 시간에, 덜 마무리되었거나 더 연출할 수 있었던 다른 이야기들을 다듬었다면 메인이 재미없더라도 계속 플레이를 이어갈 큰 원동력이 될 수 있었을 것 같다는 깊은 아쉬움이 남습니다.\n\n단 4명뿐인 동료 캐릭터들은 매력면에서나 컨텐츠면에서나 편차가 꽤 큽니다. 우선 완성도에 있어서 [spoiler]사라 모건과 배럿[/spoiler]의 동료 퀘스트를 [spoiler]안드레자[/spoiler]의 퀘스트와 비교하자면 후자는 명백히 미완성에 가깝고, [spoiler]샘 코와 안드레자[/spoiler]의 확실한 캐릭터성에 비하면 [spoiler]사라 모건과 배럿[/spoiler]의 캐릭터성은 독특한 성격과 매력을 가진 동료 캐릭터라기보단 언제나 대화에 끼어들어서 분위기를 박살내는 눈치없는 친구 포지션에 더 가깝습니다.\n물론 매력에 대한 부분은 주관적인 판단이겠지만, 같은 대답을 다른 말투로만 네 줄 적어서 사실상 플레이어의 반응을 제한하는 일부 선택지들과 같은 캐릭터의 앞뒤 스크립트가 서로 정 반대 의견을 말하며 '○○○가 당신을 싫어합니다'를 띄우는 상황, 무한히 반복되는 늘 똑같은 인삿말과 함께 방문한 지역에 대한 불평불만을 들어주다 보면 플레이어 개개인의 취향과 관계 없이 '왜 스타필드에서는 스카이림때처럼 내 동료들을 죽일 수가 없지?' 하는 생각이 들게 됩니다.\n\n또한 전반적인 스토리 스크립트에 있어 크게 아쉬웠던 부분 중 하나는 대부분 사건의 진행과 해결이 직선적이고, 안전하고, 단순하다는 점입니다. 불필요한 자극과 편견을 덜어 보다 마음 편히 즐길 수 있는 안전한 이야기가 된 것은 확실합니다. 실제로 소소한 사이드퀘스트들을 플레이하며 인물들을 돕거나 악을 응징하고, 훈훈한 마음을 느낄 수 있는 요소가 많았습니다. ([spoiler]우주 개구리는 정말 귀엽습니다[/spoiler]) 다만 그 안전함을 위해서, 복잡한 가치판단이 이루어져야 할 법한 선택의 기로에서조차 플레이어에게 '이 중에 진짜로 나쁜 경우의 수는 없어'라고 말을 걸어오기 시작하면 몰입은 무너집니다. 저 말이 '뭘 선택하든 크게 달라지는 건 없거든'이라는 뜻인 걸 차치하고도 말이죠.\n\n요약하자면 크고작은 퀘스트들의 스토리라인이 대체로 제각각의 세계에 있는 듯 분절되어있고(상반되는 진영에 동시에 모두 소속될 수 있습니다), 플레이어의 선택은 큰 의미를 갖지 못하며, 연출로 보여주어야 할 것을 대사로 설명하는 분량이 상당히 많습니다. 분명 이 회사가 게임의 스토리를 중요시하지 않는건 아닌 것 같은데, 이대로라면 뭔가 방향을 잘못 잡아가고 있는게 아닐까싶습니다.\n\n[h3]최적화와 사양 ★★☆☆☆[/h3]\n글카 1660으로 평균 보통옵 정도로 돌리는데 그래픽 수준이 많이 떨어지지 않고, 전작들에 비해 CTD도 덜 나는 편인 것 같습니다(바닐라 기준)... 만!\n아직도 왜 가끔씩 메뉴를 열었다 닫았을때 스터터링이 생기고 직후에 다시 빠른저장을 하고 나면 괜찮아지는건지 모르겠습니다..(?)\n\n[h3]크리에이션 클럽 ★★★☆☆[/h3]\n게임을 팔아놓고 인게임에서 유료 컨텐츠를 또 사게 한다는 점에서 부정적인 의견이 많이 보이는데, 저는 그보다 모드 설치가 간편하고 북마킹, 순서 정리등이 용이하게 세팅되어있는 점, 괜찮은 모더들이 공식루트에서 수익창출이 가능해지고, 인증 마크 모드의 경우엔 사후 관리도 어느정도 보장되는 점, 저급한 모드들을 비교적 걸러서 구경할 수 있다는 점 등을 보아 존재 자체가 나쁘진 않은 것 같습니다. 어차피 본격적으로 컨텐츠를 추가하는 모드들은 적용하긴 어려워서 사용 한계가 명확하고, 베데스다로고가 박혀있더라도 맘에 안드는 모드를 내놓으면 안 사면 그만이니까요.\n다만 이정도로 모드 플레이를 밀어주는 게임이 뭐하러 모드사용시 도전과제를 막는지 모르겠습니다... 도전과제가 벼슬인가?\n\n[h3]한글화 ☆☆☆☆☆[/h3]\n20년도쯤만 됐어도 스크립트 많으면 그럴수도 있겠지 하고 넘어갔겠지만...\n\n\n[h2]총평 [b]14/30[/b][/h2]\n[list]\n[*] 못난겜인데 하다보면 또 정이 붙습니다(?). 여러모로 욕하면서 하고 있지만 애초에 즐기고 있지 않았다면 이렇게 길게 욕하지도 않았을 것 같아요.\n[*] 50% 할인하면 삽시다.\n[*] 우주와 우주선에 로망이 있는 30% 할인에 사도 괜찮을 것 같습니다.(전 꽤 만족하고 있어요)\n[*] 하지만 진짜 항공우주과학이 좋은 사람이면 그냥 패스하시길 추천합니다. 어디까지나 루트슈터 RPG라는 느낌이라 이 부분에 있어서는 실망만 하게 될 것 같아요.\n[/list]\n\n\n(추가) 한글패치와 StarUI inventory 모드는 간단한 수동설치가 가능하고 수동설치시엔 모드로 인한 도전과제 잠김 영향 없이 플레이 가능합니다. 바닐라로도 괜찮네 싶더라도 StarUI inventory 모드는 꼭... 꼭...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29464,
+          "created_at": "2024-07-20T05:00:34+09:00",
+          "helpful_votes": 20,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단순한 총쏘기 외에는 [spoiler]스타본[/spoiler] 파워를 사용하는것이 전부입니다.",
+                  "start": 245,
+                  "end": 297
+                },
+                {
+                  "text": "폴아웃 시리즈의 파워아머나 VATS 시스템, 스카이림의 근접 전투와 마법을 기억하는 입장에선 상대적으로 단조로워진 느낌을 받았습니다.",
+                  "start": 298,
+                  "end": 372
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "게임플레이의 자유도 면에서도 전작들에 비해 제한된 지점이나 생략된 지점이 많아 아쉬운 느낌이 들곤 하는데,",
+                  "start": 373,
+                  "end": 432
+                },
+                {
+                  "text": "참고로 우주 전초기지 건설은 폴아웃4의 정착지 건설과 거의 같은 시스템인데도 불구하고 생산요소를 어설프게 추가하는 바람에 오히려 복잡해지고,",
+                  "start": 511,
+                  "end": 589
+                },
+                {
+                  "text": "1인칭 시점으로 디테일하게 구현된 가상의 세계 속에서 전투든 탐험이든 소꿉놀이든 원하는 것을 자유롭게 플레이할 수 있다는 베데스다식 게임의 근간 자체가 다른 게임들로는 대체하기 어려우며,",
+                  "start": 715,
+                  "end": 819
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "그 대신 함선 전투와 자유로운 우주선 제작 컨텐츠가 추가되어 장르에 맞는 즐길거리를 제공했다는 점은 장점이라고 볼 수 있을 것 같습니다.",
+                  "start": 433,
+                  "end": 509
+                },
+                {
+                  "text": "(추가) 위 단락까지 다 쓰고 나서야 [spoiler]무한반복 스타본 사원[/spoiler] 컨텐츠가 생각나서 그냥 다시 별점 3점으로 깎았습니다.",
+                  "start": 959,
+                  "end": 1041
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "각각의 POI 규모는 커졌지만, 제법 다양한 POI를 만들어두고도 같은 POI가 랜덤 생성되는 시스템 때문에 쉽게 지루해집니다.",
+                  "start": 97,
+                  "end": 168
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스타필드는 새 시리즈라 세계관부터 맨땅에서 시작해서 그랬는지 오랜 개발 기간에도 불구하고 많은 이야기들이 전체적으로 급하게 쓴 것 같았습니다.",
+                  "start": 1498,
+                  "end": 1577
+                },
+                {
+                  "text": "가장 근본적인 출발의 [b]동기부여[/b]와 결말의 [b]갈등 해소[/b]가 굉장히 빈약합니다.",
+                  "start": 1755,
+                  "end": 1808
+                },
+                {
+                  "text": "스타필드 세계관의 과거와 현재를 다채롭게 보여주는 흥미로운 팩션 퀘스트들에 비해 메인퀘스트만 혼자 붕 떠서 종교와 판타지에 기반한 이야기로 채워지니 합리적인 납득도 감동적인 몰입도 불가능한 애매한 쓰레기가 되었습니다.",
+                  "start": 1949,
+                  "end": 2070
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽은 정말정말 많이많이 좋아졌습니다.",
+                  "start": 1086,
+                  "end": 1108
+                },
+                {
+                  "text": "우주+우주선+행성+사진모드 의 존재로 이 부분에 대해선 만점을 주지 않을 수 없었습니다.",
+                  "start": 1199,
+                  "end": 1248
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "글카 1660으로 평균 보통옵 정도로 돌리는데 그래픽 수준이 많이 떨어지지 않고,",
+                  "start": 3402,
+                  "end": 3447
+                },
+                {
+                  "text": "전작들에 비해 CTD도 덜 나는 편인 것 같습니다(바닐라 기준)... 만!",
+                  "start": 3448,
+                  "end": 3489
+                },
+                {
+                  "text": "아직도 왜 가끔씩 메뉴를 열었다",
+                  "start": 3490,
+                  "end": 3507
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "[h3]한글화 ☆☆☆☆☆[/h3]",
+                  "start": 3968,
+                  "end": 3986
+                },
+                {
+                  "text": "20년도쯤만 됐어도 스크립트 많으면 그럴수도 있겠지 하고 넘어갔겠지만...",
+                  "start": 3987,
+                  "end": 4028
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "[/list]\n\n\n(추가) 한글패치와 StarUI inventory 모드는 간단한 수동설치가 가능하고 수동설치시엔 모드로 인한 도전과제 잠김 영향 없이 플레이 가능합니다.",
+                  "start": 4315,
+                  "end": 4410
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "저급한 모드들을 비교적 걸러서 구경할 수 있다는 점 등을 보아 존재 자체가 나쁘진 않은 것 같습니다.",
+                  "start": 3751,
+                  "end": 3807
+                },
+                {
+                  "text": "[*] 50% 할인하면 삽시다.",
+                  "start": 4148,
+                  "end": 4165
+                },
+                {
+                  "text": "[*] 우주와 우주선에 로망이 있는 30% 할인에 사도 괜찮을 것 같습니다.(전 꽤 만족하고 있어요)",
+                  "start": 4166,
+                  "end": 4222
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167141644",
+          "text": "결론: 일반적인 게이머에게 절대로 추천하지 않음. 자기가 하드sf 성애자라 너무 끌린다 싶으면 하기한 서술 참고. \n\n우주 탐험 게임 아니고 우주 소꿉놀이 게임임. \n다만 소꿉놀이더라도 좋은 그래픽으로 하드sf 컨셉질을 하고 싶다면 유일한 대안이기도 함. \n\n퀘스트는 깨면 깰수록 몰입이 깨지고 실망할 것이므로 (특히 메인퀘스트는 최악이다.)\nsf 소꿉놀이가 하고 싶다면 퀘스트는 왠만하면 제껴두고 \n현상금 노략질, 재료 수급, 우주선 제작, 전초기지 빌드 등의 소꿉놀이를 즐겨보는 것을 추천함. \n\n트리플A게임이 아니라 그냥 준수한 그래픽을 가진 인디게임이라고 생각하고 해야 먹을만 함. \n소꿉놀이 중간중간 UC 뱅가드 펙션 퀘, 크림슨 해적 펙션 퀘스트라인 정도만 심심풀이로 깨보면 할만할 것임.\n\n크리에이션 모드 중에서는 WATCH TOWER라는 모드가 함대 구성 및 함대 전투를 추가해주므로 유용함.\n웬만한 DLC보다 게임의 수명을 기하급수적으로 늘려주므로 \n사실상 좆도 의미없는 정식 DLC인 셰터드 스페이스보다 더 추천함.\n\n결론: 일반적인 게이머에게 절대로 추천하지 않음. 자기가 하드sf 성애자라 너무 끌린다 싶으면 상기한 서술 참고.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27485,
+          "created_at": "2024-06-11T18:59:20+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "현상금 노략질, 재료 수급, 우주선 제작, 전초기지 빌드 등의 소꿉놀이를 즐겨보는 것을 추천함.",
+                  "start": 224,
+                  "end": 277
+                },
+                {
+                  "text": "소꿉놀이 중간중간 UC 뱅가드 펙션 퀘, 크림슨 해적 펙션 퀘스트라인 정도만 심심풀이로 깨보면 할만할 것임.",
+                  "start": 331,
+                  "end": 391
+                },
+                {
+                  "text": "사실상 좆도 의미없는 정식 DLC인 셰터드 스페이스보다 더 추천함.",
+                  "start": 485,
+                  "end": 522
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "크리에이션 모드 중에서는 WATCH TOWER라는 모드가 함대 구성 및 함대 전투를 추가해주므로 유용함.",
+                  "start": 393,
+                  "end": 451
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "퀘스트는 깨면 깰수록 몰입이 깨지고 실망할 것이므로 (특히 메인퀘스트는 최악이다.)",
+                  "start": 145,
+                  "end": 191
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다만 소꿉놀이더라도 좋은 그래픽으로 하드sf 컨셉질을 하고 싶다면 유일한 대안이기도 함.",
+                  "start": 93,
+                  "end": 142
+                },
+                {
+                  "text": "트리플A게임이 아니라 그냥 준수한 그래픽을 가진 인디게임이라고 생각하고 해야 먹을만 함.",
+                  "start": 280,
+                  "end": 329
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165901818",
+          "text": "모로윈드 이후로 쭉 퇴보하고 있는 베데스다, 그 추세를 뒤집지 못하고 더 바닥을 뚫고 내려간 작품.\n\n그래픽이 베데스다 치고는 발전했습니다. 그러나 동시기 다른 AAA 게임들과 비교하면 유감스러운 기술력.\n\n스토리는 흥미를 유발시키지 못합니다. 배경설정도 주인공의 행적도 왜 이렇게 잡아놨지 싶은 부분.\n\n전투의 경우 플레이어에게 괜찮은 건플레이와 능력이 주어지지만, 적들이 너무 단순하고 멍청합니다.\n\n세계는 수제작으로 만들어진 탐험요소 가득한 월드 대신, 절차적으로 생성된 공허한 세계가 끝없이 펼쳐집니다.\n\n던전은 구역별로 나뉘지도 않은 통짜 던전 몇 가지를 끝없이 돌려쓰기 합니다. 몹과 아이템 배치마저 완벽히 동일한...\n\n함선 제작은 이 게임에서 유일하게 흥미로운 파트였습니다. 이것 만큼은 잘 만들었다 할 수 있네요.\n\n그 외엔 상당한 시스템이 베데스다의 전작들에서 그대로 혹은 다운그레이드 된 채 들어가 있습니다. \n\n그러면서 사후 관리가 거의 안되고 있습니다. 유저 모드로 알아서 해결하라는 듯이.\n\n이 모든걸 감내할 정도로 취향에 딱 맞는 경우가 아니라면 플레이할 필요가 없습니다.\n\n아참, 공식 한국어 지원? 없습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22131,
+          "created_at": "2024-05-23T18:44:27+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "전투의 경우 플레이어에게 괜찮은 건플레이와 능력이 주어지지만, 적들이 너무 단순하고 멍청합니다.",
+                  "start": 171,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 외엔 상당한 시스템이 베데스다의 전작들에서 그대로 혹은 다운그레이드 된 채 들어가 있습니다.",
+                  "start": 410,
+                  "end": 463
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "함선 제작은 이 게임에서 유일하게 흥미로운 파트였습니다.",
+                  "start": 354,
+                  "end": 385
+                },
+                {
+                  "text": "이것 만큼은 잘 만들었다 할 수 있네요.",
+                  "start": 386,
+                  "end": 408
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "세계는 수제작으로 만들어진 탐험요소 가득한 월드 대신, 절차적으로 생성된 공허한 세계가 끝없이 펼쳐집니다.",
+                  "start": 226,
+                  "end": 285
+                },
+                {
+                  "text": "던전은 구역별로 나뉘지도 않은 통짜 던전 몇 가지를 끝없이 돌려쓰기 합니다.",
+                  "start": 287,
+                  "end": 329
+                },
+                {
+                  "text": "몹과 아이템 배치마저 완벽히 동일한...",
+                  "start": 330,
+                  "end": 352
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리는 흥미를 유발시키지 못합니다.",
+                  "start": 116,
+                  "end": 136
+                },
+                {
+                  "text": "배경설정도 주인공의 행적도 왜 이렇게 잡아놨지 싶은 부분.",
+                  "start": 137,
+                  "end": 169
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "그래픽이 베데스다",
+                  "start": 57,
+                  "end": 66
+                },
+                {
+                  "text": "치고는 발전했습니다.",
+                  "start": 67,
+                  "end": 78
+                },
+                {
+                  "text": "그러나 동시기 다른 AAA 게임들과 비교하면 유감스러운 기술력.",
+                  "start": 79,
+                  "end": 114
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아참, 공식 한국어 지원?",
+                  "start": 561,
+                  "end": 575
+                },
+                {
+                  "text": "없습니다.",
+                  "start": 554,
+                  "end": 559
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그러면서 사후 관리가 거의 안되고 있습니다.",
+                  "start": 466,
+                  "end": 490
+                },
+                {
+                  "text": "유저 모드로 알아서 해결하라는 듯이.",
+                  "start": 491,
+                  "end": 511
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160315299",
+          "text": "오픈월드의 애미같은 존재인 베데스다는 대체 씨발 어디로 쳐갔는가.\n\n자신들의 오픈월드는 자신들밖에 못 만든다는 거만한 생각으로 13년이 지나도록\n배나 쳐두드리면서 엘더6는 만들 생각도 안한 결과 세월이 지나 싸재낀 게임은 베데스다의 밑바닥을 제대로 보여주었다\n\n오픈월드랍시고 만든 세계는 그저 로딩이라는 실타래로 여러 맵을 기워맞춘 거대한 누더기에 지나지 않았고\n토드 하워드가 상상의 나래를 펼치며 만든 우주는 어두운 벽으로 둘러싸서 플레이어가 알아서 상상하라고 만든 시꺼먼 상자에 불과했으며\n베데스다에게 그토록 강점으로 남았던 자유도와 수많은 인카운터는 기존 엘더스크롤 시리즈에 바람만 불어넣고 크기만 키웠지 속은 텅 비어있는 그야말로 아름답지도 않고 차갑고 텅 빈 검은 우주 그 자체였다 \n\n씨발, 스카이림을 4000시간동안 한 경험을 기반으로 정리하자면\n이 좆게임은 아무리 모드를 떡칠해도 못 살릴 질퍽한 똥덩어리 그 자체에 지나지 않는다. \n\n피자에 갖가지 피망과 올리브 페퍼로니를 얹으면 더 먹음직스러워 보일지 몰라도\n어떤 키 작은 씹새끼가 싸지른 좆설사에 피망 올리브 페퍼로니를 얹는다 한들\n먹음직스러워지기는 커녕 이 새끼는 평소에 소화가 잘 안되나 하는 생각밖에 들지 않듯이 말이다.\n\n씨발 아무리 최적화 모드를 깐다한들 게임 플레이 시간의 절반 가까이 채우는 로딩시간은 메꿀 수 없을 것이며\n아무리 퀘스트 모드를 깐다 한들 초반에 좆나게 재미없는 광부들과 흑인게이씹새의 티키타카는 견뎌야 할 것이고\n아무리 텅 빈 행성에 인카운터를 추가하고 몬스터들을 추가해도 나머지 999개의 좆같은 행성을 어떻게 해야 할 지 고뇌해야 할 것이다.\n\nSF RPG와 우주시뮬레이션 사이의 단점을 군대짬통마냥 어떤 게이머도 안쳐먹을 요소들을 골라갖다 모두 쑤셔박은 이 게임은 \n여태껏 오픈월드의 재미 하나만을 추구하며 수천시간동안 베데스다 게임에 시간을 태운 모든 게이머들의 설레이는 가슴에 폴아웃산 방사능 액기스와 같은 누렇고 찐득한 가래침을 뱉어버리는 기념비적인 게임으로 자리잡았다.\n\n게임 출시 전 한글화 로컬라이징 관련 직원들을 베데스다에서 채용하려 했다는 뉴스기사를 보고 베데스다가 드디어 한국 게이머들의 마음을 알아채고 뒤늦게나마 우리들을 포용하려는 희망적인 소식으로 다가왔으나\n\n알고보니 이 개좆같은 씹똥내나는 게임을 냈다간 우리 회사가 좆될 것 같으니 힙스터 정신이고 뭐고 로컬라이징이라도 해서 우리가 모르는 나라 호구새끼들이라도 낚아먹자는 마인드였던 것이었음을 뒤늦게 알게 되어 이 여간 좆같지 않은 마음을 추스릴 새가 없는 것이 한스러울 뿐이다.\n\n내가 이 게임 디렉터가 누군지는 모르겠지만 168cm의 개좆같은 가죽재킷이나 쳐입는 땅딸보새끼는 부디 이번 기회에 500살은 먹을 정도로 욕 좀 쳐먹고 정신차려서 엘더6라도 제대로 만들어주었으면 하는 바램이다.\n\nI love you todd haward!! STARFIELD is the best game in my life ;)\n\n~스타필드 시계 에디션 상시 판매중입니다 연락 주세요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31995,
+          "created_at": "2024-03-11T16:30:20+09:00",
+          "helpful_votes": 185,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오픈월드랍시고 만든 세계는 그저 로딩이라는 실타래로 여러 맵을 기워맞춘 거대한 누더기에 지나지 않았고",
+                  "start": 146,
+                  "end": 202
+                },
+                {
+                  "text": "토드 하워드가 상상의 나래를 펼치며 만든 우주는 어두운 벽으로 둘러싸서 플레이어가 알아서 상상하라고 만든 시꺼먼 상자에 불과했으며",
+                  "start": 203,
+                  "end": 275
+                },
+                {
+                  "text": "베데스다에게 그토록 강점으로 남았던 자유도와 수많은 인카운터는 기존 엘더스크롤 시리즈에 바람만 불어넣고 크기만 키웠지 속은 텅 비어있는 그야말로 아름답지도 않고 차갑고 텅 빈 검은 우주 그 자체였다",
+                  "start": 276,
+                  "end": 386
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한들 초반에 좆나게 재미없는 광부들과 흑인게이씹새의 티키타카는 견뎌야 할 것이고",
+                  "start": 690,
+                  "end": 734
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "씨발 아무리 최적화 모드를 깐다한들 게임 플레이 시간의 절반 가까이 채우는 로딩시간은 메꿀 수 없을 것이며",
+                  "start": 615,
+                  "end": 674
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146398734",
+          "text": "한국어 패치 안 하네 끝까지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35576,
+          "created_at": "2023-09-16T21:59:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 패치 안 하네 끝까지",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145824686",
+          "text": "세상에 완벽한건 없다 생각하는 편이라서 이번작도 나쁘지 않았다고 생각함. 그냥 베데스다식 SF 게임임. 사실 노맨즈스카이 할때도 행성 50개쯤 탐사하면 다 비슷한 행성 복붙이라서 행성 랜덤젠 방식에는 별 생각이 없고, 노맨즈스카이보단 행성내에서 좀 더 할게 많아서 좋다고 생각하는 편임.비행해서 행성에 못들어간다해서 그게 큰 문제라고는 생각안함.. 노맨즈스카이땐 매번 올라갔다 내려갔다 무한반복하던게 지루하던편이었어서 지정착륙하는 방식이 나쁘진 않다고 생각함. 이 회사 특유의 랜덤 인카운터 방식도 잘 녹여내서 재밌는 작품임. \n내 선택이 세계에 영향을 줄 수 있다는 부분이 이 게임사 게임들의 재미가 아닐까 싶음.\n별자리 팩션 외에도 좀 더 다양한 동료의 세부/로맨스 퀘스트가 있었다면 더 좋았지 않을까 싶은 부분이 좀 아쉬움. 그거외엔 전체적으로 만족하는 편임. 그리고 새로운 그래픽이 확실히 많이 좋아졌음.다음 편은 현재 그래픽까진 안바라고 좀 더 다양한 컨텐츠를 내줬으면 좋겠다 생각함. 이제 엘더스크롤.. 엘더스크롤만 기다린다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26960,
+          "created_at": "2023-09-07T10:21:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내 선택이 세계에 영향을 줄 수 있다는 부분이 이 게임사 게임들의 재미가 아닐까 싶음.",
+                  "start": 296,
+                  "end": 344
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노맨즈스카이보단 행성내에서 좀 더 할게 많아서 좋다고 생각하는 편임.비행해서",
+                  "start": 122,
+                  "end": 164
+                },
+                {
+                  "text": "이 회사 특유의 랜덤 인카운터 방식도 잘 녹여내서 재밌는 작품임.",
+                  "start": 258,
+                  "end": 294
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무한반복하던게 지루하던편이었어서 지정착륙하는 방식이 나쁘진 않다고 생각함.",
+                  "start": 216,
+                  "end": 257
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그리고 새로운 그래픽이 확실히 많이 좋아졌음.다음 편은 현재 그래픽까진 안바라고 좀 더 다양한 컨텐츠를 내줬으면 좋겠다",
+                  "start": 429,
+                  "end": 495
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145782069",
+          "text": "ESC, Tab키 눌렷다가 게임화면으로 돌아가면 프레임 드랍되서 회복안되는 현상 대체 언제 고치나요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32116,
+          "created_at": "2023-09-06T21:31:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ESC, Tab키 눌렷다가 게임화면으로 돌아가면 프레임",
+                  "start": 0,
+                  "end": 30
+                },
+                {
+                  "text": "드랍되서 회복안되는 현상 대체 언제 고치나요?",
+                  "start": 31,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "드랍되서 회복안되는 현상 대체 언제 고치나요?",
+                  "start": 31,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145747938",
+          "text": "이제 좀 질림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45809,
+          "created_at": "2023-09-06T10:57:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "145747744",
+          "text": "10/02 DLC 업적 완료후 내용추가\n\n올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!올 머스트 서브!!!!!\n\n-------------------------------------------------------------------------------------\n붕붕이 패치  (엉성하게 내리는곳에서 강제로 하차하면 튕김)\n붕붕이 전용 동료들 대사 추가\n\n\n+ 크리에이션 클럽 \"이스케이프\" 퀘스트 추가\n이스케이프 정말 재밌습니다. 잘만들었어요\n\n\n\n\n======================================\n다 조214까고 걍 딱 잘라 말씀드리면\n\n편의성 보강으로 더욱 편리한 \"딸깍\"을 제공하고\n\n난이도 조정 슬라이더가 생각보다 게임을 재밌게만듭니다. \n\n다만 대사의 완성도가 좋은게임임에도 불구하고 한글화 미지원으로 불편함은 죤21내 유감\n==============================================\n억까들 존나많음 스타시티즌 엘리트 X3 등등 우주겜 하지도않고 내려치기 하는여론 개많음\n\n그럼에도 불구하고 마냥 좋다고는 못하는게 숨바꼭질 수준의 UI, UX 디자인은 혈압을 자극함\n\n병1212신같은 우주전은 Z축 기동도 제대로 못하고 찜질당하다 죽음  이과정을 거치다보면 내가 실력이 좋아지는게 아니라 걍 스펙으로 누르는게 답이다라는걸 알게됌\n\n우주맵에서 색인이 없어서 후반루트에서 개짜증남 위치까먹으면 돋보기들고 찾아야함\n\n이외에 모든점이 장점이고 재미고 플레이타임이 증명하지만 상기된 단점이 너무 극심해서 나만플레이할것",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26914,
+          "created_at": "2023-09-06T10:55:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "병1212신같은 우주전은 Z축 기동도 제대로 못하고 찜질당하다",
+                  "start": 1097,
+                  "end": 1131
+                },
+                {
+                  "text": "죽음  이과정을 거치다보면 내가 실력이 좋아지는게 아니라 걍 스펙으로 누르는게 답이다라는걸 알게됌",
+                  "start": 1132,
+                  "end": 1186
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "난이도 조정 슬라이더가 생각보다 게임을 재밌게만듭니다.",
+                  "start": 866,
+                  "end": 896
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이스케이프 정말 재밌습니다.",
+                  "start": 749,
+                  "end": 764
+                },
+                {
+                  "text": "잘만들었어요",
+                  "start": 765,
+                  "end": 771
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "붕붕이 전용 동료들 대사 추가",
+                  "start": 704,
+                  "end": 720
+                },
+                {
+                  "text": "+ 크리에이션 클럽 \"이스케이프\" 퀘스트 추가",
+                  "start": 723,
+                  "end": 748
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다만 대사의 완성도가 좋은게임임에도 불구하고 한글화 미지원으로 불편함은 죤21내 유감",
+                  "start": 899,
+                  "end": 946
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "붕붕이 패치  (엉성하게 내리는곳에서 강제로 하차하면 튕김)",
+                  "start": 670,
+                  "end": 703
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 대사의 완성도가 좋은게임임에도 불구하고 한글화 미지원으로 불편함은 죤21내 유감",
+                  "start": 899,
+                  "end": 946
+                },
+                {
+                  "text": "그럼에도 불구하고 마냥 좋다고는 못하는게 숨바꼭질 수준의 UI, UX 디자인은 혈압을 자극함",
+                  "start": 1044,
+                  "end": 1095
+                },
+                {
+                  "text": "우주맵에서 색인이 없어서 후반루트에서 개짜증남 위치까먹으면 돋보기들고 찾아야함",
+                  "start": 1188,
+                  "end": 1231
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145747020",
+          "text": "베데스다의 이전 작품들인 폴아웃이나 엘더스클로 시리즈의 팬이거나\n베데스다의 이전작품들을 해봤다면\n일단은 게임을 하면서 느꼈던 점들을 적어볼게요\n1.게임성: 말도 안되게 좋았고 분량이 많는게임 ㅡ 베네스타식 오픈드 원한다면 추천함\n2.편의성; 좀 불편하기에는 했음 그런대 시간가는줄 모르고 했음 차동차가 없긴없는데 걸어서 충분히 끝까지 갈수있고 10분이지만요\n3.ai: 이건 말이 많는데 베네스타식 npc임 스카이림해보시면 아시는듯 앞에서 백만 처봐야 안도망감 절대 처야지 도망감 그게 베네스타식 ai 맞음 aiai 지랄 하고 자빠졌네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ\n위에 있는사람들이 이게 보시면 다 삭제 할듯 망겜 딸각필드? 무게너무 짜다? 지랄하고 자빠졌네 안해보는 베네스타식 오픈월드가\n스카이림\n필드-로딩-마을-로딩-집-마을과마을사이-로딩\n스타필드\n행성-로딩-달-로딩-행성과행성-로딩\n이건데 딸각필드????????????? 지랄하고 자빠졌네 스카이림도 로딩이있었고 풀아웃도 로딩이있었음 이런거 위에 보시면 모르겠음 그럼 풀아웃하고 스카이림도 딸각 필드었데 미친소리이고 자동차랑 무게가 없다는 것은 스카이림 오니지널 즐기는 사람 한테는\n300무게애서 해봤나고 미친놈들아 난 참고로 풀아웃 스카이림 합해서 5000시간 해봤는 사람인데 이게임 욕하는사람은 제대로 안했던가 아니면 어그로 끌어서 지랄하는 놈임\n그리고 또 로딩이 해리포터레거시 이라는거 있는데 그것고 딸각마법사나 ㄷㄷㄷ 미친 띨각 놈들\n이번에 나오는 퀘스트 안하면 되잖아 왜 유료 퀘스트??? 그거 안하면 되잖아\n하고싶으면 사서 하고요 왜 지랄은 지랄을",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49255,
+          "created_at": "2023-09-06T10:46:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "앞에서 백만 처봐야 안도망감 절대 처야지 도망감 그게 베네스타식 ai 맞음 aiai 지랄 하고 자빠졌네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+                  "start": 241,
+                  "end": 312
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1.게임성: 말도 안되게 좋았고 분량이 많는게임 ㅡ 베네스타식 오픈드 원한다면 추천함",
+                  "start": 80,
+                  "end": 127
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2.편의성; 좀 불편하기에는 했음",
+                  "start": 128,
+                  "end": 146
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 8,
+      "years_used": 4,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "163540831",
+          "text": "재미가 없다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2024-04-25T14:04:23+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161061680",
+          "text": "난 환불했지롱",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2024-03-21T21:04:23+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "153432708",
+          "text": "엘더스크롤6이 망하고 스타필드면 천사지라는 평가가 나올 때 재구매하겠습니다. 환불함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2023-12-12T18:48:25+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "147780102",
+          "text": "환불이 잘 됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 153,
+          "created_at": "2023-10-07T13:28:14+09:00",
+          "helpful_votes": 250,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "147322895",
+          "text": "스림/폴아웃4 모드 떡칠도 버티고\n레데리2도 부드럽게 돌리는데 \n이건 프레임드랍이 너무 심함...\n원인을 모르겠어서 그냥 환불했습니다.\n\n지포스2060 슈퍼\n프로세서\tAMD Ryzen 5 3600 6-Core Processor 3.59 GHz\n설치된 RAM\t8.00GB\n시스템 종류\t64비트 운영 체제, x64 기반 프로세서",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2023-09-30T11:17:52+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이건 프레임드랍이 너무 심함...",
+                  "start": 36,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145974234",
+          "text": "플레이 해보고 싶나요?\n\n그러지마세요. 비추천은 이유가 다 있는 법입니다..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 222,
+          "created_at": "2023-09-09T20:06:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "145968871",
+          "text": "게임 최적화가 너무 안 좋은 거 같아요. 제 컴퓨터 성능도 좋은 편은 아니지만, 최저 보단 나아서 해볼까 했는데. \n\n이건 뭐 게임을 할 수가 없는 수준입니다. \n\n이럴 거면 최저 사양은 왜 적어 놓은 겁니까.\n\n그래픽을 낮춰도 프레임은 올라가지 않고, 심지어 낮춰놓고 보니, \n\n쌩쌩하게 돌아가는 폴아웃4보다 그래픽이 엉망이더군요.\n\n컴퓨터가 최신 사양인 분이 아니시라면 추천드리지 않습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2023-09-09T18:15:43+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "쌩쌩하게 돌아가는 폴아웃4보다 그래픽이 엉망이더군요.",
+                  "start": 157,
+                  "end": 186
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 최적화가 너무 안 좋은 거 같아요.",
+                  "start": 0,
+                  "end": 22
+                },
+                {
+                  "text": "이건 뭐 게임을 할 수가 없는 수준입니다.",
+                  "start": 66,
+                  "end": 89
+                },
+                {
+                  "text": "그래픽을 낮춰도 프레임은 올라가지 않고, 심지어 낮춰놓고 보니,",
+                  "start": 119,
+                  "end": 154
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145785612",
+          "text": "스타필드는 이제 유저들이 게임을 만들어 갑니다.\n그래픽 모드 / +17 모드 / 다양한 모드가 나왔습니다.\n결국 게임제작사는 스타 시티즌에 발끝에도 못 미쳤다. 라고 표현할 수 있습니다.\n절대 신규 유저는 스타 시티즌 게임을 생각하고 구매하시면 안 됩니다.\n이것은 그냥 R P G 게임입니다.\n그냥 R P G 게임도 아니고 그냥 옛날 R P G 게임입니다.\n\n스타 시티즌은 우주를 자유롭게 돌아다닐 수 있지만 이건.....그냥 ....로딩..사진..화면...빼액 \n난 ..다시 스타시티즌으로 돌아간다..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2023-09-06T22:27:24+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스타 시티즌은 우주를 자유롭게 돌아다닐 수 있지만 이건.....그냥 ....로딩..사진..화면...빼액",
+                  "start": 201,
+                  "end": 258
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243690993",
+          "text": "늘 먹던 맛 모드는 필수",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 841,
+          "created_at": "2026-12-13T12:17:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243130838",
+          "text": "함선 만들고 싶은 모양 만들려면 기본 기능도 추가하는 최소 50개의 모드를 설치해서 써야하고 \n추가로 만원 더 지불해서 유료모드 구독해야 그나마 함선 만들 수 있음.\n\n할인해도 사지마셈 돈아까움.\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3599,
+          "created_at": "2026-12-06T01:05:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "함선 만들고 싶은 모양 만들려면 기본 기능도 추가하는 최소 50개의 모드를 설치해서 써야하고",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "추가로 만원 더 지불해서 유료모드 구독해야 그나마 함선 만들 수 있음.",
+                  "start": 53,
+                  "end": 92
+                },
+                {
+                  "text": "돈아까움.",
+                  "start": 104,
+                  "end": 109
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242579803",
+          "text": "오픈월드 게임계의 훌륭한 반면교사.\r\n대부분의 오픈월드 게임들이 2010년대에 이미 구축해놨던 기초적인 요소들이 2023년 출시 게임이라고는 믿을 수 없을 정도로 모두 누락되어있습니다.\r\n간단한 사이드 퀘스트임에도 끔찍한 동선, 길 안내 npc 임에도 5분 동안 걷기(목적지도 모르는 플레이어가 앞서가야 뛰어옴), 끔찍할 정도로 잦은 로딩 화면 송출로 끊기는 몰입감, 멍청한 동료 AI, 플레이는 해본건가 싶은 레벨 스케일링과 버그, 사용도 불편하고 직관적이지도 않은 UI, 개적화에 싸구려 필터 넣어놓은 딱히 미려하지도 않은 그래픽, 폴아웃3에서 딱히 발전하지 않은 페이셜 애니메이션, 대화하면 강제로 3인칭-원거리 시점으로 고정되는 이해가 안가는 카메라 워킹, 폴아웃 4보다 퇴보한 조작감 및 기타 등등\r\n유저 편의성 따위 어따 팔아먹었는지, '우주'라는 거대한 스케일에 집중하다보니 자잘하게 불편한 요소들이 쌓이고 쌓여서 불쾌감을 넘어서 고통을 줍니다.\r\n50% 세일로 구매하긴 했는데 그래도 돈 아까워서 일단 플레이는 더 해볼 예정입니다. 스토리는 몰입할 요소가 없긴 한데 그럭저럭이에요. 이거 살 돈으로 그냥 치킨 시켜서 가족과 친구들과 함께 먹는게 더 정신건강에 좋습니다.\r\n혹시 구매를 고민하시는 분이 있다면 DLC 포함 10,000원 내외 선까지 세일할 때 쯤 고민해보는걸 추천드립니다. 솔직히 그 돈도 아까워요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 466,
+          "created_at": "2026-11-29T20:34:44+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "폴아웃 4보다 퇴보한 조작감 및 기타 등등",
+                  "start": 372,
+                  "end": 395
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이는 해본건가 싶은 레벨 스케일링과 버그, 사용도 불편하고 직관적이지도 않은 UI,",
+                  "start": 217,
+                  "end": 265
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "간단한 사이드 퀘스트임에도 끔찍한 동선, 길 안내 npc 임에도 5분 동안 걷기(목적지도 모르는 플레이어가 앞서가야 뛰어옴),",
+                  "start": 105,
+                  "end": 175
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "스토리는 몰입할 요소가 없긴 한데 그럭저럭이에요.",
+                  "start": 530,
+                  "end": 557
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개적화에 싸구려 필터 넣어놓은 딱히 미려하지도 않은 그래픽,",
+                  "start": 266,
+                  "end": 299
+                },
+                {
+                  "text": "폴아웃3에서 딱히 발전하지 않은 페이셜 애니메이션, 대화하면 강제로 3인칭-원거리 시점으로 고정되는 이해가 안가는 카메라 워킹,",
+                  "start": 300,
+                  "end": 371
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "끔찍할 정도로 잦은 로딩 화면 송출로 끊기는 몰입감, 멍청한 동료 AI,",
+                  "start": 176,
+                  "end": 216
+                },
+                {
+                  "text": "플레이는 해본건가 싶은 레벨 스케일링과 버그, 사용도 불편하고 직관적이지도 않은 UI,",
+                  "start": 217,
+                  "end": 265
+                },
+                {
+                  "text": "개적화에 싸구려 필터 넣어놓은 딱히 미려하지도 않은 그래픽,",
+                  "start": 266,
+                  "end": 299
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이는 해본건가 싶은 레벨 스케일링과 버그, 사용도 불편하고 직관적이지도 않은 UI,",
+                  "start": 217,
+                  "end": 265
+                },
+                {
+                  "text": "유저 편의성 따위 어따 팔아먹었는지, '우주'라는 거대한 스케일에 집중하다보니 자잘하게 불편한 요소들이 쌓이고 쌓여서 불쾌감을 넘어서 고통을 줍니다.",
+                  "start": 397,
+                  "end": 480
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "50% 세일로 구매하긴 했는데 그래도 돈 아까워서 일단 플레이는 더 해볼 예정입니다.",
+                  "start": 482,
+                  "end": 529
+                },
+                {
+                  "text": "솔직히 그 돈도 아까워요.",
+                  "start": 673,
+                  "end": 687
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242104603",
+          "text": "게임을 만들다 말았는데 그대로 유기함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1720,
+          "created_at": "2026-11-27T12:46:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임을 만들다",
+                  "start": 0,
+                  "end": 7
+                },
+                {
+                  "text": "말았는데 그대로 유기함",
+                  "start": 8,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239852851",
+          "text": "팩션 퀘스트가 너무 적은거 같아요. 그래도 재밌게 했어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3668,
+          "created_at": "2026-11-10T20:10:35+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "팩션 퀘스트가 너무 적은거 같아요.",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239600088",
+          "text": "이딴것도 겜이라고 만들고있다 진짜 ㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 436,
+          "created_at": "2026-11-07T20:23:58+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239002744",
+          "text": "초반인데 할만 합니다. 메스이펙트 느낌이 나네요 ㅎㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 615,
+          "created_at": "2026-10-31T21:03:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238022232",
+          "text": "그냥 설렁설렁 했습니다. 졸작인지는 모르겠습니다. 그정도까지는 아니라고 생각합니다. 폴아웃이니 엘더스크롤의 제작사라는 배경만 지우고 플레이하면 나름 재미있게 즐겼다고 생각합니다. 게임에 대한 기대치가 높았던게 문제라고 봅니다. 그냥 저냥 즐기기에는 좋아요. 평작수준.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5114,
+          "created_at": "2026-10-18T23:13:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237670083",
+          "text": "최적화 좀 제발",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-10-14T10:54:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 좀 제발",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235626166",
+          "text": "게임에 대한 완성도가 떨어져서 포기하고 접은지 1년여 된거 같고 얼마나 달라졌는지 확인하러 와봄.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 129190,
+          "created_at": "2026-09-20T02:25:41+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234817660",
+          "text": "이 애미창년뒤진 븅신겜 아직도 한글화 안했냐?> ㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 435,
+          "created_at": "2026-09-09T12:52:52+09:00",
+          "helpful_votes": 67,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 애미창년뒤진 븅신겜 아직도 한글화 안했냐?> ㅋㅋㅋㅋㅋㅋㅋㅋ",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234446377",
+          "text": "익숙한데 모자란 맛",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11814,
+          "created_at": "2026-09-04T22:08:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233973820",
+          "text": "[2026년 하반기]에도 아직 할 만한가요?\n\n스카이림과 폴아웃4 의 \"성장\"과 \"전투\" 을 생각한다면, 구매하지 마세요. 액션RPG 게임이 전혀 아닙니다. 전투는 있지만, 그냥 형식적으로 시스템은 있어요 느낌입니다. 정치적 올바름을 뛰어넘는 컨텐츠적 올바름을 제창하는 것 같습니다. 정치적 올바름이 진짜 정치적으로 올바르지 않듯, 콘텐츠적으로 올바르지 않아요.\n\n다양한 행성의 모습을 보고 생각 정리 하는 워킹 시뮬레이션을 생각하면, 50% 할인 때 구매하세요. 그 용도로는 굉장히 좋습니다. 컴퓨터 부품 가격 오르는 거 보면서 컴퓨터 업그레이드 할 까 말까 고민하면서 행성 보면서 다녔는데, 다양한 행성을 아무생각 없이 다니긴 참 좋습니다. 컴퓨터 성능이 좋거나, 모니터가 좋다면 더 좋아요.\n\n일단 게임의 스토리는 나쁘지는 않은데, 좋은 것도 아닙니다. 패치로 하는 한글 번역은 크게 어색한 부분도 없었어요. 가끔 응? 하는 대화가 있었는데, 원문을 보니 그냥 베데스다가 스크립트를 이상하게 짜둔 거였습니다. 많은 대화가 이미 이렇게 되어야 해! 하고 결정되고 사이를 채워넣기 위한 대사들이 많습니다. 나는 이거 돕기 싫은데? 라고 아무리 발 버둥 쳐도 메인 스토리가 진행되지 않거나, 다른 선택지 따윈 없습니다. 그냥 플레이어가 해야 하는 뭔가 엄청난 운명 같은 걸로 플레이어를 \"혼냅니다\".",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 138,
+          "created_at": "2026-08-29T18:40:37+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스카이림과 폴아웃4 의 \"성장\"과 \"전투\" 을 생각한다면, 구매하지 마세요.",
+                  "start": 26,
+                  "end": 68
+                },
+                {
+                  "text": "전투는 있지만, 그냥 형식적으로 시스템은 있어요",
+                  "start": 88,
+                  "end": 114
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나는 이거 돕기 싫은데? 라고 아무리 발 버둥 쳐도 메인 스토리가 진행되지 않거나, 다른 선택지 따윈 없습니다.",
+                  "start": 564,
+                  "end": 626
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스카이림과 폴아웃4 의 \"성장\"과 \"전투\" 을 생각한다면, 구매하지 마세요.",
+                  "start": 26,
+                  "end": 68
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그 용도로는 굉장히 좋습니다.",
+                  "start": 260,
+                  "end": 276
+                },
+                {
+                  "text": "행성 보면서 다녔는데, 다양한 행성을 아무생각 없이 다니긴 참 좋습니다.",
+                  "start": 320,
+                  "end": 360
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "일단 게임의 스토리는 나쁘지는 않은데, 좋은 것도 아닙니다.",
+                  "start": 391,
+                  "end": 424
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "패치로 하는 한글 번역은 크게 어색한 부분도 없었어요.",
+                  "start": 425,
+                  "end": 455
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다양한 행성의 모습을 보고 생각 정리 하는 워킹 시뮬레이션을 생각하면, 50% 할인 때 구매하세요.",
+                  "start": 204,
+                  "end": 259
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233491516",
+          "text": "그래도 폴아웃4정도는 되겠지.. 하고 샀습니다.\r\n\r\n평생 갚지 못 할 마음의 빚을 폴아웃4에게 지고 말았습니다..\r\n\r\n토드, 에밀 이 두 사람이 우주의 별이 되어 지구에서 사라지기를 기원합니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 200,
+          "created_at": "2026-08-23T16:41:59+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232398907",
+          "text": "정말 기대 이하\r\n처음 진행 후 하다가 너무 그냥 재미 자체가 부족해서 접은 뒤 한참 잊고있다가 dlc 나왔다 해서 다시 해봤지만\r\n정말 지루함 그 자체.\r\n베데스다가 머 한국 어쩌구 저쩌구를 떠나서 베데스다 게임들을 좋아했던 저로서는 안타까운 일 이었고 재미가 정말 없습니다 돈이 안까울정도에요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4028,
+          "created_at": "2026-08-09T12:57:44+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "돈이 안까울정도에요",
+                  "start": 155,
+                  "end": 165
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232328136",
+          "text": "폴아웃 + 노 맨즈 스카이 느낌.\r\n기대 이하의 작품은 맞아도 일단 재미는 있어서 추천.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 393,
+          "created_at": "2026-08-08T16:25:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230350128",
+          "text": "토드의 우주는 공허하고 비어있다.\n이 게임을 산지 3년이 넘었지만 아직도 겜을 깨지 못했다.\n\n오픈월드를 만들 재량이 없어서, 뚝뚝 끊기는 로딩을 강요하는 구간을 반복해서인가?\n\n광활하게 넓은 공간을 한동안 두다리로만 걸어다닐수 있게, 훗날 \"옛다 처먹어라\"식으로 추가한 로버의 조작감이 발밑에 버터를 두고 걷는거마냥 좆같았는가?\n\n총기 사운드,디자인이 전부 개씹창인가?\n\n스토리는.... 시발\n\n어느것 뭐하나 하면서 재미있었다고 생각되진 않았다. 그리고 내 스토리의끝이 그런건줄도 몰랐고\n\n그리고 무엇보다 메인퀘스트가 생각보다 짧은것도 그렇고.\n\n어느쪽이던 실망스럽다. \n\n\nDLC로 인해서 게임이 변한다?\n\nDLC는 일종의 소스다. 본편이 잘 나와야지 소스는 어떻게 되든 색다른 맛을 낸다.\n\n과연 본편에서 개좆멀티버스도르로 엔딩을 쳐내놓곤 \"이제 님 다시 메인퀘스트 하세요 메인 퀘스트 뺑뺑이 돌면 우주복 하나 드림\" 이라고 말하는데, 추가로 돈을 내고 게임을 계속할까?\n\n내 답은 스타필드를 지운다 였다. \n\n그리고 눈을 감는다.\n\n아무것도 보이지 않는 완전한 어둠.\n\n그게 이 게임이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6200,
+          "created_at": "2026-07-13T11:26:26+09:00",
+          "helpful_votes": 11,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "광활하게 넓은 공간을 한동안 두다리로만 걸어다닐수 있게, 훗날 \"옛다",
+                  "start": 100,
+                  "end": 138
+                },
+                {
+                  "text": "처먹어라\"식으로 추가한 로버의 조작감이 발밑에 버터를 두고 걷는거마냥 좆같았는가?",
+                  "start": 139,
+                  "end": 184
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 무엇보다 메인퀘스트가 생각보다 짧은것도 그렇고.",
+                  "start": 275,
+                  "end": 305
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "토드의 우주는 공허하고 비어있다.",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 내 스토리의끝이 그런건줄도 몰랐고",
+                  "start": 251,
+                  "end": 273
+                },
+                {
+                  "text": "과연 본편에서 개좆멀티버스도르로 엔딩을 쳐내놓곤 \"이제 님 다시 메인퀘스트 하세요",
+                  "start": 390,
+                  "end": 435
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "총기 사운드,디자인이 전부 개씹창인가?",
+                  "start": 186,
+                  "end": 207
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "총기 사운드,디자인이 전부 개씹창인가?",
+                  "start": 186,
+                  "end": 207
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오픈월드를 만들 재량이 없어서, 뚝뚝 끊기는 로딩을 강요하는 구간을 반복해서인가?",
+                  "start": 53,
+                  "end": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230279197",
+          "text": "한글도 안해줘, 겜 자체도 별로야, 근데 AMD 스폰인데 FSR4 지원 안하는건 너무하다고 본다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-07-12T17:04:58+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글도 안해줘, 겜 자체도 별로야, 근데 AMD 스폰인데 FSR4 지원 안하는건 너무하다고 본다",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글도 안해줘, 겜 자체도 별로야, 근데 AMD 스폰인데 FSR4 지원 안하는건 너무하다고 본다",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230078619",
+          "text": "별로..진짜 개별로..할인할때나 사서 모드떡칠하고 엔딩보면 됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3636,
+          "created_at": "2026-07-10T09:25:08+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "별로..진짜 개별로..할인할때나 사서 모드떡칠하고 엔딩보면 됨",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228774576",
+          "text": "제가 이걸 왜 디지털 프리미엄 에디션으로 샀을까요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-06-25T17:32:07+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228595085",
+          "text": "나사 스킨 씌운 우주 폴아웃4\r\n\r\n새로운 게임을 하면 놀라움이 있어야 하는데, 이 게임에는 그런 게 없음\r\n\r\n예컨대, 원 히트 원더 곡을 낸 가수가 새로운 곡을 또 냈다고 해서 들어봤더니 이전 곡과 똑같은 멜로디, 똑같은 후크, 똑같은 가사가 나오는 느낌임.\r\n\r\n디지픽, 작업대, 전초기지.\r\n\r\n내가 지금 베데스다의 우주 게임을 하고 있는 건지, 우주 스킨을 씌운 폴아웃을 하고 있는 건지...\r\n\r\n문제는 그 뿐만이 아님.\r\n\r\n건 파이팅이 진짜 드럽게 재미 없음.\r\n\r\n함선 전투도 긴장감이나 무게감이 하나도 안 느껴질 정도로 지루함.\r\n\r\n스타필드는 그냥 폴아웃 DLC로 나왔어야 됐음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 138,
+          "created_at": "2026-06-23T05:34:36+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "건 파이팅이 진짜 드럽게 재미 없음.",
+                  "start": 245,
+                  "end": 265
+                },
+                {
+                  "text": "함선 전투도 긴장감이나 무게감이 하나도 안 느껴질 정도로 지루함.",
+                  "start": 269,
+                  "end": 305
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "디지픽, 작업대, 전초기지.",
+                  "start": 150,
+                  "end": 165
+                },
+                {
+                  "text": "내가 지금 베데스다의 우주 게임을 하고 있는 건지, 우주 스킨을 씌운 폴아웃을 하고 있는 건지...",
+                  "start": 169,
+                  "end": 224
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228164926",
+          "text": "이게임을 구매한 2023년의 내게로 간다면 난 내얼굴에 죽빵을 갈길 자신이 있다..ㅅㅂ..ㅜㅜ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2026-06-17T18:14:20+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228081123",
+          "text": "앞으로 베데스다 게임은 절대!!!!!!!!! 사지 않겠습니다\n\n한글패싱 잘 봤습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2026-06-16T15:26:58+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글패싱 잘 봤습니다",
+                  "start": 35,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227725009",
+          "text": "로딩이 너무 많아서 몰입의 흐름이 끊깁니다. 아주 족같은 로딩만 빼면 다른 퀘스트들은 재밌습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5230,
+          "created_at": "2026-06-12T01:19:57+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아주 족같은 로딩만 빼면 다른 퀘스트들은 재밌습니다.",
+                  "start": 25,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "로딩이 너무 많아서 몰입의 흐름이 끊깁니다.",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "아주 족같은 로딩만 빼면 다른 퀘스트들은 재밌습니다.",
+                  "start": 25,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227697975",
+          "text": "내 돈주고 분리수거도 안되는 똥쓰레기를 산건 처음이다.\n누가 타임스톤으로 도르마무 안시켜주냐? 시발",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1867,
+          "created_at": "2026-06-11T16:35:17+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227617272",
+          "text": "한글지원 안하는 똥겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22861,
+          "created_at": "2026-06-10T14:40:26+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글지원 안하는 똥겜",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226215649",
+          "text": "이  toRl들은 아직도 지들이 스카이림을 너무 잘 만들어서 성공한 줄 안다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 951,
+          "created_at": "2026-05-23T20:33:37+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225986820",
+          "text": "개인적으로는 참 재미있는 게임인데 추천하지는 않습니다.\n재미를 각 잡고 찾아다니면 이런저런 재미가 있지만 요즘같이 바쁜 세상에서 왜 그래야만 할까요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4644,
+          "created_at": "2026-05-20T20:45:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225842972",
+          "text": "졸작까지는 아닌데 스카이림이나 폴4 재미있게 했던 기억을 가지고 해서 그런지 여러모로 아쉬운 점이 많은 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57078,
+          "created_at": "2026-05-18T22:49:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225624714",
+          "text": "2회차 로 진행을 하다가 버그가 걸려 진행이 안되어 게임이 강제 종료되었음.... 시간을 많이 투자해서 자원모으고 온갖 노가다를 다해서 조금 쉬었다 왔는데 , 여전히 한글패치는 안되어 있네..  중국어, 일본어는 있는데 한국어는 아직도 없어 실망이 많아요..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29095,
+          "created_at": "2026-05-16T11:42:11+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2회차 로 진행을 하다가 버그가 걸려 진행이 안되어 게임이 강제 종료되었음....",
+                  "start": 0,
+                  "end": 45
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왔는데 , 여전히 한글패치는 안되어 있네..",
+                  "start": 83,
+                  "end": 107
+                },
+                {
+                  "text": "중국어, 일본어는 있는데 한국어는 아직도 없어 실망이 많아요..",
+                  "start": 109,
+                  "end": 144
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "app_id": 271590,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "Grand Theft Auto V 레거시",
+  "name_en": "Grand Theft Auto V Legacy",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+  "genres": [
+    "액션",
+    "어드벤처"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 36790,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 64비트 / 인텔 코어 2 쿼드 CPU Q6600 @ 2.40GHz (4 CPU) / AMD Phenom 9850 쿼드코어 프로세서(4 CPU) @ 2.5GHz / 4 GB RAM / NVIDIA 9800 GT 1GB / AMD HD 4870 1GB (DX 10, 10.1, 11) / 125 GB 사용 가능 공간",
+    "recommended": "Windows 10 64비트 / 인텔 코어 i5 3470 @ 3.2GHZ (4 CPU) / AMD X8 FX-8350 @ 4GHZ (8 CPU) / 8 GB RAM / NVIDIA GTX 660 2GB / AMD HD7870 2GB / 125 GB 사용 가능 공간"
+  },
+  "headline": "로스 산토스와 블레인 카운티의 무자비한 범죄 세계에서 위험한 습격을 펼치는 오픈월드 액션 어드벤처 게임",
+  "description": "동네 건달과 은퇴한 은행 강도, 사이코패스가 어두운 범죄 세계와 정부 기관, 엔터테인먼트 회사와 얽히며 살아남기 위해 위험한 습격에 뛰어드는 게임이에요. 1인칭 시점과 세분화된 PC 그래픽·조작 설정, Rockstar 편집기를 지원하며 최대 30명이 함께하는 Grand Theft Auto 온라인의 습격과 대적 모드도 즐길 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 648,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-14T21:25:00+09:00",
+    "newest_review_at": "2026-12-12T16:23:23+09:00",
+    "collected_at": "2026-12-14T16:33:44+09:00"
+  },
+  "reference_update": {
+    "date": "2026-07-15T23:00:16+09:00",
+    "title": "The Kortz Center Heist Now Available in GTA Online",
+    "before_count": 348,
+    "after_count": 252,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 49081,
+      "negative_count": 8340,
+      "total_count": 57421,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 1837770,
+      "negative_count": 256102,
+      "total_count": 2093872,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "content",
+      "positive_count": 34,
+      "evaluated_count": 39,
+      "playtime_median_minutes": 7678,
+      "summary": "스토리와 습격, 경찰 추격전, 모드 등 즐길 거리가 매우 풍부하다는 호평이 주를 이루지만, 한국 버전의 카지노 이용 제한이나 스토리 후반부 반복감을 아쉬워하는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "226787364",
+        "text": "솔직히 습격보다 별뜨고 경찰 추격전 하면서 혼자 상황극 하는게 제일 재밌었음",
+        "evidence": [
+          {
+            "text": "솔직히 습격보다 별뜨고 경찰 추격전 하면서 혼자 상황극 하는게 제일 재밌었음",
+            "start": 0,
+            "end": 42
+          }
+        ],
+        "playtime_at_review_minutes": 24082,
+        "helpful_votes": 4
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 42,
+      "evaluated_count": 55,
+      "playtime_median_minutes": 3703,
+      "summary": "저사양 PC에서도 원활히 돌아가는 최적화를 칭찬하는 의견도 있지만, 긴 로딩 시간과 잦은 버그·튕김, 큰 저장 용량에 대한 불만이 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "240260238",
+        "text": "GTA6 출시전 오랜만에 들어와봤는데 바뀐건 많지만 아직 핵들을 잡지 못한건 사실임 또한 온갖 버그들과 서버 최적화가 잘 되지 않음 하실거면 인핸스드가 그나마 나을 수 도 있으나 인핸스드는 챗 기능이 없어 다소 불편할 수 있음",
+        "evidence": [
+          {
+            "text": "또한 온갖 버그들과 서버 최적화가 잘 되지 않음 하실거면 인핸스드가 그나마 나을 수 도 있으나 인핸스드는 챗 기능이 없어 다소 불편할 수 있음",
+            "start": 47,
+            "end": 126
+          }
+        ],
+        "playtime_at_review_minutes": 7709,
+        "helpful_votes": 1
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "negative_count": 32,
+      "evaluated_count": 58,
+      "playtime_median_minutes": 10598,
+      "summary": "친구들과 함께하는 온라인 습격과 자유로운 플레이가 매우 즐겁다는 호평도 많지만, 만연한 핵 유저와 뉴비에게 가혹한 고인물 환경에 대한 불만이 더 크게 나타나요.",
+      "representative_review": {
+        "review_id": "225134948",
+        "text": "안티치트 도입 한지 오래지만 도입 한거 같지 않은 참 병1신같은 겜 이지만 난 너가 좋다 \n게임에 병2신@정2병 새끼들 많지만 그래도 난 니가 좋다",
+        "evidence": [
+          {
+            "text": "게임에 병2신@정2병 새끼들 많지만 그래도 난 니가 좋다",
+            "start": 51,
+            "end": 82
+          }
+        ],
+        "playtime_at_review_minutes": 47069,
+        "helpful_votes": 1
+      }
+    }
+  ]
+}

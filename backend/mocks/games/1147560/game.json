@@ -1,0 +1,147 @@
+{
+  "app_id": 1147560,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "Skul: The Hero Slayer",
+  "name_en": "Skul: The Hero Slayer",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
+  "genres": [
+    "액션",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 20500,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Dual core from Intel or AMD at 2.8 GHz / 4 GB RAM / Nvidia 450 GTS / Radeon HD 5750 or better / 1 GB 사용 가능 공간",
+    "recommended": "Dual core from Intel or AMD at 2.8 GHz / 8 GB RAM / Nvidia GTX 460 / Radeon HD 7800 or better / 2 GB 사용 가능 공간"
+  },
+  "headline": "머리를 갈아끼우며 능력을 바꾸는 꼬마 스켈레톤의 2D 로그라이트 액션 플랫포머",
+  "description": "인간들에게 초토화된 마왕성을 뒤로하고 잡혀간 마왕을 구하기 위해 꼬마 스켈레톤 '스컬'이 홀로 싸우는 게임이에요. 다른 스컬을 착용해 새로운 콤보와 스킬을 얻고, 모험가 파티와 검은마석에 침식된 강력한 보스들에 맞서 싸워요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1156,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-14T22:37:44+09:00",
+    "newest_review_at": "2026-12-14T15:05:10+09:00",
+    "collected_at": "2026-12-14T21:19:30+09:00"
+  },
+  "reference_update": {
+    "date": "2024-04-05T16:07:10+09:00",
+    "title": "Release 1.9.0 Patch Notes",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 14025,
+      "negative_count": 659,
+      "total_count": 14684,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 54023,
+      "negative_count": 3903,
+      "total_count": 57926,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "story",
+      "positive_count": 51,
+      "evaluated_count": 54,
+      "playtime_median_minutes": 2117,
+      "summary": "마왕군 시점에서 용사들과 맞서는 색다른 설정과 탄탄한 서사, 결말을 호평하는 리뷰가 대다수예요.",
+      "representative_review": {
+        "review_id": "223530655",
+        "text": "스토리도 좋고 난이도도 공략 보고 진행하면 그리 어려운 편은 아니라서 시간 때우기에 좋음\n각종 조합에 따라 다양한 플레이가 가능해 전부 깨고 나서도 종종 생각 나면 하게 됨",
+        "evidence": [
+          {
+            "text": "스토리도 좋고 난이도도 공략 보고 진행하면 그리 어려운 편은 아니라서 시간 때우기에 좋음",
+            "start": 0,
+            "end": 49
+          }
+        ],
+        "playtime_at_review_minutes": 15120,
+        "helpful_votes": 4
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 57,
+      "evaluated_count": 64,
+      "playtime_median_minutes": 2476,
+      "summary": "다양한 스컬과 아이템, 각인을 조합해 나만의 빌드를 완성하는 재미가 뛰어나다는 평가가 압도적이에요.",
+      "representative_review": {
+        "review_id": "223530655",
+        "text": "스토리도 좋고 난이도도 공략 보고 진행하면 그리 어려운 편은 아니라서 시간 때우기에 좋음\n각종 조합에 따라 다양한 플레이가 가능해 전부 깨고 나서도 종종 생각 나면 하게 됨",
+        "evidence": [
+          {
+            "text": "각종 조합에 따라 다양한 플레이가 가능해 전부 깨고 나서도 종종 생각 나면 하게 됨",
+            "start": 50,
+            "end": 96
+          }
+        ],
+        "playtime_at_review_minutes": 15120,
+        "helpful_votes": 4
+      }
+    },
+    {
+      "aspect_id": "price",
+      "positive_count": 28,
+      "evaluated_count": 34,
+      "playtime_median_minutes": 2491,
+      "summary": "정가와 할인가 모두 가격 대비 분량이 훌륭하고 DLC까지 구매할 가치가 있다는 가성비 호평이 지배적이에요.",
+      "representative_review": {
+        "review_id": "195947517",
+        "text": "예전에 이 게임 초기에 즐길땐 정말 갓겜의 요소 밖에 \n\n없었다는 기억으로 즐겼다가 최근 지인이 시작하길래 \n\n다시 꺼내서 한참 하긴 했는데 새 DLC도 좋고 다 맘에 들지만\n\n스토리의 진상을 알기 위해 시작해야 하는 검은거울? \n\n이건 뭔가 잘못 됐다라는 생각이 많이 든다.\n\n물론 이쪽이 강해질 구석도 만들어주긴 햇지만 기본적으로 \n\n적들의 어거지성이라 해야 하나? \n\n쉽게 죽지도 않고 까다로운 기믹 덕지덕지 바른 신몹들을 \n\n상대하고 있다보면 컨이고 나발이고 힘찍누만 머리속에서 \n\n떠오르게 만들어 버린다.\n\n이게 서로 그럴법하다 싶게 전개가 되면 모르겠는데 \n\n' 아 몰랑 모두 슈아 떡칠하고 최대한 너가 칠 틈을 안줄거야! '\n\n이런것들 위주로 구성하는건 어려워서 잼있다가 아니라 \n\n순 어거지라는 기분밖에 안들기 때문이다.\n\n대부분의 겜 제작자들이 난이도 부분에서 실패하는게 \n\n이런 요소들 때문인데 어려운것과 부조리함은 전혀 다르다.\n\n본편만 즐기던 옛날엔 이런거 못느끼고 잼있게 한거 같은데\n\n검은거울 이건 고난이도로 갈수록 짜증만 유발한단 생각이\n\n드는건 문제가 있다.\n\n가뜩이나 연출효과도 좋고 요란한 겜에 서로 와장창 연출만\n\n난무하니까 이런게 더욱 짜증나게 느껴진다.\n\n그렇다고 겜 자체가 나빴던건 아니라서 비추까지 주고 싶진\n\n않지만 이런 요소는 원하지 않는 씁쓰름한 요소라 뒷맛이 \n\n영 개운치 못하다.\n\n",
+        "evidence": [
+          {
+            "text": "다시 꺼내서 한참 하긴 했는데 새 DLC도 좋고 다 맘에 들지만",
+            "start": 62,
+            "end": 97
+          }
+        ],
+        "playtime_at_review_minutes": 3521,
+        "helpful_votes": 11
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "balance",
+      "negative_count": 30,
+      "evaluated_count": 35,
+      "playtime_median_minutes": 3140,
+      "summary": "일부 운 요소를 즐기는 리뷰도 있지만, 원하는 스컬이나 아이템이 나오지 않는 지나친 운 의존도와 성능 격차를 아쉬워하는 의견이 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "202574801",
+        "text": "아오 좆같은 퍼리새끼야ㅋㅋㅋ 내가 많은 거 바랬어? 그냥 딱 '좀도둑 - 금화 던지기' 이거 하나만 쳐 달라고ㅋㅋㅋㅋ",
+        "evidence": [
+          {
+            "text": "내가 많은 거 바랬어?",
+            "start": 16,
+            "end": 28
+          },
+          {
+            "text": "그냥 딱 '좀도둑 - 금화 던지기' 이거 하나만 쳐 달라고ㅋㅋㅋㅋ",
+            "start": 29,
+            "end": 65
+          }
+        ],
+        "playtime_at_review_minutes": 321,
+        "helpful_votes": 2
+      }
+    }
+  ]
+}

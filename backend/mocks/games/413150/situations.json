@@ -1,0 +1,1861 @@
+{
+  "app_id": 413150,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240502894",
+          "text": "이런 잔잔한 힐링 농장·생활 경영 게임을 선호하는 편은 아니지만 취향만 맞는다면 인생게임으로 등극할 거 같음 게임 별로 안 좋아하는  동생도 수십 시간쨰 하고 있는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2026-11-18T22:30:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238534930",
+          "text": "혼자해도 재밌고 친구랑 해도 재밌습니다.\r\n추천해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2026-10-25T21:07:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혼자해도 재밌고 친구랑 해도 재밌습니다.",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238306484",
+          "text": "믿고 보는게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-10-22T23:24:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237556448",
+          "text": "이거 좋아하는 사람은 게이거나 여자임.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2026-10-13T01:26:59+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236772452",
+          "text": "모바일로 600시간 했는데\n근본인 컴퓨터도 있긴 있어야할거같아서w\n할인 자주 하고 DLC로 추가컨텐츠 팔이하는 거 없고 꾸준히 업데이트하고...\n왜안사지?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2026-10-03T19:34:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "할인 자주 하고 DLC로 추가컨텐츠 팔이하는 거 없고 꾸준히 업데이트하고...",
+                  "start": 37,
+                  "end": 80
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "할인 자주 하고 DLC로 추가컨텐츠 팔이하는 거 없고 꾸준히 업데이트하고...",
+                  "start": 37,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232639389",
+          "text": "재밌다길래 할인할 때 샀는데 생각보단 재미 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-08-12T16:39:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231874389",
+          "text": "분명 재밌다했는데...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2026-08-02T15:48:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230523738",
+          "text": "나 이거 샀다가 환불했니....?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-07-15T19:57:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230026113",
+          "text": "하렘의마을을 개설하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-07-09T22:15:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229488521",
+          "text": "진입장벽이 너무 높아서 하기싫소\n겜 시작하기전부터 깔아야 하는것들도 많아서 하나하나 찾아보는거에 너무 피로함;;;;;\n캐릭터 이동하는것도 개답답하고 나한텐 안맞는듯\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-07-03T19:10:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캐릭터 이동하는것도 개답답하고 나한텐 안맞는듯",
+                  "start": 66,
+                  "end": 91
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "겜 시작하기전부터 깔아야 하는것들도 많아서 하나하나 찾아보는거에 너무 피로함;;;;;",
+                  "start": 18,
+                  "end": 65
+                },
+                {
+                  "text": "진입장벽이 너무 높아서 하기싫소",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229234212",
+          "text": "뭔가했는데 RPG + 귀농 시뮬레이션이었다.\n\n오랫만에 하는 플레이 템포가 매우 느린 도파민 디톡스 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-06-30T20:52:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "오랫만에 하는 플레이 템포가 매우 느린 도파민 디톡스 게임",
+                  "start": 26,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227766680",
+          "text": "스위치판만 해보고 스팀판은 아직 안해봣는데 일단 게임 분위기라던지 그런건 다 너무 좋은데 뉴비가 처음 혼자하기에는 조금 막막함이 잇긴해요 아직 들어가서 뭘해야할지 뭘할수잇는지 잘 모르겟어요 물론 초반이라 그럴수도 잇구요., 게임이 인기는 많은데 아는게 없으니 아직 재미를 잘 못느끼겟어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-06-12T14:22:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스위치판만 해보고 스팀판은 아직 안해봣는데 일단 게임 분위기라던지 그런건 다 너무 좋은데 뉴비가 처음 혼자하기에는 조금 막막함이 잇긴해요",
+                  "start": 0,
+                  "end": 76
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스위치판만 해보고 스팀판은 아직 안해봣는데 일단 게임 분위기라던지 그런건 다 너무 좋은데 뉴비가 처음 혼자하기에는 조금 막막함이 잇긴해요",
+                  "start": 0,
+                  "end": 76
+                },
+                {
+                  "text": "아직 들어가서 뭘해야할지 뭘할수잇는지 잘 모르겟어요",
+                  "start": 77,
+                  "end": 105
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227249765",
+          "text": "할게 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-06-06T02:35:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할게 없음",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226267516",
+          "text": "현실에서 못하는 결혼을 게임에선 가능할려나~ ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-05-24T09:41:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226217359",
+          "text": "다 좋은데 자꾸 조자마트만 들어가면 튕겨요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2026-05-23T21:04:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다 좋은데 자꾸 조자마트만 들어가면 튕겨요",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225832606",
+          "text": "저는 흥미를 느끼지 못했습니다. 저와는 잘 맞지 않는 게임인 것 같습니다 개인의 취향문제일 수 있습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-05-18T19:22:35+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224056780",
+          "text": "아직도 시작 화면에서 볼륨 조절이 안되는 게임이 있다니...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2026-04-25T22:36:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직도 시작 화면에서 볼륨 조절이 안되는 게임이 있다니...",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222324929",
+          "text": "마냥 힐링게임이라고 생각하고 구매했는데 ㅅㅂ 무슨 불륜 떡밥, 어두운 설정들을 ㅈㄴ 뿌려놨네 ㅅㅂ 아 \n2시간 이하로 해서 다행이다 이딴 게임 환불 못 받을 뻔 했네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2026-04-02T22:06:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마냥 힐링게임이라고 생각하고 구매했는데 ㅅㅂ 무슨 불륜 떡밥, 어두운 설정들을 ㅈㄴ 뿌려놨네 ㅅㅂ 아",
+                  "start": 0,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221278707",
+          "text": "피곤하지도 않은데 게임하다가 졸은건 이 게임이 처음임 순수노잼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2026-03-21T23:48:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220654545",
+          "text": "그거 하나만 기억해 판다도 울어ㅠㅠㅠㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-03-14T23:17:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218595889",
+          "text": "냐냥 냐냥냥냥~ 냐냐냥냥 냐냥 냐냥냥 냥냐냥~! 냐냥 냥냐냥냥 :>\n(너무 재밌어용~ 하다보면 시간 가는줄 몰라요~! 다들 추천해용 :>)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2026-02-18T12:06:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217560683",
+          "text": "재밌습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-02-04T23:20:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217007516",
+          "text": "친구 없으면 사지 마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-01-28T17:25:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "친구 없으면 사지 마세요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216362438",
+          "text": "솔직히 쓰레기에 가깝습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-01-20T07:21:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216000084",
+          "text": "힐링x 섬마을 대식이 시뮬레이터o\n\n느리고 답답한 페이스의 전개, 매력 없는 NPC, 행동력이라는 이름으로 자유도의 제약\n캐릭터들이 매력적이라는 평이 많은데, 필자가 보기에는 그저 정해진 이벤트에 따라 스크립트를 내뱉는 존재로 보였음\n이런 것들하고 친목하느라 수십 시간 쏟아붓느니 AI챗을 하는 게 나을 것 같음\n\n힐링을 하고 싶으면 차라리 마크나 좀보이드 추천",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-01-15T14:54:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "느리고 답답한 페이스의 전개, 매력 없는 NPC, 행동력이라는 이름으로 자유도의 제약",
+                  "start": 20,
+                  "end": 67
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "느리고 답답한 페이스의 전개, 매력 없는 NPC, 행동력이라는 이름으로 자유도의 제약",
+                  "start": 20,
+                  "end": 67
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "느리고 답답한 페이스의 전개, 매력 없는 NPC, 행동력이라는 이름으로 자유도의 제약",
+                  "start": 20,
+                  "end": 67
+                },
+                {
+                  "text": "캐릭터들이 매력적이라는 평이 많은데, 필자가 보기에는 그저 정해진 이벤트에 따라 스크립트를 내뱉는 존재로 보였음",
+                  "start": 68,
+                  "end": 130
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214442331",
+          "text": "저장 못해서 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-12-28T22:38:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "저장 못해서 환불함",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213267768",
+          "text": "정말 재미가있었다가 없어짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2025-12-14T19:28:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198358447",
+          "text": "왜 실행이 안되나요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2025-06-28T21:52:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왜 실행이 안되나요?",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192490023",
+          "text": "초반에 청소가 힘들고 뭘 하라는건지 가이드가 없스빈다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2025-04-11T19:18:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "초반에 청소가 힘들고 뭘 하라는건지 가이드가 없스빈다",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "초반에 청소가 힘들고 뭘 하라는건지 가이드가 없스빈다",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184804333",
+          "text": "맥북인데 시작 자체가 안되요.. 여러 방법들을 사용해봤지만 아직까지 게임 한번 못켜봤습니다 ㅠㅠ\n할 수 있는 방법 좀 알려주세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2025-01-05T13:33:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "맥북인데 시작 자체가 안되요..",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "여러 방법들을 사용해봤지만 아직까지 게임 한번 못켜봤습니다 ㅠㅠ",
+                  "start": 18,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": 61380,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238427009",
+          "text": "인생게임, 스듀 넘는 게임 아직 못 봄, 농꾸 집꾸 캐릭터커스텀 연애 다있음, 질릴때 리텍해주고 다른게임 하고 싶은데 돌고 돌아 스듀임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70006,
+          "created_at": "2026-10-24T13:02:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "인생게임, 스듀 넘는 게임 아직 못 봄, 농꾸 집꾸 캐릭터커스텀 연애 다있음, 질릴때 리텍해주고 다른게임 하고 싶은데 돌고 돌아 스듀임.",
+                  "start": 0,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237372470",
+          "text": "좋긔~^^내~고~향~ 스탈듀밸리",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111146,
+          "created_at": "2026-10-10T22:53:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236945068",
+          "text": "내 성적과 맞바꾼 인생게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73386,
+          "created_at": "2026-10-05T14:36:16+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236707082",
+          "text": "제 고향은 스타듀밸리 펠리컨 마을입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67328,
+          "created_at": "2026-10-03T00:52:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235668882",
+          "text": "1000시간을 넘었네요. 재밌게 했습니다.\n다시 시작하려니 시간을 압도적으로 더 쓸거 같아 참고 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65928,
+          "created_at": "2026-09-20T16:02:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235123047",
+          "text": "스듀가 현생입니다 아무튼 그렇습니다 이만 스듀하러 가보겠습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119692,
+          "created_at": "2026-09-13T03:55:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234847394",
+          "text": "이 게임이 추천 할 정도로 재밌나..?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61380,
+          "created_at": "2026-09-10T00:31:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232327795",
+          "text": "모드와 리텍이 있다면 난 언제나 최강의 뉴비가 된다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128050,
+          "created_at": "2026-08-08T16:17:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드와 리텍이 있다면 난 언제나 최강의 뉴비가 된다",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232194049",
+          "text": "별로 재미 없네여 ㅡㅡ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65141,
+          "created_at": "2026-08-06T23:31:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231491720",
+          "text": "이곳이 제 인생입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63779,
+          "created_at": "2026-07-28T14:15:10+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229501113",
+          "text": "리텍해서 다 내 남자로 만듦\n여자도 내 남자로 너네 아빠도 내 남자로\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72314,
+          "created_at": "2026-07-03T22:35:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229254358",
+          "text": "이거 왜 안해요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79444,
+          "created_at": "2026-07-01T01:21:58+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227950976",
+          "text": "이거 몇 년 쨰하더라.. 아직 못해본 모드도 많다는 사~실",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100204,
+          "created_at": "2026-06-14T22:39:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아직 못해본 모드도 많다는 사~실",
+                  "start": 14,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227473118",
+          "text": "훌륭한 게임, 말이 필요없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86474,
+          "created_at": "2026-06-08T17:44:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224794728",
+          "text": "이 게임을 정말 좋아해서 스팀, 모바일, 아이패드, 스위치로 구매해서 플레이했는데 아직도 다 했다는 기분이 들지 않는다.. 좀 더 해봐야 알 것 같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118283,
+          "created_at": "2026-05-05T09:28:03+09:00",
+          "helpful_votes": 30,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 게임을 정말 좋아해서 스팀, 모바일, 아이패드, 스위치로 구매해서 플레이했는데 아직도 다 했다는 기분이 들지 않는다..",
+                  "start": 0,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223786887",
+          "text": "채고애 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100032,
+          "created_at": "2026-04-22T01:53:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223610144",
+          "text": "농장경영게임 너무 좋아하는데 내 취향의 게임이 있다니 최고다. 인생게임. 제작사가 게임에 대한 애정이 있어서 날잡아 대규모업데이트도 종종 해준다. 모드 깔면 새 게임같은 느낌으로 다시 시작할수 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 121475,
+          "created_at": "2026-04-19T19:11:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드 깔면 새 게임같은 느낌으로 다시 시작할수 있다.",
+                  "start": 82,
+                  "end": 111
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "제작사가 게임에 대한 애정이 있어서 날잡아 대규모업데이트도 종종 해준다.",
+                  "start": 41,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220999466",
+          "text": "인생게임입니다. 한번 시작하면 시간 가는 줄 모르고 하게 되네요.\r\n모드도 종류가 많아서 바닐라 엔딩 보고 나서 스토리 확장 모드도 할 수 있고 리텍도 다양해서 안질려요.\r\n세일 자주 하니까 세일할때 사시는 거 추천.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66353,
+          "created_at": "2026-03-19T04:14:07+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드도 종류가 많아서 바닐라 엔딩 보고 나서 스토리 확장 모드도 할 수 있고 리텍도 다양해서 안질려요.",
+                  "start": 38,
+                  "end": 95
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "세일 자주 하니까 세일할때 사시는 거 추천.",
+                  "start": 97,
+                  "end": 121
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220986679",
+          "text": "게임이 안끝나요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66788,
+          "created_at": "2026-03-19T00:50:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220836285",
+          "text": "아..컨텐츠가 좀 부족하네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86326,
+          "created_at": "2026-03-17T02:36:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아..컨텐츠가 좀 부족하네요.",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220074954",
+          "text": "잔잔한 농장 게임 좋아하면 ㄹㅇ 강추!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62880,
+          "created_at": "2026-03-07T21:09:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219934128",
+          "text": "이 정도 했으면 현실 귀농해도 될 듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84445,
+          "created_at": "2026-03-06T09:38:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218632978",
+          "text": "할아버지 저는 성공한건가요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 64913,
+          "created_at": "2026-02-19T01:32:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218272628",
+          "text": "너무 재밌어서 스타듀밸리 같은 게임을 찾아다녔는데, 스타듀밸리 만한 게임이 없었다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113186,
+          "created_at": "2026-02-14T14:19:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216307659",
+          "text": "재밌어요.\n친구들이랑 같이 하는데.\n\n농장이 현실이며, 밭에 딸기들이 무럭무럭 자라는 대농장 주인입니다.\n그렇게 생각하기로 했어요.\n아무튼 현실입니다. 네.\n\n하도 많이 해서 효율 따지는 작물보다 예쁜 작물을 골라서 키우고 있네요. \n저는 맥주 공장/ 포도 와인 공장 주인 놀이합니다.\n\n\n\n+남자친구 직업이 ㄹㅇ농부인데, 게임도 농사를 해요.\n서리 + 놀리기 = 상당히 재밌네요. (방긋)^^ㅎ\n감자같이 생긴 녀석, 감자나 심어라!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96016,
+          "created_at": "2026-01-19T14:10:50+09:00",
+          "helpful_votes": 31,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "+남자친구 직업이 ㄹㅇ농부인데, 게임도 농사를 해요.",
+                  "start": 163,
+                  "end": 192
+                },
+                {
+                  "text": "서리 + 놀리기 = 상당히 재밌네요.",
+                  "start": 193,
+                  "end": 213
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214157622",
+          "text": "여기가 진짜 삶이고 지금이 아바타를 운영 중인거다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67044,
+          "created_at": "2025-12-26T00:11:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213893506",
+          "text": "재밌긴 한데 조금 하니까 점점 질리는 것 같아요 아쉽네요 ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70071,
+          "created_at": "2025-12-22T16:04:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213718178",
+          "text": "알미하지는 않았는데 충분히 즐겁습니다 앞으로 업데이트도 기대됨 앞으로 좀만 더 하면 질릴수있을것같습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 162761,
+          "created_at": "2025-12-20T20:27:25+09:00",
+          "helpful_votes": 58,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213331198",
+          "text": "겜타벅스로 인해 제 삶의 힐링을 찾은 것 같아서 좋아요\n처음 할 때는 너무  신기하고 호기심이 생겼는데 그게 어느 순간부터 재미가 없어졌어요\n그런데 유튜버 겜타벅스님들로 인해 다시 시작하고 즐거움이 생긴게 너무 좋습니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 144168,
+          "created_at": "2025-12-15T13:25:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213326706",
+          "text": "소소하게 하기 좋아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92195,
+          "created_at": "2025-12-15T11:40:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 7,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "230523738",
+          "text": "나 이거 샀다가 환불했니....?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-07-15T19:57:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214442331",
+          "text": "저장 못해서 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-12-28T22:38:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "저장 못해서 환불함",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213267768",
+          "text": "정말 재미가있었다가 없어짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2025-12-14T19:28:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201765190",
+          "text": "취향이 안 맞으면 재미 없는 게임.. 기대하고 샀지만 별로였다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2025-08-09T20:02:02+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187145482",
+          "text": "개 씹 노잼임 10분하고 환불 ㄱㄱ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-02-04T22:30:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186820072",
+          "text": "tq 중국인 새77ㅣ야\nwhssk 재밌게 하다가 잤는데 산지 2시간만에\n해킹 당해서 환불당하고 돈 다 뜯김 ㄱH새77ㅣ\n마무치면 아7ㅏsㅣ에 칼 쑤신다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 155,
+          "created_at": "2025-01-31T22:01:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176823496",
+          "text": "재밌고 신나는게임\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2024-10-11T23:08:03+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "170448643",
+          "text": "재미있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2024-07-22T12:09:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "169844728",
+          "text": "이 게임 할인할 때 사서 최근에 재밌게 하고있었는데 어떤 중국인 미친놈이 내 계정 해킹해가지고 이게임 환불요청을 했음. 그거 발견하고 바로 고객센터에서 환불한거 아니라고 취소해달라 했는데 그 고객센터는 해킹당한거같다. 다시 사라 이지랄만 해서 존나 어이가없음 다시 살려고 해도 정가에 사라그래서 존나 얼탱이가 없음 스팀 시발아 내 게임 내놔라 비번도 어렵게 해놓고 스타듀밸리 친구랑 겁나 열심히 키워놨는데 어쩔거야 진짜 개 빡쳐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 132,
+          "created_at": "2024-07-14T20:57:15+09:00",
+          "helpful_votes": 16,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168559003",
+          "text": "어떻게 하는 게임인지 모르겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2024-06-30T14:02:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어떻게 하는 게임인지 모르겠음",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159671456",
+          "text": "집가는 길 잃어버려서 걍 환불하고 팔월드나 샀다;;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2024-03-02T18:06:03+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "집가는 길 잃어버려서 걍 환불하고 팔월드나 샀다;;;",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158442386",
+          "text": "샀을때 게임이 안켜져요 근데 게임은 실행되고있데요 이게 뭐죠? tqkf 플레이 좀 하고싶어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2024-02-16T21:23:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "샀을때 게임이 안켜져요 근데 게임은 실행되고있데요 이게 뭐죠?",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154443198",
+          "text": "씨발 놈드아\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 141,
+          "created_at": "2023-12-26T20:11:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "147965112",
+          "text": "왜 뺐어가냐 ㅈㄴ 나빴네 내 게임 내놔라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2023-10-10T17:16:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "144577202",
+          "text": "아직 안샀어!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2023-08-20T01:35:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "143684186",
+          "text": "초반에는 조금 지루하지만 계속하면 재밌음\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66,
+          "created_at": "2023-08-09T08:10:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "143470614",
+          "text": "할 게임이 안됩니다 하지마세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2023-08-06T03:12:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "141005375",
+          "text": "10 퍼센트만 더 할인해줘",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 179,
+          "created_at": "2023-07-01T07:10:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "139424574",
+          "text": "아니 환불됨 난 한적이 없어요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2023-06-02T23:12:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "133667159",
+          "text": "나 이거 환불 받았었나...?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2023-02-26T22:58:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "119437836",
+          "text": "[h1] 흔히 생각하는 힐링 편한 귀농 라이프를 생각하고 있으시다면 후회할 게임 [/h1]\n사람 만나랴 파밍하랴 농사하랴 정신없음 거기다가 피로도(?) 관리 떄문에 더 정신 없음\n브금 좋고 분위기 좋은데 그것만 좋은듯..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2022-07-25T20:46:29+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "거기다가 피로도(?)",
+                  "start": 73,
+                  "end": 84
+                },
+                {
+                  "text": "관리 떄문에 더 정신 없음",
+                  "start": 85,
+                  "end": 99
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사람 만나랴 파밍하랴 농사하랴 정신없음",
+                  "start": 51,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "브금 좋고 분위기 좋은데 그것만 좋은듯..",
+                  "start": 100,
+                  "end": 123
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112079511",
+          "text": "친구들이랑 같이 하니까 재미가 없어..\n나혼자 나중에 무럭무럭 알아가면서 키워봐야지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2022-03-13T10:53:51+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "친구들이랑 같이 하니까 재미가 없어..",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "107204459",
+          "text": "시작하자마자 집앞 마당에 흩날려 있는 잔디, 나무, 돌 처리하다가 아... ㅈ됐음을 감지하고 바로 환불 함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2022-01-03T17:06:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시작하자마자 집앞 마당에 흩날려 있는 잔디, 나무, 돌 처리하다가 아...",
+                  "start": 0,
+                  "end": 41
+                },
+                {
+                  "text": "ㅈ됐음을 감지하고 바로 환불 함",
+                  "start": 42,
+                  "end": 59
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "107108094",
+          "text": "모바일에서 넘어왔는데 너무 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2022-01-02T12:52:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "105904452",
+          "text": "단순히 힐링하면서 지내기 적절한 게임\n친구들과 함께하면 더욱더 재미있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2021-12-16T13:46:26+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들과 함께하면 더욱더 재미있다",
+                  "start": 21,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "103372016",
+          "text": "구매를 했는데 무슨일인지 다운하기가 까다롭네요. 환불처리된지도 명확하지 않구요..오랜만에 플레이하려고 들어왔는데 너무 어려워요 ㅜㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2021-11-24T14:24:57+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "환불처리된지도 명확하지 않구요..오랜만에 플레이하려고 들어왔는데 너무 어려워요 ㅜㅜ",
+                  "start": 27,
+                  "end": 73
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매를 했는데 무슨일인지 다운하기가 까다롭네요.",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "92135368",
+          "text": "남자랑도 결혼할수 있음 리텍하고 하면 ㄹㅇ 다른겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2021-05-17T12:03:18+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "남자랑도 결혼할수 있음",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "리텍하고 하면 ㄹㅇ 다른겜",
+                  "start": 13,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "91107121",
+          "text": "재밌어 할 사람은 재밌어 할 게임인 듯\n갠적으로 좀 귀찮",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 167,
+          "created_at": "2021-04-29T23:05:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "86776730",
+          "text": "느린템포 미연시 반복노가다 픽셀겜 안 좋아하는 사람은 추천 안 함... 하다가 BFG가 그리워서 떠남 할 만한 게임이긴 함... 딱 그정도...\n모드는 싫어하는데 막상 모드 없이는 너무 순해서 환불 때림\n\n+) 으음... 왜 이렇게 됐지...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9834,
+          "created_at": "2021-02-16T16:11:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "느린템포 미연시 반복노가다",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "픽셀겜 안 좋아하는 사람은 추천 안 함...",
+                  "start": 15,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "60572847",
+          "text": "정말 노잼쓰...\n손이 안가고 재미가 없음 ㅠㅠ\n나도 힐링하고 싶어서 고민고민하다 샀는데 환불하고싶을정도..\n일단은 더 해보려고 노력은 해보는데 쉽지 않음.\n정말 내가 좋아하는 요소로 꽉 찬 게임 같은데 왜 재미없는지 모르겠음.\n일단 인터페이스가 정~말 불편하고 뭘 어떻게 하는지, 뭘 해야될지 모르겠어서 진입이 쉽지 않은듯.\n할인때 사긴 했지만 손이 안가므로 매우 돈이 아깝다..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2019-12-26T14:16:28+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 인터페이스가 정~말 불편하고 뭘 어떻게 하는지, 뭘 해야될지 모르겠어서 진입이 쉽지 않은듯.",
+                  "start": 128,
+                  "end": 182
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인때 사긴 했지만 손이 안가므로 매우 돈이 아깝다..",
+                  "start": 183,
+                  "end": 213
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

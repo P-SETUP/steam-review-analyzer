@@ -1,0 +1,685 @@
+{
+  "app_id": 1966720,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2134,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1001,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1001,
+      "max_minutes_exclusive": 3857,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 3857,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2182,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 13,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 3
+        }
+      ],
+      "summary": "괴물을 잡거나 지뢰를 제거하는 손맛과 독특한 기믹을 좋아하는 의견도 있지만, 죽일 수 없는 무적 몹이나 행동을 묶는 코일헤드·제스터 같은 적과 3D 멀미·투박한 조작감을 아쉬워하는 목소리가 더 많아요.",
+      "tags": {
+        "positive": [
+          "#괴물사냥",
+          "#기믹"
+        ],
+        "negative": [
+          "#무적몬스터",
+          "#3D멀미"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2924,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 9,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "매판 달라지는 상황과 선택이 만드는 전략적 재미를 긍정적으로 본 리뷰도 있고, 폐품 줍기의 단순 반복과 엔딩 부재를 아쉽게 느낀 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2021,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 10,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 3
+        }
+      ],
+      "summary": "인원수 보정이 없고 죽이기 어려운 무적 몹과 까다로운 기믹이 많아 초보자가 적응하기 어렵고 난이도가 지나치게 높다는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#높은난이도",
+          "#무적몬스터"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 4898,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "불합리한 상황에서 오는 재미를 언급한 리뷰가 있는 한편, 코일헤드나 터렛·지뢰, 랜덤 시드와 벌집·눈 없는 개 등의 억까 요소를 지적하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3108,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 28,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 12,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 1
+        }
+      ],
+      "summary": "다양한 모드를 추가해 오래 즐길 수 있다는 호평이 많지만, 기본 바닐라 콘텐츠만으로는 패턴이 단조롭고 금방 질린다는 지적도 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#모드확장성",
+          "#탐험재미"
+        ],
+        "negative": [
+          "#단조로운반복",
+          "#바닐라분량부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1430,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "할당량을 넘기며 성취감을 느낀다는 의견과 상한 없는 할당량 갱신이 무한 반복 노동처럼 느껴진다는 의견이 나뉘어 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2547,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "탐험하는 재미를 긍정적으로 본 의견이 있는 반면, 무적 괴물에 비해 맵이 좁거나 반대로 너무 넓어 탐사 중 전멸하기 쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 3335,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "독특한 우주 세계관과 생물 생태 설정을 좋게 본 리뷰가 있는 한편, 서사와 스토리가 부족하다는 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1725,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 16,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "로우폴리 그래픽의 분위기와 일부 몬스터의 귀여움을 좋아하는 반응도 있지만, 눈의 피로와 멀미 유발, 투박한 텍스처와 징그러운 괴물 외형을 아쉬워하는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#로우폴리분위기",
+          "#몬스터디자인"
+        ],
+        "negative": [
+          "#눈피로멀미",
+          "#투박한그래픽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1497,
+      "overall": {
+        "positive_count": 38,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 44,
+        "info_count": 39
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 21,
+          "info_count": 18
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 12,
+          "info_count": 15
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 6
+        }
+      ],
+      "summary": "으스스한 분위기, 뛰어난 공간감, 코일헤드나 유령 소녀 등이 주는 극한의 공포와 스릴을 극찬하는 반응이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#공포분위기",
+          "#뛰어난공간감"
+        ],
+        "negative": [
+          "#갑툭튀놀람"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1853,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 17,
+        "evaluated_count": 22,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양 PC에서도 잘 돌아간다는 칭찬도 일부 있지만, 잦은 버그와 설정 초기화, 멀티 서버·공방 오류, 최적화 문제를 지적하는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#저사양호환"
+        ],
+        "negative": [
+          "#각종버그",
+          "#서버공방오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 663,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 3,
+        "negative_count": 13,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "모드 적용 편의성을 긍정적으로 본 의견도 있으나, 공식 한국어 미지원과 한글 깨짐, 튜토리얼·지도 부재 등 불친절한 시스템에 대한 불만이 지배적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#한국어미지원",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 1731,
+      "overall": {
+        "positive_count": 111,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 119,
+        "info_count": 22
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 41,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 44,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 39,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 42,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 31,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 33,
+          "info_count": 6
+        }
+      ],
+      "summary": "친구들과 함께 음성으로 소통하며 협동할 때 공포와 웃음이 어우러져 최고의 재미를 준다는 압도적인 호평 속에, 공방의 고인물 격차나 외국인 배척을 아쉬워하는 의견이 소수 있어요.",
+      "tags": {
+        "positive": [
+          "#친구와협동",
+          "#유쾌한파티플레이"
+        ],
+        "negative": [
+          "#공방매칭불편",
+          "#뉴비고인물격차"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 6416,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 28,
+        "evaluated_count": 32,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 22,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 업데이트를 언급한 소수의 리뷰를 제외하면, 1인 개발자의 느린 업데이트 주기와 방치 수준에 대한 불만이 대부분을 차지해요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트"
+        ],
+        "negative": [
+          "#느린업데이트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1909,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 9,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "저렴한 가격 대비 오래 즐길 수 있어 가성비가 뛰어나다는 리뷰가 있는 한편, 돈이 아깝다고 느낀 리뷰도 있어요.",
+      "tags": null
+    }
+  ]
+}

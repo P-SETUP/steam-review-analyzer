@@ -1,0 +1,132 @@
+{
+  "app_id": 1562700,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "산나비",
+  "name_en": "SANABI",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/header_koreana.jpg?t=1764564242",
+  "genres": [
+    "액션",
+    "어드벤처",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 15500,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Dual core from Intel or AMD at 2.8 GHz / 4 GB RAM / Nvidia 450 GTS / Radeon HD 5750 / 1 GB 사용 가능 공간",
+    "recommended": "Windows 10 / Dual core from Intel or AMD at 2.8 GHz / 8 GB RAM / Nvidia GTX 460 / Radeon HD 7800 / 2 GB 사용 가능 공간"
+  },
+  "headline": "조선 사이버펑크 디스토피아를 배경으로 사슬팔을 휘두르며 복수와 비밀을 파헤치는 2D 액션 어드벤처 플랫포머",
+  "description": "거대한 기업 도시 '마고'에서 사슬팔로 무장한 퇴역 군인이 되어 '산나비'를 찾아 나서고 도시에 숨겨진 비밀을 파헤치는 게임이에요. 절벽과 마천루를 뛰어넘는 사슬팔 이동과 보스 전투를 펼치며, 천재 해커 소녀 '마리'의 해킹과 약점 분석 도움을 받아 함께 위기를 헤쳐 나가요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 2226,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-14T19:44:23+09:00",
+    "newest_review_at": "2026-12-13T15:11:07+09:00",
+    "collected_at": "2026-12-14T18:53:24+09:00"
+  },
+  "reference_update": {
+    "date": "2022-01-10T19:00:59+09:00",
+    "title": "Second Closed Beta Invitation",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 26702,
+      "negative_count": 502,
+      "total_count": 27204,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 44838,
+      "negative_count": 1275,
+      "total_count": 46113,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "story",
+      "positive_count": 236,
+      "evaluated_count": 246,
+      "playtime_median_minutes": 701,
+      "summary": "탄탄한 빌드업과 떡밥 회수, 반전으로 깊은 여운과 눈물을 자아내는 감동적인 서사와 매력적인 캐릭터를 극찬하는 리뷰가 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "217837332",
+        "text": "나 사나이 박x성 살면서 게임이든 영화든 연애든 인간 관계든 이렇게 질질짠 적은 처음이다 플레임보고 나중에 해봐야지 하다가 지금에서야 겨우 했는데 이 게임은 정말....완벽하다 10만원짜리 게임도, 평가가 좋았던 게임 모두 해봤지만 이정도로 \n불만 없이 100점만 있던 게임은...이게 처음이자 마지막일거다 15.500원이든 155,000원이든 전혀 아깝지 않다. \n진짜 끝에 어린 마리랑 엄마 얘기할 때 부터 계에속 질질 짰다 플레임보고 우는거 오바라 생각했는데 분명 안슬픈것 같은데 눈물이 나오더라 그러다가 하모니카 소리 듣고 말도 안도 안되게 슬펐다 히끅 거리면서 우는건 어렸을 때 이후로 12년 만인가...정말..제작자 분들 천재에요...\n사랑합니다...",
+        "evidence": [
+          {
+            "text": "진짜 끝에 어린 마리랑 엄마 얘기할 때 부터 계에속 질질 짰다",
+            "start": 205,
+            "end": 239
+          },
+          {
+            "text": "플레임보고 우는거 오바라 생각했는데 분명 안슬픈것 같은데 눈물이 나오더라 그러다가 하모니카 소리 듣고 말도 안도 안되게 슬펐다",
+            "start": 240,
+            "end": 310
+          }
+        ],
+        "playtime_at_review_minutes": 1382,
+        "helpful_votes": 52
+      }
+    },
+    {
+      "aspect_id": "price",
+      "positive_count": 45,
+      "evaluated_count": 47,
+      "playtime_median_minutes": 692,
+      "summary": "정가 대비 압도적인 게임 완성도와 무료로 제공되는 외전 DLC 덕분에 가성비가 매우 뛰어나다는 호평이 지배적이에요.",
+      "representative_review": {
+        "review_id": "217837332",
+        "text": "나 사나이 박x성 살면서 게임이든 영화든 연애든 인간 관계든 이렇게 질질짠 적은 처음이다 플레임보고 나중에 해봐야지 하다가 지금에서야 겨우 했는데 이 게임은 정말....완벽하다 10만원짜리 게임도, 평가가 좋았던 게임 모두 해봤지만 이정도로 \n불만 없이 100점만 있던 게임은...이게 처음이자 마지막일거다 15.500원이든 155,000원이든 전혀 아깝지 않다. \n진짜 끝에 어린 마리랑 엄마 얘기할 때 부터 계에속 질질 짰다 플레임보고 우는거 오바라 생각했는데 분명 안슬픈것 같은데 눈물이 나오더라 그러다가 하모니카 소리 듣고 말도 안도 안되게 슬펐다 히끅 거리면서 우는건 어렸을 때 이후로 12년 만인가...정말..제작자 분들 천재에요...\n사랑합니다...",
+        "evidence": [
+          {
+            "text": "15.500원이든 155,000원이든 전혀 아깝지 않다.",
+            "start": 172,
+            "end": 203
+          }
+        ],
+        "playtime_at_review_minutes": 1382,
+        "helpful_votes": 52
+      }
+    },
+    {
+      "aspect_id": "art",
+      "positive_count": 36,
+      "evaluated_count": 41,
+      "playtime_median_minutes": 660,
+      "summary": "조선 사이버펑크 세계관을 정교하고 섬세하게 구현한 고품질 도트 그래픽과 연출을 호평하는 리뷰가 많지만, 엔딩 컷신 일러스트나 히트박스 시인성을 아쉬워하는 의견도 일부 있어요.",
+      "representative_review": {
+        "review_id": "217057849",
+        "text": "[h2] 한국식 사이버펑크 게임 [/h2]\n\n신체 개조를 하고 산데비스탄을 쓰는 무장 퇴역군인,\n엣지러너인 금쪽이 금마리와 함께\n조선 최고의 나이트 시티인 마고특별시에서 벌어지는 이야기인\n산나비 입니다.\n\n정말 간만에 잘 뽑힌 한국 인디 게임입니다. 출시전에도 많은 기대를 가졌던 게임 이였고, 장점으로는 플랫포머 장르에 어울린 역동적이고 타격감있는 스타일리시한 로프액션 게임플레이, 쉬운 조작감, 개성 넘치는 주연 캐릭터들, 적당한 기믹을 가진 보스전, \n한국을 배경으로한 사이버펑크 세계관, 카메라 무브와 극한의 도트그래픽 연출, 개성적인 아트 디자인, 사이버펑크 장르와 잘 어울리는 ost들, 공짜로 추가된 외전스토리 dlc,\n\n미스터리로 시작하여 중간에 공포와 어드밴처 분위기로 장르를 잘 변주시키며, 그 속에 적절한 떡밥과 복선을 회수하여 몰입감을 더하고 후반에 감정선을 제대로 터트리는 여운 길게 남기는 좋은 메인스토리 등 큰 장점을 가진 게임이지만\n\n단점으로는 좋은 스토리에 비해 메인 게임과 추가 dlc에서도 중간에 제대로 풀지 않고 의문점을 남기는 설정과 계속 생기는 미싱링크들, 중간 중간 눈에 띄게 조금씩 끊기는 느낌을 받는 스토리 부분, 후반부 반복적인 게임 플레이와 클라이멕스로 가기위해 설계된 맵 구성,\n멀찍하게 설정되어 있는 세이브포인트, \n[spoiler]감독관 보스전[/spoiler] 난이도 실패 등의 단점은 있는 게임입니다.\n\n[spoiler] 끝까지 가는건 중요한게 아니야..\n개인적으로 잘 만든 공업적 최루법 게임이라고 생각합니다.\n너무나 감정적으로 공감하기도, 울리기도 쉬운 소재를 사용하고\n엔딩까지 가기 위한 연출과 몰입감이 상당히 훌륭해서 웬만한 사람들은\n울지 않고는 못버틸 작품이라고 봅니다 [/spoiler]\n\n\n[h3]4.5/5[/h3]",
+        "evidence": [
+          {
+            "text": "한국을 배경으로한 사이버펑크 세계관, 카메라 무브와 극한의 도트그래픽 연출,",
+            "start": 256,
+            "end": 298
+          },
+          {
+            "text": "개성적인 아트 디자인, 사이버펑크 장르와 잘 어울리는 ost들,",
+            "start": 299,
+            "end": 334
+          }
+        ],
+        "playtime_at_review_minutes": 1531,
+        "helpful_votes": 10
+      }
+    }
+  ],
+  "cautions": []
+}

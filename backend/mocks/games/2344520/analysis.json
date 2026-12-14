@@ -1,0 +1,721 @@
+{
+  "app_id": 2344520,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2748,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1452,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1452,
+      "max_minutes_exclusive": 5579,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 5579,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1715,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 0,
+        "negative_count": 18,
+        "evaluated_count": 37,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 16,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "수많은 몬스터를 한 번에 쓸어버리는 시원시원한 전투와 편리한 패드 지원에는 호평이 이어지지만, 부족한 타격감과 제한된 스킬 슬롯 및 시야, 불합리한 보스 패턴에 아쉽다는 의견도 비슷하게 나와요.",
+      "tags": {
+        "positive": [
+          "#일대다학살",
+          "#패드지원"
+        ],
+        "negative": [
+          "#타격감",
+          "#보스패턴"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 7080,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 18,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "부담 없이 스킬을 초기화하고 다양한 빌드와 장비 옵션을 조합하는 재미를 좋게 보지만, 일부는 초반 시스템이 복잡하고 강제되는 진행 구조가 아쉽다고 해요.",
+      "tags": {
+        "positive": [
+          "#빌드다양성",
+          "#옵션커스텀"
+        ],
+        "negative": [
+          "#초반복잡도",
+          "#반복강제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 3296,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 3
+        }
+      ],
+      "summary": "크게 어렵지 않게 즐길 수 있다는 의견이 있는 반면, 보스의 일격사 구조나 너무 쉬워서 허무하다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 17340,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "직업과 빌드 간 밸런스가 무너져 특정 메타 빌드만 강요되고, 핵심 아이템의 드랍률이 지나치게 낮아 아쉽다는 반응이 주를 이뤄요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#직업밸런스",
+          "#낮은드랍률"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 5538,
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 4,
+        "negative_count": 26,
+        "evaluated_count": 66,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 2,
+          "negative_count": 10,
+          "evaluated_count": 22,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 14,
+          "evaluated_count": 32,
+          "info_count": 1
+        }
+      ],
+      "summary": "캠페인과 시즌제 및 신규 직업 추가 등 즐길 거리가 풍부하다는 평가도 많지만, 만렙 이후 반복되는 엔드 콘텐츠가 단조롭고 부실하다는 불만도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#시즌콘텐츠",
+          "#신규직업"
+        ],
+        "negative": [
+          "#엔드콘텐츠",
+          "#반복파밍"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 6146,
+      "overall": {
+        "positive_count": 30,
+        "neutral_count": 5,
+        "negative_count": 23,
+        "evaluated_count": 58,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 15,
+          "evaluated_count": 31,
+          "info_count": 1
+        }
+      ],
+      "summary": "빠른 레벨업과 장비를 하나씩 맞춰가며 강해지는 파밍의 재미를 긍정적으로 보면서도, 시즌마다 반복되는 초기화와 과도한 파밍 노가다에 피로감을 느끼는 유저도 많아요.",
+      "tags": {
+        "positive": [
+          "#파밍재미",
+          "#빠른육성"
+        ],
+        "negative": [
+          "#시즌초기화",
+          "#반복노가다"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 4798,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "아름다운 오픈 월드 탐험을 좋게 본 반응도 소수 있지만, 필드 구성이 무성의하고 던전 동선과 구조가 단조로워 지루하다는 아쉬움이 커요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#오픈월드구성",
+          "#단조로운던전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2354,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 2,
+        "negative_count": 20,
+        "evaluated_count": 54,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 14,
+          "info_count": 1
+        }
+      ],
+      "summary": "몰입감 있는 연출과 확장팩의 짜임새 있는 전개를 호평하는 유저가 많지만, 일부 등장인물의 답답한 행보와 개연성 부족을 비판하는 의견도 나와요.",
+      "tags": {
+        "positive": [
+          "#스토리연출",
+          "#확장팩서사"
+        ],
+        "negative": [
+          "#캐릭터성",
+          "#개연성부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3139,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 0,
+        "negative_count": 19,
+        "evaluated_count": 37,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "뛰어난 그래픽과 영화 같은 시네마틱 연출에 대한 만족도가 높은 반면, 매력적이지 않은 캐릭터 외형과 밋밋한 스킬 이펙트에는 불만이 비슷하게 제기돼요.",
+      "tags": {
+        "positive": [
+          "#시네마틱연출",
+          "#환경그래픽"
+        ],
+        "negative": [
+          "#캐릭터외형",
+          "#스킬이펙트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3148,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 14,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "시리즈 특유의 어둡고 그로테스크한 분위기와 웅장한 배경 음악을 긍정적으로 평가하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#다크분위기",
+          "#배경음악"
+        ],
+        "negative": [
+          "#지루한음악"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 3416,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 2,
+        "negative_count": 69,
+        "evaluated_count": 74,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 2,
+          "negative_count": 24,
+          "evaluated_count": 28,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 28,
+          "evaluated_count": 29,
+          "info_count": 1
+        }
+      ],
+      "summary": "원활한 최적화를 언급한 소수의 의견도 있으나, 잦은 클라이언트 튕김과 프리징, 서버 렉 및 각종 버그로 정상적인 플레이가 어렵다는 불만이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#최적화"
+        ],
+        "negative": [
+          "#클라이언트튕김",
+          "#서버불안정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2202,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 0,
+        "negative_count": 21,
+        "evaluated_count": 35,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "입문자도 편하게 즐길 수 있도록 개선된 편의성과 한국어 더빙은 긍정적이지만, 답답한 시야각과 불친절한 시스템 안내, 부족한 보관함 등에 불편을 호소하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#게임편의성",
+          "#한국어더빙"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#답답한시야"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2096,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 8,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구와 함께하는 파티 플레이나 크로스플레이 지원을 좋게 본 리뷰가 있는 반면, 필드에서 다른 유저를 보기 힘들어 멀티플레이가 활성화되지 않았다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 8605,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 43,
+        "evaluated_count": 51,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 26,
+          "evaluated_count": 30,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 사후 지원과 패치 방향성을 반기는 목소리도 일부 있지만, 방치되는 버그와 성의 없는 운영, 잦은 업데이트 불편을 지적하는 비판이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한패치"
+        ],
+        "negative": [
+          "#버그방치",
+          "#운영불만"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 3543,
+      "overall": {
+        "positive_count": 29,
+        "neutral_count": 4,
+        "negative_count": 53,
+        "evaluated_count": 86,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 19,
+          "evaluated_count": 28,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 3,
+          "negative_count": 14,
+          "evaluated_count": 30,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 28,
+          "info_count": 0
+        }
+      ],
+      "summary": "할인가에 구매하면 돈값을 한다는 평가도 있으나, 비싼 정가와 기존 구매자를 배려하지 않는 확장팩 합본 판매 정책에 대한 반감이 매우 커요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#확장팩상술",
+          "#비싼가격"
+        ]
+      }
+    }
+  ]
+}
