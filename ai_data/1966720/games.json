@@ -1,0 +1,399 @@
+[
+  {
+    "appid": 1966720,
+    "name": "Lethal Company",
+    "headline": "버려진 산업 위성에서 괴물을 피해 고철을 모아 회사 할당량을 채우는 협동 공포 게임",
+    "description": "회사의 계약직 직원이 되어 버려진 산업화 위성들을 탐험하며 수익 할당량을 달성하기 위해 폐품을 수집해요. 번 돈으로 더 위험하고 보상이 큰 새로운 위성으로 이동하거나 우주선 장식과 장비를 구매할 수 있어요. 레이더와 터미널로 함선에서 팀원을 지원하거나 직접 함께 들어가 밤이 되어 위험해지기 전에 전리품을 회수해야 해요.",
+    "collected_at": 1797251525,
+    "steam_score": {
+      "korean": {
+        "positive": 10441,
+        "negative": 482,
+        "total": 10923,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 496636,
+        "negative": 15763,
+        "total": 512399,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "괴물을 잡거나 지뢰를 제거하는 손맛과 독특한 기믹을 좋아하는 의견도 있지만, 죽일 수 없는 무적 몹이나 행동을 묶는 코일헤드·제스터 같은 적과 3D 멀미·투박한 조작감을 아쉬워하는 목소리가 더 많아요.",
+        "tags": {
+          "positive": [
+            "#괴물사냥",
+            "#기믹"
+          ],
+          "negative": [
+            "#무적몬스터",
+            "#3D멀미"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 8,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "매판 달라지는 상황과 선택이 만드는 전략적 재미를 긍정적으로 본 리뷰도 있고, 폐품 줍기의 단순 반복과 엔딩 부재를 아쉽게 느낀 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#랜덤상황",
+            "#전략적선택"
+          ],
+          "negative": [
+            "#단순반복"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 5,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "인원수 보정이 없고 죽이기 어려운 무적 몹과 까다로운 기믹이 많아 초보자가 적응하기 어렵고 난이도가 지나치게 높다는 의견이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#높은난이도",
+            "#무적몬스터"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 10,
+          "info": 12
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "불합리한 상황에서 오는 재미를 언급한 리뷰가 있는 한편, 코일헤드나 터렛·지뢰, 랜덤 시드와 벌집·눈 없는 개 등의 억까 요소를 지적하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#불합리한억까",
+            "#함정몬스터배치"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 모드를 추가해 오래 즐길 수 있다는 호평이 많지만, 기본 바닐라 콘텐츠만으로는 패턴이 단조롭고 금방 질린다는 지적도 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#모드확장성",
+            "#탐험재미"
+          ],
+          "negative": [
+            "#단조로운반복",
+            "#바닐라분량부족"
+          ]
+        },
+        "n": 28,
+        "counts": {
+          "positive": 18,
+          "neutral": 0,
+          "negative": 10,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "할당량을 넘기며 성취감을 느낀다는 의견과 상한 없는 할당량 갱신이 무한 반복 노동처럼 느껴진다는 의견이 나뉘어 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "탐험하는 재미를 긍정적으로 본 의견이 있는 반면, 무적 괴물에 비해 맵이 좁거나 반대로 너무 넓어 탐사 중 전멸하기 쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "독특한 우주 세계관과 생물 생태 설정을 좋게 본 리뷰가 있는 한편, 서사와 스토리가 부족하다는 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#독특한세계관"
+          ],
+          "negative": [
+            "#서사부족"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "로우폴리 그래픽의 분위기와 일부 몬스터의 귀여움을 좋아하는 반응도 있지만, 눈의 피로와 멀미 유발, 투박한 텍스처와 징그러운 괴물 외형을 아쉬워하는 의견이 조금 더 많아요.",
+        "tags": {
+          "positive": [
+            "#로우폴리분위기",
+            "#몬스터디자인"
+          ],
+          "negative": [
+            "#눈피로멀미",
+            "#투박한그래픽"
+          ]
+        },
+        "n": 16,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 9,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "으스스한 분위기, 뛰어난 공간감, 코일헤드나 유령 소녀 등이 주는 극한의 공포와 스릴을 극찬하는 반응이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#공포분위기",
+            "#뛰어난공간감"
+          ],
+          "negative": [
+            "#갑툭튀놀람"
+          ]
+        },
+        "n": 44,
+        "counts": {
+          "positive": 38,
+          "neutral": 1,
+          "negative": 5,
+          "info": 39
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양 PC에서도 잘 돌아간다는 칭찬도 일부 있지만, 잦은 버그와 설정 초기화, 멀티 서버·공방 오류, 최적화 문제를 지적하는 불만이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양호환"
+          ],
+          "negative": [
+            "#각종버그",
+            "#서버공방오류"
+          ]
+        },
+        "n": 22,
+        "counts": {
+          "positive": 5,
+          "neutral": 0,
+          "negative": 17,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "모드 적용 편의성을 긍정적으로 본 의견도 있으나, 공식 한국어 미지원과 한글 깨짐, 튜토리얼·지도 부재 등 불친절한 시스템에 대한 불만이 지배적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#한국어미지원",
+            "#불친절한안내"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 1,
+          "neutral": 3,
+          "negative": 13,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 함께 음성으로 소통하며 협동할 때 공포와 웃음이 어우러져 최고의 재미를 준다는 압도적인 호평 속에, 공방의 고인물 격차나 외국인 배척을 아쉬워하는 의견이 소수 있어요.",
+        "tags": {
+          "positive": [
+            "#친구와협동",
+            "#유쾌한파티플레이"
+          ],
+          "negative": [
+            "#공방매칭불편",
+            "#뉴비고인물격차"
+          ]
+        },
+        "n": 119,
+        "counts": {
+          "positive": 111,
+          "neutral": 1,
+          "negative": 7,
+          "info": 22
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "꾸준한 업데이트를 언급한 소수의 리뷰를 제외하면, 1인 개발자의 느린 업데이트 주기와 방치 수준에 대한 불만이 대부분을 차지해요.",
+        "tags": {
+          "positive": [
+            "#꾸준한업데이트"
+          ],
+          "negative": [
+            "#느린업데이트"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 28,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "저렴한 가격 대비 오래 즐길 수 있어 가성비가 뛰어나다는 리뷰가 있는 한편, 돈이 아깝다고 느낀 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비"
+          ],
+          "negative": [
+            "#가격대비아쉬움"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 5,
+          "neutral": 1,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1735022350,
+      "period_to": 1797230424,
+      "window_from": 1734179525,
+      "window_to": 1797251525,
+      "years_used": 2,
+      "population_count": 1941,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 2,
+        "short": false,
+        "threshold_minutes": 24480
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 10598,
+      "invalid_short": 3015,
+      "invalid_spam": 44,
+      "kept_short_with_keyword": 55,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

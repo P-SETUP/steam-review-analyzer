@@ -1,0 +1,387 @@
+[
+  {
+    "appid": 753640,
+    "name": "Outer Wilds",
+    "headline": "무한 시간 루프에 갇힌 태양계의 진실을 파헤치는 오픈월드 미스터리 어드벤처 게임",
+    "description": "신생 우주 프로그램 아우터 와일즈 벤처스의 일원이 되어 시간이 지나면서 변하는 기이한 태양계를 탐사해요. 우주선을 타고 Dark Bramble이나 부서지는 행성 같은 위험한 환경을 누비며 신비한 신호를 추적하고 고대 외계인의 문자를 해독해요. 흩어진 단서를 모아 끝없는 시간 루프와 우주에 숨겨진 해답을 찾아 나가는 게임이에요.",
+    "collected_at": 1797240020,
+    "steam_score": {
+      "korean": {
+        "positive": 1373,
+        "negative": 111,
+        "total": 1484,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 106929,
+        "negative": 4894,
+        "total": 111823,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "관성이 적용되는 3차원 우주선 조종과 무중력 유영 조작이 생소하고 어려우며 심한 3D 멀미를 유발한다는 부정적인 반응이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#우주선조종",
+            "#3차원조작"
+          ],
+          "negative": [
+            "#3D멀미",
+            "#우주선조작감"
+          ]
+        },
+        "n": 77,
+        "counts": {
+          "positive": 6,
+          "neutral": 3,
+          "negative": 68,
+          "info": 23
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "단서를 조합해 미스터리를 풀어나가는 퍼즐과 비선형적 추리 방식을 호평하는 의견이 많지만, 제한 시간마다 초기화되는 타임 루프와 반복 플레이에 피로감을 느끼는 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#추리퍼즐",
+            "#단서조합"
+          ],
+          "negative": [
+            "#타임루프",
+            "#반복플레이"
+          ]
+        },
+        "n": 83,
+        "counts": {
+          "positive": 56,
+          "neutral": 3,
+          "negative": 24,
+          "info": 23
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "퍼즐과 단서 추리 과정이 어렵고 공략 없이는 진행이 막힌다는 의견이 있으며, 적당한 난이도가 탐험의 묘미라고 본 리뷰도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#퍼즐난이도",
+            "#공략필요"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 7,
+          "info": 34
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "본편과 다른 분위기를 선사하는 DLC의 볼륨과 도전과제에 만족하는 리뷰가 많지만, 루프로 인한 분량 늘리기나 까다로운 도전과제를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#DLC볼륨",
+            "#도전과제"
+          ],
+          "negative": [
+            "#도전과제난이도",
+            "#분량체감"
+          ]
+        },
+        "n": 21,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 8,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "레벨 업이나 장비 파밍 없이 오직 플레이어가 모은 지식과 정보로 길을 뚫는 진행 방식이 참신하다는 반응이 많은 반면, 템포가 느리고 초반에 지루하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#지식기반진행",
+            "#정보수집"
+          ],
+          "negative": [
+            "#느린템포",
+            "#초반진행"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 4,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "각기 다른 개성을 지닌 행성들과 치밀하게 연결된 우주를 직접 모험하는 탐험 경험에 대해 극찬이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#우주탐험",
+            "#개성있는행성"
+          ],
+          "negative": [
+            "#길찾기",
+            "#행성규모"
+          ]
+        },
+        "n": 106,
+        "counts": {
+          "positive": 98,
+          "neutral": 0,
+          "negative": 8,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "흩어진 정보 조각이 하나로 연결되며 진실이 드러나는 서사와 감동적인 엔딩에 대한 호평이 압도적이지만, 텍스트 위주의 전개나 결말이 와닿지 않는다는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#감동적인엔딩",
+            "#떡밥회수"
+          ],
+          "negative": [
+            "#텍스트위주",
+            "#결말아쉬움"
+          ]
+        },
+        "n": 133,
+        "counts": {
+          "positive": 116,
+          "neutral": 3,
+          "negative": 14,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "우주와 행성의 웅장하고 아름다운 풍경과 아트워크를 좋게 본 리뷰가 많지만, 그래픽 자체의 품질이 투박하다고 느끼는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#우주풍경",
+            "#아트워크"
+          ],
+          "negative": [
+            "#그래픽품질",
+            "#찰흙그래픽"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 15,
+          "neutral": 1,
+          "negative": 7,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "장소와 상황에 어울리는 BGM과 우주에 홀로 놓인 듯한 코스믹 호러 분위기를 호평하는 의견이 압도적이지만, 우주나 심해 환경이 너무 무섭다는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#배경음악",
+            "#코스믹호러"
+          ],
+          "negative": [
+            "#공포요소",
+            "#우주공포증"
+          ]
+        },
+        "n": 58,
+        "counts": {
+          "positive": 50,
+          "neutral": 1,
+          "negative": 7,
+          "info": 36
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "리뷰에서 최적화·버그·서버에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "어색한 공식 한국어 번역 품질과 목표나 방향 제시가 없는 불친절한 안내를 불편해하는 반응이 대부분이지만, 단서를 정리해 주는 기록지 기능은 긍정적으로 평가받아요.",
+        "tags": {
+          "positive": [
+            "#기록지",
+            "#자동항법"
+          ],
+          "negative": [
+            "#공식한글번역",
+            "#목표안내부족"
+          ]
+        },
+        "n": 70,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 61,
+          "info": 16
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가를 주고 구매해도 아깝지 않을 만큼 돈값을 충분히 하며 DLC 구매까지 추천한다는 긍정적인 반응이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#정가가치",
+            "#DLC추천"
+          ],
+          "negative": []
+        },
+        "n": 10,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1672250543,
+      "period_to": 1796725439,
+      "window_from": 1671096020,
+      "window_to": 1797240020,
+      "years_used": 4,
+      "population_count": 741,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 12,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 5,
+        "short": true,
+        "threshold_minutes": 5100
+      },
+      "refunded": {
+        "count": 15,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 7,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 1483,
+      "invalid_short": 190,
+      "invalid_spam": 1,
+      "kept_short_with_keyword": 4,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
