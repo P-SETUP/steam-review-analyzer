@@ -70,7 +70,8 @@ export function Overall({ appId, linked, strengths, cautions, mine }: { appId: n
         <OverallColumn appId={appId} linked={linked} tone="pos" title="좋게 평가받은 요소" items={pos} mine={mine} />
         <OverallColumn appId={appId} linked={linked} tone="neg" title="많이 지적받은 요소" items={neg} mine={mine} />
       </div>
-      <p className="muted ovbasis">평가 30건 이상인 요소 중에서 골랐어요.</p>
+      {/* 명세 v0.3.2 3-2절: 서버가 고르는 기준이 게임마다 다르다(표본의 5%, 최소 10건). 숫자 없이 적는다(2026-12-14 서현 결정, 이전 "평가 30건 이상인 요소 중에서 골랐어요.") */}
+      <p className="muted ovbasis">평가가 충분한 요소 중에서 골랐어요.</p>
       {linked && (
         <Link className="linkbtn ovmore" to={`/games/${appId}/proscons`}>
           장단점 전체 보기 →
@@ -109,7 +110,7 @@ function OverallColumn({ appId, linked, tone, title, items, mine }: { appId: num
       {shown.map((item) => {
         const id = item.id as AspectId
         const aspect = ASPECTS[id]
-        // 서버는 30건 이상만 고르지만, 그래도 10건 미만이면 비율 대신 건수만 적는다(명세 1-5절)
+        // 서버는 표본의 5%(최소 10건) 이상만 고르지만(명세 v0.3.2 3-2절), 그래도 10건 미만이면 비율 대신 건수만 적는다(명세 1-5절)
         const enough = tierOf(item.evaluated) === 'enough'
         const percent = ratePercent(item.count, item.evaluated)
         const body = (

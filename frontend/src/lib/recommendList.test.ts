@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { RecommendationAspect, RecommendationItem } from '../api/types'
 import type { AspectId } from '../constants/aspects'
 import type { Preferences } from './preferences'
-import { filterByName, keepMoreOpen, prefsKeyOf, splitByRank, unrankedReason } from './recommendList'
+import { filterByName, keepMoreOpen, prefsKeyOf, sampleBasisLabel, splitByRank, unrankedReason } from './recommendList'
 
 // 명세 3-1절 예시 응답을 바탕으로 FE가 채운 값이다(이름·건수는 시험용).
 function aspect(aspect_id: AspectId, positive: number, neutral: number, negative: number): RecommendationAspect {
@@ -111,5 +111,39 @@ describe('더 보기 펼침을 지킬지 (2단계 보완 A)', () => {
 
   it('펼칠 때의 기록이 없으면(새 탭에서 주소를 바로 연 경우) 지킨다', () => {
     expect(keepMoreOpen(undefined, 'story,art|tech,price')).toBe(true)
+  })
+})
+
+// 명세 v0.3.2 3-1절(329줄): 추천 카드의 표본 근거 문구는 FE가 aspects[].evaluated_count와 10건 기준으로 정한다.
+// 문구는 서현이 팀에 낸 제안 그대로다(2026-12-14). 10건은 비율을 보이는 기준(MIN_EVALUATED)과 같다
+describe('추천 카드의 표본 근거 문구 (명세 v0.3.2 3-1절)', () => {
+  const four = (a: number, b: number, c: number, d: number) => [aspect('story', a, 0, 0), aspect('art', b, 0, 0), aspect('tech', 0, 0, c), aspect('price', 0, 0, d)]
+
+  it('네 요소가 모두 평가 10건 이상이면 근거 확보', () => {
+    expect(sampleBasisLabel(four(10, 10, 10, 10))).toBe('4개 요소 평가 근거 확보')
+    expect(sampleBasisLabel(four(600, 45, 12, 10))).toBe('4개 요소 평가 근거 확보')
+  })
+
+  it('한 요소라도 9건 이하이면 일부 부족(경계: 9건은 부족, 10건은 충분)', () => {
+    expect(sampleBasisLabel(four(9, 10, 10, 10))).toBe('일부 요소 표본 부족')
+    expect(sampleBasisLabel(four(10, 10, 10, 1))).toBe('일부 요소 표본 부족')
+    expect(sampleBasisLabel(four(1, 2, 30, 40))).toBe('일부 요소 표본 부족')
+    expect(sampleBasisLabel(four(1, 2, 3, 10))).toBe('일부 요소 표본 부족')
+  })
+
+  it('네 요소가 모두 9건 이하이면 전체 부족', () => {
+    expect(sampleBasisLabel(four(9, 9, 9, 9))).toBe('전체 요소 표본 부족')
+    expect(sampleBasisLabel(four(1, 1, 1, 1))).toBe('전체 요소 표본 부족')
+  })
+
+  it('보통 평가도 건수에 들어간다(평가 건수 = 긍정 + 보통 + 부정)', () => {
+    const mixed = [aspect('story', 3, 4, 3), aspect('art', 5, 5, 0), aspect('tech', 0, 9, 1), aspect('price', 2, 6, 2)]
+    expect(sampleBasisLabel(mixed)).toBe('4개 요소 평가 근거 확보')
+  })
+
+  it('요소가 없거나 4개가 아니면 문구를 만들지 않는다(지어내지 않는다)', () => {
+    expect(sampleBasisLabel(null)).toBeNull()
+    expect(sampleBasisLabel([])).toBeNull()
+    expect(sampleBasisLabel(four(10, 10, 10, 10).slice(0, 3))).toBeNull()
   })
 })

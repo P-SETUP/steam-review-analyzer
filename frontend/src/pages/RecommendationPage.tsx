@@ -10,7 +10,7 @@ import { useShell } from '../components/shellContext'
 import { ASPECTS, isAspectId } from '../constants/aspects'
 import { formatPrice, formatScore } from '../lib/format'
 import { usePreferences, type Preferences } from '../lib/preferences'
-import { filterByName, keepMoreOpen, prefsKeyOf, splitByRank, unrankedReason } from '../lib/recommendList'
+import { filterByName, keepMoreOpen, prefsKeyOf, sampleBasisLabel, splitByRank, unrankedReason } from '../lib/recommendList'
 import { IntroScreen } from './IntroScreen'
 import { useRecommendations } from './useRecommendations'
 
@@ -135,13 +135,25 @@ function RecommendationList({ preferences }: { preferences: Preferences }) {
           }
         />
       )}
-      <details className="rmethod">
-        <summary>추천 점수는 어떻게 계산하나요?</summary>
-        <p>선호 요소의 긍정률은 높을수록, 구매를 망설이게 하는 요소의 부정률은 낮을수록 점수가 높아져요.</p>
-        <p>추천 점수 = 선호 1순위 긍정률 × 0.30 + 선호 2순위 긍정률 × 0.20 + (100 − 비선호 1순위 부정률) × 0.30 + (100 − 비선호 2순위 부정률) × 0.20</p>
-        <p>100점 만점이고 서버가 소수 첫째 자리까지 계산해요. 고른 요소 중 하나라도 평가가 없으면 점수를 내지 않아요. 계산식은 팀 협의 전 임시 기준이에요.</p>
-      </details>
+      <ScoreMethod />
     </section>
+  )
+}
+
+/**
+ * 추천 점수 계산 설명(명세 v0.3.2 3-1절 325~329줄). 식은 서버가 계산하는 그대로 적고, FE는 계산하지 않는다.
+ * 2026-12-14: 표본 보정이 팀 결정으로 들어가 '임시 기준' 문장을 빼고 보정 문장을 더했다(문구는 서현 결정: 쉬운 말 + 예시).
+ * 예시 55점 = 50 + (100 − 50) × 1 ÷ 10
+ */
+export function ScoreMethod() {
+  return (
+    <details className="rmethod">
+      <summary>추천 점수는 어떻게 계산하나요?</summary>
+      <p>선호 요소의 긍정률은 높을수록, 구매를 망설이게 하는 요소의 부정률은 낮을수록 점수가 높아져요.</p>
+      <p>추천 점수 = 선호 1순위 긍정률 × 0.30 + 선호 2순위 긍정률 × 0.20 + (100 − 비선호 1순위 부정률) × 0.30 + (100 − 비선호 2순위 부정률) × 0.20</p>
+      <p>평가가 10건 미만인 요소는 건수가 적을수록 50점에 가깝게 계산해요. 예를 들어 평가 1건에 긍정률 100%면 55점으로 넣어요.</p>
+      <p>100점 만점이고 서버가 소수 첫째 자리까지 계산해요. 고른 요소 중 하나라도 평가가 없으면 점수를 내지 않아요.</p>
+    </details>
   )
 }
 
@@ -221,7 +233,9 @@ function GameCard({ item }: { item: RecommendationItem }) {
     if (unknownIds) console.warn(`[모르는 요소 id] 게임 ${item.app_id}: ${unknownIds}`)
   }, [unknownIds, item.app_id])
   const kind = [...item.genres, formatPrice(item.price), ...item.play_modes].join(' · ')
-  const label = [item.name_ko, ranked ? `추천 ${item.rank}위` : '순위 없음', item.score !== null ? `추천 점수 ${formatScore(item.score)}점` : null, '게임 상세 보기']
+  // 순위 있는 카드의 표본 근거 문구(명세 v0.3.2 3-1절). v3의 "전체 플레이타임 리뷰 기준" 자리에 둔다(2026-12-14 서현 결정)
+  const basis = ranked ? sampleBasisLabel(item.aspects) : null
+  const label = [item.name_ko, ranked ? `추천 ${item.rank}위` : '순위 없음', item.score !== null ? `추천 점수 ${formatScore(item.score)}점` : null, basis, '게임 상세 보기']
     .filter(Boolean)
     .join(', ')
   return (
@@ -236,7 +250,7 @@ function GameCard({ item }: { item: RecommendationItem }) {
         </div>
         <h3>{item.name_ko}</h3>
         <p className="rkind">{kind}</p>
-        <p className="rbasis">{ranked ? '전체 플레이타임 리뷰 기준' : unrankedReason(item)}</p>
+        {ranked ? basis && <p className="rbasis">{basis}</p> : <p className="rbasis">{unrankedReason(item)}</p>}
         <span className="rlink">게임 상세 보기 →</span>
       </div>
     </Link>
