@@ -17,6 +17,9 @@ function aspect(positive: number, neutral: number, negative: number, summary: st
 }
 
 const render = (a: AnalysisAspect) => renderToStaticMarkup(<AspectOverview aspect={a} />)
+/** 1~9건의 안내와 빈 회색 막대(2026-12-14 FE 담당자 요청) */
+const BAR_FROM = '막대그래프는 평가 10건 이상부터 제공해요.'
+const EMPTY_BAR = '<div class="bar vbar emptybar" aria-hidden="true"></div>'
 
 describe('요소별 평가 위쪽: 건수별 표시 (명세 1-5절)', () => {
   it('0건: 평가 없음. 비율·막대·요약 없음', () => {
@@ -32,25 +35,36 @@ describe('요소별 평가 위쪽: 건수별 표시 (명세 1-5절)', () => {
   // 이전(요약·해시태그 공통 30건): 9건은 서버가 요약을 줘도 숨김, 10~29건은 "요약을 만들기엔 리뷰가 적어요" 안내, 29건은 서버가 줘도 숨김.
   // 비율·막대·판정이 10건부터인 것, 건수 줄, 요약을 지어내지 않는 것은 그대로 본다. 새 기준의 경계는 summaryTagsCriteria.test.tsx에 있다
   // 같은 날 FE 담당자 결정으로 안내 문구만 바꿨다: 3~9건 "이 요소의 평가는 N건이에요. 비율은 10건부터 표시해요.", 요약만 비어 있을 때 "아직 이 요소의 리뷰 요약이 없어요."
-  it('9건: 비율·막대·판정·태그는 없고 건수만. 서버가 요약을 줬으면 요약은 보이고 안내는 비율에 한정한다', () => {
+  // 2026-12-14 FE 담당자 요청으로 바뀐 요구사항: 1~9건은 안내를 "막대그래프는 평가 10건 이상부터 제공해요." 하나로 합치고(이전 두 문구와 '표본이 부족해서 평가하기 어려워요' 삭제),
+  // 10건 이상과 같은 자리·크기의 빈 회색 막대(색 칸·50% 선 없음)를 둔다. 이전의 '막대 없음(vbar 없음)' 단언은 '실제 색 막대(class="bar vbar") 없음 + 빈 막대 있음'으로 바꿨다
+  it('9건: 비율·색 막대·판정·태그는 없고 빈 회색 막대와 건수만. 서버가 요약을 줬으면 요약은 보인다', () => {
     const html = render(aspect(5, 2, 2, '서버가 준 9건 요약'))
     expect(html).toContain('긍정 5건 · 보통 2건 · 부정 2건')
     expect(html).not.toContain('%')
-    expect(html).not.toContain('vbar')
+    expect(html).not.toContain('class="bar vbar"')
+    expect(html).toContain(EMPTY_BAR)
+    expect(html).not.toContain('class="half"')
+    expect(html).not.toMatch(/우세해요|비슷비슷해요|압도적/)
     expect(html).toContain('리뷰 요약')
     expect(html).toContain('서버가 준 9건 요약')
     expect(html).not.toContain('#몰입감')
-    expect(html).toContain('이 요소의 평가는 9건이에요.')
-    expect(html).toContain('비율은 10건부터 표시해요.')
+    expect(html).toContain(BAR_FROM)
+    expect(html).not.toContain('이 요소의 평가는')
+    expect(html).not.toContain('비율은 10건부터 표시해요.')
     expect(html).not.toContain('표본이 부족해서 평가하기 어려워요')
+    // 안내 문장은 빈 막대보다 위, 건수 줄은 아래
+    expect(html.indexOf(BAR_FROM)).toBeLessThan(html.indexOf(EMPTY_BAR))
+    expect(html.indexOf(EMPTY_BAR)).toBeLessThan(html.indexOf('긍정 5건 · 보통 2건 · 부정 2건'))
   })
 
-  it('1~2건: 표본 부족 안내 하나와 건수만. 서버가 요약을 줘도 요약 자리가 없다', () => {
+  it('1~2건: 9건과 같은 안내 하나, 빈 회색 막대, 건수. 서버가 요약을 줘도 요약 자리가 없다', () => {
     const html = render(aspect(1, 0, 1, '서버가 잘못 준 요약'))
-    expect(html).toContain('표본이 부족해서 평가하기 어려워요')
+    expect(html).toContain(BAR_FROM)
+    expect(html).not.toContain('표본이 부족해서 평가하기 어려워요')
     expect(html).toContain('긍정 1건 · 보통 0건 · 부정 1건')
     expect(html).not.toContain('%')
-    expect(html).not.toContain('vbar')
+    expect(html).not.toContain('class="bar vbar"')
+    expect(html).toContain(EMPTY_BAR)
     expect(html).not.toContain('리뷰 요약')
     expect(html).not.toContain('서버가 잘못 준 요약')
   })
@@ -59,6 +73,9 @@ describe('요소별 평가 위쪽: 건수별 표시 (명세 1-5절)', () => {
     // 긍정 5·보통 2·부정 3: 차이 20%p라 '우세'(10 이상 40 미만)
     const html = render(aspect(5, 2, 3))
     expect(html).toContain('vbar')
+    expect(html).toContain('class="half"')
+    expect(html).not.toContain('emptybar')
+    expect(html).not.toContain(BAR_FROM)
     expect(html).toContain('50<small>%</small>')
     expect(html).toContain('긍정이 우세해요')
     expect(html).toContain('20%p 차이')

@@ -27,7 +27,12 @@ const textOf = (html: string) => html.replace(/<[^>]+>/g, '')
 const count = (text: string, part: string) => text.split(part).length - 1
 const RATIO_FROM = '평가 10건부터 비율을 보여줘요' // 게임 요약 카드의 안내(그대로)
 // 요소별 평가의 안내 문구(2026-12-13 FE 담당자 결정으로 바꿈. 이전: "평가 10건부터 비율을 보여줘요 / 지금은 평가 N건이라 건수만 보여드려요.", "현재 리뷰 요약을 제공할 수 없어요.")
-const ASPECT_RATIO_FROM = '비율은 10건부터 표시해요.'
+// 2026-12-14 FE 담당자 요청으로 다시 바꿈: "이 요소의 평가는 N건이에요. / 비율은 10건부터 표시해요." → 아래 한 문장. 1~9건에는 빈 회색 막대를 둔다
+const ASPECT_RATIO_FROM = '막대그래프는 평가 10건 이상부터 제공해요.'
+const OLD_ASPECT_LINES = ['이 요소의 평가는', '비율은 10건부터 표시해요.']
+const EMPTY_BAR = '<div class="bar vbar emptybar" aria-hidden="true"></div>'
+/** 실제 색 막대(SplitBar)의 시작 태그 */
+const REAL_BAR = 'class="bar vbar"'
 const NO_SUMMARY = '아직 이 요소의 리뷰 요약이 없어요.'
 const SUMMARY_FROM = '평가 3건부터 요약을 보여줘요.'
 
@@ -46,10 +51,12 @@ describe('요소별 평가 위쪽: 요약 3건, 태그 10건, 비율 10건', () 
     expect(html).not.toContain('리뷰 요약')
     expect(html).not.toContain('#시험')
     expect(html).not.toContain('%')
-    expect(html).not.toContain('vbar')
+    expect(html).not.toContain(REAL_BAR)
+    expect(html).toContain(EMPTY_BAR)
+    expect(textOf(html)).toContain(ASPECT_RATIO_FROM)
   })
 
-  it('3건: 서버 요약이 보인다. 태그·비율·막대·판정은 없고, 작은 표본 안내는 비율에 한정한다', () => {
+  it('3건: 서버 요약이 보인다. 태그·비율·색 막대·판정은 없고 빈 회색 막대와 막대 안내 한 문장만 있다', () => {
     const html = render(aspect('story', 2, 0, 1, SUMMARY, TAGS))
     const text = textOf(html)
     expect(text).toContain(SUMMARY)
@@ -58,9 +65,12 @@ describe('요소별 평가 위쪽: 요약 3건, 태그 10건, 비율 10건', () 
     expect(html).not.toContain('#시험')
     expect(html).not.toContain('atags')
     expect(html).not.toContain('%')
-    expect(html).not.toContain('vbar')
-    expect(text).toContain('이 요소의 평가는 3건이에요.')
-    expect(text).toContain(ASPECT_RATIO_FROM)
+    expect(html).not.toContain(REAL_BAR)
+    expect(html).toContain(EMPTY_BAR)
+    for (const old of OLD_ASPECT_LINES) expect(text).not.toContain(old)
+    expect(count(text, ASPECT_RATIO_FROM)).toBe(1)
+    // 위쪽 평가 건수(요소 이름 옆)와 요약 아래 기준 건수는 그대로
+    expect(html).toContain('<span class="aspcount">평가 3건</span>')
     expect(text).not.toContain(RATIO_FROM)
     expect(text).not.toContain('건수만 보여드려요')
     expect(text).toContain('긍정 2건 · 보통 0건 · 부정 1건')
@@ -74,8 +84,9 @@ describe('요소별 평가 위쪽: 요약 3건, 태그 10건, 비율 10건', () 
     expect(textOf(html)).toContain(SUMMARY)
     expect(html).not.toContain('#시험')
     expect(html).not.toContain('%')
-    expect(html).not.toContain('vbar')
-    expect(textOf(html)).toContain('이 요소의 평가는 9건이에요.')
+    expect(html).not.toContain(REAL_BAR)
+    expect(html).toContain(EMPTY_BAR)
+    for (const old of OLD_ASPECT_LINES) expect(textOf(html)).not.toContain(old)
     expect(textOf(html)).toContain(ASPECT_RATIO_FROM)
   })
 
@@ -85,7 +96,8 @@ describe('요소별 평가 위쪽: 요약 3건, 태그 10건, 비율 10건', () 
     expect(text).toContain(SUMMARY)
     expect(html).toContain('<span class="atag pos">#시험긍정</span>')
     expect(html).toContain('<span class="atag neg">#시험부정</span>')
-    expect(html).toContain('vbar')
+    expect(html).toContain(REAL_BAR)
+    expect(html).not.toContain('emptybar')
     expect(html).toContain('50<small>%</small>')
     expect(text).toContain('긍정이 우세해요')
     expect(text).not.toContain(RATIO_FROM)

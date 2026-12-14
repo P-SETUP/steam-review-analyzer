@@ -176,23 +176,13 @@ export function AspectOverview({ aspect }: { aspect: AnalysisAspect }) {
       )}
       {tier === 'few' && (
         <>
+          {/* 1~9건(2026-12-14 FE 담당자 요청): 안내는 한 문장으로 합치고(이전: "이 요소의 평가는 N건이에요. / 비율은 10건부터 표시해요.",
+              요약이 없을 때 "표본이 부족해서 평가하기 어려워요"), 10건 이상의 막대와 같은 자리·크기의 빈 회색 막대를 둔다.
+              빈 막대에는 색 칸과 50% 선이 없다. 비율과 우세 판정은 보이지 않고 건수만 그대로 적는다 */}
           <div className="verdict v-few">
-            {summary.kind === 'ready' ? (
-              // 3~9건에서 요약이 위에 보일 때: 작은 표본 안내가 요약이 아니라 비율을 가리킨다는 것을 분명히 적는다(2026-12-13 FE 담당자 요청).
-              // 문구는 FE 담당자 결정(같은 날): "이 요소의 평가는 N건이에요. 비율은 10건부터 표시해요."
-              <p className="vtext">
-                이 요소의 평가는 {formatCount(n)}이에요.
-                <small>비율은 {MIN_EVALUATED}건부터 표시해요.</small>
-              </p>
-            ) : (
-              <p className="vtext">
-                표본이 부족해서 평가하기 어려워요
-                <small>
-                  평가가 {MIN_EVALUATED}건 이상 모이면 비율과 판정을 보여드려요.
-                </small>
-              </p>
-            )}
+            <p className="vtext">막대그래프는 평가 {MIN_EVALUATED}건 이상부터 제공해요.</p>
           </div>
+          <div className="bar vbar emptybar" aria-hidden="true" />
           <p className="statcounts">
             긍정 {formatCount(c.positive_count)} · 보통 {formatCount(c.neutral_count)} · 부정 {formatCount(c.negative_count)}
           </p>

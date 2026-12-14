@@ -146,6 +146,8 @@ mark.neutral{background:#3a4656;color:#e3e9ef;border-bottom:1px solid #a9b8c8}
 #aspectBody .bar.vbar i.u{background:#4d6076}
 #aspectBody .bar.vbar i:first-of-type{border-top-left-radius:9px;border-bottom-left-radius:9px}
 #aspectBody .bar.vbar i:last-of-type{border-top-right-radius:9px;border-bottom-right-radius:9px}
+/* 평가 1~9건의 빈 막대(2026-12-14). 10건 이상 막대와 같은 자리·너비·높이, 색 칸과 50% 선 없이 비활성 회색 */
+#aspectBody .bar.vbar.emptybar{background:#2a3b4f;border-radius:9px}
 
 /* 분석이 끝나지 않은 게임의 '이 게임 전체로 보면'은 링크가 아니다(2단계 보완 B). 링크처럼 보이지 않게 마우스 강조를 뺀다 */
 div.ovit:hover{background:none}
