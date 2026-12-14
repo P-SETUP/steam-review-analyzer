@@ -9,7 +9,7 @@ import collections
 import math
 import statistics
 
-from backend.constants import ASPECTS, LABEL_TO_SENTIMENT, MIN_COUNT_FOR_STRENGTHS
+from backend.constants import ASPECTS, LABEL_TO_SENTIMENT, STRENGTHS_MIN_FLOOR, STRENGTHS_MIN_RATIO
 
 BIN_COUNT = 3  # 리뷰 수 3등분 (결정 2026-12-12, 최종 화면 기준)
 BIN_IDS = tuple(f"b{i + 1}" for i in range(BIN_COUNT))
@@ -111,14 +111,24 @@ def _rate(a: dict, key: str) -> float:
     return a[key] / a["evaluated_count"]
 
 
-def pick_strengths_cautions(counts: list[dict], limit: int = 3) -> tuple[list[dict], list[dict]]:
+def strengths_min_count(sample_count: int) -> int:
+    """장점·주의 후보가 되는 최소 평가 건수 = 표본의 5% (올림), 단 10건 미만이면 10건.
+
+    600건 → 30, 300건 → 15, 200건 이하 → 10. 비율 계산은 정수로 해서 부동소수 오차(600×0.05=30.000…04)를 피한다.
+    """
+    percent = round(STRENGTHS_MIN_RATIO * 100)
+    return max(STRENGTHS_MIN_FLOOR, -(-sample_count * percent // 100))
+
+
+def pick_strengths_cautions(counts: list[dict], sample_count: int, limit: int = 3) -> tuple[list[dict], list[dict]]:
     """counts(count_aspects 결과)에서 장점·주의 속성을 고른다. (장점 목록, 주의 목록)
 
-    - 대상: 평가 30건 이상
+    - 대상: 평가 건수가 strengths_min_count(통계 표본 리뷰 수) 이상 (결정 2026-12-14: 표본의 5%, 최소 10건)
     - 방향 조건 (FE 제안 반영, 2026-12-12): 긍정 > 부정이면 장점 후보, 부정 > 긍정이면 주의 후보. 같으면 어디에도 안 넣는다
     - 주의는 부정률, 장점은 긍정률 높은 순. 동점은 평가 건수 많은 순 → aspect_id 순
     """
-    enough = [a for a in counts if a["evaluated_count"] >= MIN_COUNT_FOR_STRENGTHS]
+    min_count = strengths_min_count(sample_count)
+    enough = [a for a in counts if a["evaluated_count"] >= min_count]
     cautions = [a for a in enough if a["negative_count"] > a["positive_count"]]
     strengths = [a for a in enough if a["positive_count"] > a["negative_count"]]
     cautions.sort(key=lambda a: (-_rate(a, "negative_count"), -a["evaluated_count"], a["aspect_id"]))

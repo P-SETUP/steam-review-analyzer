@@ -10,7 +10,7 @@ v0.3 mock 서버의 실행 방법과 게임별 데이터 구성을 안내해요.
 |---|---|
 | 삭제 | `/beginner-guide`, `/complaints` (404), `/games`의 `helpful_reviews`, `/reviews`의 `max_playtime_exclusive`·`topic_id` |
 | 새 API | `/api/games/{app_id}/situations` (기준 업데이트를 보여 줄 때만 4번째 묶음 `after_update`가 붙어요) |
-| `/games` | `stats_sample`, `reference_update`(기준 업데이트), `steam_score` 추가. 장점·주의 새 규칙 (30건 이상 + 방향 조건) |
+| `/games` | `stats_sample`, `reference_update`(기준 업데이트), `steam_score` 추가. 장점·주의 새 규칙 (표본의 5%·최소 10건 이상 + 방향 조건, 2026-12-14) |
 | `/analysis` | 구간 3개(`b1`~`b3`), `review_count`, 속성별 `summary`·`tags` |
 | `/reviews` | `recommended` 필터, `sentiment=info`, `counts`, `page_size` 최대 100 |
 | `/recommendations` | 분석 전 게임(9999002)도 목록에 나와요 (`rank`·`score`·`aspects`가 `null`) |
@@ -63,10 +63,10 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 | 1627720 | P의 거짓 | 3·1 | 표시 (2025-06-07, 이후 587건) | 환불 묶음 17건(`is_short`) |
 | 1091500 | 사이버펑크 2077 | 3·1 | 표시 (2026-10-22, 이후 123건) | |
 | 730 | 카운터 스트라이크 2 | **0**·3 | `before_sample_period` | 무료. 장점 없음. 환불 묶음 6건 |
-| 105600 | Terraria | 3·1 | `too_few_after` (이후 27건) | |
+| 105600 | Terraria | 3·1 | 표시 (2026-11-25, 이후 27건) | |
 | 230410 | Warframe | 3·2 | `too_few_after` (이후 7건) | 무료. 환불 묶음 0건 |
 | 268910 | Cuphead | 3·**0** | `no_major_update` | 주의 없음 |
-| 381210 | Dead by Daylight | **0**·3 | `too_few_after` (이후 22건) | 장점 없음 |
+| 381210 | Dead by Daylight | **0**·3 | 표시 (2026-11-25, 이후 22건) | 장점 없음 |
 | 427520 | Factorio | 2·**0** | `before_sample_period` | 주의 없음 |
 | 646570 | Slay the Spire | 1·1 | `before_sample_period` | |
 | 814380 | Sekiro™: Shadows Die Twice - GOTY Edition | 2·1 | `no_major_update` | 이름이 긴 경우 |
@@ -76,22 +76,22 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 | 2379780 | Balatro | 1·2 | 표시 (2025-02-25, 이후 452건) | `korean_supported: false` |
 | 4115450 | Phantom Blade Zero | 3·3 | `no_major_update` | |
 | 264710 | 서브노티카 | 3·3 | `before_sample_period` | |
-| 333640 | Caves of Qud | **0·0** | `too_few_after` (이후 0건) | **리뷰 79건**(12년치). 30건 이상 요소가 없어 장점·주의 모두 없음. `korean_supported: false` |
+| 333640 | Caves of Qud | 3·1 | `too_few_after` (이후 0건) | **리뷰 79건**(12년치). 장점·주의 기준이 최소값 10건으로 내려가는 경우. `korean_supported: false` |
 | 367520 | Hollow Knight | 3·**0** | `no_major_update` | 주의 없음 |
 | 632470 | Disco Elysium - The Final Cut | 3·2 | `before_sample_period` | |
 | 683320 | GRIS | 3·3 | `no_major_update` | |
 | 1057090 | Ori and the Will of the Wisps | 3·1 | `before_sample_period` | |
-| 1158310 | Crusader Kings III | 2·3 | 표시 (2026-11-18, 이후 35건) | 이후 건수가 기준(30건)에 가까운 경우 |
+| 1158310 | Crusader Kings III | 2·3 | 표시 (2026-11-18, 이후 35건) | |
 | 1222670 | The Sims™ 4 | 2·2 | 표시 (2026-03-20, 이후 111건) | 무료. 환불 묶음 2건 |
 | 1721470 | Poppy Playtime | 2·3 | `before_sample_period` | 무료 |
 | 1794680 | Vampire Survivors | 3·**0** | 표시 (2026-08-28, 이후 95건) | 주의 없음 |
-| 2668510 | Red Dead Redemption | 1·3 | `no_major_update` | **리뷰 281건** |
+| 2668510 | Red Dead Redemption | 2·3 | `no_major_update` | **리뷰 281건** |
 | 3764200 | BIOHAZARD requiem | 3·1 | `no_major_update` | |
-| 4019220 | Dressmaker | 2·2 | `too_few_after` (이후 24건) | **리뷰 315건** |
-| 4225980 | 하늘의 궤적 the 2nd | 1·**0** | `no_major_update` | **리뷰 176건**. 환불 묶음 0건 |
-| 4530370 | Football Manager 27 | **0**·2 | `too_few_after` (이후 13건) | **리뷰 196건**. 환불 묶음 0건 |
+| 4019220 | Dressmaker | 2·3 | 표시 (2026-12-01, 이후 24건) | **리뷰 315건** |
+| 4225980 | 하늘의 궤적 the 2nd | 3·1 | `no_major_update` | **리뷰 176건**(장점·주의 기준 10건). 환불 묶음 0건 |
+| 4530370 | Football Manager 27 | 2·3 | `too_few_after` (이후 13건) | **리뷰 196건**. 환불 묶음 0건 |
 
-- **리뷰가 적은 게임:** Caves of Qud(79건), 하늘의 궤적 the 2nd(176건), Football Manager 27(196건), Red Dead Redemption(281건), Dressmaker(315건). 구간·요약·상황별 묶음이 작을 때의 화면을 확인할 수 있어요. 업데이트 이후 최소 건수는 표본 크기와 상관없이 30건이에요(임시값).
+- **리뷰가 적은 게임:** Caves of Qud(79건), 하늘의 궤적 the 2nd(176건), Football Manager 27(196건), Red Dead Redemption(281건), Dressmaker(315건). 구간·요약·상황별 묶음이 작을 때의 화면을 확인할 수 있어요. 장점·주의 기준은 표본의 5%(올림), 최소 10건이라 이 게임들은 10~16건이에요. 업데이트 이후 최소 건수는 표본 크기와 상관없이 20건이에요(2026-12-14 결정).
 - 이름은 한국 Steam 상점에 표시되는 그대로예요(영어 이름이 많아요). P의 거짓, 사이버펑크, CS2만 한글로 다듬어 두었어요.
 - 리뷰 원문에 Steam 마크업(`[h2]`, `[b]` 등)과 줄바꿈이 있는 경우가 있어요(예: P의 거짓). 근거 구절 위치는 마크업을 지우기 전 원문 기준이에요.
 - 요약은 평가 3건 이상, 태그는 10건 이상인 요소에만 있어요(2026-12-13 변경). 평가 3~9건이라 비율 없이 요약만 있는 요소가 있어요(예: CS2의 `art` 8건, `sound` 4건).
@@ -116,12 +116,12 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 - **Steam 추천 수(`steam_score`):** 예시 값이에요.
 - **기준 업데이트:** 배틀그라운드는 Steam에서 받은 실제 공지, 테스트 게임은 가짜 공지에 같은 규칙을 적용했어요.
 
-장점·주의, 대표 리뷰, 구간 경계, 건수는 36개 모두 **같은 코드**로 계산해요. 업데이트 이후 최소 건수 30건은 임시값이에요.
+장점·주의, 대표 리뷰, 구간 경계, 건수는 36개 모두 **같은 코드**로 계산해요. 장점·주의 기준은 표본의 5%(최소 10건), 업데이트 이후 최소 건수는 20건이에요(2026-12-14 결정).
 
 ### 게임별로 확인할 수 있는 화면 상태
 
 **578080 배틀그라운드**
-- 장점이 `[]`예요. 평가 30건 이상인 속성이 모두 부정이 더 많아서, 방향 조건 때문에 장점 후보가 없어요.
+- 장점이 `[]`예요. 평가가 기준(480건의 5% = 24건) 이상인 속성이 모두 부정이 더 많아서, 방향 조건 때문에 장점 후보가 없어요.
 - 무료 게임이라 환불 묶음이 비어 있어요.
 - 기준 업데이트: 2026-08-12 "PUBG: Playgrounds"(주요 업데이트로 분류된 공지). 표본 480건 중 이전 321건, 이후 159건이라 표시해요. `/situations`에 4번째 묶음 `after_update`(30건)가 있어요.
 - 개발사 분류가 게임마다 달라요. 이 게임은 매달 올리는 패치 노트에 분류를 붙이지 않아서, 홍보·기능 출시 공지가 '주요 업데이트'가 돼요.

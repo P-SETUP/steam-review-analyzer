@@ -149,7 +149,7 @@ def build_analysis(rows: list[dict], bins: list[dict], summaries: dict[str, dict
 
 
 def build_strengths_cautions(rows: list[dict], summaries: dict[str, dict]) -> tuple[list[dict], list[dict]]:
-    strengths_src, cautions_src = pick_strengths_cautions(count_aspects(rows))
+    strengths_src, cautions_src = pick_strengths_cautions(count_aspects(rows), len(rows))
     medians = aspect_playtime_medians(rows)  # /analysis와 같은 함수 → 두 API의 값이 항상 같다
 
     def item(a: dict, count_key: str, sentiment: str) -> dict:

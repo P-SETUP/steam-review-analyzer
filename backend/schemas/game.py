@@ -27,7 +27,7 @@ class Strength(BaseModel):
     evaluated_count: int
     # 이 속성을 평가한 리뷰 전체(긍정·보통·부정)의 플레이타임 중앙값(분). /analysis의 같은 속성 값과 같다
     playtime_median_minutes: int | None
-    summary: str  # AI 속성 요약 (/analysis의 같은 속성 summary). 평가 30건 이상만 뽑히므로 항상 있다 (요약은 3건부터)
+    summary: str  # AI 속성 요약 (/analysis의 같은 속성 summary). 장점·주의 기준(최소 10건) 이상만 뽑히므로 항상 있다 (요약은 3건부터)
     representative_review: RepresentativeReview | None
 
 

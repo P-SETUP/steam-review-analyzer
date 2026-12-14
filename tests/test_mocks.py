@@ -4,6 +4,7 @@
 """
 
 import json
+import math
 from datetime import datetime
 from pathlib import Path
 
@@ -13,7 +14,7 @@ from pydantic import TypeAdapter
 
 from backend import repository
 from backend.config import MOCKS_DIR
-from backend.constants import ASPECTS, MIN_AFTER_UPDATE_COUNT, MIN_COUNT_FOR_STRENGTHS, MIN_COUNT_FOR_TAGS
+from backend.constants import ASPECTS, MIN_AFTER_UPDATE_COUNT, MIN_COUNT_FOR_TAGS
 from backend.main import app
 from backend.schemas.admin import GameUpdateRecord, UpdateRequest
 from backend.schemas.game import GameAnalysis, GameDetail, GameSituations
@@ -241,13 +242,15 @@ def _overall(app_id: int) -> dict[str, dict]:
 
 @pytest.mark.parametrize("app_id", READY_GAMES)
 def test_strengths_and_cautions_follow_rule(app_id: int):
-    """명세 3-2 v0.3: 평가 30건 이상, 장점은 긍정 > 부정, 주의는 부정 > 긍정. 각각 비율 높은 순 3개.
+    """명세 3-2: 평가가 표본의 5%(올림)·최소 10건 이상, 장점은 긍정 > 부정, 주의는 부정 > 긍정. 각각 비율 높은 순 3개.
 
     동점은 평가 건수 많은 순 → aspect_id 순. 순서와 건수까지 analysis 전체 집계와 같아야 한다.
     """
     game = _game(app_id)
+    sample = _analysis(app_id)["review_count"]
+    min_count = max(10, math.ceil(sample * 5 / 100))
     cands = [{"aspect_id": k, **a["overall"]} for k, a in _overall(app_id).items()
-             if a["overall"]["evaluated_count"] >= MIN_COUNT_FOR_STRENGTHS]
+             if a["overall"]["evaluated_count"] >= min_count]
     rate = lambda a, key: a[key] / a["evaluated_count"]
     strengths = sorted((a for a in cands if a["positive_count"] > a["negative_count"]),
                        key=lambda a: (-rate(a, "positive_count"), -a["evaluated_count"], a["aspect_id"]))[:3]
@@ -575,11 +578,12 @@ def _recommend(positive: str, negative: str) -> dict:
 
 
 def _expected_score(aspects: list[dict]) -> float:
-    """임시 점수식을 테스트 쪽에서 따로 계산한다."""
+    """점수식을 테스트 쪽에서 따로 계산한다. 10건 미만 속성은 50점 쪽으로 보정 (결정 2026-12-14)."""
     pos1, pos2, neg1, neg2 = aspects
-    pr = lambda a: 100 * a["positive_count"] / a["evaluated_count"]
-    nr = lambda a: 100 * a["negative_count"] / a["evaluated_count"]
-    return 0.3 * pr(pos1) + 0.2 * pr(pos2) + 0.3 * (100 - nr(neg1)) + 0.2 * (100 - nr(neg2))
+    shrink = lambda score, a: 50 + (score - 50) * min(a["evaluated_count"] / 10, 1)
+    pr = lambda a: shrink(100 * a["positive_count"] / a["evaluated_count"], a)
+    ns = lambda a: shrink(100 - 100 * a["negative_count"] / a["evaluated_count"], a)
+    return 0.3 * pr(pos1) + 0.2 * pr(pos2) + 0.3 * ns(neg1) + 0.2 * ns(neg2)
 
 
 def test_recommendations_candidates_match_game_and_analysis():
@@ -637,6 +641,22 @@ def test_recommendations_scores_and_ranks(positive: str, negative: str):
             assert i["score"] == round(_expected_score(i["aspects"]), 1)
     scores = [(-_expected_score(i["aspects"]), i["app_id"]) for i in ranked]
     assert scores == sorted(scores)  # 점수 내림차순, 동점이면 app_id 순
+
+
+def _counts(pos: int, neu: int, neg: int) -> dict:
+    return {"positive_count": pos, "neutral_count": neu, "negative_count": neg, "evaluated_count": pos + neu + neg}
+
+
+def test_recommendation_score_shrinks_small_samples():
+    """FE 예시 (2026-12-14): 가중치 0.3 속성은 15점에서 시작해 10건까지 긍정 1건당 +1.5, 부정 1건당 −1.5."""
+    from backend.services.recommendations import _score
+    full = _counts(20, 0, 0)       # 다른 세 속성: 10건 이상, 선호면 긍정률 100%
+    clean = _counts(0, 20, 0)      # 비선호용: 부정 0% → 100점
+    base = 0.2 * 100 + 0.3 * 100 + 0.2 * 100  # 나머지 세 속성 기여 = 70
+    assert _score([_counts(1, 0, 0), full, clean, clean]) == pytest.approx(base + 16.5)  # 1건 긍정: 15 + 1.5
+    assert _score([_counts(0, 0, 1), full, clean, clean]) == pytest.approx(base + 13.5)  # 1건 부정: 15 − 1.5
+    assert _score([_counts(10, 0, 0), full, clean, clean]) == pytest.approx(base + 30)   # 10건부터 기존 식 그대로
+    assert _score([_counts(0, 0, 0), full, clean, clean]) is None                         # 0건은 점수 없음
 
 
 def test_recommendations_last_published_at_matches_game():

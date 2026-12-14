@@ -1,7 +1,9 @@
 """통계 계산 (backend/pipeline/stats.py) 단위 테스트. 명세 1-6, 3-2, 3-3 (v0.3)."""
 
+import pytest
+
 from backend.pipeline.stats import (aspect_playtime_medians, bin_of, count_aspects, median_minutes,
-                                    pick_strengths_cautions, playtime_bins)
+                                    pick_strengths_cautions, playtime_bins, strengths_min_count)
 
 
 def rows(*playtimes: int | None) -> list[dict]:
@@ -100,7 +102,8 @@ def counts(aspect_id: str, pos: int, neu: int, neg: int) -> dict:
             "evaluated_count": pos + neu + neg, "info_count": 0}
 
 
-def test_strengths_and_cautions_need_30_and_direction():
+def test_strengths_and_cautions_need_min_count_and_direction():
+    """표본 600건 → 기준 30건."""
     data = [
         counts("art", 40, 5, 5),        # 긍정 > 부정 → 장점
         counts("story", 20, 0, 15),     # 긍정 > 부정 (긍정률 57%) → 장점
@@ -109,7 +112,7 @@ def test_strengths_and_cautions_need_30_and_direction():
         counts("sound", 25, 0, 4),      # 29건 → 대상 아님
         counts("ui", 12, 10, 13),       # 부정이 1건 많음 → 주의
     ]
-    strengths, cautions = pick_strengths_cautions(data)
+    strengths, cautions = pick_strengths_cautions(data, 600)
     assert [a["aspect_id"] for a in strengths] == ["art", "story"]
     assert [a["aspect_id"] for a in cautions] == ["tech", "ui"]
 
@@ -117,12 +120,28 @@ def test_strengths_and_cautions_need_30_and_direction():
 def test_mostly_positive_aspect_never_becomes_caution():
     """FE 지적 사례: 30건 이상 속성이 4개뿐이어도 긍정이 많은 속성은 주의에 들어가지 않는다."""
     data = [counts("art", 50, 0, 5), counts("story", 45, 0, 10), counts("world", 40, 0, 12), counts("tech", 10, 0, 25)]
-    strengths, cautions = pick_strengths_cautions(data)
+    strengths, cautions = pick_strengths_cautions(data, 600)
     assert [a["aspect_id"] for a in cautions] == ["tech"]
     assert [a["aspect_id"] for a in strengths] == ["art", "story", "world"]
 
 
 def test_ties_broken_by_evaluated_count_then_aspect_id():
     data = [counts("story", 30, 0, 10), counts("art", 60, 0, 20), counts("sound", 30, 0, 10)]
-    strengths, _ = pick_strengths_cautions(data)
+    strengths, _ = pick_strengths_cautions(data, 600)
     assert [a["aspect_id"] for a in strengths] == ["art", "sound", "story"]
+
+
+@pytest.mark.parametrize("sample_count, expected", [
+    (600, 30), (590, 30), (300, 15), (201, 11), (200, 10), (176, 10), (79, 10), (0, 10),
+])
+def test_strengths_min_count_is_5_percent_with_floor_10(sample_count: int, expected: int):
+    """결정 2026-12-14: 통계 표본의 5%(올림), 최소 10건."""
+    assert strengths_min_count(sample_count) == expected
+
+
+def test_small_sample_uses_floor_10():
+    """표본 79건이면 기준 10건: 12건 속성은 후보, 9건 속성은 아니다."""
+    data = [counts("art", 10, 1, 1), counts("tech", 2, 0, 7)]
+    strengths, cautions = pick_strengths_cautions(data, 79)
+    assert [a["aspect_id"] for a in strengths] == ["art"]
+    assert cautions == []

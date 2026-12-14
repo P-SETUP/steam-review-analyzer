@@ -2355,6 +2355,575 @@
           ]
         }
       ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 22,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243561742",
+          "text": "생존본능을 느끼고 싶거나, 살인충동을 간접체험할 수 있습니다. 처음하시면 게임이 나온지 오래되었다 보니까 아무래도 쉽지는 않습니다... 그럼에도 불구하고 공포라는 감정이 느껴지고 좋아하신다면 매우 추천드립니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45065,
+          "created_at": "2026-12-11T23:58:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "처음하시면 게임이 나온지 오래되었다",
+                  "start": 35,
+                  "end": 54
+                },
+                {
+                  "text": "보니까 아무래도 쉽지는 않습니다...",
+                  "start": 55,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그럼에도 불구하고 공포라는 감정이 느껴지고 좋아하신다면 매우 추천드립니다.",
+                  "start": 76,
+                  "end": 117
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243404788",
+          "text": "재밌음 근데 감자서버임 돈 많이 벌었으면 기술에 돈 좀 써라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17240,
+          "created_at": "2026-12-09T22:03:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌음 근데 감자서버임",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "돈 많이 벌었으면 기술에 돈 좀 써라",
+                  "start": 13,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243392188",
+          "text": "데드 바이 라이트 \r\n아빠 잘가 오른쪽\r\n\r\n이거 맞나요? 영어 재능이쓴ㄴ거 같ㅇ은데요ㅕ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 165,
+          "created_at": "2026-12-09T17:15:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243325590",
+          "text": "역겹고 불친절한 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5084,
+          "created_at": "2026-12-08T21:14:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "역겹고 불친절한 게임",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243324751",
+          "text": "생존자vs살인마 원탑류 게임\n\n롱런에는 이유가 있음\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 533,
+          "created_at": "2026-12-08T20:56:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243179774",
+          "text": "로싀아 빨핑좀 그만잡아줘",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1021,
+          "created_at": "2026-12-06T16:32:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "로싀아 빨핑좀 그만잡아줘",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243062284",
+          "text": "뉴비때는 공포게임을 하는 기분이 듬. 그러나 좀 하다보면 손전등 들고 살인마 스토킹하는 게임이 됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63775,
+          "created_at": "2026-12-05T02:53:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "뉴비때는 공포게임을 하는 기분이 듬.",
+                  "start": 0,
+                  "end": 20
+                },
+                {
+                  "text": "그러나 좀 하다보면 손전등 들고 살인마 스토킹하는 게임이 됨.",
+                  "start": 21,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243051380",
+          "text": "재미따 근데 환생 노가다가 너무 귀찮음\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2148,
+          "created_at": "2026-12-05T00:01:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미따 근데 환생 노가다가 너무 귀찮음",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242972819",
+          "text": "하늘에 반짝이는 무언가가 떨어진다. 도끼였다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6014,
+          "created_at": "2026-12-03T19:49:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242966236",
+          "text": "플레이한적없는게임인데왜제라이브러리에있는지모르겠네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24436,
+          "created_at": "2026-12-03T16:39:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242835452",
+          "text": "패치를 뒤지게 안함 패치를 해도 살인마한테 유리하게는 안함 \n직접 안하면 또 하고 싶은데 정작 찍어먹으면 늘 먹던 맛남",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 39094,
+          "created_at": "2026-12-01T19:25:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패치를 뒤지게 안함",
+                  "start": 0,
+                  "end": 10
+                },
+                {
+                  "text": "패치를 해도 살인마한테 유리하게는 안함",
+                  "start": 11,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242790828",
+          "text": "너 도 시 작 해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6866,
+          "created_at": "2026-12-01T03:05:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242580178",
+          "text": "2대8 존버하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112622,
+          "created_at": "2026-11-29T20:37:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "2대8 존버하세요",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242559944",
+          "text": "친구들과 ♥♥♥♥이 되고 싶으면 해 보세요 재미잇슴",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17305,
+          "created_at": "2026-11-29T17:52:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242490681",
+          "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 . 이러면 난 데바데 죽을 때 까지 할 것 같음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25825,
+          "created_at": "2026-11-29T06:45:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 .",
+                  "start": 0,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 .",
+                  "start": 0,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 .",
+                  "start": 0,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 .",
+                  "start": 0,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 .",
+                  "start": 0,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "mmr 고치고 옛날 살인마 상향하고 판자 수 조정하고 메튜 코테 사임하고 밸런스 잘잡고 핵 잘 잡고 티배깅 불이익 주고 버그 고치고 번역 새로 하고 익명 없애고 다인큐 패치 하고  터널링 패치하고  북미섭 이랑 아시아섭 이랑 나눠주고 북미 섭 이랑 아시아 섭 패치 다르게 하고 패치 똑바로 하고 살짝 무서워 졌음 좋겠고 비매너 허용 안 헀음 좋겠어요 .",
+                  "start": 0,
+                  "end": 197
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242122205",
+          "text": "콜라보만 잘하는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 41487,
+          "created_at": "2026-11-27T15:18:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "콜라보만 잘하는 게임",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241982455",
+          "text": "오래도록 내 곁을 함께하는 게임 . 핵때문에 진입장벽은..난 재밌으므로 넘어가자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7133,
+          "created_at": "2026-11-26T23:25:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핵때문에 진입장벽은..난 재밌으므로 넘어가자",
+                  "start": 20,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241931928",
+          "text": "패치할때마다 버그 발생",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42651,
+          "created_at": "2026-11-26T18:45:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패치할때마다 버그 발생",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241672495",
+          "text": "술래잡기갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27085,
+          "created_at": "2026-11-25T20:35:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241648966",
+          "text": "살인마 기준으로 올킬하면 이거만큼 재미있는 게임이 없음 그런데 올살나면 이거만한 이거만한 븅SIN게임이 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8324,
+          "created_at": "2026-11-25T19:10:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241560790",
+          "text": "출시된지 오래됐는데도 갓겜 너무 재밌음 스킨이 다양해서 좋은듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7683,
+          "created_at": "2026-11-25T10:18:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "출시된지 오래됐는데도 갓겜 너무 재밌음 스킨이 다양해서 좋은듯",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241461398",
+          "text": "우리 귀염둥이 광대가 드디어 합류했어요\r\n더 할 말이 있나여? \r\n사라고\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n안 사면 침대 밑에 아트 더 클라운 숨어있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29125,
+          "created_at": "2026-11-25T03:45:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "우리 귀염둥이 광대가 드디어 합류했어요",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
