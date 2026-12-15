@@ -1,0 +1,395 @@
+[
+  {
+    "appid": 1142710,
+    "name": "토탈워: 워해머 3",
+    "headline": "카오스의 영역을 배경으로 다양한 판타지 종족과 군단을 지휘해 세상을 정복하는 대규모 실시간 전략 액션 게임",
+    "description": "카오스의 영역으로 통하는 차원문이 열린 세계에서 7가지 종족과 10가지 전설적인 군주 중 하나를 선택해 제국을 건설하고 전쟁을 벌여요. 방진과 마법, 다양한 부대를 조합해 실시간으로 대규모 전투를 지휘하며, 신체 부위와 능력을 조합해 나만의 악마 대공을 육성할 수도 있어요. 최대 8인 멀티 플레이 캠페인과 1대1 지배 모드 등 다양한 멀티 플레이 방식도 제공해요.",
+    "collected_at": 1797269401,
+    "steam_score": {
+      "korean": {
+        "positive": 2793,
+        "negative": 1089,
+        "total": 3882,
+        "desc": "Mostly Positive"
+      },
+      "all": {
+        "positive": 111787,
+        "negative": 42063,
+        "total": 153850,
+        "desc": "Mostly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "방진과 마법, 기병·괴수 등을 활용한 대규모 판타지 전투의 재미와 쾌감을 호평하는 의견이 많지만, 적 AI의 멍청한 움직임과 사격 버그, 불편한 공성전 등을 지적하는 목소리도 있어요.",
+        "tags": {
+          "positive": [
+            "#대규모전투",
+            "#판타지마법"
+          ],
+          "negative": [
+            "#전투AI",
+            "#공성전불편"
+          ]
+        },
+        "n": 62,
+        "counts": {
+          "positive": 40,
+          "neutral": 1,
+          "negative": 21,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "종족·진영마다 차별화된 운영 방식과 샌드박스형 전략의 깊이를 좋게 평가하는 의견과, 외교나 내정 관리가 단조롭고 피곤하다는 불만이 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#진영별운영",
+            "#전략시뮬레이션"
+          ],
+          "negative": [
+            "#단조로운외교",
+            "#피곤한내정"
+          ]
+        },
+        "n": 25,
+        "counts": {
+          "positive": 13,
+          "neutral": 1,
+          "negative": 11,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "방대한 정보량과 복잡한 시스템 때문에 초반 입문 장벽이 매우 높다는 의견이 있고, 반대로 난이도가 도전적이고 할 만하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#도전적난이도"
+          ],
+          "negative": [
+            "#높은진입장벽"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 5,
+          "info": 25
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "특정 진영에 편중된 버프와 패치마다 무너지는 진영 간 파워 밸런스 문제를 지적하는 의견이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#진영버프"
+          ],
+          "negative": [
+            "#진영밸런스붕괴",
+            "#편중된패치"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 3,
+          "neutral": 1,
+          "negative": 23,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "수많은 종족과 팩션, 불멸의 제국 캠페인과 창작마당 모드까지 방대한 볼륨과 다회차 즐길 거리를 극찬하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#다양한종족",
+            "#방대한볼륨"
+          ],
+          "negative": [
+            "#후반강제이벤트",
+            "#프롤로그지루함"
+          ]
+        },
+        "n": 52,
+        "counts": {
+          "positive": 41,
+          "neutral": 1,
+          "negative": 10,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "영웅을 키우는 재미를 언급한 리뷰가 있는 반면, 지나치게 긴 턴 진행 시간과 고위험 저보상 구조 등으로 후반 진행이 피곤하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#긴플레이타임"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 4,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "시리즈 통합으로 거대해진 캠페인 맵 볼륨을 좋게 본 리뷰가 있고, 반대로 좁은 맵에 세력이 과도하게 몰려 혼란스럽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#통합캠페인맵"
+          ],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "방대한 워해머 판타지 세계관과 매력적인 종족·캐릭터 구현을 호평하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#판타지세계관",
+            "#매력적캐릭터"
+          ],
+          "negative": []
+        },
+        "n": 19,
+        "counts": {
+          "positive": 17,
+          "neutral": 1,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "대규모 병종들이 실시간으로 격돌하는 시각적 연출과 전장 그래픽 디테일을 호평하는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#전투연출",
+            "#전장디테일"
+          ],
+          "negative": [
+            "#올드한디자인"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 9,
+          "neutral": 1,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "웅장한 전투와 어우러지는 배경음악과 함성 등 시청각적 분위기를 좋게 본 리뷰가 있어요.",
+        "tags": {
+          "positive": [
+            "#웅장한BGM"
+          ],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "사격 버그와 AI 멈춤, 공성전 끼임, 튕김 현상과 긴 턴 렉 등 반복되는 버그와 최적화 문제를 비판하는 의견이 압도적으로 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#잦은버그",
+            "#튕김과렉"
+          ]
+        },
+        "n": 68,
+        "counts": {
+          "positive": 2,
+          "neutral": 1,
+          "negative": 65,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "방대한 정보량에 비해 게임 내 설명과 튜토리얼이 불친절하고 가독성과 번역 완성도가 아쉽다는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#한글화지원"
+          ],
+          "negative": [
+            "#불친절한안내",
+            "#튜토리얼부족"
+          ]
+        },
+        "n": 20,
+        "counts": {
+          "positive": 4,
+          "neutral": 2,
+          "negative": 14,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "고질적인 버그 방치와 잦은 출시 연기, 유저 의견과 동떨어진 패치 방향성 등 개발사의 미흡한 운영을 비판하는 의견이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#꾸준한업데이트"
+          ],
+          "negative": [
+            "#버그방치",
+            "#미흡한패치운영"
+          ]
+        },
+        "n": 78,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 69,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "본편 외에 수많은 유료 DLC와 전작 구매 요구로 전체 구매 비용이 지나치게 비싸다는 비판이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#할인시구매가치"
+          ],
+          "negative": [
+            "#과도한DLC",
+            "#높은전체비용"
+          ]
+        },
+        "n": 50,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 45,
+          "info": 12
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1734262440,
+      "period_to": 1797220072,
+      "window_from": 1734197401,
+      "window_to": 1797269401,
+      "years_used": 2,
+      "population_count": 704,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 5,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 5,
+        "short": false,
+        "threshold_minutes": 152280
+      },
+      "refunded": {
+        "count": 5,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 5,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 3882,
+      "invalid_short": 799,
+      "invalid_spam": 8,
+      "kept_short_with_keyword": 19,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

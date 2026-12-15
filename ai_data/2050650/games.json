@@ -1,0 +1,388 @@
+[
+  {
+    "appid": 2050650,
+    "name": "BIOHAZARD RE:4",
+    "headline": "대통령 영애를 구출하기 위해 광기에 지배된 마을에 잠입하는 서바이벌 호러 액션 어드벤처 게임",
+    "description": "라쿤 사건으로부터 6년 후, 대통령 직속 요원 레온 S. 케네디가 되어 유괴된 대통령 영애를 구출하는 임무를 수행해요. 직감적인 조작과 재구성된 스토리를 바탕으로 광기에 휩싸인 마을에서 생과 사가 교차하는 극한의 사투를 벌여요.",
+    "collected_at": 1797269300,
+    "steam_score": {
+      "korean": {
+        "positive": 5074,
+        "negative": 107,
+        "total": 5181,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 285312,
+        "negative": 7637,
+        "total": 292949,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "총기 사격의 타격감과 나이프 패링, 체술을 활용한 박진감 넘치는 액션이 호평받지만, 일부 보스전의 조작감과 3D 멀미, 회피 조작 부재를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#나이프패링",
+            "#타격감"
+          ],
+          "negative": [
+            "#조작감",
+            "#3D멀미"
+          ]
+        },
+        "n": 123,
+        "counts": {
+          "positive": 102,
+          "neutral": 5,
+          "negative": 16,
+          "info": 16
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "탄약 관리와 전략적인 지형·기물 활용, 적당한 퍼즐 요소를 긍정적으로 평가하는 반면, 부족한 탄약 수급과 애슐리 호위 구간의 번거로움을 지적하는 리뷰도 있어요.",
+        "tags": {
+          "positive": [
+            "#자원관리",
+            "#퍼즐요소"
+          ],
+          "negative": [
+            "#탄약부족",
+            "#애슐리호위"
+          ]
+        },
+        "n": 31,
+        "counts": {
+          "positive": 19,
+          "neutral": 2,
+          "negative": 10,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "난이도별 도전 요소와 적당한 긴장감을 주는 균형 잡힌 난이도를 좋게 보지만, 특정 보스전이나 고난이도 모드의 높은 벽을 어렵게 느끼는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도",
+            "#도전과제"
+          ],
+          "negative": [
+            "#델라고보스전"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 11,
+          "neutral": 0,
+          "negative": 6,
+          "info": 29
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "풍부한 본편 분량과 에이다 DLC '세퍼레이트 웨이즈', 머서너리즈 등 다회차까지 즐길 거리가 알차다는 평가가 많아요.",
+        "tags": {
+          "positive": [
+            "#에이다DLC",
+            "#풍부한분량"
+          ],
+          "negative": [
+            "#긴플레이타임"
+          ]
+        },
+        "n": 56,
+        "counts": {
+          "positive": 49,
+          "neutral": 2,
+          "negative": 5,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "보물을 파밍하고 상점에서 무기를 업그레이드하며 강해지는 성장 과정이 뛰어나지만, 일부 무기 해금과 풀업에 다회차 플레이가 요구되는 점을 아쉬워해요.",
+        "tags": {
+          "positive": [
+            "#무기업그레이드",
+            "#파밍요소"
+          ],
+          "negative": [
+            "#다회차강제"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 14,
+          "neutral": 1,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "유기적인 레벨 디자인과 알찬 스테이지 구성을 좋게 평가하는 한편, 넓은 맵에서 길을 잃거나 특정 시점 이후 이전 구역의 보물을 회수할 수 없는 점을 단점으로 꼽아요.",
+        "tags": {
+          "positive": [
+            "#레벨디자인",
+            "#스테이지구성"
+          ],
+          "negative": [
+            "#길찾기"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "매력적으로 재해석된 캐릭터들과 몰입감 높은 스토리 연출을 극찬하는 리뷰가 주를 이루지만, 일부 개연성 부족을 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#캐릭터매력",
+            "#스토리연출"
+          ],
+          "negative": [
+            "#개연성"
+          ]
+        },
+        "n": 63,
+        "counts": {
+          "positive": 56,
+          "neutral": 1,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "뛰어난 그래픽 퀄리티와 주연 캐릭터들의 수려한 외모, 연출이 압도적인 호평을 받아요.",
+        "tags": {
+          "positive": [
+            "#캐릭터외모",
+            "#그래픽퀄리티"
+          ],
+          "negative": []
+        },
+        "n": 68,
+        "counts": {
+          "positive": 67,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "사운드와 기괴한 적들이 주는 긴장감이 액션과 훌륭한 조화를 이룬다는 평가가 많지만, 기존 시리즈에 비해 공포감이 덜하다는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#공포와액션균형",
+            "#긴장감"
+          ],
+          "negative": [
+            "#공포감부족"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 36,
+          "neutral": 0,
+          "negative": 3,
+          "info": 51
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "RE 엔진 기반의 준수한 최적화를 만족스러워하는 유저와, 특정 구간의 프레임 드랍·스터터링 및 게임 실행 불가·튕김 현상을 겪는 유저로 평가가 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#RE엔진최적화"
+          ],
+          "negative": [
+            "#프레임드랍",
+            "#실행오류"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 12,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "키 아이템 분리 인벤토리와 적절한 세이브 배치는 편리하지만, 일반 인벤토리 관리와 미니맵 확인의 번거로움, 불친절한 초반 안내를 불편해하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#세이브배치"
+          ],
+          "negative": [
+            "#인벤토리불편",
+            "#안내부족"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "본편과 DLC 모두 정가를 주고 사도 아깝지 않을 만큼 뛰어난 가성비와 높은 만족도를 준다는 평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#높은가성비",
+            "#DLC추천"
+          ],
+          "negative": []
+        },
+        "n": 29,
+        "counts": {
+          "positive": 26,
+          "neutral": 1,
+          "negative": 2,
+          "info": 7
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765778866,
+      "period_to": 1797172695,
+      "window_from": 1765733300,
+      "window_to": 1797269300,
+      "years_used": 1,
+      "population_count": 908,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 4,
+        "short": false,
+        "threshold_minutes": 18120
+      },
+      "refunded": {
+        "count": 7,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 4,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 5180,
+      "invalid_short": 1099,
+      "invalid_spam": 12,
+      "kept_short_with_keyword": 12,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,398 @@
+[
+  {
+    "appid": 1332010,
+    "name": "Stray",
+    "headline": "가족과 헤어진 길 잃은 고양이가 되어 로봇들이 사는 잊혀진 사이버시티를 탐험하고 탈출하는 3인칭 어드벤처 게임",
+    "description": "네온 불빛 아래 어둡고 부패한 도시 속에서 외로운 고양이가 되어, 작은 비행 드론 B-12와 친구가 되어 함께 탈출할 방법을 찾아요. 고양이의 눈으로 도시의 높고 낮은 곳곳을 돌아다니며 주변 환경이나 주민 로봇들과 상호작용하고, 위험한 생물들을 피해 고대의 수수께끼를 풀어나가요.",
+    "collected_at": 1797270421,
+    "steam_score": {
+      "korean": {
+        "positive": 2145,
+        "negative": 104,
+        "total": 2249,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 176559,
+        "negative": 5058,
+        "total": 181617,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "고양이의 움직임을 살린 조작감과 패드 플레이를 좋게 본 리뷰도 있지만, 낮은 시점과 화면 전환으로 인한 3D 멀미와 제한된 점프 방식이 아쉽다는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#고양이움직임",
+            "#패드플레이"
+          ],
+          "negative": [
+            "#3D멀미",
+            "#제한된점프"
+          ]
+        },
+        "n": 70,
+        "counts": {
+          "positive": 19,
+          "neutral": 9,
+          "negative": 42,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "고양이의 습성과 시점을 살려 주변 사물과 상호작용하며 푸는 퍼즐이 신선하다는 호평이 많지만, 상호작용이 단순하고 반복적이라는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#고양이특성퍼즐",
+            "#환경상호작용"
+          ],
+          "negative": [
+            "#단순한상호작용",
+            "#반복적인진행"
+          ]
+        },
+        "n": 38,
+        "counts": {
+          "positive": 30,
+          "neutral": 2,
+          "negative": 6,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "퍼즐과 진행 난이도가 어렵지 않아 부담 없이 즐길 수 있다는 평가가 많지만, 일부 추격전이나 잠입 구간은 조작과 순발력이 필요해 까다롭다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#부담없는난이도",
+            "#적당한퍼즐"
+          ],
+          "negative": [
+            "#추격전구간"
+          ]
+        },
+        "n": 29,
+        "counts": {
+          "positive": 23,
+          "neutral": 1,
+          "negative": 5,
+          "info": 21
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "저크 추격전이나 특정 도전과제 구간에서 실력보다 운에 따라 성패가 갈린다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#운빨구간"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "짧지만 알찬 구성과 수집 요소가 좋다는 의견도 있지만, 가격 대비 플레이타임이 너무 짧고 엔딩 이후 즐길 거리가 부족하다는 아쉬움이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#수집요소",
+            "#알찬구성"
+          ],
+          "negative": [
+            "#짧은플레이타임",
+            "#엔딩후콘텐츠"
+          ]
+        },
+        "n": 72,
+        "counts": {
+          "positive": 29,
+          "neutral": 2,
+          "negative": 41,
+          "info": 40
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "중간 전개가 다소 늘어지거나 선형적인 구조 탓에 놓친 요소를 다시 모으기 번거롭고 성장·꾸미기 요소가 없다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#성장요소부재",
+            "#선형적구조"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 6,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "고양이 시점으로 탐험하는 사이버펑크 도시 배경과 맵 디자인에 대한 호평이 많지만, 길이 복잡해 헤매기 쉽다는 지적도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#사이버펑크도시",
+            "#맵탐험"
+          ],
+          "negative": [
+            "#복잡한길찾기"
+          ]
+        },
+        "n": 60,
+        "counts": {
+          "positive": 38,
+          "neutral": 3,
+          "negative": 19,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "독특한 디스토피아 세계관과 여운이 남는 감동적인 엔딩에 대한 호평이 압도적으로 많으며, 결말이나 전개가 다소 아쉽다는 의견은 소수예요.",
+        "tags": {
+          "positive": [
+            "#여운있는엔딩",
+            "#디스토피아세계관"
+          ],
+          "negative": [
+            "#아쉬운결말",
+            "#단조로운전개"
+          ]
+        },
+        "n": 153,
+        "counts": {
+          "positive": 133,
+          "neutral": 8,
+          "negative": 12,
+          "info": 13
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "귀여운 고양이의 세밀한 묘사와 사이버펑크 배경 아트워크에 대한 찬사가 압도적으로 많으며, 일부 징그러운 적 디자인을 아쉬워하는 의견은 소수예요.",
+        "tags": {
+          "positive": [
+            "#귀여운고양이",
+            "#사이버펑크아트"
+          ],
+          "negative": [
+            "#징그러운적디자인"
+          ]
+        },
+        "n": 251,
+        "counts": {
+          "positive": 239,
+          "neutral": 4,
+          "negative": 8,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "고양이의 울음소리, BGM과 어우러진 몽환적이고 긴장감 있는 사이버펑크 분위기에 대한 호평이 많으며, 어둡고 공포스러운 구간이 부담스럽다는 의견은 소수예요.",
+        "tags": {
+          "positive": [
+            "#사이버펑크분위기",
+            "#고양이울음소리"
+          ],
+          "negative": [
+            "#어두운분위기",
+            "#공포구간"
+          ]
+        },
+        "n": 54,
+        "counts": {
+          "positive": 48,
+          "neutral": 0,
+          "negative": 6,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "전반적인 그래픽 최적화가 준수하다는 의견도 있지만, 특정 구간 프레임 드랍과 맵 튕김·진행 불가 버그를 지적하는 목소리가 더 많아요.",
+        "tags": {
+          "positive": [
+            "#준수한최적화"
+          ],
+          "negative": [
+            "#프레임드랍",
+            "#진행버그"
+          ]
+        },
+        "n": 38,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 25,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "직관적인 안내와 패드·한글화 지원이 좋다는 의견도 있지만, 지도나 퀘스트 표시 부재로 길 안내가 불친절하고 수동 저장이 안 돼 불편하다는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#직관적안내"
+          ],
+          "negative": [
+            "#지도부재",
+            "#자동저장불편"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 16,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "높은 완성도와 감동을 고려하면 돈이 아깝지 않다는 평가와 짧은 플레이타임에 비해 정가가 비싸 할인을 추천한다는 의견이 팽팽하게 갈려요.",
+        "tags": {
+          "positive": [
+            "#돈이아깝지않음"
+          ],
+          "negative": [
+            "#비싼정가",
+            "#할인추천"
+          ]
+        },
+        "n": 52,
+        "counts": {
+          "positive": 20,
+          "neutral": 8,
+          "negative": 24,
+          "info": 6
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1702663348,
+      "period_to": 1796862732,
+      "window_from": 1702662421,
+      "window_to": 1797270421,
+      "years_used": 3,
+      "population_count": 635,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 22,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 5,
+        "short": true,
+        "threshold_minutes": 1440
+      },
+      "refunded": {
+        "count": 9,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 5,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 2249,
+      "invalid_short": 405,
+      "invalid_spam": 11,
+      "kept_short_with_keyword": 3,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

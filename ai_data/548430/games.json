@@ -1,0 +1,412 @@
+[
+  {
+    "appid": 548430,
+    "name": "Deep Rock Galactic",
+    "headline": "우주 드워프가 되어 100% 파괴 가능한 동굴 지형에서 외계 괴물 무리에 맞서 자원을 채굴하는 1~4인 협동 FPS 게임",
+    "description": "플레이어는 거너, 스카웃, 드릴러, 엔지니어 중 하나를 선택해 절차적으로 생성되는 지하 동굴을 탐험해요. 팀원들과 협동해 어두운 동굴을 밝히고 땅을 파며 귀중한 자원을 수집해요. 화염방사기와 개틀링 건, 휴대용 플랫폼 발사기 등 최첨단 도구와 무기를 활용해 끊임없이 몰려드는 외계 생물 무리를 물리치고 임무를 완수해요.",
+    "collected_at": 1797270340,
+    "steam_score": {
+      "korean": {
+        "positive": 3353,
+        "negative": 149,
+        "total": 3502,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 374998,
+        "negative": 11171,
+        "total": 386169,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "시원시원한 사격 손맛과 타격감으로 몰려오는 외계 생물 무리를 쓸어담는 재미를 호평하는 의견이 많지만, 화면 흔들림으로 인한 3D 멀미나 시야 밖 적 소환 방식을 아쉬워하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#타격감",
+            "#물량전"
+          ],
+          "negative": [
+            "#3D멀미"
+          ]
+        },
+        "n": 23,
+        "counts": {
+          "positive": 16,
+          "neutral": 0,
+          "negative": 7,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "4가지 클래스의 뚜렷한 역할 분담과 다양한 무기·장비 세팅 조합의 재미를 높게 평가하는 리뷰가 많으며, 일부는 반복적인 미션 진행이나 탈출 과정을 아쉽게 느껴요.",
+        "tags": {
+          "positive": [
+            "#역할분담",
+            "#장비세팅"
+          ],
+          "negative": [
+            "#반복진행"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 32,
+          "neutral": 0,
+          "negative": 7,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "초심자부터 숙련자까지 실력에 맞게 조절할 수 있는 적당한 난이도 구성을 긍정적으로 보는 의견이 많지만, 운에 따른 변수나 후반 난이도의 피로감을 지적하는 시선도 있어요.",
+        "tags": {
+          "positive": [
+            "#난이도조절"
+          ],
+          "negative": [
+            "#후반피로감"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 3,
+          "info": 22
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "버려지는 클래스나 무기 없이 역할 간 균형이 잘 잡혀 있다는 호평이 주를 이루지만, 특정 오버클럭 파츠를 얻기 힘든 확률 문제를 지적하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#클래스밸런스"
+          ],
+          "negative": [
+            "#파밍확률"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 3,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 무기 해금과 미션, 시즌 이벤트 등 풍부한 즐길 거리를 반기는 의견과, 핵심 구조가 광물 채굴과 비슷한 임무의 반복이라 금방 질린다는 아쉬움이 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#다양한미션",
+            "#시즌이벤트"
+          ],
+          "negative": [
+            "#반복노가다",
+            "#콘텐츠고갈"
+          ]
+        },
+        "n": 46,
+        "counts": {
+          "positive": 23,
+          "neutral": 0,
+          "negative": 23,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "장비 업그레이드와 무기 해금, 지나간 시즌 보상까지 챙기며 성장하는 재미를 호평하는 반응이 많지만, 원하는 오버클럭을 얻기 위한 반복 파밍과 긴 수집 시간을 부담스러워하는 의견도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#장비업그레이드",
+            "#시즌보상"
+          ],
+          "negative": [
+            "#오버클럭파밍",
+            "#반복노가다"
+          ]
+        },
+        "n": 30,
+        "counts": {
+          "positive": 17,
+          "neutral": 1,
+          "negative": 12,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "매번 무작위로 생성되는 다양한 생물군계의 동굴과 지형을 직접 파고 개척하는 탐험의 재미를 좋게 보는 한편, 비슷한 땅굴 구조에서 길을 잃기 쉽고 불쾌한 지형이 걸린다는 불만도 비슷하게 나와요.",
+        "tags": {
+          "positive": [
+            "#절차적생성",
+            "#지형개척"
+          ],
+          "negative": [
+            "#길찾기",
+            "#지형억까"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 14,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "맥주와 동료애를 중시하는 유쾌한 상남자 우주 드워프 콘셉트와 세계관 감성을 호평하는 의견이 많지만, 별도의 스토리 모드가 없는 점을 아쉬워하는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#드워프감성"
+          ],
+          "negative": []
+        },
+        "n": 13,
+        "counts": {
+          "positive": 9,
+          "neutral": 1,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "개성 있는 폴리곤 그래픽과 어두운 동굴 속 빛나는 광물 연출, 캐릭터 룩 꾸미기를 좋게 보는 시각도 있지만, 투박한 드워프 외형과 어둡고 자극적인 색감으로 인한 눈의 피로 및 멀미를 호소하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#개성있는그래픽",
+            "#룩꾸미기"
+          ],
+          "negative": [
+            "#캐릭터외형",
+            "#눈피로"
+          ]
+        },
+        "n": 43,
+        "counts": {
+          "positive": 18,
+          "neutral": 0,
+          "negative": 25,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "긴박한 전투와 탈출 상황을 살리는 BGM과 맥주를 마시며 외치는 유쾌한 협동 분위기가 몰입감을 높여 준다는 호평이 많아요.",
+        "tags": {
+          "positive": [
+            "#몰입감있는BGM",
+            "#유쾌한분위기"
+          ],
+          "negative": []
+        },
+        "n": 12,
+        "counts": {
+          "positive": 9,
+          "neutral": 2,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "가벼운 용량과 원활한 최적화를 장점으로 꼽는 의견도 있지만, 멀티플레이 세션 튕김 오류와 미션 진행을 막는 치명적인 버그, 세이브 및 설정 초기화 문제를 지적하는 목소리가 더 커요.",
+        "tags": {
+          "positive": [
+            "#가벼운용량",
+            "#최적화"
+          ],
+          "negative": [
+            "#세션튕김",
+            "#진행버그"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 10,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "레이저 포인터와 V키 핑 시스템만으로 언어 장벽 없이 소통할 수 있는 편의성을 높게 평가하는 한편, 불친절한 미니맵과 목표 안내 때문에 길을 헤매거나 게임 방식을 파악하기 어렵다는 반응도 비슷하게 나타나요.",
+        "tags": {
+          "positive": [
+            "#핑시스템"
+          ],
+          "negative": [
+            "#불친절한미니맵",
+            "#목표안내부족"
+          ]
+        },
+        "n": 21,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 10,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구들과 함께하거나 친절한 유저들과 호흡을 맞추는 협동 플레이의 재미를 극찬하는 리뷰가 압도적으로 많지만, 적은 한국인 유저 풀과 일부 비매너·치트 유저 매칭을 불편해하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#협동플레이",
+            "#친절한커뮤니티"
+          ],
+          "negative": [
+            "#비매너유저",
+            "#한국유저부족"
+          ]
+        },
+        "n": 144,
+        "counts": {
+          "positive": 127,
+          "neutral": 4,
+          "negative": 13,
+          "info": 12
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "꾸준한 시즌 업데이트와 유저 친화적인 운영 태도를 긍정적으로 보는 리뷰가 많지만, 업데이트 주기가 길고 실질적인 신규 콘텐츠 추가가 부족하다는 아쉬움도 함께 나와요.",
+        "tags": {
+          "positive": [
+            "#꾸준한시즌",
+            "#유저친화운영"
+          ],
+          "negative": [
+            "#긴업데이트주기",
+            "#신규콘텐츠부족"
+          ]
+        },
+        "n": 25,
+        "counts": {
+          "positive": 15,
+          "neutral": 0,
+          "negative": 10,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가와 할인 가격 모두 대비 뛰어난 가성비와 필수 과금 없이 치장 위주로 구성된 DLC 정책을 극찬하는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#치장위주DLC"
+          ],
+          "negative": []
+        },
+        "n": 27,
+        "counts": {
+          "positive": 23,
+          "neutral": 2,
+          "negative": 2,
+          "info": 6
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1702734769,
+      "period_to": 1797261962,
+      "window_from": 1702662340,
+      "window_to": 1797270340,
+      "years_used": 3,
+      "population_count": 683,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 29,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 8,
+        "short": true,
+        "threshold_minutes": 75960
+      },
+      "refunded": {
+        "count": 17,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 9,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 3502,
+      "invalid_short": 937,
+      "invalid_spam": 16,
+      "kept_short_with_keyword": 11,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
