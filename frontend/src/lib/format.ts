@@ -41,9 +41,9 @@ export function formatPlaytime(minutes: number): string {
   return `${Math.round(hours).toLocaleString('ko-KR')}시간`
 }
 
-/** 가격. 상점에 가격이 없으면(price: null, 예: 판매가 끝난 EA SPORTS FC 25) "가격 정보 없음" */
+/** 가격. 상점에 가격이 없으면(price: null, 예: 판매가 끝난 EA SPORTS FC 25) "구매불가" */
 export function formatPrice(price: { is_free: boolean; amount: number } | null): string {
-  if (price === null) return '가격 정보 없음'
+  if (price === null) return '구매불가'
   return price.is_free ? '무료 플레이' : `${price.amount.toLocaleString('ko-KR')}원`
 }
 
