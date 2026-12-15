@@ -1,4 +1,6 @@
+import { ApiError } from '../api/client'
 import type { GameUpdateItem, RequestStatus, RunResult } from '../api/types'
+import { describeError } from './errorMessage'
 import { formatKst } from './format'
 
 // 관리자 화면의 글자와 쪽 계산(2026-12-13 FE 담당자 요청, 화면 구성은 v22 관리자 부분).
@@ -55,4 +57,18 @@ export type AdminTab = 'games' | 'requests'
 /** 주소의 ?tab=. requests만 사용자 요청 관리 */
 export function tabOf(param: string | null): AdminTab {
   return param === 'requests' ? 'requests' : 'games'
+}
+
+/**
+ * 요청 상태 변경 실패 안내(experiments/admin-api-spec.md 3절 오류 표, 2026-12-15).
+ * 401(로그인 만료)은 화면이 로그인으로 돌려보내므로 여기 오지 않는다. 409 문구는 명세의 상황 설명을 쉬운 말로 옮긴 것이다
+ */
+export function statusChangeErrorMessage(error: unknown): string {
+  if (error instanceof ApiError) {
+    if (error.status === 404) return '이 요청을 찾을 수 없어요. 목록을 새로 불러와 주세요.'
+    if (error.status === 409) return '같은 게임에 처리하지 않은 다른 요청이 있어 완료를 되돌릴 수 없어요.'
+    if (error.status === 422) return '바꿀 수 없는 상태 값이에요.'
+    if (error.status === 0 || error.status === 429 || error.status >= 500) return describeError(error).message
+  }
+  return '상태를 바꾸지 못했어요. 다시 시도해 주세요.'
 }

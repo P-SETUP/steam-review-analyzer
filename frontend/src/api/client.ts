@@ -1,5 +1,6 @@
 import type { AspectId } from '../constants/aspects'
 import type {
+  AdminLoginResponse,
   BinId,
   GameAnalysis,
   GameDetail,
@@ -11,6 +12,7 @@ import type {
   RunResult,
   Situations,
   UpdateRequestCreated,
+  UpdateRequestItem,
   UpdateRequestPage,
 } from './types'
 
@@ -29,10 +31,29 @@ export class ApiError extends Error {
   }
 }
 
-async function request<T>(method: 'GET' | 'POST', path: string, signal?: AbortSignal): Promise<{ status: number; data: T }> {
+/**
+ * 관리자 API만 쓰는 덧붙임(admin-api-spec.md 1~3절). token이 있으면 Authorization: Bearer, body가 있으면 JSON 본문.
+ * 덧붙임이 없으면 예전과 똑같이 { method, signal }만 보낸다(사용자용 API는 바뀌지 않는다)
+ */
+interface RequestExtra {
+  token?: string
+  body?: unknown
+}
+
+async function request<T>(method: 'GET' | 'POST' | 'PATCH', path: string, signal?: AbortSignal, extra?: RequestExtra): Promise<{ status: number; data: T }> {
+  const init: RequestInit = { method, signal }
+  if (extra?.token || extra?.body !== undefined) {
+    const headers: Record<string, string> = {}
+    if (extra.token) headers.Authorization = `Bearer ${extra.token}`
+    if (extra.body !== undefined) {
+      headers['Content-Type'] = 'application/json'
+      init.body = JSON.stringify(extra.body)
+    }
+    init.headers = headers
+  }
   let response: Response
   try {
-    response = await fetch(`${BASE_URL}${path}`, { method, signal })
+    response = await fetch(`${BASE_URL}${path}`, init)
   } catch (cause) {
     if (cause instanceof DOMException && cause.name === 'AbortError') throw cause
     throw new ApiError(0, null, '서버에 연결하지 못했어요.')
@@ -98,14 +119,17 @@ export interface GameUpdatesQuery {
   result?: RunResult
 }
 
-/** 게임별 수집·분석 현황과 KPI. KPI는 검색·필터와 관계없이 전체 기준이다. 개발 단계라 인증 없이 부른다(협의 중) */
-export async function fetchGameUpdates(query: GameUpdatesQuery, signal?: AbortSignal): Promise<GameUpdates> {
+/**
+ * 게임별 수집·분석 현황과 KPI. KPI는 검색·필터와 관계없이 전체 기준이다.
+ * token: 관리자 로그인 토큰(admin-api-spec.md 1절). GET에도 로그인을 요구할지(5절 A·B)는 협의 중이라, 있으면 늘 붙인다(A·B 둘 다 동작)
+ */
+export async function fetchGameUpdates(query: GameUpdatesQuery, signal?: AbortSignal, token?: string): Promise<GameUpdates> {
   const params = new URLSearchParams()
   const q = query.q?.trim()
   if (q) params.set('q', q)
   if (query.result) params.set('result', query.result)
   const text = params.toString()
-  return (await request<GameUpdates>('GET', `/api/admin/game-updates${text ? `?${text}` : ''}`, signal)).data
+  return (await request<GameUpdates>('GET', `/api/admin/game-updates${text ? `?${text}` : ''}`, signal, { token })).data
 }
 
 /** 관리자 요청 목록의 검색·필터·쪽 */
@@ -117,15 +141,29 @@ export interface UpdateRequestsQuery {
   pageSize: number
 }
 
-/** 사용자 업데이트 요청 목록. 서버가 최신 요청부터 준다 */
-export async function fetchUpdateRequests(query: UpdateRequestsQuery, signal?: AbortSignal): Promise<UpdateRequestPage> {
+/** 사용자 업데이트 요청 목록. 서버가 최신 요청부터 준다. token은 fetchGameUpdates와 같다 */
+export async function fetchUpdateRequests(query: UpdateRequestsQuery, signal?: AbortSignal, token?: string): Promise<UpdateRequestPage> {
   const params = new URLSearchParams()
   const q = query.q?.trim()
   if (q) params.set('q', q)
   if (query.status) params.set('status', query.status)
   params.set('page', String(query.page))
   params.set('page_size', String(query.pageSize))
-  return (await request<UpdateRequestPage>('GET', `/api/admin/update-requests?${params}`, signal)).data
+  return (await request<UpdateRequestPage>('GET', `/api/admin/update-requests?${params}`, signal, { token })).data
+}
+
+/** 관리자 로그인(admin-api-spec.md 2절). 틀리면 401 UNAUTHORIZED. 받은 토큰은 화면에 보이거나 콘솔에 남기지 않는다 */
+export async function adminLogin(loginId: string, password: string): Promise<AdminLoginResponse> {
+  return (await request<AdminLoginResponse>('POST', '/api/admin/login', undefined, { body: { login_id: loginId, password } })).data
+}
+
+/**
+ * 요청 처리 상태 바꾸기(admin-api-spec.md 3절). 토큰이 늘 필요하다. 응답은 목록의 한 줄과 같은 모양이다.
+ * 오류: 401 UNAUTHORIZED, 404 REQUEST_NOT_FOUND, 422 INVALID_PARAMETER, 409 CONFLICT(완료를 되돌리는데 같은 게임에 다른 미처리 요청)
+ */
+export async function patchUpdateRequestStatus(requestId: string, status: RequestStatus, token: string): Promise<UpdateRequestItem> {
+  const path = `/api/admin/update-requests/${encodeURIComponent(requestId)}`
+  return (await request<UpdateRequestItem>('PATCH', path, undefined, { token, body: { status } })).data
 }
 
 /** 선호 2개·비선호 2개(순서 = 순위)로 추천 목록을 받는다. 점수와 순위는 서버가 계산한다. */

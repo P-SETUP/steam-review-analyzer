@@ -270,6 +270,15 @@ export interface UpdateRequestPage {
   items: UpdateRequestItem[]
 }
 
+// ---------- POST /api/admin/login (experiments/admin-api-spec.md 2절, 2026-12-15 백엔드 제안) ----------
+// PATCH /api/admin/update-requests/{request_id}의 응답은 UpdateRequestItem과 같은 모양이다(같은 문서 3절)
+
+export interface AdminLoginResponse {
+  access_token: string
+  token_type: string // 'bearer'
+  expires_at: string // ISO 8601. 8시간 만료는 제안 단계
+}
+
 // ---------- GET /api/recommendations (명세 3-1) ----------
 
 export interface RecommendationAspect {
