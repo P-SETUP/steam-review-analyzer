@@ -5,6 +5,21 @@ from pathlib import Path
 
 # backend/ 폴더. 서버를 어느 위치에서 실행해도 파일을 찾을 수 있게 기준점으로 쓴다.
 BASE_DIR = Path(__file__).parent
+REPO_DIR = BASE_DIR.parent  # 저장소 최상위
+
+
+def _path_env(name: str, default: Path) -> Path:
+    """환경변수 name에 경로가 있으면 그 경로를, 없거나 빈 값이면 default를 쓴다.
+
+    Docker·클라우드에서 데이터를 코드 밖(마운트한 폴더)에 둘 때 쓴다.
+    상대경로는 실행 위치가 아니라 저장소 최상위 기준으로 해석한다 (어디서 켜도 같은 폴더를 가리키게).
+    """
+    value = os.getenv(name)
+    if not value:
+        return default
+    path = Path(value).expanduser()
+    return path if path.is_absolute() else REPO_DIR / path
+
 
 MOCKS_DIR = BASE_DIR / "mocks"
 DATA_FILE = BASE_DIR / "data" / "reviews_labeled.json"
@@ -14,11 +29,14 @@ DATA_MODE = os.getenv("DATA_MODE", "mock")
 if DATA_MODE not in ("mock", "real"):
     raise ValueError(f'DATA_MODE는 "mock" 또는 "real"이어야 해요 (지금 값: {DATA_MODE!r})')
 
-# 실데이터 모드의 재료
-AI_DATA_DIR = BASE_DIR.parent / "ai_data"  # AI 담당자가 올리는 게임별 세 파일: ai_data/{app_id}/
-CATALOG_DIR = BASE_DIR / "catalog"  # AI가 주지 않는 것: 상점 정보(games.json), Steam 공지 스냅샷(steam_events/)
-# 실데이터 모드에서 받은 업데이트 요청을 저장하는 파일 (git 제외 폴더라 PC마다 따로 쌓인다)
-UPDATE_REQUESTS_FILE = BASE_DIR / "data" / "update_requests.json"
+# 실데이터 모드의 재료. 환경변수를 주지 않으면 저장소 안의 기본 위치를 쓴다 (로컬 개발은 설정할 것 없음)
+# AI 담당자가 올리는 게임별 세 파일: ai_data/{app_id}/
+AI_DATA_DIR = _path_env("AI_DATA_DIR", REPO_DIR / "ai_data")
+# AI가 주지 않는 것: 상점 정보(games.json), Steam 공지 스냅샷(steam_events/)
+CATALOG_DIR = _path_env("CATALOG_DIR", BASE_DIR / "catalog")
+# 실데이터 모드에서 받은 업데이트 요청을 저장하는 파일 (기본 위치는 git 제외 폴더라 PC마다 따로 쌓인다)
+UPDATE_REQUESTS_FILE = _path_env("UPDATE_REQUESTS_FILE", BASE_DIR / "data" / "update_requests.json")
 
 # 허용할 FE 주소. 여러 개면 쉼표로 구분 (예: "http://localhost:5173,https://setup.example.com")
-CORS_ORIGINS = os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",")
+# 쉼표 뒤 공백("a, b")이나 끝의 쉼표가 있어도 주소가 깨지지 않게 다듬는다
+CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",") if o.strip()]
