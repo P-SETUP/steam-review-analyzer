@@ -106,7 +106,7 @@ export interface GameDetail {
   image_url: string
   genres: string[]
   play_modes: string[]
-  price: Price
+  price: Price | null
   korean_supported: boolean
   gamepad_support: boolean
   requirements: Requirements
@@ -296,7 +296,7 @@ export interface RecommendationItem {
   name_ko: string
   name_en: string
   image_url: string
-  price: Price
+  price: Price | null
   genres: string[]
   play_modes: string[]
   /** 점수 높은 순 순위. 점수를 낼 수 없으면 null */
