@@ -6,7 +6,7 @@ from fastapi import FastAPI
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend import real_data
+from backend import auth, config, real_data
 from backend.config import AI_DATA_DIR, CORS_ORIGINS, DATA_MODE
 from backend.errors import AppError, app_error_handler, validation_error_handler
 from backend.routers import admin, games, recommendations, update_requests
@@ -23,6 +23,10 @@ async def lifespan(app: FastAPI):
     """
     if DATA_MODE == "real" and not real_data.games():
         log.warning("[real] 반영된 게임이 0개예요. AI_DATA_DIR(%s)가 맞는지 확인하세요 → 모든 게임 API가 404", AI_DATA_DIR)
+    if not auth.is_configured():
+        log.warning("[admin] ADMIN_LOGIN_ID·ADMIN_PASSWORD·ADMIN_TOKEN_SECRET 중 비어 있는 값이 있어 관리자 로그인이 항상 실패해요")
+    if not config.ADMIN_READ_REQUIRES_AUTH:
+        log.warning("[admin] ADMIN_READ_REQUIRES_AUTH=false: 관리자 조회 API를 로그인 없이 누구나 볼 수 있어요 (발표용 임시 설정, 공개 배포 전에 끌 것)")
     yield
 
 

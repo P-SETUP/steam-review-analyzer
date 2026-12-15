@@ -40,3 +40,27 @@ UPDATE_REQUESTS_FILE = _path_env("UPDATE_REQUESTS_FILE", BASE_DIR / "data" / "up
 # 허용할 FE 주소. 여러 개면 쉼표로 구분 (예: "http://localhost:5173,https://setup.example.com")
 # 쉼표 뒤 공백("a, b")이나 끝의 쉼표가 있어도 주소가 깨지지 않게 다듬는다
 CORS_ORIGINS = [o.strip() for o in os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",") if o.strip()]
+
+
+def _bool_env(name: str, default: bool) -> bool:
+    """true/false(1/0, yes/no)만 받는다. 오타로 보안 설정이 조용히 바뀌지 않도록 다른 값이면 서버가 켜지지 않는다."""
+    value = os.getenv(name)
+    if value is None or value.strip() == "":
+        return default
+    value = value.strip().lower()
+    if value in ("true", "1", "yes"):
+        return True
+    if value in ("false", "0", "no"):
+        return False
+    raise ValueError(f"{name}는 true 또는 false여야 해요 (지금 값: {value!r})")
+
+
+# ---- 관리자 로그인 (docs/admin-api-spec.md) ----
+# 관리자 계정 1개와 토큰 서명용 비밀값. 셋 중 하나라도 비어 있으면 로그인이 항상 실패한다.
+# 비밀값이라 코드·git에 넣지 않는다. 로컬에서는 .env(git 제외)나 실행 명령 앞에 붙여서 준다.
+ADMIN_LOGIN_ID = os.getenv("ADMIN_LOGIN_ID", "")
+ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD", "")
+ADMIN_TOKEN_SECRET = os.getenv("ADMIN_TOKEN_SECRET", "")
+# 관리자 조회 API(GET 2개)에도 로그인을 요구할지. 기본 true(A안).
+# false(B안)는 발표용 임시 설정이다. 이때도 상태 변경(PATCH)은 항상 로그인이 필요하다.
+ADMIN_READ_REQUIRES_AUTH = _bool_env("ADMIN_READ_REQUIRES_AUTH", True)

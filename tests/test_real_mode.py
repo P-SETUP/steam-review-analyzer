@@ -145,3 +145,19 @@ def test_update_requests_start_empty_and_persist():
     page = client.get("/api/admin/update-requests").json()
     assert page["total"] == 1 and page["items"][0]["name_ko"] == "카운터 스트라이크 2"
     assert client.get("/api/admin/game-updates").json()["kpi"]["open_request_count"] == 1
+
+
+def test_status_change_persists_across_restart():
+    from tests.conftest import TEST_LOGIN_ID, TEST_PASSWORD
+
+    request_id = client.post("/api/games/730/update-requests").json()["request_id"]
+    token = client.post("/api/admin/login", json={"login_id": TEST_LOGIN_ID, "password": TEST_PASSWORD}).json()["access_token"]
+    res = client.patch(f"/api/admin/update-requests/{request_id}", json={"status": "done"},
+                       headers={"Authorization": f"Bearer {token}"})
+    assert res.status_code == 200 and res.json()["name_ko"] == "카운터 스트라이크 2"
+
+    saved = json.loads(repository.UPDATE_REQUESTS_FILE.read_text(encoding="utf-8"))
+    assert [r["status"] for r in saved] == ["done"]
+    repository.reset_update_requests()  # 서버 재시작과 같은 상황
+    assert client.get("/api/admin/update-requests").json()["items"][0]["status"] == "done"
+    assert client.get("/api/admin/game-updates").json()["kpi"]["open_request_count"] == 0

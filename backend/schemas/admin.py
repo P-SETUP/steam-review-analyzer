@@ -85,3 +85,22 @@ class AdminKpi(BaseModel):
 class GameUpdates(BaseModel):
     kpi: AdminKpi
     items: list[GameUpdateItem]
+
+
+# ---------- POST /api/admin/login (docs/admin-api-spec.md 2절) ----------
+
+class AdminLoginRequest(BaseModel):
+    login_id: str
+    password: str
+
+
+class AdminLoginResponse(BaseModel):
+    access_token: str  # 이후 관리자 API 헤더에 Authorization: Bearer <access_token>
+    token_type: Literal["bearer"]
+    expires_at: datetime  # 8시간 뒤 (KST)
+
+
+# ---------- PATCH /api/admin/update-requests/{request_id} (3절) ----------
+
+class UpdateRequestStatusChange(BaseModel):
+    status: RequestStatus
