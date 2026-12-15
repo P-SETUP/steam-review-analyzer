@@ -1,0 +1,691 @@
+{
+  "app_id": 1449850,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 11676,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 5182,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 5182,
+      "max_minutes_exclusive": 25687,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 25687,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 7390,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 45,
+        "evaluated_count": 51,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 24,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 12,
+          "info_count": 0
+        }
+      ],
+      "summary": "자신만의 덱을 짜고 상대의 수를 예측해 돌파하는 전략적 재미를 좋게 보기도 하지만, 한 턴에 너무 길게 이어지는 전개와 복잡한 효과 텍스트, 행동을 막는 무효화 위주의 진행에 불만을 느끼는 의견이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#덱빌딩자유도",
+          "#전략적돌파"
+        ],
+        "negative": [
+          "#긴전개시간",
+          "#무효화위주"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 10635,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 10,
+        "info_count": 14
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 5
+        }
+      ],
+      "summary": "넓은 카드 풀과 복잡한 규칙 때문에 초보자의 진입장벽이 높고 한 턴에 쏟아지는 카드 효과를 익히기 어렵다는 부정적인 평가가 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#높은진입장벽",
+          "#복잡한카드효과"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 17852,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 2,
+        "negative_count": 169,
+        "evaluated_count": 173,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 44,
+          "evaluated_count": 45,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 53,
+          "evaluated_count": 54,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 72,
+          "evaluated_count": 74,
+          "info_count": 2
+        }
+      ],
+      "summary": "코인 토스로 결정되는 선공 유리 구도와 특정 티어덱 위주의 메타, 덱 간 위력 격차가 심하다는 비판이 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#선후공격차",
+          "#티어덱편중"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 8056,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 17,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "수많은 카드 풀을 활용한 덱 구성과 혼자 즐길 수 있는 솔로 모드에 호평이 많지만, 반복되는 이벤트와 부족한 콘텐츠 볼륨을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한카드풀",
+          "#솔로모드"
+        ],
+        "negative": [
+          "#반복적이벤트",
+          "#콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 15542,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 16,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 1
+        }
+      ],
+      "summary": "카드 제작 시스템과 패스 보상을 긍정적으로 보는 시각도 있으나, 신규 덱을 맞추기 위한 재화 수급이 부족하고 패배 시 강등 구조나 가루 환급 미흡으로 진행이 벅차다는 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#카드제작시스템"
+        ],
+        "negative": [
+          "#재화수급부족",
+          "#덱구성부담"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 4532,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 9094,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "예쁜 카드 일러스트와 화려한 소환 연출, 울트라 레어 카드의 반짝임 효과 등 비주얼을 좋게 본 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 90017,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "타격감 있는 오디오를 좋게 본 의견도 있지만, 메뉴 클릭 시 나는 효과음이 거슬리고 시작할 때 '듀얼' 음성이 없어 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 17854,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 19,
+        "evaluated_count": 21,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "복잡한 룰 대비 버그가 적다는 긍정적 반응도 일부 있으나, 간헐적인 접속 오류와 불안정한 서버, 잦은 연장 점검 및 계정 연동 문제를 지적하는 목소리가 매우 커요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#서버불안정",
+          "#접속오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 10350,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 25,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "복잡한 룰과 데미지 계산을 자동으로 처리해 주어 오프라인보다 편하게 즐길 수 있다는 호평과, 불친절한 튜토리얼·효과 안내, 불편한 계정 전환 및 가독성 낮은 텍스트를 지적하는 의견이 팽팽해요.",
+      "tags": {
+        "positive": [
+          "#자동룰처리",
+          "#접근성"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#불편한계정시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 11147,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 23,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "상대를 직접 찾아 나가지 않고 친구나 전 세계 유저와 바로 대전할 수 있다는 점은 좋게 평가받지만, 일부 유저의 고의적인 시간 끌기와 매크로, 높은 진입장벽으로 뉴비를 찾기 힘든 환경에 대한 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#간편한온라인대전",
+          "#친구대전"
+        ],
+        "negative": [
+          "#고의시간끌기",
+          "#매크로유저"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 24856,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 46,
+        "evaluated_count": 49,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 22,
+          "evaluated_count": 24,
+          "info_count": 0
+        }
+      ],
+      "summary": "편향된 금지·제한 조치와 과도한 파워 인플레 카드 출시, 사전 공지 없는 긴급 점검과 미흡한 소통 등 운영 전반에 대한 비판이 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불균형한금제",
+          "#파워인플레"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 19256,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 29,
+        "evaluated_count": 41,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 18,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 1
+        }
+      ],
+      "summary": "일일 퀘스트와 이벤트를 통해 무과금으로도 첫 덱을 맞추고 즐길 수 있다는 긍정적 평가도 있지만, 나쁜 현질 효율과 천장 없는 가챠, 갈수록 높아지는 UR 등급 배정 비중 등 과금 구조에 대한 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#무과금가능",
+          "#초반재화지원"
+        ],
+        "negative": [
+          "#낮은과금효율",
+          "#천장없는가챠"
+        ]
+      }
+    }
+  ]
+}

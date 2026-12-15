@@ -22,7 +22,7 @@ class GameSummary(BaseModel):
     name_ko: str
     name_en: str
     image_url: str
-    price: Price
+    price: Price | None  # 상점에 가격이 없으면 null (예: 판매 중단된 EA SPORTS FC 25)
     genres: list[str]
     play_modes: list[str]
 

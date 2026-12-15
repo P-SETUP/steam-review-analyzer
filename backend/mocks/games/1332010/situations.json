@@ -1,0 +1,1965 @@
+{
+  "app_id": 1332010,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243203045",
+          "text": "압긍이라 속은셈치고 구매했는데, 게임을 진행할수록 조작감도 그렇고 \n압도적으로 긍정적 받을만한 게임인가 생각이 듦. \n고양이를 좋아하는 사람이라면 한번쯤 해볼만한데.. 추천은 못하겠음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2026-12-06T23:47:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "압긍이라 속은셈치고 구매했는데, 게임을 진행할수록 조작감도 그렇고",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242980528",
+          "text": "게임은 진짜 재미없음 길도 모르겟음 근데 이건 내 지능문제임\n그래도 생소한 세계를 체험해보고 싶거나 포스트 아포칼립스 스타일을 좋아한다면 한번쯤은 해볼만함\n나는 일단 두챕터정도하고 너무 내 취향이랑 안맞아서 환불받앗음. 오픈월드에서 어떤 물건들을 찾고 스토리를 확인해야만 진행이 가능하다던가... 별다른 설명도 없이 길을 찾아가야 한다던가... 이런 천천히 탐험하며 즐기는 플레이방식을 싫어한다면 비추\n아그리구 키설정 못바꾸는건 에바임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2026-12-03T22:42:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "오픈월드에서 어떤 물건들을 찾고 스토리를 확인해야만 진행이 가능하다던가...",
+                  "start": 123,
+                  "end": 165
+                },
+                {
+                  "text": "별다른 설명도 없이 길을 찾아가야 한다던가...",
+                  "start": 166,
+                  "end": 192
+                },
+                {
+                  "text": "이런 천천히 탐험하며 즐기는 플레이방식을 싫어한다면 비추",
+                  "start": 193,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그래도 생소한 세계를 체험해보고 싶거나 포스트 아포칼립스 스타일을 좋아한다면 한번쯤은 해볼만함",
+                  "start": 34,
+                  "end": 86
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아그리구 키설정 못바꾸는건 에바임",
+                  "start": 225,
+                  "end": 243
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242712666",
+          "text": "고양이 고로롱 소리도 듣고 갓겜 맞음 다만 퍼즐이 내 취향이 아닐뿐,..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-11-30T14:29:15+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고양이 고로롱 소리도 듣고 갓겜 맞음 다만 퍼즐이 내 취향이 아닐뿐,..",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이 고로롱 소리도 듣고 갓겜 맞음 다만 퍼즐이 내 취향이 아닐뿐,..",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242619282",
+          "text": "이런 부류의 게임 중 손에 꼽게 친절한 것은 장점. 고양이도 귀여움. 하지만 그것 이외에 이 게임을 꼭 플레이하게 할 만한 유인이 있냐면, 솔직히 잘 모르겠음. 플레이하면서 내내 이걸 계속해야 할까 고민했음. 푹 쉬고 싶은 주말에, 하루 날 잡고 하기에는 나쁘지 않을지도 모르겠다. 그게 '압도적으로 긍정적'을 받은 가장 큰 이유일 것이라고 생각함. 하지만 정가는 아무리 생각해도 터무니없이 비싸다. 출시한지도 꽤 된 게임인 만큼 70% 정도 세일할 때 추천.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-11-30T00:49:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이도 귀여움.",
+                  "start": 29,
+                  "end": 38
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이런 부류의 게임 중 손에 꼽게 친절한 것은 장점.",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 정가는 아무리 생각해도 터무니없이 비싸다.",
+                  "start": 196,
+                  "end": 223
+                },
+                {
+                  "text": "출시한지도 꽤 된 게임인 만큼 70% 정도 세일할 때 추천.",
+                  "start": 224,
+                  "end": 257
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234363167",
+          "text": "저만 이 게임 멀미나나요....?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-09-03T18:24:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "저만 이 게임 멀미나나요....?",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231973953",
+          "text": "냥끼여운 애옹이로 과거 남의 집안 살림이었을 물건들 박살 내고 돌아다니는 꼐읨\r\n\r\n처음에 화면 너무 휙휙 돌아가서 설정에서 조절되나 했는데 조절 가능해서 다행\r\n\r\n아직 중반도 못 갔지만 댕끼여워서 그것 만으로 계속 할 가치가 생김ㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-08-03T23:42:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "냥끼여운 애옹이로 과거 남의 집안 살림이었을 물건들 박살 내고 돌아다니는 꼐읨",
+                  "start": 0,
+                  "end": 43
+                },
+                {
+                  "text": "아직 중반도 못 갔지만 댕끼여워서 그것 만으로 계속 할 가치가 생김ㅋㅋㅋ",
+                  "start": 93,
+                  "end": 133
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음에 화면 너무 휙휙 돌아가서 설정에서 조절되나 했는데 조절 가능해서 다행",
+                  "start": 47,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229942698",
+          "text": "길치 입장에서 길이 존나 어려움 \n길치인 사람들은 하지마셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-07-08T23:38:18+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "길치 입장에서 길이 존나 어려움",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226936756",
+          "text": "부계정으로 7.7시간만에 엔딩까지 봤는데 너무 재밌게 했습니다. 선물 받은 엑박패드로 해보는 첫 콘솔 플레이였고 콘솔에 대해 처음 접하는데도 아주 편하게 플레이 할 수 있었어서 더 좋았던 것 같아요.\n플레이 했던 pc는 12400f / rx6600 / 48GB 램 / FHD 이었는데 프레임 저하가 좀 심했었습니다.평균 50~60이었던거 같고, 프레임드랍시 10프레임까지도 떨어지고 했었네요... 라데온 그래픽카드랑 호환성이 좀 안좋았던걸까요..? 무튼 그럼에도 재밌었어요.  추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 90,
+          "created_at": "2026-06-01T20:54:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "선물 받은 엑박패드로 해보는 첫 콘솔 플레이였고 콘솔에 대해 처음 접하는데도 아주 편하게 플레이 할 수 있었어서 더 좋았던 것 같아요.",
+                  "start": 36,
+                  "end": 111
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이 했던 pc는 12400f / rx6600 / 48GB 램 / FHD 이었는데 프레임",
+                  "start": 112,
+                  "end": 162
+                },
+                {
+                  "text": "저하가 좀 심했었습니다.평균 50~60이었던거 같고, 프레임드랍시 10프레임까지도 떨어지고 했었네요...",
+                  "start": 163,
+                  "end": 221
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226841293",
+          "text": "좋은 추억이었다 허나 정말 좋은 추억으로만 남았다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2026-05-31T15:43:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226840068",
+          "text": "벌레 못보시는 분들은... 고양이에 홀려 사지 마십시오.... 모르고 샀다가 소리지르면서 껐읍니다........ 저는...저는도저히못하겠읍니다...............\n하지만고양이는귀엽읍니다..........",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-05-31T15:16:47+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "벌레 못보시는 분들은...",
+                  "start": 0,
+                  "end": 14
+                },
+                {
+                  "text": "모르고 샀다가 소리지르면서 껐읍니다........",
+                  "start": 35,
+                  "end": 62
+                },
+                {
+                  "text": "하지만고양이는귀엽읍니다..........",
+                  "start": 95,
+                  "end": 117
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226272109",
+          "text": "너무 재밌어요!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-05-24T11:14:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224360474",
+          "text": "고양이가 나보다 똑똑하노",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2026-04-29T23:46:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221256915",
+          "text": "고양이는 귀여운데 너무 자비가 없음. 조작은 조금 어려운 편이고 순발력도 좋아야 함. 제일 문제는 높은 곳에서 정확하게 원하는 위치에 착지하려면 조작을 꽤 잘 해야 하고 그 과정에서 꽤 여러번 죽었다가 다시 시도해야 함. 고양이는 좋지만, 고양이를 살려서 탈출시키기는 쉽지 않은 게임이라고 생각함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 118,
+          "created_at": "2026-03-21T19:43:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고양이는 귀여운데 너무 자비가 없음.",
+                  "start": 0,
+                  "end": 20
+                },
+                {
+                  "text": "조작은 조금 어려운 편이고 순발력도 좋아야 함.",
+                  "start": 21,
+                  "end": 47
+                },
+                {
+                  "text": "제일 문제는 높은 곳에서 정확하게 원하는 위치에 착지하려면 조작을 꽤 잘 해야 하고 그 과정에서 꽤 여러번 죽었다가 다시 시도해야 함.",
+                  "start": 48,
+                  "end": 123
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이는 귀여운데 너무 자비가 없음.",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216159417",
+          "text": "길 찾아다니는게  많이 피로하긴한데 좋아 할 사람은 만족할듯?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-01-17T21:47:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "길 찾아다니는게  많이 피로하긴한데 좋아 할 사람은 만족할듯?",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215054084",
+          "text": "위에 잘 보이라고 이렇게 추천으로 표시했습니다. 처음부터 너무 루즈하길래 후반가면 좀 괜찮을까 하면서 계속 했는데 스토리 전개가 좀 지루하고 트레일러와는 좀 다른 느낌?\n지루한거 싫어하는 분은 하지마시길... 36정도 플레이 했는데 몸이 피곤하고 뻐근함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2026-01-04T05:18:49+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음부터 너무 루즈하길래 후반가면 좀 괜찮을까 하면서 계속 했는데 스토리 전개가 좀 지루하고 트레일러와는 좀 다른 느낌?",
+                  "start": 27,
+                  "end": 94
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "212346390",
+          "text": "그냥 하루종일 뒹굴거리고 냐옹거리면서 귀여움만 받고 싶음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2025-12-02T02:34:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "211862683",
+          "text": "3D멀미가 이렇게 심할 줄 몰랐다...\n멀미 겪고 반나절 드러눕고나니 다시 켤 염두가 안남 ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2025-11-30T20:29:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205365903",
+          "text": "사이버펑크·디스토피아 감성의 게임을 찾다 시작했습니다. \r\n그래픽은 아기자기하고 완성도도 높지만, 의외로 이 게임에선 멀미가 생기네요.\r\n\r\n왜 이렇게 평가가 높은지는 아직 체감이 덜 오지만, 인디 스튜디오 규모를 생각하면 세심하게 잘 만든 점은 분명합니다. 작은 팀이 뽑아낸 디테일과 분위기는 인상적이라 환불하지 않고 엔딩까지 볼 예정입니다.\r\n다만 플레이타임이 짧고 할인 가격 기준으로도 고전 명작들(예: 사이버펑크, 레데리) 대비 가격 만족감이 애매한 건 사실입니다. 볼륨·가성비보다 독특한 감성 경험을 중시한다면 추천, 긴 플레이타임과 가격 대비 만족을 중시한다면 고민을 권합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-09-28T11:24:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래픽은 아기자기하고 완성도도 높지만, 의외로 이 게임에선 멀미가 생기네요.",
+                  "start": 33,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽은 아기자기하고 완성도도 높지만, 의외로 이 게임에선 멀미가 생기네요.",
+                  "start": 33,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "작은 팀이 뽑아낸 디테일과 분위기는 인상적이라 환불하지 않고 엔딩까지 볼 예정입니다.",
+                  "start": 145,
+                  "end": 192
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 플레이타임이 짧고 할인 가격 기준으로도 고전 명작들(예: 사이버펑크, 레데리) 대비 가격 만족감이 애매한 건 사실입니다.",
+                  "start": 194,
+                  "end": 264
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196122737",
+          "text": "고양이는 귀여움 근데 얘네 시점은 멀미나더라...내가 사람이라는것을 자꾸 떠올리게 만들어줌.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2025-06-01T11:38:00+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고양이는 귀여움 근데 얘네 시점은 멀미나더라...내가 사람이라는것을 자꾸 떠올리게 만들어줌.",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이는 귀여움 근데 얘네 시점은 멀미나더라...내가 사람이라는것을 자꾸 떠올리게 만들어줌.",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194214272",
+          "text": "귀엽고 재밌고 오싹오싹한데\n정말 다 좋은데....\n3d멀미 없는 사람도 좀 멀미가 나요\n참고하시길",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2025-05-04T23:33:21+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3d멀미 없는 사람도 좀 멀미가 나요",
+                  "start": 28,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "귀엽고 재밌고 오싹오싹한데",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "귀엽고 재밌고 오싹오싹한데",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193566487",
+          "text": "고양이도 귀엽고 로봇들도 갠적으로 개성넘치고 풍경도 좋고 다 좋은데 다이렉트 12 상태면 레이트레이싱이 저절로 켜져 그걸 끄는 설정도 없어 그게 참 아쉽네요... 걍 환불하고 다른 플랫폼으로 할까 합니다 플스 ㄱㄱ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2025-04-26T02:31:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이도 귀엽고 로봇들도 갠적으로 개성넘치고 풍경도 좋고 다 좋은데",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이도 귀엽고 로봇들도 갠적으로 개성넘치고 풍경도 좋고 다 좋은데",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다이렉트 12 상태면 레이트레이싱이 저절로 켜져 그걸 끄는 설정도 없어 그게 참 아쉽네요...",
+                  "start": 38,
+                  "end": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193121772",
+          "text": "애옹아 미안해..\n나 멀미하네..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2025-04-20T03:12:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나 멀미하네..",
+                  "start": 10,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189240751",
+          "text": "사이버펑크  고양이로 살아보기",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2025-03-03T14:22:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185890472",
+          "text": "이거 보고 우리집 네로 꼭 껴안고 자기로 했다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2025-01-19T06:11:35+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185639581",
+          "text": "정말 귀여운 게임이고 고양이 그 자체가 될 수 있는 게임이라 좋지만, 3D멀미가... 고양이의 귀여움에 비례해서 성큼성큼 울렁울렁 덮쳐온다...\n... ᓚᘏᗢ B키를 눌러 야옹하기.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-01-15T20:38:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정말 귀여운 게임이고 고양이 그 자체가 될 수 있는 게임이라 좋지만, 3D멀미가...",
+                  "start": 0,
+                  "end": 47
+                },
+                {
+                  "text": "고양이의 귀여움에 비례해서 성큼성큼 울렁울렁 덮쳐온다...\n...",
+                  "start": 48,
+                  "end": 84
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "정말 귀여운 게임이고 고양이 그 자체가 될 수 있는 게임이라 좋지만, 3D멀미가...",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172850552",
+          "text": "application load error 3:0000065432 뜨면서 실행이 안 됨 해보라는 것은 다 해봤음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-08-22T00:28:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "application load error 3:0000065432 뜨면서 실행이 안 됨 해보라는 것은 다 해봤음",
+                  "start": 0,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167829148",
+          "text": "그냥 너무 귀여움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2024-06-21T19:49:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "166630324",
+          "text": "겜 왜 안대는것이야 ㅡㅡ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2024-06-04T09:28:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "겜 왜 안대는것이야 ㅡㅡ",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158602654",
+          "text": "내 첫 고양이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2024-02-18T15:49:14+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157236020",
+          "text": "어우 멀미야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2024-01-31T13:50:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어우 멀미야",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 22,
+      "years_used": 5,
+      "is_short": true,
+      "threshold_minutes": 1440,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238888115",
+          "text": "도전과제 100% 완료\n\n예전에 플스판으로 플래티넘 딴거 스팀 할인할때 또 사놨다가 이제야 꺼내서 플레이함 \n역시 말이 필요없는 우주대명작 킹냥이 블록버스터 😻😻🐈🐈😭😭",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1630,
+          "created_at": "2026-10-30T12:54:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235500094",
+          "text": "최고의 고양이 게임\n엔딩 보고 나서 여운 남음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1462,
+          "created_at": "2026-09-18T08:42:57+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최고의 고양이 게임\n엔딩 보고 나서 여운 남음",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231439280",
+          "text": "[h1]난이도[/h1]\n\n난이도가 하나이며, \n어드벤처 게임치고는 수집 요소도 적고,퍼즐도 쉽고, 라이트 했습니다.\n\n[h1]분량 [/h1]\n\n메인 스토리라인 2-3시간  \n서브 퀘스트+ 수집요소 포함 4-5시간이상 예상합니다.\n\n[h1]몰입감[/h1]\n\nStray에 고양이 움직임은 정말 훌륭 했습니다.\n실제 고양이에 행동,습관,장난끼 등에 디테일을 너무 잘 살렸어요.\n\n[h1] 게임성  [/h1]\n\n솔직히 좀 루즈 합니다. \n게임이 전체적으로 단조럽고, 스토리 서사도 많이 잔잔해요. \n감성과 분위기를 즐기는 사람에게는 좋은 작품일 수 있지만,\n저처럼 게임의 재미를 중요하게 생각 하는 사람에게는 다소 지루한 작품이 되는거 같네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1570,
+          "created_at": "2026-07-27T22:39:04+09:00",
+          "helpful_votes": 21,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "난이도가 하나이며, \n어드벤처 게임치고는 수집 요소도 적고,퍼즐도 쉽고, 라이트 했습니다.",
+                  "start": 14,
+                  "end": 64
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "난이도가 하나이며, \n어드벤처 게임치고는 수집 요소도 적고,퍼즐도 쉽고, 라이트 했습니다.",
+                  "start": 14,
+                  "end": 64
+                },
+                {
+                  "text": "[h1]분량 [/h1]\n\n메인 스토리라인 2-3시간",
+                  "start": 66,
+                  "end": 94
+                },
+                {
+                  "text": "서브 퀘스트+ 수집요소 포함 4-5시간이상 예상합니다.",
+                  "start": 97,
+                  "end": 127
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 전체적으로 단조럽고, 스토리 서사도 많이 잔잔해요.",
+                  "start": 241,
+                  "end": 273
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "Stray에 고양이 움직임은 정말 훌륭 했습니다.",
+                  "start": 143,
+                  "end": 170
+                },
+                {
+                  "text": "실제 고양이에 행동,습관,장난끼 등에 디테일을 너무 잘 살렸어요.",
+                  "start": 171,
+                  "end": 207
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225718095",
+          "text": "말할 시간도 아깝다 그냥 지금 당장 사서 구석구석 핥아드십시오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1460,
+          "created_at": "2026-05-17T10:38:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219234670",
+          "text": "고양이 ㅈㄴ 귀엽고\n사이버펑크스러운 배경에 네온사인 오지고 지리고 렛잇고 \n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1473,
+          "created_at": "2026-02-26T09:27:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이 ㅈㄴ 귀엽고\n사이버펑크스러운 배경에 네온사인 오지고 지리고 렛잇고",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204683106",
+          "text": "이 게임 클리어 한지는 좀 됐는데 이게임의 재미와 감동이 그리워 한번씩 다시 들어가보곤 합니다 \n\n너무 재미있게 플레이 했고 이런 게임 또 나오면 좋겠다는 생각이 드네요!!~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1649,
+          "created_at": "2025-09-19T18:28:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203012554",
+          "text": "이런 분위기의 게임을 또 찾고 있습니다... 퍼즐 요소나 인류 멸망 뒤의 세상을 구경하는 맛도 있지만 배경이 너무 아름답네요. 그리고 고양이가 귀엽습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2854,
+          "created_at": "2025-08-28T07:52:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "퍼즐 요소나 인류 멸망 뒤의 세상을 구경하는 맛도 있지만 배경이 너무 아름답네요.",
+                  "start": 25,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "퍼즐 요소나 인류 멸망 뒤의 세상을 구경하는 맛도 있지만 배경이 너무 아름답네요.",
+                  "start": 25,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "퍼즐 요소나 인류 멸망 뒤의 세상을 구경하는 맛도 있지만 배경이 너무 아름답네요.",
+                  "start": 25,
+                  "end": 70
+                },
+                {
+                  "text": "그리고 고양이가 귀엽습니다.",
+                  "start": 71,
+                  "end": 86
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이런 분위기의 게임을 또 찾고 있습니다...",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193707463",
+          "text": "아쉽게도 스토리 진행 후의  컨텐츠가 없으며  스토리 중에도 자동저장구간 뺴고는 저장이 없음   그러나 졸귀라서 할만함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1547,
+          "created_at": "2025-04-27T22:55:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아쉽게도 스토리 진행 후의  컨텐츠가 없으며  스토리 중에도 자동저장구간 뺴고는 저장이 없음",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그러나 졸귀라서 할만함",
+                  "start": 54,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아쉽게도 스토리 진행 후의  컨텐츠가 없으며  스토리 중에도 자동저장구간 뺴고는 저장이 없음",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186531157",
+          "text": "스트레이2 빨리 내놓으세요;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1457,
+          "created_at": "2025-01-27T22:15:46+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "172327298",
+          "text": "첨엔 맵이 어지럽고 징그러운 거 나와서 힘들었는데 다 깨고나서 리플레이해보니 명작이라는 것을 깨달았습니다....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2473,
+          "created_at": "2024-08-18T01:00:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "171732707",
+          "text": "끝나고 나서 햇빛 받으면서 다시 내려가서 산책을 못하는 게 조금 아쉽네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1931,
+          "created_at": "2024-08-09T16:37:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "끝나고 나서 햇빛 받으면서 다시 내려가서 산책을 못하는 게 조금 아쉽네요",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163753612",
+          "text": "진찌 여러번 하면서 느낀건데 이 게임은 완벽합니다. 돈 쓴게 전혀 아깝지가 않아요. 퀄리티는 두말하면 잔소리고 스토리 진행도 훌륭합니다. 마지막 결말도 울컥하고... 게임 곳곳에 숨겨져있는 메모리와 뱃지 찾는 것도 보람찹니다.\r\n제 인생 최고의 게임이네요!! 그럼 모두 즐겜하십쇼 ^. ㅅ . ^",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1588,
+          "created_at": "2024-04-28T15:44:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 곳곳에 숨겨져있는 메모리와 뱃지 찾는 것도 보람찹니다.",
+                  "start": 93,
+                  "end": 126
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "퀄리티는 두말하면 잔소리고 스토리 진행도 훌륭합니다.",
+                  "start": 47,
+                  "end": 76
+                },
+                {
+                  "text": "마지막 결말도 울컥하고...",
+                  "start": 77,
+                  "end": 92
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "돈 쓴게 전혀 아깝지가 않아요.",
+                  "start": 29,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154217424",
+          "text": "싫어 할 수가 없는 냥이펑크  ='ㅅ'=",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2009,
+          "created_at": "2023-12-24T00:01:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "153213507",
+          "text": "재밌는데 쫄보인 저한테는 좀 무서웠어요................",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1541,
+          "created_at": "2023-12-09T23:32:56+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "재밌는데 쫄보인 저한테는 좀 무서웠어요................",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "143138043",
+          "text": "아니 스팀 개자식이 내 평가 다 날려먹음 미친놈아\n고양이좋아하시면 무조건추천하고\n포스트아포칼립스 사이버펑크 좋아하시는분들도 하시면좋습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1832,
+          "created_at": "2023-07-31T19:56:29+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "포스트아포칼립스 사이버펑크 좋아하시는분들도 하시면좋습니다",
+                  "start": 45,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "132968359",
+          "text": "(스포일러 주의)\n\n\n\n\n\n\n\n\n\n\n고양이가 세상을 구한다!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2214,
+          "created_at": "2023-02-16T22:52:38+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "131635267",
+          "text": "메모리랑 엔딩까지 본사람",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7690,
+          "created_at": "2023-01-27T15:22:14+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124220925",
+          "text": "[h1] 이게 사이버펑크지!!!! [/h1]\n\n(+) 냥이가 주인공\n(+) 사이버펑크적인 세계관과 그에 걸맞는 내러티브\n(+) 사양만 받쳐준다면 엄청난 그래픽 품질이 됨 ([b] 시작 옵션에 -dx12 입력할 경우 레이트레이싱 자동적용됨. [/b]  [strike]프레임 1/4토막과 함께[/strike])\n(+) 레트로 인디 게임 OST를 상당히 미래지향적으로 해석\n(+) 등장 NPC들이 정말 살아있는 것처럼 움직인다\n(+) 3D 플랫폼에 가까운 플레이 방식\n(+) 수집 요소와 적절한 도전과제 난이도\n\n(-) 가끔 나타나는 위치 버그\n(-) 매우 짧은 플레이타임\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1646,
+          "created_at": "2022-10-23T00:00:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "(+) 3D 플랫폼에 가까운 플레이 방식",
+                  "start": 236,
+                  "end": 258
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "(+) 수집 요소와 적절한 도전과제 난이도",
+                  "start": 259,
+                  "end": 282
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "(+) 수집 요소와 적절한 도전과제 난이도",
+                  "start": 259,
+                  "end": 282
+                },
+                {
+                  "text": "(-) 매우 짧은 플레이타임",
+                  "start": 302,
+                  "end": 317
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "(+) 사이버펑크적인 세계관과 그에 걸맞는 내러티브",
+                  "start": 38,
+                  "end": 66
+                },
+                {
+                  "text": "[/h1]\n\n(+) 냥이가 주인공",
+                  "start": 19,
+                  "end": 37
+                },
+                {
+                  "text": "[h1] 이게 사이버펑크지!!!!",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "(+) 사양만 받쳐준다면 엄청난 그래픽 품질이 됨 ([b] 시작 옵션에 -dx12 입력할 경우 레이트레이싱 자동적용됨.",
+                  "start": 67,
+                  "end": 133
+                },
+                {
+                  "text": "(+) 등장 NPC들이 정말 살아있는 것처럼 움직인다",
+                  "start": 206,
+                  "end": 235
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "(+) 레트로 인디 게임 OST를 상당히 미래지향적으로 해석",
+                  "start": 172,
+                  "end": 205
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "(-) 가끔 나타나는 위치 버그",
+                  "start": 284,
+                  "end": 301
+                },
+                {
+                  "text": "1/4토막과 함께[/strike])",
+                  "start": 152,
+                  "end": 171
+                },
+                {
+                  "text": "[/b]  [strike]프레임",
+                  "start": 134,
+                  "end": 151
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "(+) 사양만 받쳐준다면 엄청난 그래픽 품질이 됨 ([b] 시작 옵션에 -dx12 입력할 경우 레이트레이싱 자동적용됨.",
+                  "start": 67,
+                  "end": 133
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "121427085",
+          "text": "너무 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1470,
+          "created_at": "2022-08-29T23:55:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "121097809",
+          "text": "B12... 같이 가기로 했잖아!!! ㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1456,
+          "created_at": "2022-08-23T15:18:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "B12...",
+                  "start": 0,
+                  "end": 6
+                },
+                {
+                  "text": "같이 가기로 했잖아!!!",
+                  "start": 7,
+                  "end": 20
+                },
+                {
+                  "text": "ㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠㅠ",
+                  "start": 21,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120490924",
+          "text": "고양이 묘사가 디테일하다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1980,
+          "created_at": "2022-08-12T20:08:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이 묘사가 디테일하다",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120374250",
+          "text": "제 생에 최고의 고양이였어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2126,
+          "created_at": "2022-08-10T14:22:47+09:00",
+          "helpful_votes": 21,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "제 생에 최고의 고양이였어요",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 9,
+      "years_used": 5,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242980528",
+          "text": "게임은 진짜 재미없음 길도 모르겟음 근데 이건 내 지능문제임\n그래도 생소한 세계를 체험해보고 싶거나 포스트 아포칼립스 스타일을 좋아한다면 한번쯤은 해볼만함\n나는 일단 두챕터정도하고 너무 내 취향이랑 안맞아서 환불받앗음. 오픈월드에서 어떤 물건들을 찾고 스토리를 확인해야만 진행이 가능하다던가... 별다른 설명도 없이 길을 찾아가야 한다던가... 이런 천천히 탐험하며 즐기는 플레이방식을 싫어한다면 비추\n아그리구 키설정 못바꾸는건 에바임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2026-12-03T22:42:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "오픈월드에서 어떤 물건들을 찾고 스토리를 확인해야만 진행이 가능하다던가...",
+                  "start": 123,
+                  "end": 165
+                },
+                {
+                  "text": "별다른 설명도 없이 길을 찾아가야 한다던가...",
+                  "start": 166,
+                  "end": 192
+                },
+                {
+                  "text": "이런 천천히 탐험하며 즐기는 플레이방식을 싫어한다면 비추",
+                  "start": 193,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그래도 생소한 세계를 체험해보고 싶거나 포스트 아포칼립스 스타일을 좋아한다면 한번쯤은 해볼만함",
+                  "start": 34,
+                  "end": 86
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아그리구 키설정 못바꾸는건 에바임",
+                  "start": 225,
+                  "end": 243
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242712666",
+          "text": "고양이 고로롱 소리도 듣고 갓겜 맞음 다만 퍼즐이 내 취향이 아닐뿐,..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-11-30T14:29:15+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고양이 고로롱 소리도 듣고 갓겜 맞음 다만 퍼즐이 내 취향이 아닐뿐,..",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이 고로롱 소리도 듣고 갓겜 맞음 다만 퍼즐이 내 취향이 아닐뿐,..",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "171902830",
+          "text": "플레이타임이 너무짧다던데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 90,
+          "created_at": "2024-08-12T00:17:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이타임이 너무짧다던데",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166630324",
+          "text": "겜 왜 안대는것이야 ㅡㅡ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2024-06-04T09:28:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "겜 왜 안대는것이야 ㅡㅡ",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163250763",
+          "text": "그래픽도 스토리도 너무 취향인데\n멀미가 장난아님\n한시간도 채 못하고 토할것같아서 껐음 ㅠㅠ\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2024-04-21T01:55:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀미가 장난아님\n한시간도 채 못하고 토할것같아서 껐음 ㅠㅠ",
+                  "start": 18,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 스토리도 너무 취향인데",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 스토리도 너무 취향인데",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154618401",
+          "text": "고양이 집사들이 환장 할 게임.\n고양이 귀여운 맛으로 하는 게임.\n게임 자체는 진짜 ㅈㄴ 재미없다...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2023-12-28T20:21:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "고양이 귀여운 맛으로 하는 게임.",
+                  "start": 18,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153207310",
+          "text": "지루함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2023-12-09T22:07:27+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "120716808",
+          "text": "귀엽습니다 다만 카메라 시점때문에 멀미가 굉장히 심하다고 느꼈습니다 멀미에 약한 분은 플레이 영상 보고 플레이 하시길 추천드립니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 180,
+          "created_at": "2022-08-16T17:10:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 카메라 시점때문에 멀미가 굉장히 심하다고 느꼈습니다",
+                  "start": 6,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "119182936",
+          "text": "이거 그냥 힐링아님, 좀 징그러운 무언가가 쫒아옴. 은근 호러물 \n3D멀미 심합니다 너무어지러워서 환불때림 ...\n근데 고양이는 귀여움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2022-07-21T15:46:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "은근 호러물 \n3D멀미 심합니다",
+                  "start": 29,
+                  "end": 46
+                },
+                {
+                  "text": "너무어지러워서 환불때림 ...",
+                  "start": 47,
+                  "end": 63
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "근데 고양이는 귀여움",
+                  "start": 64,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이거 그냥 힐링아님, 좀 징그러운 무언가가 쫒아옴.",
+                  "start": 0,
+                  "end": 28
+                },
+                {
+                  "text": "은근 호러물 \n3D멀미 심합니다",
+                  "start": 29,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

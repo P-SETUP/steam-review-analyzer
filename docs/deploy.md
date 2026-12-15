@@ -135,7 +135,7 @@ docker compose restart api                                      # 데이터 교�
 
 real 모드의 서버는 **켜질 때 한 번** 데이터를 읽는다(`backend/main.py`의 `lifespan`).
 - 읽는 대상은 `AI_DATA_DIR`과 `CATALOG_DIR`이다.
-- 읽은 결과로 61개 게임의 응답을 모두 만들어 메모리에 둔다(`backend/real_data.py`의 `games()`, `lru_cache`).
+- 읽은 결과로 85개 게임의 응답을 모두 만들어 메모리에 둔다(`backend/real_data.py`의 `games()`, `lru_cache`).
 - 2026-12-15 측정: 약 5.5초, 메모리 약 100MB.
 
 **따라서 JSON 파일을 바꿔도 실행 중인 서버에는 반영되지 않는다. 서버를 다시 켜야 반영된다.**

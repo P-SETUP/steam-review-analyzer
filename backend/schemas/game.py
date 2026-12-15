@@ -90,7 +90,7 @@ class GameDetail(BaseModel):
     image_url: str
     genres: list[str]
     play_modes: list[str]
-    price: Price
+    price: Price | None  # 상점에 가격이 없으면 null (예: 판매 중단된 EA SPORTS FC 25)
     korean_supported: bool  # Steam 지원 언어에 한국어가 있으면(인터페이스·자막·음성 중 하나라도) true
     gamepad_support: bool
     requirements: Requirements

@@ -1,0 +1,712 @@
+{
+  "app_id": 2358720,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2180,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1150,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1150,
+      "max_minutes_exclusive": 2886,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2886,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2248,
+      "overall": {
+        "positive_count": 100,
+        "neutral_count": 10,
+        "negative_count": 63,
+        "evaluated_count": 173,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 21,
+          "neutral_count": 3,
+          "negative_count": 35,
+          "evaluated_count": 59,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 29,
+          "neutral_count": 5,
+          "negative_count": 19,
+          "evaluated_count": 53,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 50,
+          "neutral_count": 2,
+          "negative_count": 9,
+          "evaluated_count": 61,
+          "info_count": 4
+        }
+      ],
+      "summary": "스타일리시한 액션과 다채로운 보스전을 즐기는 호평이 많지만, 가벼운 타격감과 회피 조작의 답답함을 아쉬워하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#보스전",
+          "#액션감"
+        ],
+        "negative": [
+          "#타격감",
+          "#회피조작"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 3625,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 14,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 1
+        }
+      ],
+      "summary": "사망 시 패널티가 없고 스킬 초기화와 장비·법술 조합으로 공략하는 자유로운 빌드 구성이 좋다는 평가가 많아요.",
+      "tags": {
+        "positive": [
+          "#데스페널티없음",
+          "#빌드조합"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2086,
+      "overall": {
+        "positive_count": 37,
+        "neutral_count": 2,
+        "negative_count": 42,
+        "evaluated_count": 81,
+        "info_count": 78
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 24,
+          "evaluated_count": 31,
+          "info_count": 23
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 14,
+          "evaluated_count": 24,
+          "info_count": 33
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 26,
+          "info_count": 22
+        }
+      ],
+      "summary": "법보와 술법을 활용해 소울라이크 입문자도 도전하기 적당하다는 의견과 난이도 조절이 없어 보스전이 지나치게 어렵다는 불만이 팽팽하게 갈려요.",
+      "tags": {
+        "positive": [
+          "#적절한난이도",
+          "#술법활용"
+        ],
+        "negative": [
+          "#난이도조절부재",
+          "#높은보스난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2209,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 4,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "파밍과 레벨 가이드를 따라가면 무난하게 진행할 수 있다는 의견과 특정 술법 유무나 스킬 간 성능 격차가 크다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3116,
+      "overall": {
+        "positive_count": 20,
+        "neutral_count": 2,
+        "negative_count": 5,
+        "evaluated_count": 27,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 4
+        }
+      ],
+      "summary": "다채로운 보스전과 방대한 플레이 타임, 다회차 요소를 만족스러워하는 반응이 많지만 일부 후반 챕터나 무기의 다양성은 아쉽다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한분량",
+          "#다회차요소"
+        ],
+        "negative": [
+          "#후반챕터",
+          "#무기종류부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2900,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 18,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 2
+        }
+      ],
+      "summary": "빠른 레벨업과 자유로운 특성 초기화, 다회차 윤회 시스템으로 성장하는 재미가 있지만 보상 부족과 다회차 강제를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#특성초기화",
+          "#빠른성장"
+        ],
+        "negative": [
+          "#보상부족",
+          "#다회차강제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2438,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 2,
+        "negative_count": 61,
+        "evaluated_count": 78,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 18,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 22,
+          "evaluated_count": 26,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 21,
+          "evaluated_count": 28,
+          "info_count": 1
+        }
+      ],
+      "summary": "아름다운 맵 디자인과 숨겨진 요소를 찾는 재미를 좋아하는 의견도 있으나, 길을 막는 투명벽과 복잡한 길찾기를 불편해하는 반응이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#맵디자인",
+          "#숨겨진요소"
+        ],
+        "negative": [
+          "#투명벽",
+          "#길찾기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2736,
+      "overall": {
+        "positive_count": 96,
+        "neutral_count": 2,
+        "negative_count": 19,
+        "evaluated_count": 117,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 21,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 33,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 40,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 45,
+          "neutral_count": 2,
+          "negative_count": 9,
+          "evaluated_count": 56,
+          "info_count": 7
+        }
+      ],
+      "summary": "《서유기》를 재해석한 흡입력 있는 스토리와 연출에 호평이 압도적이지만, 원작 배경지식이 없으면 서사와 고유명사를 이해하기 어렵다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#서유기세계관",
+          "#스토리몰입감"
+        ],
+        "negative": [
+          "#원작지식필요",
+          "#난해한고유명사"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2599,
+      "overall": {
+        "positive_count": 144,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 147,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 27,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 29,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 56,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 57,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 61,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 61,
+          "info_count": 0
+        }
+      ],
+      "summary": "동양 판타지 분위기를 살린 압도적인 그래픽과 화려한 컷신 연출을 극찬하는 리뷰가 대다수예요.",
+      "tags": {
+        "positive": [
+          "#고퀄리티그래픽",
+          "#컷신연출"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2550,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 27,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "웅장한 배경 음악과 중국어 음성이 주는 몰입감을 호평하는 의견이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#웅장한음악",
+          "#중국어음성"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1679,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 2,
+        "negative_count": 21,
+        "evaluated_count": 41,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 12,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 15,
+          "info_count": 4
+        }
+      ],
+      "summary": "쾌적한 프레임과 최적화를 칭찬하는 의견과 프레임 드랍, 스터터링, 튕김 현상 등 불안정한 최적화를 지적하는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#쾌적한프레임",
+          "#최적화만족"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#튕김현상"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2736,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 33,
+        "evaluated_count": 37,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 17,
+          "info_count": 0
+        }
+      ],
+      "summary": "빠른 이동 등 일부 편의 기능은 좋지만, 미니맵 부재와 불친절한 길 안내, 난해한 번역·스킬 설명을 불편해하는 의견이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#빠른이동"
+        ],
+        "negative": [
+          "#미니맵부재",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 14906,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2390,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 2,
+        "negative_count": 11,
+        "evaluated_count": 44,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 18,
+          "info_count": 1
+        }
+      ],
+      "summary": "풍부한 분량과 퀄리티 덕분에 정가를 주고 사도 돈값이 아깝지 않다는 평가가 많지만, 비싼 가격 탓에 할인을 기다리라는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#돈값함",
+          "#정가추천"
+        ],
+        "negative": [
+          "#높은가격",
+          "#할인추천"
+        ]
+      }
+    }
+  ]
+}

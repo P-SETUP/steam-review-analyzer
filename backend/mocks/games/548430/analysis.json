@@ -1,0 +1,732 @@
+{
+  "app_id": 548430,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2360,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 959,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 959,
+      "max_minutes_exclusive": 5533,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 5533,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1189,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 23,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "시원시원한 사격 손맛과 타격감으로 몰려오는 외계 생물 무리를 쓸어담는 재미를 호평하는 의견이 많지만, 화면 흔들림으로 인한 3D 멀미나 시야 밖 적 소환 방식을 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#물량전"
+        ],
+        "negative": [
+          "#3D멀미"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 4050,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 39,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 13,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 14,
+          "info_count": 3
+        }
+      ],
+      "summary": "4가지 클래스의 뚜렷한 역할 분담과 다양한 무기·장비 세팅 조합의 재미를 높게 평가하는 리뷰가 많으며, 일부는 반복적인 미션 진행이나 탈출 과정을 아쉽게 느껴요.",
+      "tags": {
+        "positive": [
+          "#역할분담",
+          "#장비세팅"
+        ],
+        "negative": [
+          "#반복진행"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 6391,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 13,
+        "info_count": 22
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 8
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 5
+        }
+      ],
+      "summary": "초심자부터 숙련자까지 실력에 맞게 조절할 수 있는 적당한 난이도 구성을 긍정적으로 보는 의견이 많지만, 운에 따른 변수나 후반 난이도의 피로감을 지적하는 시선도 있어요.",
+      "tags": {
+        "positive": [
+          "#난이도조절"
+        ],
+        "negative": [
+          "#후반피로감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 6334,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 10,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "버려지는 클래스나 무기 없이 역할 간 균형이 잘 잡혀 있다는 호평이 주를 이루지만, 특정 오버클럭 파츠를 얻기 힘든 확률 문제를 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#클래스밸런스"
+        ],
+        "negative": [
+          "#파밍확률"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3634,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 0,
+        "negative_count": 23,
+        "evaluated_count": 46,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 13,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 16,
+          "info_count": 1
+        }
+      ],
+      "summary": "다양한 무기 해금과 미션, 시즌 이벤트 등 풍부한 즐길 거리를 반기는 의견과, 핵심 구조가 광물 채굴과 비슷한 임무의 반복이라 금방 질린다는 아쉬움이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#다양한미션",
+          "#시즌이벤트"
+        ],
+        "negative": [
+          "#반복노가다",
+          "#콘텐츠고갈"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 3876,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 1,
+        "negative_count": 12,
+        "evaluated_count": 30,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 10,
+          "info_count": 2
+        }
+      ],
+      "summary": "장비 업그레이드와 무기 해금, 지나간 시즌 보상까지 챙기며 성장하는 재미를 호평하는 반응이 많지만, 원하는 오버클럭을 얻기 위한 반복 파밍과 긴 수집 시간을 부담스러워하는 의견도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#장비업그레이드",
+          "#시즌보상"
+        ],
+        "negative": [
+          "#오버클럭파밍",
+          "#반복노가다"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 3484,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 27,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "매번 무작위로 생성되는 다양한 생물군계의 동굴과 지형을 직접 파고 개척하는 탐험의 재미를 좋게 보는 한편, 비슷한 땅굴 구조에서 길을 잃기 쉽고 불쾌한 지형이 걸린다는 불만도 비슷하게 나와요.",
+      "tags": {
+        "positive": [
+          "#절차적생성",
+          "#지형개척"
+        ],
+        "negative": [
+          "#길찾기",
+          "#지형억까"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2769,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "맥주와 동료애를 중시하는 유쾌한 상남자 우주 드워프 콘셉트와 세계관 감성을 호평하는 의견이 많지만, 별도의 스토리 모드가 없는 점을 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#드워프감성"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2061,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 0,
+        "negative_count": 25,
+        "evaluated_count": 43,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "개성 있는 폴리곤 그래픽과 어두운 동굴 속 빛나는 광물 연출, 캐릭터 룩 꾸미기를 좋게 보는 시각도 있지만, 투박한 드워프 외형과 어둡고 자극적인 색감으로 인한 눈의 피로 및 멀미를 호소하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#개성있는그래픽",
+          "#룩꾸미기"
+        ],
+        "negative": [
+          "#캐릭터외형",
+          "#눈피로"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3796,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 2,
+        "negative_count": 1,
+        "evaluated_count": 12,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "긴박한 전투와 탈출 상황을 살리는 BGM과 맥주를 마시며 외치는 유쾌한 협동 분위기가 몰입감을 높여 준다는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#몰입감있는BGM",
+          "#유쾌한분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2088,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 18,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "가벼운 용량과 원활한 최적화를 장점으로 꼽는 의견도 있지만, 멀티플레이 세션 튕김 오류와 미션 진행을 막는 치명적인 버그, 세이브 및 설정 초기화 문제를 지적하는 목소리가 더 커요.",
+      "tags": {
+        "positive": [
+          "#가벼운용량",
+          "#최적화"
+        ],
+        "negative": [
+          "#세션튕김",
+          "#진행버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2798,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 21,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "레이저 포인터와 V키 핑 시스템만으로 언어 장벽 없이 소통할 수 있는 편의성을 높게 평가하는 한편, 불친절한 미니맵과 목표 안내 때문에 길을 헤매거나 게임 방식을 파악하기 어렵다는 반응도 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#핑시스템"
+        ],
+        "negative": [
+          "#불친절한미니맵",
+          "#목표안내부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 3350,
+      "overall": {
+        "positive_count": 127,
+        "neutral_count": 4,
+        "negative_count": 13,
+        "evaluated_count": 144,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 30,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 36,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 51,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 58,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 46,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 50,
+          "info_count": 3
+        }
+      ],
+      "summary": "친구들과 함께하거나 친절한 유저들과 호흡을 맞추는 협동 플레이의 재미를 극찬하는 리뷰가 압도적으로 많지만, 적은 한국인 유저 풀과 일부 비매너·치트 유저 매칭을 불편해하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#협동플레이",
+          "#친절한커뮤니티"
+        ],
+        "negative": [
+          "#비매너유저",
+          "#한국유저부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 16833,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 25,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 16,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 시즌 업데이트와 유저 친화적인 운영 태도를 긍정적으로 보는 리뷰가 많지만, 업데이트 주기가 길고 실질적인 신규 콘텐츠 추가가 부족하다는 아쉬움도 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#꾸준한시즌",
+          "#유저친화운영"
+        ],
+        "negative": [
+          "#긴업데이트주기",
+          "#신규콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 3582,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 2,
+        "negative_count": 2,
+        "evaluated_count": 27,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 2
+        }
+      ],
+      "summary": "정가와 할인 가격 모두 대비 뛰어난 가성비와 필수 과금 없이 치장 위주로 구성된 DLC 정책을 극찬하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#치장위주DLC"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

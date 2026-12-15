@@ -1,0 +1,2619 @@
+{
+  "app_id": 1142710,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 6
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240682946",
+          "text": "부대구성 전술 지휘 재미남",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-11-21T14:16:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "부대구성 전술 지휘 재미남",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229421521",
+          "text": "세일 왕창해서 싸게 사긴 했는데 뭔가 많아서 집중이 안됨.. 전투도 몰입도 안되고.. 한시간도 못하고 꺼버림",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-07-03T00:02:20+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전투도 몰입도 안되고..",
+                  "start": 34,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229108356",
+          "text": "구매부터가 공부하면서 구매했는데\n전달해야하는 정보량이 너무 많다보니 글씨도 작고 가독성도 떨어짐\n전투호흡도 굉장히 길고 전투마다 로딩으로 흐름이 끊김\n게임을 공부만 하다 지겨워서 껐다\n스피디한 진행이 취향인 사람한테는 안맞는거같다\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-06-29T08:46:55+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전투호흡도 굉장히 길고 전투마다 로딩으로 흐름이 끊김",
+                  "start": 54,
+                  "end": 83
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전투호흡도 굉장히 길고 전투마다 로딩으로 흐름이 끊김",
+                  "start": 54,
+                  "end": 83
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전달해야하는 정보량이 너무 많다보니 글씨도 작고 가독성도 떨어짐",
+                  "start": 18,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226320744",
+          "text": "똥내나지만 대체재가 없는 개쩌는 청국장겜이래서 기대했는데 프롤로그가 지루해도 너무 지루하다. 언제 재밌어지려나?\n\n일단 출시 4년 된 게임이 프롤로그중 스킬창 들어가는데 튕겼다는 데서 역따봉으로 시작함.\n\n팔랑크스 망겜 롬탈워는 초반에 폐사했고, 나폴레옹 정도나 캠페인 끝까지 밀었는데, 어째 저런 유물보다도 백병전이 더 퇴보한 것 같다. 전투가 아니라 눈싸움하다 허우적대다 눈치껏 하나씩 느릿느릿 엎어지는데 참..3배속을 해도 모자란데 배속 켜놓고 멍하니 전투 보다가 뒤통수 털리면 바로 인생에서 몇 십 분, 길게는 한 시간 가량을 날리는 거라 그러지도 못 하고..개선된 게 없구나?\n그리고 왜 전투 시작 전 배치는 시야를 더럽게 좁게 해놓을까? 이 때야말로 전장 전체를 조망할 수 있어야 하는 거 아님?\n\n\n이러니 저러니 해도 대체재가 없는 게임이다. 아무리 dlc 팔이 끝판왕이래도(걱정마라. 그래도 심즈 급은 아니다), 아무리 유저와 기싸움 끝판왕이래도, 판타지 SF 세계관 워해머를 무대로 각 종족별로 상이한 플레이 매커니즘으로 대규모 전투를 할 수 있는 게임은 이것밖에 없다. 근데 어차피 저것 중 뭐 하나라도 좋아하는 사람은 말려도 살 거라 굳이 따봉을 줄 필요는 없는 것 같다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2026-05-25T01:39:29+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "팔랑크스 망겜 롬탈워는 초반에 폐사했고, 나폴레옹 정도나 캠페인 끝까지 밀었는데, 어째 저런 유물보다도 백병전이 더 퇴보한 것 같다.",
+                  "start": 115,
+                  "end": 189
+                },
+                {
+                  "text": "전투가 아니라 눈싸움하다",
+                  "start": 190,
+                  "end": 203
+                },
+                {
+                  "text": "눈치껏 하나씩 느릿느릿 엎어지는데 참..3배속을 해도 모자란데 배속 켜놓고 멍하니 전투 보다가",
+                  "start": 210,
+                  "end": 262
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "판타지 SF 세계관 워해머를 무대로 각 종족별로 상이한 플레이 매커니즘으로 대규모 전투를 할 수 있는 게임은 이것밖에 없다.",
+                  "start": 483,
+                  "end": 552
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "똥내나지만 대체재가 없는 개쩌는 청국장겜이래서 기대했는데 프롤로그가 지루해도 너무 지루하다.",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 출시 4년 된 게임이 프롤로그중 스킬창 들어가는데 튕겼다는 데서 역따봉으로 시작함.",
+                  "start": 64,
+                  "end": 113
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 왜 전투 시작 전 배치는 시야를 더럽게 좁게 해놓을까?",
+                  "start": 328,
+                  "end": 362
+                },
+                {
+                  "text": "이 때야말로 전장 전체를 조망할 수 있어야 하는 거 아님?",
+                  "start": 363,
+                  "end": 395
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래도 심즈 급은 아니다), 아무리 유저와 기싸움 끝판왕이래도,",
+                  "start": 447,
+                  "end": 482
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아무리 dlc 팔이 끝판왕이래도(걱정마라.",
+                  "start": 423,
+                  "end": 446
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226284545",
+          "text": "무료기간에 찍먹해봤는데 개노잼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-05-24T15:35:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221807378",
+          "text": "제가 해봤던 토탈워 중에 제일 재밌는거 같습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-03-27T16:13:21+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216676806",
+          "text": "어려움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 114,
+          "created_at": "2026-01-24T20:02:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려움",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213251496",
+          "text": "엄.... 모르겠네..ㅎㅎ 만원대면 사세요~",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2025-12-14T13:39:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "만원대면 사세요~",
+                  "start": 15,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205765605",
+          "text": "리뷰보고 샀는데 솔직히 그정돈가 싶네 \n튜토까지 전투과정 하나하나 다 먹어봤는데 전투가 왜 이리 굴러가는지 이해도 못하겠고\n유닛도 뭔지 모르는 유닛이 많다보니 어떻게 대응해야할지 모름\n마법 영웅 유닛 스킬 신경쓰랴 유닛관리하랴 너무 바쁨(솔직히 마법유닛이 스킬 광범위하게 쓰는게 무슨 이점인지도 잘 모르겠음 그냥 쓸 수 있을 때마다 씀) \n튜토정도밖에 안하고 평가하기엔 이르긴 하지만 진입장벽이 있는건 확실한듯\n제일 중요한게 게임 플레이하는데 디자인이 너무 올드한거 같아서 취향에 너무 안맞았음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2025-10-03T21:06:42+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마법 영웅 유닛 스킬 신경쓰랴 유닛관리하랴 너무 바쁨(솔직히 마법유닛이 스킬 광범위하게 쓰는게 무슨 이점인지도 잘 모르겠음",
+                  "start": 103,
+                  "end": 171
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제일 중요한게 게임 플레이하는데 디자인이 너무 올드한거 같아서 취향에 너무 안맞았음",
+                  "start": 230,
+                  "end": 276
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토까지 전투과정 하나하나 다 먹어봤는데 전투가 왜 이리 굴러가는지 이해도 못하겠고",
+                  "start": 22,
+                  "end": 68
+                },
+                {
+                  "text": "유닛도 뭔지 모르는 유닛이 많다보니 어떻게 대응해야할지 모름",
+                  "start": 69,
+                  "end": 102
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180769724",
+          "text": "역탈워만하다가 탱크와 콥터보고 시작한 뉴비인데 특정종족만 할거면 의외로 싸게 살수 있는편.\n\n연방은 자기가 가지고있는 DLC만 가능하므로 그거 참고하고 사자...\n\n캠페인할때 CPU가 열 받는거 같으면 FPS 제한하면 열이 사라지니 참고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2024-11-29T22:32:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "캠페인할때 CPU가 열 받는거 같으면 FPS 제한하면 열이 사라지니 참고",
+                  "start": 92,
+                  "end": 132
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "역탈워만하다가 탱크와 콥터보고 시작한 뉴비인데 특정종족만 할거면 의외로 싸게 살수 있는편.",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "연방은 자기가 가지고있는 DLC만 가능하므로 그거 참고하고 사자...",
+                  "start": 52,
+                  "end": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "179776679",
+          "text": "다 좋은데 공성전 왜케 병신같이 만듬?  존나 쳐 어렵게 만들어놔서 공성 한판하고 나면 진이 빠진다 시발련들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2024-11-25T16:59:47+09:00",
+          "helpful_votes": 22,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "존나 쳐 어렵게 만들어놔서 공성 한판하고 나면 진이 빠진다",
+                  "start": 23,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178495916",
+          "text": "너글이 나랑 닮아서 몰입이 잘 됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2024-11-06T20:40:58+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178161494",
+          "text": "아니 뭔 캠페인 시작하려고만 하면 튕기냐...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2024-11-01T22:12:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 뭔 캠페인 시작하려고만 하면 튕기냐...",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175882249",
+          "text": "워크래프트3 보다 못한 퀄리티의 게임, 1 만들어놓고 울궈먹은듯 2,3이 다 똑같음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2024-09-28T00:14:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168398275",
+          "text": "와 답답답답답답ㄷ바ㅏㅂ답답답다받바답답답답\n\n애들 이동 속도 왜 이렇게 느림??????????? 암 걸려 죽을 거 같아ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ 도저히 못 참아서 그냥 삭제했다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2024-06-28T20:35:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "애들 이동 속도 왜 이렇게 느림???????????",
+                  "start": 24,
+                  "end": 52
+                },
+                {
+                  "text": "암 걸려 죽을 거 같아ㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏㅏ 도저히 못 참아서 그냥 삭제했다",
+                  "start": 53,
+                  "end": 103
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "167349948",
+          "text": "토탈워 거의 모든 시리즈 다 했는데 역시 햄탈워 만한게 없다... 화약뽕으로 좀비 미라 공룡들 잡는 재미 개꿀",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2024-06-15T01:06:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화약뽕으로 좀비 미라 공룡들 잡는 재미 개꿀",
+                  "start": 37,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154123860",
+          "text": "존나 기대하고 샀는데 군주 플레이하려면 전편이나 dlc 쳐 사란다 ㅋㅋ 그래 적당히면 이해 하겠는데 씨발 대부분 군주가 다 전편이랑 dlc 팔이 ㅋㅋ 이런 씨발 내가 이 겜 하나 하겠다고 십만원 씩이나 깨야하냐 환불이다 ㅋㅋ 그리고 이번에 나온 이집트 토탈워도 왜 유저들 말 처 안듣고 지들 끼리 정함 그럴거면 너네끼리 해 처먹고 알아서 쫄딱 망하세요 ㅋㅋ;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2023-12-22T20:31:26+09:00",
+          "helpful_votes": 20,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 이번에 나온 이집트 토탈워도 왜 유저들 말 처 안듣고 지들 끼리 정함",
+                  "start": 126,
+                  "end": 168
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "존나 기대하고 샀는데 군주 플레이하려면 전편이나 dlc 쳐 사란다 ㅋㅋ",
+                  "start": 0,
+                  "end": 39
+                },
+                {
+                  "text": "그래 적당히면 이해 하겠는데 씨발 대부분 군주가 다 전편이랑 dlc 팔이 ㅋㅋ",
+                  "start": 40,
+                  "end": 83
+                },
+                {
+                  "text": "이런 씨발 내가 이 겜 하나 하겠다고 십만원 씩이나 깨야하냐 환불이다 ㅋㅋ",
+                  "start": 84,
+                  "end": 125
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "152488430",
+          "text": "역탈만 하다와서 그런가 좀 별로다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2023-11-29T11:51:16+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "148415680",
+          "text": "하자 있는 상품 내놓고 DLC로 버그 픽스 하는 겜\nDLC 가격을 거의 본겜 1/3 가격으로 받는 게임\n패치마다 버그와 에러가 펑펑 터지는 게임.....\n\n싱글겜에다 제작사가 삼탈처럼 '햄탈워의 미래' 해놓고 유기 할 수도 있으니 그냥 복돌 에디션을 굴리세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2023-10-18T10:44:40+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패치마다 버그와 에러가 펑펑 터지는 게임.....",
+                  "start": 58,
+                  "end": 85
+                },
+                {
+                  "text": "하자 있는 상품 내놓고 DLC로 버그 픽스 하는 겜",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하자 있는 상품 내놓고 DLC로 버그 픽스 하는 겜",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC 가격을 거의 본겜 1/3 가격으로 받는 게임",
+                  "start": 29,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146368865",
+          "text": "유저 협박하는게 예술인데 솔직히 어쩌라고 싶다 그냥 꺼져라 어차피 너네 없으면 다른회사가 그 자리를 차지하고 수익을 얻어나갈 뿐이다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2023-09-16T10:12:35+09:00",
+          "helpful_votes": 27,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유저 협박하는게 예술인데 솔직히 어쩌라고 싶다",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "144512979",
+          "text": "DLC팔이만 열심히 하는 중.\n\n버그는 제대로 고치고 있는가? X\n업데이트는 제대로 하고 있는가? X\nDLC컨텐츠는 돈값을 하는가? X",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2023-08-19T05:15:17+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그는 제대로 고치고 있는가?",
+                  "start": 18,
+                  "end": 34
+                },
+                {
+                  "text": "X\n업데이트는 제대로 하고 있는가?",
+                  "start": 35,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC팔이만 열심히 하는 중.",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "X\nDLC컨텐츠는 돈값을 하는가? X",
+                  "start": 55,
+                  "end": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "138821521",
+          "text": "그래도 햄3는 햄3다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2023-05-23T17:27:22+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "137172678",
+          "text": "판타지 토탈워는 안맞는구나 \n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2023-04-23T22:35:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "134402306",
+          "text": "필자는 역탈워 매니아라 그런지 취향 타서 크게 재미를 느끼지 못함.\n그리고 최적화는 발전이 없는건지.. 그래픽카드 부하가 너무 심하다;\n다음 역탈워 나올때까지 패스하겠습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2023-03-10T21:56:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 최적화는 발전이 없는건지..",
+                  "start": 38,
+                  "end": 57
+                },
+                {
+                  "text": "그래픽카드 부하가 너무 심하다;",
+                  "start": 58,
+                  "end": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "129891765",
+          "text": "[h1]생각보다 잘 만들었는데 가격을 못 만들었다...[/h1]\n\n토탈워 시리즈를 이 작품으로 첨 해봤는데\n\n워크 같은 RTS인 줄 알았으나 기본 필드에서는 대표 영웅 유닛으로 돌아다니다가\n적 유닛이랑 마주치면 RTS 필드 전투로 바뀌는 과거 국산 온라인 게임 거상 같은 류\n\n생각보다 재미있기는 합니다만 2가지에 관하여 많이 아쉽습니다.\n\n[b]1.버그? 멈춤?? 등 갖가지 문제가 많습니다.[/b]\n게임 중 멈추는 현상이 많은데 강제 종료도 안 되고 그냥 먹통이 되어서 황당하더군요\n마치 손발이 묶인 것 마냥 한 5분가량 프리징이 걸려서\n윈도우 단축키고 뭐고 아무것도 먹지를 않습니다.\n참고로 글카는 3080ti 이나 cpu가 6세대 구대기라 그래픽 설정을 높음에 놓고\n해상도 2060x1440 벤치평균 90프레임 나오던 상황입니다.\n\n[b]2.생각보다 그래픽이나 이펙트 등 여타 아쉬운 점이 많은데\n이 때문에 가격이 불 합리적으로 느껴집니다.[/b]\n'이따위 그래픽에 이 가격은 좀 아니지 않나;;' 싶은\n마치 팔콤의 신작 게임 할 때마다 느끼는 그 기분...\n과거에 댕 쩔었던 트레일러의 사기꾼 유비에 낚인 그 기분...\n좀 비싸 마이~ 비싸\n\n고로 문명 시리즈와 같이 시간이 지나 합리적인 가격이 될 때 까정 환불하기로 합니다.\n'그냥 배너로드나 마저 하러가쟈....'",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2023-01-02T07:29:34+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "워크 같은 RTS인 줄 알았으나 기본 필드에서는 대표 영웅 유닛으로 돌아다니다가",
+                  "start": 61,
+                  "end": 105
+                },
+                {
+                  "text": "적 유닛이랑 마주치면 RTS 필드 전투로 바뀌는 과거 국산 온라인 게임 거상 같은 류",
+                  "start": 106,
+                  "end": 153
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "[b]2.생각보다 그래픽이나 이펙트 등 여타 아쉬운 점이 많은데",
+                  "start": 414,
+                  "end": 449
+                },
+                {
+                  "text": "'이따위 그래픽에 이 가격은 좀 아니지 않나;;' 싶은",
+                  "start": 479,
+                  "end": 509
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 중 멈추는 현상이 많은데 강제 종료도 안 되고 그냥 먹통이 되어서 황당하더군요",
+                  "start": 225,
+                  "end": 271
+                },
+                {
+                  "text": "마치 손발이 묶인 것 마냥 한 5분가량 프리징이 걸려서",
+                  "start": 272,
+                  "end": 302
+                },
+                {
+                  "text": "등 갖가지 문제가 많습니다.[/b]",
+                  "start": 205,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 때문에 가격이 불 합리적으로 느껴집니다.[/b]",
+                  "start": 450,
+                  "end": 478
+                },
+                {
+                  "text": "비싸\n\n고로 문명 시리즈와 같이 시간이 지나 합리적인 가격이 될 때 까정 환불하기로 합니다.",
+                  "start": 585,
+                  "end": 636
+                },
+                {
+                  "text": "좀 비싸 마이~",
+                  "start": 576,
+                  "end": 584
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "128806424",
+          "text": "군주들의 싸움...정말 웅장이 가슴 해진다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2022-12-19T02:45:39+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "군주들의 싸움...정말 웅장이 가슴 해진다",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110546480",
+          "text": "디엘씨나 무슨 패치 했나 보러왔더니 평가 왜 씹창났냐 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2022-02-19T18:00:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110420490",
+          "text": "최적화 쓰레기임 3080ti - i9 12900k- 64GB  컴퓨터인데 게임진행이 안될정도로 버벅거리고 끊기고 최적화가 안되어있다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2022-02-17T21:42:38+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 쓰레기임",
+                  "start": 0,
+                  "end": 8
+                },
+                {
+                  "text": "3080ti - i9 12900k- 64GB  컴퓨터인데 게임진행이 안될정도로 버벅거리고 끊기고 최적화가 안되어있다",
+                  "start": 9,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110420028",
+          "text": "음파음파 석석석",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2022-02-17T21:33:28+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110409994",
+          "text": "님들혹시 통합모드는 아직안나온건가요??",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2022-02-17T18:05:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": 152280,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 11
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242053650",
+          "text": "꾸준히 길게 플레이 해도 질리지 않는 다양함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 195238,
+          "created_at": "2026-11-27T05:12:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾸준히 길게 플레이 해도 질리지 않는 다양함",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238155828",
+          "text": "인류 역사상 최고의 게임\r\n명작\r\n위대한 시뮬레이션\r\n사랑 \r\n경건함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 192973,
+          "created_at": "2026-10-20T21:09:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236774558",
+          "text": "그래도 이만한 게임이 없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 194794,
+          "created_at": "2026-10-03T20:10:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235862077",
+          "text": "햄타지로 이정도 뽑아낸 게임이 없음. 10년 해먹었는데 더 해먹는거 보고 싶다. 제발 개발만 계속 제대로 해다오.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 214287,
+          "created_at": "2026-09-23T06:32:10+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228671630",
+          "text": "취향맞으면 시간가는줄모름",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 233605,
+          "created_at": "2026-06-24T06:24:09+09:00",
+          "helpful_votes": 11,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213502089",
+          "text": "야이 병신들아 7.0.2 패치하더니 왜 마즈다문디 영혼소멸도 못쓰는건데 정말 왜 업데이트 될때마다 버그만 걸리지 자꾸",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 187823,
+          "created_at": "2025-12-17T23:22:47+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "야이 병신들아 7.0.2 패치하더니 왜 마즈다문디 영혼소멸도 못쓰는건데 정말 왜 업데이트 될때마다 버그만 걸리지 자꾸",
+                  "start": 0,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206623396",
+          "text": "정신차려라 ca야",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 171070,
+          "created_at": "2025-10-13T19:31:59+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정신차려라 ca야",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198118116",
+          "text": "하이엘프 버프 말고 임릭 버프는 안됩니까\n추가사항)하이엘프 공용 시스템 준것만으로 엄청난 버프다... 체감이 확 든다....\n추가추가사항)이놈들 버그 다시생겼어 왜 옛날버그가 다시생기냐고 쓰레기게임\n추가추가추가사항)새로운 버그가 생겼다. CA 이놈들은 게임을 잘 만들 생각이 없다 CA 너희들 게임은 만드는 족족 비추천을 날릴 것이다. 나가라 좀\n\n엔드타임 업데이트 추가사항)일단 평가 보류\n아카온 진행중 사항)\n1. 전매 20턴 엔드타임이 할만하다. 각각 터져서 그런가 생각보다 쉬움.\n2. 늘 먹던맛에서 살짝 매콤한 소스가 쳐진 느낌. 유저 혼자 다 뽀개려니 아카온 빡세다.\n3. 그나마 나은 점은 모든 세력들이랑 다 동맹을 맺고서 돈을 뜯어낼 수 있다는 점? 그게 너무 크긴 하다.\n\n아카온 진행후)\n\n1. 야이 이 썩을것들 카오스에 물든거 복구가 안된다 그냥 다 사라질 줄 알았더니 하나하나 점령해서 복구해야한다.\n2. 아카온 끝나자마자 바로터진다. 심지어 궁극의 위기를 켜놨다면 첫번째 엔드 타임이 끝난 직후 바로 터지니 유의.\n3. 그럼에도 불구하고 엄청나게 할만하다. 이전 궁극의 위기보다 더 약해진 감이 없지 않아 있다.\n\n총평)\n1.잔버그 ㅈㄴ 많네 ㅅㅂ 그래도 이건 일단 냅두고 이야기해보자",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 244337,
+          "created_at": "2025-06-26T00:21:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아카온 진행후)\n\n1. 야이 이 썩을것들 카오스에 물든거 복구가 안된다",
+                  "start": 386,
+                  "end": 425
+                },
+                {
+                  "text": "그냥 다 사라질 줄 알았더니 하나하나 점령해서 복구해야한다.",
+                  "start": 426,
+                  "end": 459
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "각각 터져서 그런가 생각보다 쉬움.",
+                  "start": 253,
+                  "end": 272
+                },
+                {
+                  "text": "유저 혼자 다 뽀개려니 아카온 빡세다.",
+                  "start": 302,
+                  "end": 323
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "추가사항)하이엘프 공용 시스템 준것만으로 엄청난 버프다...",
+                  "start": 23,
+                  "end": 56
+                },
+                {
+                  "text": "체감이 확 든다....",
+                  "start": 57,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "3. 그럼에도 불구하고 엄청나게 할만하다.",
+                  "start": 525,
+                  "end": 548
+                },
+                {
+                  "text": "아카온 진행중 사항)\n1. 전매 20턴 엔드타임이 할만하다.",
+                  "start": 219,
+                  "end": 252
+                },
+                {
+                  "text": "2. 늘 먹던맛에서 살짝 매콤한 소스가 쳐진 느낌.",
+                  "start": 273,
+                  "end": 301
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "추가추가사항)이놈들 버그 다시생겼어 왜 옛날버그가 다시생기냐고 쓰레기게임",
+                  "start": 70,
+                  "end": 110
+                },
+                {
+                  "text": "추가추가추가사항)새로운 버그가 생겼다.",
+                  "start": 111,
+                  "end": 132
+                },
+                {
+                  "text": "총평)\n1.잔버그 ㅈㄴ 많네 ㅅㅂ 그래도 이건 일단 냅두고 이야기해보자",
+                  "start": 581,
+                  "end": 620
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "CA 이놈들은 게임을 잘 만들 생각이 없다",
+                  "start": 133,
+                  "end": 156
+                },
+                {
+                  "text": "CA 너희들 게임은 만드는 족족 비추천을 날릴 것이다.",
+                  "start": 157,
+                  "end": 187
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192324528",
+          "text": "자신들이 소비자보다 위에 있다고 생각하는 개발사의 게임\n존나 게으른지 업데이트도 드럽게 느리다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 180913,
+          "created_at": "2025-04-09T07:52:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "존나 게으른지 업데이트도 드럽게 느리다",
+                  "start": 31,
+                  "end": 52
+                },
+                {
+                  "text": "자신들이 소비자보다 위에 있다고 생각하는 개발사의 게임",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187516054",
+          "text": "흠 얼마 못했는데 아직도 잘 모르는게 많아서 좋네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 197424,
+          "created_at": "2025-02-09T11:02:00+09:00",
+          "helpful_votes": 16,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "흠 얼마 못했는데 아직도 잘 모르는게 많아서 좋네요",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186452762",
+          "text": "단순한 내정과 외교는 호불호가 갈릴듯.\n\n토탈워 답게 전투가 전부인 게임.\n\n팩션별로 병종을 구성해서 실시간으로 조작하는 재미는 훌륭하다. 워해머라서 마법의 바람 요소까지 더해지니 다양성 면에선 역대 토탈워와 비교해도 최고로 높은 수준이다.\n\n단점은 도돌이표 버그와 패치 방향성인데, 신규 패치를 할 때마다 이상한 버그가 생기고 캠페인 인구가 훨씬 많은데도 멀티 유저 위주로 밸런스 패치를 진행하다보니 잘 쓰던 유닛이 퇴물 되는 경우가 잦다. 그리고 몇몇 팩션은 아예 버려진 수준으로 개선이 이루어 지지 않는다.\n\n대체재가 없다보니 울며 겨자먹기로 매번 dlc 사긴 하지만, 제작사의 행보가 계속 이런식 이라면 차기작은 암울할듯.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 160255,
+          "created_at": "2025-01-26T21:50:12+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "팩션별로 병종을 구성해서 실시간으로 조작하는 재미는 훌륭하다.",
+                  "start": 43,
+                  "end": 77
+                },
+                {
+                  "text": "토탈워 답게 전투가 전부인 게임.",
+                  "start": 23,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "단순한 내정과 외교는 호불호가 갈릴듯.",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "워해머라서 마법의 바람 요소까지 더해지니 다양성 면에선 역대 토탈워와 비교해도 최고로 높은 수준이다.",
+                  "start": 78,
+                  "end": 134
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단점은 도돌이표 버그와 패치 방향성인데, 신규 패치를 할 때마다 이상한 버그가 생기고 캠페인 인구가 훨씬 많은데도 멀티 유저 위주로 밸런스 패치를 진행하다보니 잘 쓰던 유닛이 퇴물 되는 경우가 잦다.",
+                  "start": 136,
+                  "end": 247
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단점은 도돌이표 버그와 패치 방향성인데, 신규 패치를 할 때마다 이상한 버그가 생기고 캠페인 인구가 훨씬 많은데도 멀티 유저 위주로 밸런스 패치를 진행하다보니 잘 쓰던 유닛이 퇴물 되는 경우가 잦다.",
+                  "start": 136,
+                  "end": 247
+                },
+                {
+                  "text": "그리고 몇몇 팩션은 아예 버려진 수준으로 개선이 이루어 지지 않는다.",
+                  "start": 248,
+                  "end": 286
+                },
+                {
+                  "text": "대체재가 없다보니 울며 겨자먹기로 매번 dlc 사긴 하지만, 제작사의 행보가 계속 이런식 이라면 차기작은 암울할듯.",
+                  "start": 288,
+                  "end": 352
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185462705",
+          "text": "망겜이네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 200565,
+          "created_at": "2025-01-13T04:24:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178102869",
+          "text": "와 몰랐네 이렇게 오래  할 줄은  CA가 정신 차리면서 부터 다시 재미 붙이다 보니 2560시간을 했다 그런데 왜 아직도 어려울까 매번해도",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 153600,
+          "created_at": "2024-11-01T00:09:27+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그런데 왜 아직도 어려울까 매번해도",
+                  "start": 59,
+                  "end": 78
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "와 몰랐네 이렇게 오래  할 줄은  CA가 정신 차리면서 부터 다시 재미 붙이다",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172674609",
+          "text": "그래 엔드타임까지 온거 칭찬한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 201080,
+          "created_at": "2024-08-21T01:13:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래 엔드타임까지 온거 칭찬한다",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166587096",
+          "text": "게임 분량이 너무 적어서 아쉽네요. 할게 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 304629,
+          "created_at": "2024-06-03T20:37:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 분량이 너무 적어서 아쉽네요.",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "할게 없음",
+                  "start": 20,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166162628",
+          "text": "CA 의심의 얼룩은 지워지지 않는다\n설령 40k를 만들고 있다 해도 말이지",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 204715,
+          "created_at": "2024-05-27T23:25:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "CA 의심의 얼룩은 지워지지 않는다",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165135916",
+          "text": "찍먹해봤는데 아직 잘모르겠네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 154737,
+          "created_at": "2024-05-11T21:35:27+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160911784",
+          "text": "zzz 어짜피 1년전에 망했어야 하는게임인데 토탈워 유저들이 참고 참아서 여태 버틴거지\n\nca니네는 벌 받아야해 유저들이 공짜로 이게임을 얻은것도 아니고 정가+dlc 면 10만원이 넘는데\n\n그 돈준게 호구로 보이냐 걍 너넨 이겜 환불 다 처리해줘라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 162215,
+          "created_at": "2024-03-19T21:22:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ca니네는 벌 받아야해 유저들이 공짜로 이게임을 얻은것도 아니고 정가+dlc 면 10만원이 넘는데",
+                  "start": 50,
+                  "end": 104
+                },
+                {
+                  "text": "그 돈준게 호구로 보이냐 걍 너넨 이겜 환불 다 처리해줘라",
+                  "start": 106,
+                  "end": 138
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "151687872",
+          "text": "Total War: WARHAMMER III  구매 하지 마세요 호구 됩니다.\n패치 또는 새로운 DLC 출시 마다  오류 나는 좃망 게임 아주 좋아요~~!!!!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 354772,
+          "created_at": "2023-11-25T06:36:22+09:00",
+          "helpful_votes": 19,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패치 또는 새로운 DLC 출시 마다  오류 나는 좃망 게임 아주 좋아요~~!!!!!",
+                  "start": 44,
+                  "end": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146267565",
+          "text": "CA를 후드려 패주셔서 감사합니다 SEGA",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 155904,
+          "created_at": "2023-09-14T16:46:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "CA를 후드려 패주셔서 감사합니다",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "145359109",
+          "text": "별로 안했지만 재미없는듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 239355,
+          "created_at": "2023-08-31T12:40:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "145051534",
+          "text": "진짜 이게 맞냐 ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 165823,
+          "created_at": "2023-08-26T20:19:18+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "145042352",
+          "text": "씨발놈들\n(하이에나 터지고 파라오 나올때 작성)\n--------\n엔탐 dlc 나오기 전인데 요즘 일잘한다\n쇼탈워도 리마하고\n햄포티 미3만 잘내보자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 241692,
+          "created_at": "2023-08-26T17:03:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "--------\n엔탐 dlc 나오기 전인데 요즘 일잘한다",
+                  "start": 27,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "144937694",
+          "text": "핫픽스는 지1랄 차리나 빵댕이보다 차갑겠다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 237371,
+          "created_at": "2023-08-25T04:19:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "핫픽스는 지1랄 차리나 빵댕이보다 차갑겠다",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "144545587",
+          "text": "핫픽스를 예고함ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 158947,
+          "created_at": "2023-08-19T16:36:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "핫픽스를 예고함ㅋ",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "144479586",
+          "text": "천둥전함 땅에다 꽂아라 개같은거 하늘에 띄워두지 말고 씨벌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 228629,
+          "created_at": "2023-08-18T20:21:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "천둥전함 땅에다",
+                  "start": 0,
+                  "end": 8
+                },
+                {
+                  "text": "꽂아라 개같은거 하늘에 띄워두지 말고 씨벌",
+                  "start": 9,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "139350344",
+          "text": "뉴비로서 평가해보자면 잠깐 심심풀이로 적당한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 309436,
+          "created_at": "2023-06-01T11:30:05+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "138095554",
+          "text": "세가한테 맞고 정신 차린 줄 알았는데 아닌 xxxx들\n\n=> 그래도 이 인간들 정신차려서 다행이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 153915,
+          "created_at": "2023-05-11T00:00:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "=> 그래도 이 인간들 정신차려서 다행이다",
+                  "start": 31,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "127852467",
+          "text": "이런 c발 지금 할인하냐? 나 6만원 주고 샀는데",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 154605,
+          "created_at": "2022-12-04T02:07:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "122412332",
+          "text": "진짜 동종장르가없을뿐 망겜이 맞다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 226938,
+          "created_at": "2022-09-18T13:18:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 5,
+      "years_used": 5,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "160815613",
+          "text": "이번 시즌은 개망",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 147,
+          "created_at": "2024-03-18T11:17:55+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "122555472",
+          "text": "너무나하고 싶었던 게임이여서 구입했는데 같은 첫번째캠패인에서 튕김이 반복되어서 결국 환불함....ㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2022-09-21T05:57:16+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무나하고 싶었던 게임이여서 구입했는데 같은 첫번째캠패인에서 튕김이 반복되어서 결국 환불함....ㅠㅠ",
+                  "start": 0,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112675613",
+          "text": "워해머3 이거 구매하고 이틀 뒤에 중국xx한테 계정 털리고 환불처리됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2022-03-23T12:11:57+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110690478",
+          "text": "나만 안되....나도 하고 싶은데....나도 코른하고 싶단 말이다아아아아아아\n존나 억까하네ㅠㅠㅠㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2022-02-21T20:37:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나만 안되....나도 하고 싶은데....나도 코른하고 싶단 말이다아아아아아아",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110467000",
+          "text": "ㅅㅂ 이거 하다가 내 그래픽카드 2070 super가 gpu 사용량 100 찍는거 보고 음 그럴수 있지하고 게임 한 5분 진행하는데 게임이 뭔 ㅈㄴ버벅거림 cpu는 현재 inter i7 12700임 ㅅㅂ,,,,내가 이걸 기대하고 1년전부터 존버 탔는데 돌아온거는 병신같은 최적화랑 내 그래픽카드 반병신이네 ㅅㅂ,,,,, 글카 가격도 돌았는데....ㅅㅂ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2022-02-18T12:16:49+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 뭔 ㅈㄴ버벅거림 cpu는 현재 inter i7 12700임",
+                  "start": 74,
+                  "end": 110
+                },
+                {
+                  "text": "ㅅㅂ,,,,내가 이걸 기대하고 1년전부터 존버 탔는데 돌아온거는 병신같은 최적화랑 내 그래픽카드 반병신이네 ㅅㅂ,,,,,",
+                  "start": 111,
+                  "end": 178
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243771995",
+          "text": "재밋어요 시간사는줄모르겟음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 150807,
+          "created_at": "2026-12-14T12:47:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243484284",
+          "text": "이 방대한 깊이....갓겜은 맞다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17769,
+          "created_at": "2026-12-10T23:46:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 방대한 깊이....갓겜은 맞다.",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243325823",
+          "text": "DLC 하나에 9000원은 너무 많소...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3109,
+          "created_at": "2026-12-08T21:19:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC 하나에 9000원은 너무 많소...",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243276450",
+          "text": "매 패치마다 좆박는 밸런스의 병신겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102208,
+          "created_at": "2026-12-08T01:42:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매 패치마다 좆박는 밸런스의 병신겜",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매 패치마다 좆박는 밸런스의 병신겜",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243260896",
+          "text": "하다보면 현타도 오고 시간도 많이 먹고 지루할 때도 있고... 뭔가가 뭔가 한데 계속 하게 되는 맛이 있습니다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128773,
+          "created_at": "2026-12-07T20:38:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243114069",
+          "text": "저는 토탈워 같은 게임을 좋아해서 굉장히 만족하며 게임하고 있습니다. 제가 둔한건지 딱히 게임에서 불편한 점은 느낀 적은 없고 병력 뽑고 스킬 쓰고 싸우고 하는 맛이 일품인 게임입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24169,
+          "created_at": "2026-12-05T20:30:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "제가 둔한건지 딱히 게임에서 불편한 점은 느낀 적은 없고 병력 뽑고 스킬 쓰고 싸우고 하는 맛이 일품인 게임입니다",
+                  "start": 39,
+                  "end": 102
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243109559",
+          "text": "다른 게임들 플레이하고 재밌게 하다가 뜸 뜨면 또 다시 돌아오게 되는\r\n대체불가능한 썩은 맛이 있는 게임입니다.\r\n\r\n1부부터 지금까지 10년 넘게 쌓이면서 메뉴도 다양해지고 아직도 못 먹어 본 메뉴가 있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30158,
+          "created_at": "2026-12-05T19:01:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1부부터 지금까지 10년 넘게 쌓이면서 메뉴도 다양해지고 아직도 못 먹어 본 메뉴가 있어요",
+                  "start": 66,
+                  "end": 116
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243017498",
+          "text": "러시아 우라!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36231,
+          "created_at": "2026-12-04T10:13:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242985810",
+          "text": "뭐야 내 시간 돌려줘요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24539,
+          "created_at": "2026-12-04T00:14:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242975383",
+          "text": "존나 재밌다 씨발!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2846,
+          "created_at": "2026-12-03T20:53:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242766381",
+          "text": "프롤로그 해볼때는 뭔 재미지 했다가 걍 불멸의 제국 박치기 하니 개꿀잼임 ㅋㅋㅋ 한턴만 더 한턴만 더 하다가 시간계속가네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1093,
+          "created_at": "2026-12-01T00:12:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "프롤로그 해볼때는 뭔 재미지 했다가 걍 불멸의 제국 박치기 하니 개꿀잼임 ㅋㅋㅋ",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242702811",
+          "text": "재밌음\n쥐돌이랑은 웬만하면 싸우지 마시오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24702,
+          "created_at": "2026-11-30T12:24:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242623762",
+          "text": "일 좀 쳐 해 라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 41678,
+          "created_at": "2026-11-30T01:17:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일 좀 쳐 해 라",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242577004",
+          "text": "이게임 할만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13582,
+          "created_at": "2026-11-29T20:13:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242527794",
+          "text": "노골적이고 교활하며, 게임을 구매해도 구매한 느낌이 안난다. DLC 망겜!!! 나가라!!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 525,
+          "created_at": "2026-11-29T12:37:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노골적이고 교활하며, 게임을 구매해도 구매한 느낌이 안난다.",
+                  "start": 0,
+                  "end": 33
+                },
+                {
+                  "text": "DLC 망겜!!!",
+                  "start": 34,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242398578",
+          "text": "나름 할만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7476,
+          "created_at": "2026-11-28T20:49:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242179137",
+          "text": "그림고어가 짱이쉬다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2578,
+          "created_at": "2026-11-27T22:39:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242107642",
+          "text": "대규모 전투 하나만큼은 갓겜! 그런데 대규모 전투를 안 하게 만드는 게임\n\n분명 유튜브에서 대규모 전투의 웅장함과 압도적인 스케일을 보고 구매한 게임인데 어느새 ‘자동전투’ 버튼만 누르고 있다\n\n이 게임의 핵심 콘텐츠는 본진 건설, 영웅 관리, 외교, 공작원파견 그리고 대규모 전투다... 문제는 전투를 제외한 나머지 요소들이 유저를 지나치게 피곤하게 만듦\n\n한 턴에 전투가 4번 정도 발생했는데 자동전투를 하지 않고 직접 전투를 진행하면 한 판에 약 20분이 소요되는데 결국 한 턴을 넘기는데만 한 시간 이상을 투자해야 함ㅡㅡ\n\n그런데 이 게임은 생각보다 플레이 시간이 상당히 긴데, 초보자라면 한 번의 캠페인을 진행하는 데 최소 150턴 정도는 각오해야 하는데 이 지루한 여정에서 매번 전투를 전부 직접 조종하면 당연히 지칠 수밖에 없다\n\n결국 시간을 아끼기 위해 자동전투를 선택하게 되는데 웃기게도 이 게임의 가장 큰 장점인 대규모 전투를 유저 스스로 포기하게 된다 ㅋㅋㅋㅋ 난 분명 전투가 재미있어서 구매했는데, 정작 그 전투가 너무 많고 오래 걸려서 전투를 피하게 되는 것이 되어버림\n\n더 큰문제는 어렵게 전투에서 승리해도 게임이 극적으로 편해지지 않는다는 점이다... 전투가 끝나면 다시 외교, 건물 관리, 자원 관리, 영웅 관리가 기다리고 있고 결국 지루한 내정 관리에 시간을 아끼려면 자동전투를 누르는 수밖에 없음\n\n제작진도 이러한 문제를 인식하고 있는 것인지, 아예 게임 메뉴에 대규모 전투만 따로 즐길 수 있는 별도 메뉴까지 마련해 놓았음ㅋㅋㅋㅋㅋㅋ 어떻게 보면 제작진들도 자기네가 만든 게임에서 가장 매력적인 콘텐츠를 따로 분리해야 할 정도로 심각한 문제가 있다는걸 이미 알고 있다는 거겠지\n\n대규모 전투만 놓고 보면 정말 갓겜이다! 근데 웅장한 대규모 전투를 맘껏 즐기기도 전에 사람을 지치게 만드는 지루하고 반복적인 내정 관리가 이 게임의 가장 큰 단점임\n\n유튜브에서 대규모 전투 영상을 보고 구매를 고민하고 있다면, 한 번 더 생각해 보길 권함! 영상에서 보던 전투의 감동을 게임 내내 즐길 수 있을 거라고 기대한다면 생각과는 상당히 다른 체험을 하게 될 수도 있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1456,
+          "created_at": "2026-11-27T13:13:06+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "대규모 전투 하나만큼은 갓겜!",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "대규모 전투만 놓고 보면 정말 갓겜이다!",
+                  "start": 847,
+                  "end": 869
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "문제는 전투를 제외한 나머지 요소들이 유저를 지나치게 피곤하게 만듦",
+                  "start": 162,
+                  "end": 199
+                },
+                {
+                  "text": "근데 웅장한 대규모 전투를 맘껏 즐기기도 전에 사람을 지치게 만드는 지루하고 반복적인 내정 관리가 이 게임의 가장 큰 단점임",
+                  "start": 870,
+                  "end": 939
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "결국 한 턴을 넘기는데만 한 시간 이상을 투자해야 함ㅡㅡ",
+                  "start": 264,
+                  "end": 295
+                },
+                {
+                  "text": "난 분명 전투가 재미있어서 구매했는데, 정작 그 전투가 너무 많고 오래 걸려서 전투를 피하게 되는 것이 되어버림",
+                  "start": 493,
+                  "end": 555
+                },
+                {
+                  "text": "더 큰문제는 어렵게 전투에서 승리해도 게임이 극적으로 편해지지 않는다는 점이다...",
+                  "start": 557,
+                  "end": 603
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242053650",
+          "text": "꾸준히 길게 플레이 해도 질리지 않는 다양함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 195238,
+          "created_at": "2026-11-27T05:12:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꾸준히 길게 플레이 해도 질리지 않는 다양함",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241900101",
+          "text": "툼킹이랑 리자드맨이 너무 좋다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8014,
+          "created_at": "2026-11-26T14:37:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "툼킹이랑 리자드맨이 너무 좋다",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241862700",
+          "text": "제작사가 dlc삽질하는 기간이 있었지만 모회사에의해 정상화 되었고 토탈워는 장르 자체가 대체할게 없어서 계속하게 되는 게임입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32397,
+          "created_at": "2026-11-26T09:58:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "제작사가 dlc삽질하는 기간이 있었지만 모회사에의해 정상화 되었고 토탈워는 장르 자체가 대체할게 없어서 계속하게 되는 게임입니다.",
+                  "start": 0,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241722666",
+          "text": "대규모 전투를 원한다면 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30782,
+          "created_at": "2026-11-25T23:28:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "대규모 전투를 원한다면 추천",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241402832",
+          "text": "문명에서 하던 한 턴만 더를 햄탈워에서 하고 있네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41442,
+          "created_at": "2026-11-25T01:25:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241358375",
+          "text": "그래도 언젠가 돌아오게 되는 국밥같은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16458,
+          "created_at": "2026-11-24T23:51:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241266955",
+          "text": "이겜은 쥐에만 버프만 줘서 어느종족을 하던 쥐새끼하고만 수백번 싸워야됨 50턴 넘어가면 남은종족이 없음 쥐들만 바글바글함 밸런스 개엉망임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50734,
+          "created_at": "2026-11-24T20:18:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이겜은 쥐에만 버프만 줘서 어느종족을 하던 쥐새끼하고만 수백번 싸워야됨",
+                  "start": 0,
+                  "end": 39
+                },
+                {
+                  "text": "쥐들만 바글바글함",
+                  "start": 58,
+                  "end": 67
+                },
+                {
+                  "text": "밸런스 개엉망임",
+                  "start": 68,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241243974",
+          "text": "턴 기다리는게 좀 지루함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29128,
+          "created_at": "2026-11-24T19:18:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "턴 기다리는게 좀 지루함",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241196688",
+          "text": "문제도 많이 있긴 했지만 어쨌든 대체불가한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 397,
+          "created_at": "2026-11-24T17:01:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241176105",
+          "text": "진짜 다 망하고 이거밖에 남은 효자 상품 없으니까 \n패치 속도 실화냐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18449,
+          "created_at": "2026-11-24T15:51:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 다 망하고 이거밖에 남은 효자 상품 없으니까",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "패치 속도 실화냐",
+                  "start": 29,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240847613",
+          "text": "이동 포인트가 적어서 빡치는 상황이 자주 오긴하지만 대규모 전쟁 뽕이 아주 제대로에요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8592,
+          "created_at": "2026-11-23T20:21:51+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이동 포인트가 적어서 빡치는 상황이 자주 오긴하지만 대규모 전쟁 뽕이 아주 제대로에요~",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이동 포인트가 적어서 빡치는 상황이 자주 오긴하지만 대규모 전쟁 뽕이 아주 제대로에요~",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240682946",
+          "text": "부대구성 전술 지휘 재미남",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-11-21T14:16:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "부대구성 전술 지휘 재미남",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

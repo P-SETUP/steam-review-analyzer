@@ -1,0 +1,704 @@
+{
+  "app_id": 570,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 20903,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 4892,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 4892,
+      "max_minutes_exclusive": 65869,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 65869,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 10465,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 20,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "묵직한 한타와 봇 AI의 성능을 긍정적으로 보는 시선과 느린 움직임, 유닛 회전 속도, 타격감을 답답해하는 의견이 팽팽하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#한타재미",
+          "#봇전AI"
+        ],
+        "negative": [
+          "#느린모션",
+          "#유닛회전속도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 19560,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 3,
+        "negative_count": 10,
+        "evaluated_count": 21,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 3
+        }
+      ],
+      "summary": "디나이, 바이백, 아이템과 능력 조합을 통한 전략적 깊이와 역전 가능성을 호평하는 한편, 복잡한 규칙과 항복 기능이 없는 점을 아쉬워하는 의견이 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#전략적깊이",
+          "#역전가능성"
+        ],
+        "negative": [
+          "#항복기능부재",
+          "#복잡한시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 12116,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 18,
+        "evaluated_count": 19,
+        "info_count": 34
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 16
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 14
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 4
+        }
+      ],
+      "summary": "익혀야 할 시스템과 잔테크닉이 방대해 신규 유저가 적응하기 어렵고 진입장벽이 매우 높다는 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#높은진입장벽",
+          "#방대한학습량"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 38988,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 13,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "공평한 구조와 강력한 스킬 구성을 좋게 보는 리뷰도 있지만, 패치마다 변하는 영웅 성능 차이와 매치 결과에 대한 아쉬움이 더 많이 언급돼요.",
+      "tags": {
+        "positive": [
+          "#강력한스킬"
+        ],
+        "negative": [
+          "#영웅성능격차",
+          "#패치변동"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 10878,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 25,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "오토체스와 유즈맵, 쾌속 모드, 봇전 등 다채로운 즐길 거리와 개성 있는 영웅·아이템 구성에 대한 만족도가 매우 높아요.",
+      "tags": {
+        "positive": [
+          "#오토체스",
+          "#유즈맵자유도"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 27599,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 13,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "한 판당 플레이 시간이 지나치게 길고 초반 템포가 느려 루즈하다는 불만이 대부분을 차지해요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#긴플레이시간",
+          "#느린초반템포"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 10174,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 8662,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "영웅들의 개성과 특색이 뚜렷하다는 긍정적인 의견이 있고, 캐릭터 이름에 대한 아쉬움을 표한 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3795,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 16,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "서양 판타지 감성의 화려한 스킨과 귀여운 캐릭터를 좋아하는 의견과 구식 그래픽 및 딱딱한 애니메이션을 지적하는 의견이 함께 있어요.",
+      "tags": {
+        "positive": [
+          "#스킨디자인",
+          "#귀여운영웅"
+        ],
+        "negative": [
+          "#구식그래픽",
+          "#캐릭터외형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 19903,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 27,
+        "evaluated_count": 28,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "서버 연결 끊김과 높은 핑, 클라이언트 튕김, 렉 등 불안정한 네트워크와 최적화 문제를 지적하는 목소리가 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#서버불안정",
+          "#클라이언트튕김"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 5441,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 14,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "구식 인터페이스와 직관성이 떨어지는 상점·아이템 구조, 부족한 스킬 가시성 때문에 불편하다는 의견이 대다수예요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#직관성부족",
+          "#스킬가시성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 35383,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 5,
+        "negative_count": 86,
+        "evaluated_count": 102,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 24,
+          "evaluated_count": 30,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 31,
+          "evaluated_count": 36,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 3,
+          "negative_count": 31,
+          "evaluated_count": 36,
+          "info_count": 3
+        }
+      ],
+      "summary": "한국 유저가 적어 해외 유저들과의 의사소통이 어렵고, 비매너 플레이어와 실력 편차가 큰 매치메이킹 때문에 힘들다는 반응이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#쾌적한채팅환경"
+        ],
+        "negative": [
+          "#언어장벽",
+          "#매치메이킹편차"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 49212,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 2,
+        "negative_count": 21,
+        "evaluated_count": 27,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 2,
+          "negative_count": 9,
+          "evaluated_count": 12,
+          "info_count": 1
+        }
+      ],
+      "summary": "느린 업데이트 주기와 부실한 서버 관리, 비매너 유저에 대한 미흡한 제재 등 운영 전반에 불만을 나타내는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트"
+        ],
+        "negative": [
+          "#느린업데이트",
+          "#트롤제재미흡"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 40577,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 16,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "모든 영웅이 무료이고 저렴한 스킨이 있다는 점을 반기는 반응과 배틀패스·한정판 스킨 등의 과금 유도를 불편해하는 반응이 엇갈려요.",
+      "tags": {
+        "positive": [
+          "#전체영웅무료",
+          "#저렴한스킨"
+        ],
+        "negative": [
+          "#과금유도",
+          "#한정판스킨"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "app_id": 1142710,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 13616,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 5495,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 5495,
+      "max_minutes_exclusive": 30550,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 30550,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 9455,
+      "overall": {
+        "positive_count": 40,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 62,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 25,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 20,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "방진과 마법, 기병·괴수 등을 활용한 대규모 판타지 전투의 재미와 쾌감을 호평하는 의견이 많지만, 적 AI의 멍청한 움직임과 사격 버그, 불편한 공성전 등을 지적하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#대규모전투",
+          "#판타지마법"
+        ],
+        "negative": [
+          "#전투AI",
+          "#공성전불편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 6900,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 25,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 12,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "종족·진영마다 차별화된 운영 방식과 샌드박스형 전략의 깊이를 좋게 평가하는 의견과, 외교나 내정 관리가 단조롭고 피곤하다는 불만이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#진영별운영",
+          "#전략시뮬레이션"
+        ],
+        "negative": [
+          "#단조로운외교",
+          "#피곤한내정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 7759,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 8,
+        "info_count": 25
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 14
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 5
+        }
+      ],
+      "summary": "방대한 정보량과 복잡한 시스템 때문에 초반 입문 장벽이 매우 높다는 의견이 있고, 반대로 난이도가 도전적이고 할 만하다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 37229,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 23,
+        "evaluated_count": 27,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "특정 진영에 편중된 버프와 패치마다 무너지는 진영 간 파워 밸런스 문제를 지적하는 의견이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#진영버프"
+        ],
+        "negative": [
+          "#진영밸런스붕괴",
+          "#편중된패치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 13688,
+      "overall": {
+        "positive_count": 41,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 52,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 15,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 19,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 22,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 0
+        }
+      ],
+      "summary": "수많은 종족과 팩션, 불멸의 제국 캠페인과 창작마당 모드까지 방대한 볼륨과 다회차 즐길 거리를 극찬하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#다양한종족",
+          "#방대한볼륨"
+        ],
+        "negative": [
+          "#후반강제이벤트",
+          "#프롤로그지루함"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1456,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 5,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "영웅을 키우는 재미를 언급한 리뷰가 있는 반면, 지나치게 긴 턴 진행 시간과 고위험 저보상 구조 등으로 후반 진행이 피곤하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 5766,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "시리즈 통합으로 거대해진 캠페인 맵 볼륨을 좋게 본 리뷰가 있고, 반대로 좁은 맵에 세력이 과도하게 몰려 혼란스럽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 7632,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 19,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 워해머 판타지 세계관과 매력적인 종족·캐릭터 구현을 호평하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#판타지세계관",
+          "#매력적캐릭터"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3526,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "대규모 병종들이 실시간으로 격돌하는 시각적 연출과 전장 그래픽 디테일을 호평하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#전투연출",
+          "#전장디테일"
+        ],
+        "negative": [
+          "#올드한디자인"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2955,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "웅장한 전투와 어우러지는 배경음악과 함성 등 시청각적 분위기를 좋게 본 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 15518,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 65,
+        "evaluated_count": 68,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 21,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 23,
+          "evaluated_count": 23,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 22,
+          "evaluated_count": 24,
+          "info_count": 0
+        }
+      ],
+      "summary": "사격 버그와 AI 멈춤, 공성전 끼임, 튕김 현상과 긴 턴 렉 등 반복되는 버그와 최적화 문제를 비판하는 의견이 압도적으로 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#잦은버그",
+          "#튕김과렉"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1038,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 2,
+        "negative_count": 14,
+        "evaluated_count": 20,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 정보량에 비해 게임 내 설명과 튜토리얼이 불친절하고 가독성과 번역 완성도가 아쉽다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#한글화지원"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#튜토리얼부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2833,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 27021,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 69,
+        "evaluated_count": 78,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 24,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 32,
+          "evaluated_count": 37,
+          "info_count": 0
+        }
+      ],
+      "summary": "고질적인 버그 방치와 잦은 출시 연기, 유저 의견과 동떨어진 패치 방향성 등 개발사의 미흡한 운영을 비판하는 의견이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트"
+        ],
+        "negative": [
+          "#버그방치",
+          "#미흡한패치운영"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 4212,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 45,
+        "evaluated_count": 50,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 30,
+          "evaluated_count": 30,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 12,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 2
+        }
+      ],
+      "summary": "본편 외에 수많은 유료 DLC와 전작 구매 요구로 전체 구매 비용이 지나치게 비싸다는 비판이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#할인시구매가치"
+        ],
+        "negative": [
+          "#과도한DLC",
+          "#높은전체비용"
+        ]
+      }
+    }
+  ]
+}

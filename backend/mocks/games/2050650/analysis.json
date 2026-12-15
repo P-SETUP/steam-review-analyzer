@@ -1,0 +1,708 @@
+{
+  "app_id": 2050650,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1417,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1078,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1078,
+      "max_minutes_exclusive": 1941,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1941,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1534,
+      "overall": {
+        "positive_count": 102,
+        "neutral_count": 5,
+        "negative_count": 16,
+        "evaluated_count": 123,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 25,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 33,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 39,
+          "neutral_count": 3,
+          "negative_count": 6,
+          "evaluated_count": 48,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 38,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 42,
+          "info_count": 5
+        }
+      ],
+      "summary": "총기 사격의 타격감과 나이프 패링, 체술을 활용한 박진감 넘치는 액션이 호평받지만, 일부 보스전의 조작감과 3D 멀미, 회피 조작 부재를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#나이프패링",
+          "#타격감"
+        ],
+        "negative": [
+          "#조작감",
+          "#3D멀미"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1637,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 31,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 13,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "탄약 관리와 전략적인 지형·기물 활용, 적당한 퍼즐 요소를 긍정적으로 평가하는 반면, 부족한 탄약 수급과 애슐리 호위 구간의 번거로움을 지적하는 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#자원관리",
+          "#퍼즐요소"
+        ],
+        "negative": [
+          "#탄약부족",
+          "#애슐리호위"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1769,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 17,
+        "info_count": 29
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 15
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 10,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 3
+        }
+      ],
+      "summary": "난이도별 도전 요소와 적당한 긴장감을 주는 균형 잡힌 난이도를 좋게 보지만, 특정 보스전이나 고난이도 모드의 높은 벽을 어렵게 느끼는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도",
+          "#도전과제"
+        ],
+        "negative": [
+          "#델라고보스전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 825,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1675,
+      "overall": {
+        "positive_count": 49,
+        "neutral_count": 2,
+        "negative_count": 5,
+        "evaluated_count": 56,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 21,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 23,
+          "info_count": 0
+        }
+      ],
+      "summary": "풍부한 본편 분량과 에이다 DLC '세퍼레이트 웨이즈', 머서너리즈 등 다회차까지 즐길 거리가 알차다는 평가가 많아요.",
+      "tags": {
+        "positive": [
+          "#에이다DLC",
+          "#풍부한분량"
+        ],
+        "negative": [
+          "#긴플레이타임"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2016,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 18,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 0
+        }
+      ],
+      "summary": "보물을 파밍하고 상점에서 무기를 업그레이드하며 강해지는 성장 과정이 뛰어나지만, 일부 무기 해금과 풀업에 다회차 플레이가 요구되는 점을 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#무기업그레이드",
+          "#파밍요소"
+        ],
+        "negative": [
+          "#다회차강제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1750,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 10,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "유기적인 레벨 디자인과 알찬 스테이지 구성을 좋게 평가하는 한편, 넓은 맵에서 길을 잃거나 특정 시점 이후 이전 구역의 보물을 회수할 수 없는 점을 단점으로 꼽아요.",
+      "tags": {
+        "positive": [
+          "#레벨디자인",
+          "#스테이지구성"
+        ],
+        "negative": [
+          "#길찾기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1606,
+      "overall": {
+        "positive_count": 56,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 63,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 22,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 20,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 22,
+          "info_count": 1
+        }
+      ],
+      "summary": "매력적으로 재해석된 캐릭터들과 몰입감 높은 스토리 연출을 극찬하는 리뷰가 주를 이루지만, 일부 개연성 부족을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#캐릭터매력",
+          "#스토리연출"
+        ],
+        "negative": [
+          "#개연성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1650,
+      "overall": {
+        "positive_count": 67,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 68,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 28,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 28,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 24,
+          "info_count": 0
+        }
+      ],
+      "summary": "뛰어난 그래픽 퀄리티와 주연 캐릭터들의 수려한 외모, 연출이 압도적인 호평을 받아요.",
+      "tags": {
+        "positive": [
+          "#캐릭터외모",
+          "#그래픽퀄리티"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1331,
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 39,
+        "info_count": 51
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 12,
+          "info_count": 19
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 16,
+          "info_count": 18
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 14
+        }
+      ],
+      "summary": "사운드와 기괴한 적들이 주는 긴장감이 액션과 훌륭한 조화를 이룬다는 평가가 많지만, 기존 시리즈에 비해 공포감이 덜하다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#공포와액션균형",
+          "#긴장감"
+        ],
+        "negative": [
+          "#공포감부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1869,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 12,
+        "evaluated_count": 23,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 11,
+          "info_count": 2
+        }
+      ],
+      "summary": "RE 엔진 기반의 준수한 최적화를 만족스러워하는 유저와, 특정 구간의 프레임 드랍·스터터링 및 게임 실행 불가·튕김 현상을 겪는 유저로 평가가 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#RE엔진최적화"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#실행오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1627,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 10,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "키 아이템 분리 인벤토리와 적절한 세이브 배치는 편리하지만, 일반 인벤토리 관리와 미니맵 확인의 번거로움, 불친절한 초반 안내를 불편해하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#세이브배치"
+        ],
+        "negative": [
+          "#인벤토리불편",
+          "#안내부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1426,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 29,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 3
+        }
+      ],
+      "summary": "본편과 DLC 모두 정가를 주고 사도 아깝지 않을 만큼 뛰어난 가성비와 높은 만족도를 준다는 평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#높은가성비",
+          "#DLC추천"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

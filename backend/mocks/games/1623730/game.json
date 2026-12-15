@@ -1,0 +1,165 @@
+{
+  "app_id": 1623730,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "Palworld / 팰월드",
+  "name_en": "Palworld",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+  "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 32000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 (64-Bit) / Intel Core i5-9400F / 16 GB RAM / GeForce GTX 1660 / 40 GB 사용 가능 공간",
+    "recommended": "Windows 11 (64-Bit) / Intel Core i5-12400 / AMD Ryzen 5 5600X / 32 GB RAM / GeForce RTX 3060 Ti / Radeon RX 6700 XT / 40 GB 사용 가능 공간"
+  },
+  "headline": "신비한 생물 '팰'을 수집해 전투와 건축, 공장 자동화까지 즐기는 멀티 지원 오픈월드 서바이벌 크래프트 게임",
+  "description": "위험이 도사리는 드넓은 세계에서 팰에 올라타 육지와 바다, 하늘을 탐험하고 밀렵꾼과 맞서 싸우며 살아남는 게임이에요. 팰을 번식시켜 특성을 물려주거나 농업과 공장에 투입해 거점을 자동화하고 쾌적한 생활을 꾸려 나갈 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 3003,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-16T19:44:41+09:00",
+    "newest_review_at": "2026-12-14T13:52:03+09:00",
+    "collected_at": "2026-12-15T02:35:30+09:00"
+  },
+  "reference_update": {
+    "date": "2026-07-10T12:09:10+09:00",
+    "title": "Palworld v1.0 - Official Release Changelog",
+    "before_count": 174,
+    "after_count": 426,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 24025,
+      "negative_count": 1203,
+      "total_count": 25228,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 487588,
+      "negative_count": 26875,
+      "total_count": 514463,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 45,
+      "evaluated_count": 50,
+      "playtime_median_minutes": 6880,
+      "summary": "개성 넘치고 귀여운 팰들의 디자인과 살아 있는 모션 디테일을 매력적으로 꼽는 리뷰가 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "232532936",
+        "text": "꼴리는 팰이 많습니다",
+        "evidence": [
+          {
+            "text": "꼴리는 팰이 많습니다",
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "playtime_at_review_minutes": 3955,
+        "helpful_votes": 2
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 38,
+      "evaluated_count": 43,
+      "playtime_median_minutes": 3690,
+      "summary": "친구, 연인과 협동하거나 서버를 열어 함께 즐길 때 재미가 배가 된다는 긍정적인 평가가 주를 이뤄요.",
+      "representative_review": {
+        "review_id": "240719735",
+        "text": "거점이 자동으로 돌아가기 시작하면 할 게 꽤 많아지고, 맵도 넓어서 탐험하는 재미가 있음. 친구랑 같이 하면 더 할 만한 편.\r\n단점은 최적화랑 버그. 가끔 펠이 끼거나 거점 AI가 이상하게 움직임. 중반 이후로는 재료 모으는 반복 작업이 길어지는 편이고, 레벨 올리는 것도 다소 노가다임. \r\n그래도 재미지게 했음\r\n\r\n생존 크래프팅이나 거점 꾸미기 좋아하면 해 볼 만함.",
+        "evidence": [
+          {
+            "text": "친구랑 같이 하면 더 할 만한 편.",
+            "start": 51,
+            "end": 70
+          }
+        ],
+        "playtime_at_review_minutes": 1093,
+        "helpful_votes": 1
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 49,
+      "evaluated_count": 65,
+      "playtime_median_minutes": 8605,
+      "summary": "정식 출시 이후 풍부해진 볼륨과 수집, 건축, 탐험 등 할 거리가 넘친다는 호평이 많지만, 엔딩 이후의 엔드 콘텐츠 부족을 아쉬워하는 시선도 있어요.",
+      "representative_review": {
+        "review_id": "230773839",
+        "text": "[h3]점수 : 90 / 100[/h3]\n\n[h3]한줄평 : 이 정도 짝퉁이면 명품 안부럽다  [/h3]\n\n장점 : \n1. 잘 짜여진 레벨 디자인\n2. 보상이 확실한 탐험\n3. 재미가 확실한 팰 관련 시스템\n4. 초반에는 크게 어렵지 않고 재밌는 내정\n5. 다양한 파고들기 요소\n6. 귀여운 팰들\n\n단점\n1. 후반부에 접어들수록 심히 복잡해지는 내정\n2. 버그가 너무 많다. 진짜 많다. 살면서 버그 이렇게 많이 경험해본거 처음이다.\n3. 친구 없으면 게임 좀 많이 빡세고 재미없을 수 있다.\n\n 귀여운 팰들과 훌륭한 레벨디자인으로 지루한 구간이 크게 없고 항상 재밌었습니다. 다만 후반부에 너무 많은 소재들로 인하여 아이템 제작이 복잡해지는 것이 다소 아쉬웠습니다. \n 사실 이 게임만의 독창성은 없지만 잘 쓰까만든 짬뽕 같은 게임이라 즐겁게 플레이 했습니다.",
+        "evidence": [
+          {
+            "text": "5. 다양한 파고들기 요소\n6. 귀여운 팰들",
+            "start": 141,
+            "end": 165
+          }
+        ],
+        "playtime_at_review_minutes": 8620,
+        "helpful_votes": 2
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 47,
+      "evaluated_count": 50,
+      "playtime_median_minutes": 4373,
+      "summary": "일부 저사양에서도 잘 돌아간다는 평이 있지만, 대다수 리뷰어가 렉과 튕김, 팰 끼임 버그, 클라우드 저장 오류 등 불안정한 최적화와 기술적 결함을 강하게 지적해요.",
+      "representative_review": {
+        "review_id": "230686497",
+        "text": "확실히 정식 버전이라 게임성이 더 나아진 듯 싶은데 \n아직도 엿같은 최적화는 고치질 못했네요 \n그래도 재밌습니다 ^-^",
+        "evidence": [
+          {
+            "text": "아직도 엿같은 최적화는 고치질 못했네요",
+            "start": 30,
+            "end": 51
+          }
+        ],
+        "playtime_at_review_minutes": 21172,
+        "helpful_votes": 3
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "negative_count": 20,
+      "evaluated_count": 31,
+      "playtime_median_minutes": 4770,
+      "summary": "정식 출시로 편의성이 개선되고 성취감이 빠르다는 의견도 있으나, 중후반부 상위 재료 파밍과 반복적인 노가다, 높은 테크 장벽으로 진행이 루즈해진다는 지적이 많아요.",
+      "representative_review": {
+        "review_id": "231182816",
+        "text": "조잡한 부분이 곳곳에 많긴 한데, 재미로 다 밀어붙이는 게임. 다만 중반부 쯤에 다음 테크로 넘어가는 턱이 너무 높은 부분이나 후반부에 별 의미 없이 귀찮게 만든 부분들은 많이 아쉽긴 함",
+        "evidence": [
+          {
+            "text": "다만 중반부 쯤에 다음 테크로 넘어가는 턱이 너무 높은 부분이나 후반부에 별 의미 없이 귀찮게 만든 부분들은 많이 아쉽긴 함",
+            "start": 35,
+            "end": 104
+          }
+        ],
+        "playtime_at_review_minutes": 5225,
+        "helpful_votes": 10
+      }
+    }
+  ]
+}

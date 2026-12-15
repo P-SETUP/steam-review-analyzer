@@ -1,0 +1,2627 @@
+{
+  "app_id": 2669320,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:23:10+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 10
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "237610593",
+          "text": "게임시작하면 먹통이 되어버림..\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-10-13T16:26:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임시작하면 먹통이 되어버림..",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237107678",
+          "text": "피파 좋아했는데 이제 축구게임이 재미가 없다,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-10-07T15:03:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229462715",
+          "text": "한글 어케 해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-07-03T10:08:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229311128",
+          "text": "한국어 해설 안되는데 왜 된다고 체크했지?\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-07-01T17:20:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 해설 안되는데 왜 된다고 체크했지?",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228028767",
+          "text": "아오 괜히 샀네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2026-06-15T23:28:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216839727",
+          "text": "에이징커브인가... 고전 피파시절에는 분명 PC로 즐겼는데 왜이래 키보드로 플레이하기가 어렵지???\n조작이 뒤지게 어려워졌네...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-01-26T19:27:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고전 피파시절에는 분명 PC로 즐겼는데 왜이래 키보드로 플레이하기가 어렵지???",
+                  "start": 11,
+                  "end": 55
+                },
+                {
+                  "text": "조작이 뒤지게 어려워졌네...",
+                  "start": 56,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "211940963",
+          "text": "제대로 된 축구 게임 나오면 넘어가고 싶지만\nFC 발끝도 못따라오는 게임들뿐이라 넘어가질 못한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-11-30T23:59:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200021022",
+          "text": "4천원 하길래 샀더만 역시나\n24부터 계속되던 splash screen 무한로딩 에러가 여기서도 ㅈㄹ이네\n더럽고 역겹고  애미나이 쌍간나새끼들 죽어라 그냥\n게임 들어가본적도 없는데 무한로딩으로 플레이시간 잡아먹는것도 더럽고 기가찬다 \n오라질년들",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2025-07-18T01:23:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "24부터 계속되던 splash screen 무한로딩 에러가 여기서도 ㅈㄹ이네",
+                  "start": 16,
+                  "end": 58
+                },
+                {
+                  "text": "게임 들어가본적도 없는데 무한로딩으로 플레이시간 잡아먹는것도 더럽고 기가찬다",
+                  "start": 87,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199211744",
+          "text": "충돌로 실행조차되지 않는 게임. 이딴걸 판다고?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2025-07-08T01:03:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "충돌로 실행조차되지 않는 게임.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199120909",
+          "text": "오류 좆망겜 존나 팅기네 최적화 똑바로 안하냐 씹년들",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2025-07-07T00:48:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오류 좆망겜 존나 팅기네 최적화 똑바로 안하냐 씹년들",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199074208",
+          "text": "구매 했는데 안들어가짐ㅋㅋ\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2025-07-06T12:36:35+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매 했는데 안들어가짐ㅋㅋ",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198994833",
+          "text": "와 커리어모드 재미없어서 접은 시리즈는 첨인듯 ㄷㄷ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2025-07-05T16:22:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "와 커리어모드 재미없어서 접은 시리즈는 첨인듯 ㄷㄷ",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198466776",
+          "text": "커리어모드 하려고 세일하길래 샀더니 게임을 할 수가 없음. 게임실행/ 경기 시작마다 오류, 강제종료가 무조건 생기고. 세트피스 드릴 중에는 화면이 첫 세트피스에 고정되어서 pk를 차면 다음 프리킥이나 코너킥도 pk 시점을 보면서 차야됨 ㅋㅋ. 드라이버 재설치 및 온갖 조치를 다 해봤지만 도저히 할  수가 없음. 4천원이 아깝다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2025-06-30T00:14:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임실행/ 경기 시작마다 오류, 강제종료가 무조건 생기고.",
+                  "start": 33,
+                  "end": 65
+                },
+                {
+                  "text": "세트피스 드릴 중에는 화면이 첫 세트피스에 고정되어서 pk를 차면 다음 프리킥이나 코너킥도 pk 시점을 보면서 차야됨 ㅋㅋ.",
+                  "start": 66,
+                  "end": 135
+                },
+                {
+                  "text": "드라이버 재설치 및 온갖 조치를 다 해봤지만 도저히 할  수가 없음.",
+                  "start": 136,
+                  "end": 174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198432067",
+          "text": "왜 80%할인을 하는지 알겠네... 패드로 게임하다가도 지 맘대로 키보드 마우스로 바뀌고 버그도 많고 최적화도 안되고 \n아니 축구게임을 몇년을 만들고 있는데 가면 갈수록 게임이 저질이 되가나",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2025-06-29T16:01:53+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패드로 게임하다가도 지 맘대로 키보드 마우스로 바뀌고 버그도 많고 최적화도 안되고",
+                  "start": 20,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198410307",
+          "text": "E A   회사   명작    피파 축구   주말 아침에   축구 게임 즐겨 보세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2025-06-29T09:41:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198202979",
+          "text": "딱 4400원짜리 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2025-06-27T02:21:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "딱 4400원짜리 게임",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198042202",
+          "text": "시발놈들아 4080인데 머 이래 렉이 쳐걸리고 버그덩어리에 \n게임 시작이 안돼 겜 ㅈ같이 만드네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2025-06-25T00:00:28+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시발놈들아 4080인데 머 이래 렉이 쳐걸리고 버그덩어리에",
+                  "start": 0,
+                  "end": 32
+                },
+                {
+                  "text": "게임 시작이 안돼 겜 ㅈ같이 만드네",
+                  "start": 34,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197951972",
+          "text": "세일해서 사도 아까움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2025-06-23T20:02:56+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "세일해서 사도 아까움",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197766606",
+          "text": "와 졸라 무겁다\n겜 만드는 수준이 점점 이상하..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2025-06-21T16:18:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "와 졸라 무겁다",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195266012",
+          "text": "전작보다 물 50리터정도 더 마시고 뛰는 축구선수들 같은 체감을 줍니다 호호호",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2025-05-20T19:58:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전작보다 물 50리터정도 더 마시고 뛰는 축구선수들 같은 체감을 줍니다 호호호",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194203967",
+          "text": "남자 축구에 여자 선수가 함께 보이는 순간 이 게임은 삭제할 이유가 명확해졌다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-05-04T21:24:14+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "남자 축구에 여자 선수가 함께 보이는 순간 이 게임은 삭제할 이유가 명확해졌다",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192785800",
+          "text": "커리어만 하고 있는데, 첫 이적시장 이적없음 이거 왜 없어진지 모르겠네. 그리고 인스타 피드처럼 확인하는 것만 만들어서 이적시장 확인하는 것도 개별로임.\n또, 기본적인 메뉴나 설정화면에서도 입력 반응속도가 느림. 한 0.5~1초 정도 UI가 늦게 반응함.\n커리어 메인 화면에서 바로 게임 저장 못 하는 것도 별로임.\n그냥 기본적인 커리어 메인 UI가 직관적이지 않음.\n커리어 아직 1판 밖에 안 해봤는데, 위협적인 상대 아래에 빨간 링 뜨는거 못 끄나? 이것도 되게 별로임.\n훈련은 기존 작이랑 달라진게 없는데, 공 아래에 생긴 초록원은 프레임 끊겨서 재생됨.\n기본적으로 최적화가 덜 된게, 120fps를 흔들림없이 뽑아주는데도 60fps 방어 못 하는 게임하는 것 같음.\n그냥 25로 바꾸면서 대충 '이것도 했어요~~'로 보여주기 식이 강한 느낌. 전혀 유저 친화적이지 않다고 느낌.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2025-04-15T17:59:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "커리어만 하고 있는데, 첫 이적시장 이적없음",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "이거 왜 없어진지 모르겠네.",
+                  "start": 25,
+                  "end": 40
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "기본적으로 최적화가 덜 된게, 120fps를 흔들림없이 뽑아주는데도 60fps 방어 못 하는 게임하는 것 같음.",
+                  "start": 314,
+                  "end": 376
+                },
+                {
+                  "text": "끊겨서 재생됨.",
+                  "start": 305,
+                  "end": 313
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "또, 기본적인 메뉴나 설정화면에서도 입력 반응속도가 느림. 한 0.5~1초 정도 UI가 늦게 반응함.",
+                  "start": 86,
+                  "end": 142
+                },
+                {
+                  "text": "그냥 기본적인 커리어 메인 UI가 직관적이지 않음.",
+                  "start": 177,
+                  "end": 205
+                },
+                {
+                  "text": "커리어 메인 화면에서 바로 게임 저장 못 하는 것도 별로임.",
+                  "start": 143,
+                  "end": 176
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그냥 25로 바꾸면서 대충 '이것도 했어요~~'로 보여주기 식이 강한 느낌.",
+                  "start": 377,
+                  "end": 419
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190235505",
+          "text": "키보드키 개지랄 ㅉ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2025-03-15T16:55:27+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "키보드키 개지랄 ㅉ",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190159198",
+          "text": "이번작은 키보드 수비가 엄청 어렵게 나왔습니다 진짜 못해 먹겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2025-03-14T21:03:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이번작은 키보드 수비가 엄청 어렵게 나왔습니다",
+                  "start": 0,
+                  "end": 25
+                },
+                {
+                  "text": "진짜 못해 먹겠음",
+                  "start": 26,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187446869",
+          "text": "아니 이 씨발새끼들은 지들끼리 쳐 걸려서 넘어져",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2025-02-08T17:20:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 이 씨발새끼들은 지들끼리 쳐 걸려서 넘어져",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186979331",
+          "text": "걍 좆망겜 애미 디진겜 ㅂㅅ겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2025-02-02T18:45:27+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185696890",
+          "text": "진짜 쓰레기가 뭔지 보여주는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2025-01-16T17:08:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183952611",
+          "text": "최적화 애미 씨발 로딩이 좆같이 오래걸리네 시발년",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2024-12-28T14:09:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 애미 씨발 로딩이 좆같이 오래걸리네 시발년",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183746204",
+          "text": "24&25번들로 기존 25 할인보다 좀 더 싸게 구매하긴 했는데 좀비서버인 24 끼워파는것도 존나게 역겹고 게임은 발전은 커녕 나날이 퇴화하고 언제부턴가 게임 광고에는 게임플레이 화면이 아닌 그냥 그래픽 모션만 갖다 붙여넣고 있고 넥슨 피파에서 넘어와서 팀맞추는 환상가진 사람은 카드팩 깔때마다 보@지년 튀어나오는것 때문에 돈은 돈대로 깨지고 스트레스는 스트레스대로 받고 그냥 좋은거 하나 없는 게임이다. 나중에 한 90퍼 세일해도 거들떠도 안볼 게임이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2024-12-26T21:38:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좀비서버인 24 끼워파는것도 존나게 역겹고 게임은 발전은 커녕 나날이 퇴화하고 언제부턴가 게임 광고에는 게임플레이 화면이 아닌 그냥 그래픽 모션만 갖다",
+                  "start": 36,
+                  "end": 120
+                },
+                {
+                  "text": "붙여넣고 있고 넥슨 피파에서 넘어와서 팀맞추는 환상가진 사람은 카드팩 깔때마다 보@지년 튀어나오는것 때문에 돈은 돈대로 깨지고 스트레스는 스트레스대로 받고 그냥 좋은거 하나 없는 게임이다.",
+                  "start": 121,
+                  "end": 226
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182793963",
+          "text": "기모찌나르\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2024-12-15T16:29:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 13,
+      "years_used": 3,
+      "is_short": true,
+      "threshold_minutes": 55260,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241940008",
+          "text": "개노잼이네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58695,
+          "created_at": "2026-11-26T19:39:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236092666",
+          "text": "갈수록 재밌어지긴 하네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72567,
+          "created_at": "2026-09-25T05:05:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227761470",
+          "text": "플레이의 체감이나 밸런스 측면에서 미완의 작품",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 59920,
+          "created_at": "2026-06-12T12:09:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이의 체감이나 밸런스 측면에서 미완의 작품",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이의 체감이나 밸런스 측면에서 미완의 작품",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217169604",
+          "text": "이 ㅈ같은 게임은 패치를 어떻게 하길래 2026 구매창에서 입장안되는걸 또 경험하게 만드냐. 이럴거면 환불해",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55453,
+          "created_at": "2026-01-31T00:13:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 ㅈ같은 게임은 패치를 어떻게 하길래 2026 구매창에서 입장안되는걸 또 경험하게 만드냐.",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 ㅈ같은 게임은 패치를 어떻게 하길래 2026 구매창에서 입장안되는걸 또 경험하게 만드냐.",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215594431",
+          "text": "다 좋은데 감독모드 깊이 있게 만들어줘라 매번 똑같이 만드냐 대체자가 없어서 하긴 하는데 진짜 별로임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60313,
+          "created_at": "2026-01-10T06:22:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다 좋은데 감독모드 깊이 있게 만들어줘라 매번 똑같이 만드냐 대체자가 없어서 하긴 하는데 진짜 별로임",
+                  "start": 0,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204385468",
+          "text": "하지 마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 67411,
+          "created_at": "2025-09-15T18:13:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200005075",
+          "text": "버그가 있긴한데... 겜하는데 지장은 없는듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 136386,
+          "created_at": "2025-07-17T20:54:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "버그가 있긴한데...",
+                  "start": 0,
+                  "end": 11
+                },
+                {
+                  "text": "겜하는데 지장은 없는듯",
+                  "start": 12,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196888177",
+          "text": "별로 많이 해보진 못했는데 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59190,
+          "created_at": "2025-06-10T23:17:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "195348843",
+          "text": "커리어 모드를 하는데 유스들은 속도 80찍어도 존나 기어다니네;;;;윙어가 ㅁㅊ 상대편 63따리한테 잡히는게 말이되냐? 적당히좀 해 제발;;;맨날 게임할때마다 이새끼들왜 체감이 바뀌는건데 대체",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64032,
+          "created_at": "2025-05-21T23:25:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "커리어 모드를 하는데 유스들은 속도 80찍어도 존나 기어다니네;;;;윙어가 ㅁㅊ 상대편 63따리한테 잡히는게 말이되냐?",
+                  "start": 0,
+                  "end": 66
+                },
+                {
+                  "text": "적당히좀 해 제발;;;맨날 게임할때마다 이새끼들왜 체감이 바뀌는건데 대체",
+                  "start": 67,
+                  "end": 107
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192901168",
+          "text": "커리어모드만 하고있는데 세부적인 전술도 필요하고 선수육성하는데 완전랜덤이라 복불복임 플레이스타일+ 도 너무 랜덤성향이라 시간이 필요하더라도 원하는 옵션선택해서 제공하는게 훨씬 재미가 있을거임 왜 다들 에디터 써가면서 플레이스타일 선택하고 페이스 바꾸고 헤어스타일 바꾸고 다 바꾸는지 좀 생각하고 다음작품 냈으면 좋겠음 충분히 본가에서 다 낼수 있는데 안하고있는게 이해가 안됨 차라리 헤어나 페이스나 유로로 뭘 팔던가 하셈 오프라인 감독커리어모드만 하는 나라도 결제할수 있겠다 마지막으로 AI 가 그냥 멍청하고 버그가 아직도 많음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55419,
+          "created_at": "2025-04-17T07:33:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마지막으로 AI 가 그냥 멍청하고 버그가 아직도 많음",
+                  "start": 266,
+                  "end": 295
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "커리어모드만 하고있는데 세부적인 전술도 필요하고 선수육성하는데 완전랜덤이라 복불복임",
+                  "start": 0,
+                  "end": 46
+                },
+                {
+                  "text": "플레이스타일+ 도 너무 랜덤성향이라 시간이 필요하더라도 원하는 옵션선택해서 제공하는게 훨씬 재미가 있을거임",
+                  "start": 47,
+                  "end": 106
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마지막으로 AI 가 그냥 멍청하고 버그가 아직도 많음",
+                  "start": 266,
+                  "end": 295
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188394113",
+          "text": "재밌는데 뭐랄까 골이 잘 안들어감. 지금은 접음ㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80653,
+          "created_at": "2025-02-21T17:29:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌는데 뭐랄까 골이 잘 안들어감.",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185638774",
+          "text": "걍 축구 좋아하면 이만한 게임 없긴함\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69858,
+          "created_at": "2025-01-15T20:18:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181270407",
+          "text": "병~~~~~~~~~~~~신 같은 겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77637,
+          "created_at": "2024-12-01T18:44:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "218157236",
+          "text": "나름 좋았는데 짱깨가 환불때리고 이상한친구한테 러스트선물해줌 시발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 192,
+          "created_at": "2026-02-13T01:27:54+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200286898",
+          "text": "하지마 걍 하지마 제발 하지마 절대 하지마 아예 하지마 시작조차 하지마 거들떠도 보지마 구매 하지마 플레이 하지마",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2025-07-21T16:56:25+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199074208",
+          "text": "구매 했는데 안들어가짐ㅋㅋ\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2025-07-06T12:36:35+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "구매 했는데 안들어가짐ㅋㅋ",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198103669",
+          "text": "4400원도 아까운 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2025-06-25T20:14:33+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4400원도 아까운 게임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198010158",
+          "text": "이딴 쓰레기에 4400원이든 얼마든 쓰지말고, 차라리 고생한 당신을 위해 오늘은 햄버거 하나 어떨까요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 181,
+          "created_at": "2025-06-24T12:49:33+09:00",
+          "helpful_votes": 157,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이딴 쓰레기에 4400원이든 얼마든 쓰지말고, 차라리 고생한 당신을 위해 오늘은 햄버거 하나 어떨까요?",
+                  "start": 0,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197803407",
+          "text": "야 환불 했다 다시 살거다 꺼져라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-06-22T01:29:06+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "195266012",
+          "text": "전작보다 물 50리터정도 더 마시고 뛰는 축구선수들 같은 체감을 줍니다 호호호",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2025-05-20T19:58:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "전작보다 물 50리터정도 더 마시고 뛰는 축구선수들 같은 체감을 줍니다 호호호",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194203967",
+          "text": "남자 축구에 여자 선수가 함께 보이는 순간 이 게임은 삭제할 이유가 명확해졌다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-05-04T21:24:14+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "남자 축구에 여자 선수가 함께 보이는 순간 이 게임은 삭제할 이유가 명확해졌다",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192727674",
+          "text": "개씹버러지같은게임 게임이 고일대로 고여서 썪어버림\n그냥 초보는 이게임 못해요 fc온라인이 선녀였구나 와 씨발 헛구역질나오네 게임ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 884,
+          "created_at": "2025-04-14T20:58:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개씹버러지같은게임 게임이 고일대로 고여서 썪어버림",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "그냥 초보는 이게임 못해요",
+                  "start": 28,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190330693",
+          "text": "일단 그냥 공 잡고 못 뛴다 생각하셈 선수 움직이는데 손가락에 힘을 100+@로 줘야됨 존나 무거움 그냥 망겜임 그냥",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2025-03-16T14:40:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "선수 움직이는데 손가락에 힘을 100+@로 줘야됨",
+                  "start": 21,
+                  "end": 48
+                },
+                {
+                  "text": "존나 무거움 그냥 망겜임 그냥",
+                  "start": 49,
+                  "end": 65
+                },
+                {
+                  "text": "일단 그냥 공 잡고 못 뛴다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190235505",
+          "text": "키보드키 개지랄 ㅉ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2025-03-15T16:55:27+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "키보드키 개지랄 ㅉ",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190160588",
+          "text": "아니 게임이 시작이 안돼는디...?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2025-03-14T21:27:46+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 게임이 시작이 안돼는디...?",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190159198",
+          "text": "이번작은 키보드 수비가 엄청 어렵게 나왔습니다 진짜 못해 먹겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2025-03-14T21:03:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이번작은 키보드 수비가 엄청 어렵게 나왔습니다",
+                  "start": 0,
+                  "end": 25
+                },
+                {
+                  "text": "진짜 못해 먹겠음",
+                  "start": 26,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190083000",
+          "text": "똥겜 점점 퇴화하는 시스템과 체감 마이커리어만 해도 아까움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 120,
+          "created_at": "2025-03-13T20:54:43+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "똥겜 점점 퇴화하는 시스템과 체감 마이커리어만 해도 아까움",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "똥겜 점점 퇴화하는 시스템과 체감 마이커리어만 해도 아까움",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188722472",
+          "text": "자잘한 버그 많음\n\n이게 나온지 얼마나 된 게임인데 버그 잡을 생각도 안하는 피파 역대 최악의 시리즈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 220,
+          "created_at": "2025-02-25T21:28:49+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "자잘한 버그 많음",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이게 나온지 얼마나 된 게임인데 버그 잡을 생각도 안하는 피파 역대 최악의 시리즈",
+                  "start": 11,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186979331",
+          "text": "걍 좆망겜 애미 디진겜 ㅂㅅ겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2025-02-02T18:45:27+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186745907",
+          "text": "번들로 할인할때 구매했는데 로고멈춤 걸려서 환불했어요. \n살짝 아쉬움~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-01-30T22:52:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "번들로 할인할때 구매했는데 로고멈춤 걸려서 환불했어요.",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186732551",
+          "text": "내가 fc24부터 시작했는데 이번에 달라진거? ㅋㅋㅋㅋ 해설 추가됀거;; 바로 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2025-01-30T18:02:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내가 fc24부터 시작했는데 이번에 달라진거?",
+                  "start": 0,
+                  "end": 25
+                },
+                {
+                  "text": "해설 추가됀거;;",
+                  "start": 31,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185696890",
+          "text": "진짜 쓰레기가 뭔지 보여주는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2025-01-16T17:08:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185478330",
+          "text": "한달 되간다 반품했는데 아직도 돈 안들어오네 시발",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2025-01-13T08:50:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185418643",
+          "text": "1.한국어 해설이 생김.\n2.SNS가 생김.\n3.단점 체감이 말도 안돼게 무거워짐\n4.커리어에서 아이콘을 쓸수있음\n5.커리어로 여자선수 됌\n6.얼굴이 똑똑해짐\n단점 바뀐게 별로 없음 왜? UI가 개똑같음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2025-01-12T16:47:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3.단점 체감이 말도 안돼게 무거워짐",
+                  "start": 25,
+                  "end": 45
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "4.커리어에서 아이콘을 쓸수있음",
+                  "start": 46,
+                  "end": 63
+                },
+                {
+                  "text": "5.커리어로 여자선수 됌\n6.얼굴이 똑똑해짐",
+                  "start": 64,
+                  "end": 88
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "5.커리어로 여자선수 됌\n6.얼굴이 똑똑해짐",
+                  "start": 64,
+                  "end": 88
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "UI가 개똑같음",
+                  "start": 105,
+                  "end": 113
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "1.한국어 해설이 생김.",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183989471",
+          "text": " 개좆노잼병신게임 이돈으로 피파현질이나 해라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2024-12-28T22:53:23+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개좆노잼병신게임 이돈으로 피파현질이나 해라",
+                  "start": 1,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183351123",
+          "text": "너무 아쉬움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 120,
+          "created_at": "2024-12-22T14:26:54+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183108945",
+          "text": "윈도우 최소지원이라고 뜨면서 실행이 아예 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2024-12-19T21:26:35+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "윈도우 최소지원이라고 뜨면서 실행이 아예 안됨",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182793963",
+          "text": "기모찌나르\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2024-12-15T16:29:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "179474372",
+          "text": "재밋는데 서버가불안정한듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2024-11-21T11:59:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밋는데 서버가불안정한듯",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178498191",
+          "text": "한 50 % 세일하면 사서 할만함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 139,
+          "created_at": "2024-11-06T21:35:48+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한 50 % 세일하면 사서 할만함",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176961335",
+          "text": "일단 축구, 축구게임 다 좋아하는 사람임. fc24도 해봤고 그 전 시즌도 해봄. 솔직히 달라진거없음.뭐 유니폼,선수,해설 이런거 빼곤 정말 fc24임 하지만 조작감이 뭔가  전작에 비해 어렵고 fc24도 쉽지않게 한사람들한테는 비추. 선수커리어모드는 이게 만들기도 빡세고 애초에 플레이가 어려움 난 반값세일해도 안삼....",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 172,
+          "created_at": "2024-10-13T19:55:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 조작감이 뭔가  전작에 비해 어렵고 fc24도 쉽지않게 한사람들한테는 비추.",
+                  "start": 85,
+                  "end": 131
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "선수커리어모드는 이게 만들기도 빡세고 애초에 플레이가 어려움 난 반값세일해도 안삼....",
+                  "start": 132,
+                  "end": 181
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "솔직히 달라진거없음.뭐 유니폼,선수,해설 이런거 빼곤 정말 fc24임",
+                  "start": 46,
+                  "end": 84
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176155168",
+          "text": "FC24랑 차이점을 모르겠어서 환불..선수들 최신 업데이트는 좋음..그외엔 ..다를게없음 ㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2024-10-01T23:05:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "FC24랑 차이점을 모르겠어서 환불..선수들 최신 업데이트는 좋음..그외엔 ..다를게없음 ㅜ",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176151857",
+          "text": "패드연결이 안됩니다. 게임 실행도 못함\n이런 기본적인 버그도 신경 안쓰고 낸게 너무하네요 안내 가이드도 해봤지만 전혀 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-10-01T22:04:21+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패드연결이 안됩니다.",
+                  "start": 0,
+                  "end": 11
+                },
+                {
+                  "text": "게임 실행도 못함",
+                  "start": 12,
+                  "end": 21
+                },
+                {
+                  "text": "이런 기본적인 버그도 신경 안쓰고 낸게 너무하네요",
+                  "start": 22,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243691985",
+          "text": "게임 AI를 너무 기대하면 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4166,
+          "created_at": "2026-12-13T12:38:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 AI를 너무 기대하면 안됨",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242732503",
+          "text": "조작감 최적화 둘다 병신인겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 616,
+          "created_at": "2026-11-30T19:02:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 최적화 둘다",
+                  "start": 0,
+                  "end": 10
+                },
+                {
+                  "text": "병신인겜",
+                  "start": 11,
+                  "end": 15
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 최적화 둘다",
+                  "start": 0,
+                  "end": 10
+                },
+                {
+                  "text": "병신인겜",
+                  "start": 11,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241940008",
+          "text": "개노잼이네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58695,
+          "created_at": "2026-11-26T19:39:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240709813",
+          "text": "솔직히 이게 26보다 27보다 나음 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21990,
+          "created_at": "2026-11-21T23:24:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238788492",
+          "text": "아직 할만해요 좋습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5105,
+          "created_at": "2026-10-29T11:38:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238024289",
+          "text": "음... 그래도 남자라면 스팀에 피파 하나는 있어야지.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 733,
+          "created_at": "2026-10-18T23:40:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237610593",
+          "text": "게임시작하면 먹통이 되어버림..\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-10-13T16:26:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임시작하면 먹통이 되어버림..",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237587945",
+          "text": "후반전 시작안되는 버그가 자주 터졌고 그럴때마다 껏다 켰었는데 그러다 한번 또 버그가 터졌을 때 시뮬레이션으로 후반전을 넘겼더니 이젠 경기 후 다른팀 경기결과나오는 장면이 멈춰버림 참고참으면서 했는데 도저히 못참겠다 버그가 너무 많아서 삭제하는 겜은 처음이다 최악",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7060,
+          "created_at": "2026-10-13T07:32:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "후반전 시작안되는 버그가 자주 터졌고 그럴때마다 껏다",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "한번 또 버그가 터졌을 때 시뮬레이션으로 후반전을 넘겼더니 이젠 경기 후 다른팀 경기결과나오는 장면이 멈춰버림 참고참으면서 했는데 도저히 못참겠다",
+                  "start": 39,
+                  "end": 120
+                },
+                {
+                  "text": "버그가 너무 많아서 삭제하는 겜은 처음이다 최악",
+                  "start": 121,
+                  "end": 147
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237107678",
+          "text": "피파 좋아했는데 이제 축구게임이 재미가 없다,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-10-07T15:03:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236309083",
+          "text": "선수 커리어 개잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8191,
+          "created_at": "2026-09-27T18:32:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "선수 커리어 개잼",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236092666",
+          "text": "갈수록 재밌어지긴 하네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72567,
+          "created_at": "2026-09-25T05:05:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235804575",
+          "text": "ㅈㄴ 이상한게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3698,
+          "created_at": "2026-09-22T11:27:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235648334",
+          "text": "너무재밌고,27도기대되내요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5769,
+          "created_at": "2026-09-20T08:14:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235484260",
+          "text": "오류만 한가득 게임 진행을 못함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3730,
+          "created_at": "2026-09-18T03:47:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오류만 한가득 게임 진행을 못함",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235465507",
+          "text": "혼자 즐겨도 재밋음  봇 난의도도 잇고 즐길거리도 많고  팀도 많아서  낫 베드",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131,
+          "created_at": "2026-09-17T23:00:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혼자 즐겨도 재밋음  봇 난의도도 잇고 즐길거리도 많고  팀도 많아서  낫 베드",
+                  "start": 0,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234044386",
+          "text": "아주 재밌음\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2969,
+          "created_at": "2026-08-30T12:21:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233785241",
+          "text": "ㅈ버그가 많지만 fc26 보단 나음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27455,
+          "created_at": "2026-08-27T09:36:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅈ버그가 많지만 fc26 보단 나음",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233320952",
+          "text": "축구를 좋아해서 처음하면 매우 매력이 있다고 생각이 되고  즐길거리가 많지만 나중에 30시간 정도 플래이를 진행하면 똑같은 컨텐츠에 결국은 지치게됨. 선수커리어는 매년 똑같은 것만하고 우리팀 ai가 멍청해서 내가 수비를 안내려가면 어려움 그리고 상대팀 키퍼는 너무 잘막음 우리팀 키퍼 먹히는 자리에서 때리면 우리팀은 먹히고 상대는 안먹힘. 감독커리어는 축구에대한 지식이 없다면 매우 어려움 조항이나 다른 요소들이 많아서 처음하면 어려움 따라서 공부하는것이 필요. 얼티메이트 팀의 경우에는 내가 나만의 팀을 마늘어서 내가 좋아하는 선수를 쓸수 있다는 것은 매우 매력적이고 마음에 들지만 스쿼드 배틀을 제외하면 즐길거리가 적고 온라인 게임의 경우에는 수비가 어려워서 먹히거나 해외에 비매너 플래이어들이 많음. 따라서 축구를 한다면 즐길수 있지만 축구에 대해서 가벼운 지식만 가지고 하기에는 금방 지치는 게임이라고 생각함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7855,
+          "created_at": "2026-08-21T15:05:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "선수커리어는 매년 똑같은 것만하고 우리팀 ai가 멍청해서 내가 수비를 안내려가면 어려움 그리고 상대팀 키퍼는 너무 잘막음 우리팀 키퍼 먹히는 자리에서 때리면 우리팀은 먹히고 상대는 안먹힘.",
+                  "start": 84,
+                  "end": 189
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "얼티메이트 팀의 경우에는 내가 나만의 팀을 마늘어서 내가 좋아하는 선수를 쓸수 있다는 것은 매우 매력적이고 마음에 들지만",
+                  "start": 259,
+                  "end": 326
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "감독커리어는 축구에대한 지식이 없다면 매우 어려움 조항이나 다른 요소들이 많아서 처음하면 어려움 따라서 공부하는것이 필요.",
+                  "start": 190,
+                  "end": 258
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나중에 30시간 정도 플래이를 진행하면 똑같은 컨텐츠에 결국은 지치게됨.",
+                  "start": 43,
+                  "end": 83
+                },
+                {
+                  "text": "선수커리어는 매년 똑같은 것만하고 우리팀 ai가 멍청해서 내가 수비를 안내려가면 어려움 그리고 상대팀 키퍼는 너무 잘막음 우리팀 키퍼 먹히는 자리에서 때리면 우리팀은 먹히고 상대는 안먹힘.",
+                  "start": 84,
+                  "end": 189
+                },
+                {
+                  "text": "스쿼드 배틀을 제외하면 즐길거리가 적고 온라인 게임의 경우에는 수비가 어려워서 먹히거나 해외에 비매너 플래이어들이 많음.",
+                  "start": 327,
+                  "end": 394
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스쿼드 배틀을 제외하면 즐길거리가 적고 온라인 게임의 경우에는 수비가 어려워서 먹히거나 해외에 비매너 플래이어들이 많음.",
+                  "start": 327,
+                  "end": 394
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233195871",
+          "text": "매년 안 산다고 다짐하고, 매년 삽니다. 저도 공범이겠죠?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 31797,
+          "created_at": "2026-08-19T22:44:10+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231983951",
+          "text": "역시 우리 형",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 315,
+          "created_at": "2026-08-04T02:17:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230894950",
+          "text": "fc24도 사서 100시간 넘기고 이것도 사서 100시간 넘기는데 24랑 별차이 없음. 26은 안살거임 돈 아까움\r\n축구게임을  워낙 좋아해서 재밌게하는중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7770,
+          "created_at": "2026-07-20T18:22:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "fc24도 사서 100시간 넘기고 이것도 사서 100시간 넘기는데 24랑 별차이 없음.",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "돈 아까움\r\n축구게임을  워낙 좋아해서 재밌게하는중",
+                  "start": 58,
+                  "end": 86
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230894588",
+          "text": "이 게임을 하면 피파온라인이 얼마나 잘 만들어진 게임인지 느낄 수 있음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 604,
+          "created_at": "2026-07-20T18:13:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230805346",
+          "text": "fc 26 안사고 이걸 산 내 자신을 칭찬함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7865,
+          "created_at": "2026-07-19T12:18:03+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230447508",
+          "text": "따봉 줄테니까 27은 제대로 만들어라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1162,
+          "created_at": "2026-07-14T19:58:56+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229462715",
+          "text": "한글 어케 해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-07-03T10:08:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229311128",
+          "text": "한국어 해설 안되는데 왜 된다고 체크했지?\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-07-01T17:20:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 해설 안되는데 왜 된다고 체크했지?",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229148399",
+          "text": "튕기고 억까로 부상당하게한다\r\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3966,
+          "created_at": "2026-06-29T21:41:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튕기고 억까로 부상당하게한다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튕기고 억까로 부상당하게한다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228028767",
+          "text": "아오 괜히 샀네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2026-06-15T23:28:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227793483",
+          "text": "감독 커리어 모드로 왕조 구축가능. 개꿀잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13373,
+          "created_at": "2026-06-12T23:46:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "감독 커리어 모드로 왕조 구축가능. 개꿀잼",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227761470",
+          "text": "플레이의 체감이나 밸런스 측면에서 미완의 작품",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 59920,
+          "created_at": "2026-06-12T12:09:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이의 체감이나 밸런스 측면에서 미완의 작품",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이의 체감이나 밸런스 측면에서 미완의 작품",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

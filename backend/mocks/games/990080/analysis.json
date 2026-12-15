@@ -1,0 +1,715 @@
+{
+  "app_id": 990080,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1883,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1018,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1018,
+      "max_minutes_exclusive": 2615,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2615,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2203,
+      "overall": {
+        "positive_count": 49,
+        "neutral_count": 6,
+        "negative_count": 31,
+        "evaluated_count": 86,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 19,
+          "neutral_count": 5,
+          "negative_count": 14,
+          "evaluated_count": 38,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 31,
+          "info_count": 1
+        }
+      ],
+      "summary": "주문 조합과 패링을 활용한 박진감 넘치는 마법 전투와 손맛을 좋게 보지만, 단조로운 전투 패턴과 3D 멀미·불편한 조작감을 지적하는 의견도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#주문콤보",
+          "#프로테고패링"
+        ],
+        "negative": [
+          "#단조로운전투",
+          "#3D멀미"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2064,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 18,
+        "evaluated_count": 21,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "NPC와의 부족한 상호작용과 선택지의 영향력이 제한적인 정해진 진행 방식, 반복적인 퍼즐 구성을 아쉬워하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#NPC상호작용",
+          "#제한된자유도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2900,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 9,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 5
+        }
+      ],
+      "summary": "전반적인 전투와 퍼즐 난이도가 적당하거나 쉬워 입문자도 부담 없이 즐길 수 있다는 의견이 있고, 일부는 보스전이 너무 쉽다고 느끼기도 해요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 4543,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2778,
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 4,
+        "negative_count": 64,
+        "evaluated_count": 104,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 14,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 2,
+          "negative_count": 19,
+          "evaluated_count": 34,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 18,
+          "neutral_count": 2,
+          "negative_count": 36,
+          "evaluated_count": 56,
+          "info_count": 1
+        }
+      ],
+      "summary": "호그와트 생활과 빗자루 비행, 마법동물 포획 등 다양한 즐길 거리를 좋아하기도 하지만, 반복되는 서브 퀘스트와 과도한 수집 요소, 퀴디치 부재를 아쉬워하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#마법동물포획",
+          "#빗자루비행"
+        ],
+        "negative": [
+          "#반복퀘스트",
+          "#과도한수집"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2342,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 2,
+        "negative_count": 24,
+        "evaluated_count": 30,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "초반에 주문을 배우고 능력을 키우는 재미를 느끼는 경우도 있지만, 메인 진행을 위해 강제되는 서브 퀘스트 노가다와 부족한 재화·보상 체계를 지적하는 반응이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#주문습득",
+          "#캐릭터육성"
+        ],
+        "negative": [
+          "#노가다진행",
+          "#부족한보상"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2364,
+      "overall": {
+        "positive_count": 57,
+        "neutral_count": 12,
+        "negative_count": 28,
+        "evaluated_count": 97,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 2,
+          "negative_count": 10,
+          "evaluated_count": 22,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 20,
+          "neutral_count": 6,
+          "negative_count": 10,
+          "evaluated_count": 36,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 27,
+          "neutral_count": 4,
+          "negative_count": 8,
+          "evaluated_count": 39,
+          "info_count": 1
+        }
+      ],
+      "summary": "원작 느낌을 살린 호그와트 성과 주변 지역의 디테일한 구현과 탐험을 높이 평가하지만, 성 바깥의 오픈월드가 공허하고 단조롭다는 비판도 있어요.",
+      "tags": {
+        "positive": [
+          "#호그와트구현",
+          "#원작디테일"
+        ],
+        "negative": [
+          "#공허한오픈월드",
+          "#유비식오픈월드"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2528,
+      "overall": {
+        "positive_count": 55,
+        "neutral_count": 9,
+        "negative_count": 46,
+        "evaluated_count": 110,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 23,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 18,
+          "evaluated_count": 34,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 30,
+          "neutral_count": 5,
+          "negative_count": 18,
+          "evaluated_count": 53,
+          "info_count": 2
+        }
+      ],
+      "summary": "해리 포터 세계관의 고증과 몰입감을 호평하는 의견과 진부한 전개·매력 없는 인물·PC 요소를 아쉬워하는 평가가 팽팽하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#세계관고증",
+          "#원작감성"
+        ],
+        "negative": [
+          "#진부한스토리",
+          "#PC요소"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2326,
+      "overall": {
+        "positive_count": 54,
+        "neutral_count": 3,
+        "negative_count": 17,
+        "evaluated_count": 74,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 26,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 28,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 31,
+          "info_count": 0
+        }
+      ],
+      "summary": "수려한 그래픽과 화려한 마법 이펙트, 호그와트 성의 아름다운 미술 연출을 호평하는 리뷰가 많지만, 캐릭터 외형과 커스터마이징에는 아쉬움을 표해요.",
+      "tags": {
+        "positive": [
+          "#화려한이펙트",
+          "#배경디테일"
+        ],
+        "negative": [
+          "#캐릭터외형",
+          "#커스터마이징"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3155,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 15,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "원작 감성을 살린 웅장하고 신비로운 배경음악과 분위기를 좋게 평가하는 의견이 많고, 일부는 성우의 더빙 연기를 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#신비로운OST",
+          "#원작분위기"
+        ],
+        "negative": [
+          "#더빙연기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1876,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 78,
+        "evaluated_count": 89,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 26,
+          "evaluated_count": 29,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 32,
+          "evaluated_count": 36,
+          "info_count": 2
+        }
+      ],
+      "summary": "심각한 프레임 드랍과 튕김 현상, 진행 불가 및 잔버그 등 최적화 문제를 비판하는 리뷰가 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#쾌적한프레임",
+          "#안정적구동"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#진행불가버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 3114,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 30,
+        "evaluated_count": 34,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 20,
+          "info_count": 1
+        }
+      ],
+      "summary": "패드 조작을 고려하지 않은 커서 방식의 불편한 UI와 3D 지도·길찾기의 직관성 부족, 번거로운 마법 슬롯 교체를 지적하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#네비게이션",
+          "#모드지원"
+        ],
+        "negative": [
+          "#불편한패드UI",
+          "#길찾기불편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 2405,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 12,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "오래된 버그를 방치한 미흡한 사후 지원과 비공식 모드 사용 시 실행을 막는 업데이트 방식을 비판하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#버그방치",
+          "#모드제한"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1714,
+      "overall": {
+        "positive_count": 37,
+        "neutral_count": 2,
+        "negative_count": 30,
+        "evaluated_count": 69,
+        "info_count": 22
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 26,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 11,
+          "evaluated_count": 24,
+          "info_count": 8
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 19,
+          "info_count": 8
+        }
+      ],
+      "summary": "높은 할인율로 구매했을 때 가격 대비 만족도가 매우 높다는 평가와 정가를 주고 사기에는 아깝다는 의견이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#할인가성비",
+          "#세일추천"
+        ],
+        "negative": [
+          "#정가부담",
+          "#가성비아쉬움"
+        ]
+      }
+    }
+  ]
+}

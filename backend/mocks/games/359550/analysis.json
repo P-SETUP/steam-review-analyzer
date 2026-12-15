@@ -1,0 +1,678 @@
+{
+  "app_id": 359550,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 15525,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 6070,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 6070,
+      "max_minutes_exclusive": 31696,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 31696,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 13849,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 24,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "특유의 총기 반동과 손맛, 지형지물과 도구를 활용한 킬 방식을 높게 평가하는 한편 느려진 조준 속도와 방패 플레이를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#총기손맛",
+          "#도구활용"
+        ],
+        "negative": [
+          "#조준속도",
+          "#방패"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 13860,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 27,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 10,
+          "info_count": 3
+        }
+      ],
+      "summary": "대원별 고유 능력과 지형 파괴를 결합한 깊이 있는 심리전과 전술 플레이를 호평하지만, 점차 택티컬한 본질이 옅어지고 캐주얼해진 점을 아쉬워하는 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#전술플레이",
+          "#대원능력"
+        ],
+        "negative": [
+          "#택티컬약화",
+          "#스폰킬"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 10070,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 19,
+        "evaluated_count": 21,
+        "info_count": 37
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 17
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 10
+        }
+      ],
+      "summary": "맵 구조와 사격각, 대원별 세팅 등 외워야 할 정보가 방대해 뉴비 진입장벽이 매우 높다는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#높은진입장벽",
+          "#방대한정보량"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 26088,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 17,
+        "evaluated_count": 19,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "방어팀의 DMR 무기 성능과 신규 대원 인플레이션 등으로 인해 대원 간 밸런스가 무너졌다는 지적이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#방어팀DMR",
+          "#대원밸런스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3839,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "다양한 대원 능력과 무료 플레이 구성에 만족하는 시각과 인질전·점령전 모드 및 많아진 대원 수에 부담을 느끼는 시각이 함께 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 14442,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "한 판당 플레이 시간이 길어 템포가 느리고 시즌마다 계급이 초기화된다는 불만이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 15742,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 14,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "다양한 맵과 레벨 디자인을 장점으로 꼽기도 하지만, 복잡한 구조를 외우기 어렵고 맵 리워크나 로테이션에 불만을 표하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#다양한맵"
+        ],
+        "negative": [
+          "#맵암기부담",
+          "#맵로테이션"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 935,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "초기의 현실적인 특수부대 분위기에서 벗어나 공상과학적인 설정으로 변한 점을 아쉬워하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 22332,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "그래픽 자체를 긍정적으로 본 평가와 함께 다운그레이드나 지나치게 비대해진 용량, 스킨 디자인을 지적하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3266,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 6,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 2
+        }
+      ],
+      "summary": "사방에서 적이 튀어나오는 긴장감과 사운드 플레이가 주는 공포 게임 같은 스릴을 호평하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 23979,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 78,
+        "evaluated_count": 78,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 18,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 30,
+          "evaluated_count": 30,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 30,
+          "evaluated_count": 30,
+          "info_count": 0
+        }
+      ],
+      "summary": "잦은 서버 불안정과 동기화 오류, 크래시 및 실행 불가 등 심각한 기술적 문제에 대한 불만이 지배적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#서버불안정",
+          "#동기화오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1530,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 12,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "시즌마다 바뀌는 UI와 불친절한 안내, 한국어 채팅 미지원, 계정 보안 및 인증 절차의 번거로움을 지적하는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불친절한안내",
+          "#UI개편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 12425,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 82,
+        "evaluated_count": 91,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 26,
+          "evaluated_count": 31,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 34,
+          "evaluated_count": 36,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 22,
+          "evaluated_count": 24,
+          "info_count": 1
+        }
+      ],
+      "summary": "친구들과 다인큐로 즐길 때의 재미는 크지만, 느린 매칭 속도와 고인물 위주의 불균형한 매칭, 핵 유저와 트롤링 문제에 대한 불만이 많아요.",
+      "tags": {
+        "positive": [
+          "#다인큐재미"
+        ],
+        "negative": [
+          "#느린매칭",
+          "#매칭불균형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 17804,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 62,
+        "evaluated_count": 64,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 18,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 25,
+          "evaluated_count": 25,
+          "info_count": 0
+        }
+      ],
+      "summary": "핵 유저 방치와 억울한 영구 정지 처리, 개선되지 않는 버그 등 개발사의 안일한 운영과 패치 방향을 비판하는 목소리가 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#핵방치",
+          "#무고영정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2688,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 6,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "유료로 구매했던 게임이 무료로 전환된 점에 허탈해하거나 무료 대원 제공이 부족하다는 의견이 있는 반면 가성비에 만족하는 시각도 있어요.",
+      "tags": null
+    }
+  ]
+}

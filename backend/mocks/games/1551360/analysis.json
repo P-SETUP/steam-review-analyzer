@@ -1,0 +1,711 @@
+{
+  "app_id": 1551360,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1767,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 863,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 863,
+      "max_minutes_exclusive": 3624,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 3624,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1416,
+      "overall": {
+        "positive_count": 53,
+        "neutral_count": 3,
+        "negative_count": 9,
+        "evaluated_count": 65,
+        "info_count": 15
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 23,
+          "neutral_count": 2,
+          "negative_count": 0,
+          "evaluated_count": 25,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 18,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 22,
+          "info_count": 2
+        }
+      ],
+      "summary": "레이싱 휠이나 게임패드를 활용한 시원한 주행감과 현실적이면서도 입문하기 쉬운 조작감을 호평하는 의견이 많지만, 핸들링이나 키보드 조작의 정밀함에 아쉬움을 표하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#주행감",
+          "#게임패드호환"
+        ],
+        "negative": [
+          "#핸들링",
+          "#키보드조작"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 4348,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 12,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "차량 튜닝과 리버리 꾸미기의 자유도 및 계절 변화에 따른 새로운 레이스 조건을 긍정적으로 평가하는 리뷰가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#차량튜닝",
+          "#높은자유도"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2079,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 11,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 5
+        }
+      ],
+      "summary": "주행보조 옵션을 통한 초심자 친화적 입문 난이도를 좋게 보는 시각과 3별 미션 조건 및 고난도 AI의 불합리한 성능을 지적하는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#입문난이도"
+        ],
+        "negative": [
+          "#미션조건",
+          "#불합리한AI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 10674,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3740,
+      "overall": {
+        "positive_count": 46,
+        "neutral_count": 2,
+        "negative_count": 19,
+        "evaluated_count": 67,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 2,
+          "negative_count": 5,
+          "evaluated_count": 23,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 34,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 차량 종류와 랠리 레이싱, 핫휠 DLC, 유저맵 등 풍부한 즐길 거리를 높이 평가하는 의견이 많지만, 튜닝 파츠나 특정 차종 부족과 반복적인 레이스를 아쉬워하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#다양한차종",
+          "#핫휠DLC"
+        ],
+        "negative": [
+          "#튜닝파츠부족",
+          "#반복적레이스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 3740,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 13,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 2
+        }
+      ],
+      "summary": "차량과 크레딧 수급이 수월해 원하는 차를 모으기 쉽다는 평가가 있는 반면, 빠른 이동 판자 수집이나 시즌 한정 보상 획득, 달성률 진행이 번거롭다는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#수월한차량수급"
+        ],
+        "negative": [
+          "#빠른이동해금",
+          "#시즌한정배지"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2598,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 2,
+        "negative_count": 30,
+        "evaluated_count": 58,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 22,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 24,
+          "info_count": 0
+        }
+      ],
+      "summary": "광활한 오픈월드에서 멕시코의 자연 경관을 자유롭게 달리는 매력을 좋아하는 리뷰와 황무지 위주의 밋밋한 배경 및 도시·사계절 변화 부족을 단점으로 꼽는 리뷰가 팽팽하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#광활한오픈월드",
+          "#자연경관"
+        ],
+        "negative": [
+          "#황무지배경",
+          "#도시부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 3833,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "스토리가 흔하고 재미없으며 전작의 감동에 미치지 못한다는 부정적인 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1950,
+      "overall": {
+        "positive_count": 61,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 66,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 21,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 24,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 24,
+          "info_count": 0
+        }
+      ],
+      "summary": "실사 같은 그래픽과 정교한 차량 모델링, 멕시코 풍경 및 모래폭풍 연출을 극찬하는 의견이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#차량모델링",
+          "#배경그래픽"
+        ],
+        "negative": [
+          "#오래된차량모델"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2241,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 21,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "차량마다 개성 있는 엔진음과 배기음, 라디오 선곡을 호평하는 리뷰가 많지만, 일부 차량의 엔진음 재탕과 주인공 목소리 연출을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#엔진음",
+          "#라디오선곡"
+        ],
+        "negative": [
+          "#배기음재탕"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1198,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 1,
+        "negative_count": 90,
+        "evaluated_count": 110,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 39,
+          "evaluated_count": 47,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 22,
+          "evaluated_count": 28,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 29,
+          "evaluated_count": 35,
+          "info_count": 1
+        }
+      ],
+      "summary": "낮은 사양에서도 준수한 프레임을 뽑아주는 뛰어난 최적화를 칭찬하는 의견이 있으나, 잦은 튕김 현상과 마이크로소프트 계정 로그인 및 실행 오류를 겪었다는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#뛰어난최적화"
+        ],
+        "negative": [
+          "#튕김현상",
+          "#로그인오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2079,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 22,
+        "evaluated_count": 31,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국어 풀더빙과 초보자를 돕는 되돌리기 기능을 긍정적으로 보는 시각도 있지만, 컷신 스킵 불가와 불친절한 퀘스트 안내, 오역을 지적하는 의견이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#한국어더빙",
+          "#되돌리기기능"
+        ],
+        "negative": [
+          "#스킵불가",
+          "#번역오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 4375,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 8,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구와 함께 즐기는 유저맵과 클린한 환경을 좋게 본 리뷰가 있는 한편, 레이싱 중 길막 비매너 유저와 경매장 스틸에 스트레스를 받았다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 6143,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 11,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "꾸준한 콘텐츠 추가를 긍정적으로 본 리뷰도 있지만, 영상 없이는 어려운 불편한 신고 시스템과 튕김 버그 방치, 사후 업데이트 종료를 비판하는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불편한신고시스템",
+          "#버그방치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1683,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 2,
+        "negative_count": 7,
+        "evaluated_count": 32,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 4
+        }
+      ],
+      "summary": "할인 시 구매하거나 프리미엄 에디션을 선택하면 뛰어난 가성비로 돈값을 톡톡히 한다는 긍정적 평가가 다수이며, 정가 구매 부담과 유료 패스 유도를 지적하는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#할인가성비",
+          "#프리미엄에디션"
+        ],
+        "negative": [
+          "#정가부담",
+          "#유료패스유도"
+        ]
+      }
+    }
+  ]
+}

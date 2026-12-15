@@ -1,0 +1,2280 @@
+{
+  "app_id": 1449850,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243261590",
+          "text": "사이버 드래곤까지만 아는 나에겐 너무나도 어렵다.... 걍 모르겠는데 효과 계속 발동되더니 한턴에 끝나버리고 게임을 지웠다..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-12-07T20:56:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 모르겠는데 효과 계속 발동되더니 한턴에 끝나버리고 게임을 지웠다..",
+                  "start": 31,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사이버 드래곤까지만 아는 나에겐 너무나도 어렵다....",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238807082",
+          "text": "유희왕은 함정카드 밈으로 밖에 접해본 적 없는 유알못인데 친구랑 나름 재밌게 했다. 뭘 하고 있는건지도 모르고 그냥 대충 빛나는 거 누르는데 자꾸 세지고 자꾸 내 카드가 없어짐ㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2026-10-29T17:55:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "유희왕은 함정카드 밈으로 밖에 접해본 적 없는 유알못인데 친구랑 나름 재밌게 했다.",
+                  "start": 0,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236207100",
+          "text": "라비린스인지뭔지가뭐길래",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-09-26T13:29:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234752006",
+          "text": "유희왕 팬들이 몇백시간 해놓고 똥겜이라고 욕하는 게 웃겨서 추천하고 감",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-09-08T14:02:28+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233922658",
+          "text": "카타오카 미친 돈독오른새끼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2026-08-29T03:13:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "카타오카 미친 돈독오른새끼",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231862546",
+          "text": "왜 한번뿐인 인생에 뭐가 그렇게 대단해서 뭐가 그렇게 두려워서 어떤 상처가 있는건데 너한테 도망가지마 너 하고 싶은 걸 해 나처럼 그냥 뭐 금발하고 싶으면 하고 시발 그 카키색 머리 그 치타머리 40만원주고 하고 어? 유희왕하고 싶으면 유희왕하고 그냥 하고 싶은 거 다 하라고 던파하고 싶으면 하고 메이플하고 싶으면 하고 제발 뭐가 그렇게 두려운데 왜 도망가는데 대체 눈치 좀 그만 봐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-08-02T11:16:27+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222426429",
+          "text": "듀얼링크스야 너한테 당한 덕분에 이건 빨리 접을 수 있었어. 고맙다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-04-04T03:07:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218945271",
+          "text": "이거 할바에 다른 틀딱겜 하러감",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-02-22T20:17:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217331915",
+          "text": "패에서 하루 우라라를 발동!\n패에서 무한포영을 발동!\n패에서 증식의 G를 발동!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-02-01T19:47:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210455007",
+          "text": "내 로망은 히어로덱이지만 최신덱에 찢겼다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2025-11-25T21:44:50+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내 로망은 히어로덱이지만 최신덱에 찢겼다",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199696497",
+          "text": "이딴 씹덕겜 하는사람이 아직도 있네 ㅋㅋ 그냥 그들만의 리그임 하지마세요ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2025-07-13T19:12:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194767988",
+          "text": "해본적없지만 재미없다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2025-05-13T03:00:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194129521",
+          "text": "대체 왜 처음하는데 상대들이 혼자 카드 없애고 소환하고 없애고 소환하고 개쌘 카드 소환해서 죽여버림\n뉴비가 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2025-05-03T23:07:31+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "대체 왜 처음하는데 상대들이 혼자 카드 없애고 소환하고 없애고 소환하고 개쌘 카드 소환해서 죽여버림",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뉴비가 없음",
+                  "start": 56,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193540940",
+          "text": "어쩰 우라라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2025-04-25T18:57:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192134911",
+          "text": "이게임은 좆망겜입니다 할 가치가 없습니다.... 패짜는것도 좆구리고 상대턴 30분넘게 걸리는것도 존나 시간아깝고 그냥 장점이 하나도 없는 개 쓰레기같은 게임입니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2025-04-06T22:01:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패짜는것도 좆구리고 상대턴 30분넘게 걸리는것도 존나 시간아깝고 그냥 장점이 하나도 없는 개 쓰레기같은 게임입니다",
+                  "start": 27,
+                  "end": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191192350",
+          "text": "감사합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-03-26T09:57:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190524188",
+          "text": "장난치지마라 나에게 듀얼은 살인이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2025-03-18T17:38:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188974854",
+          "text": "음. 그래서 내 턴은?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2025-03-01T02:51:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188924911",
+          "text": "처음하는데 mmr이 높아요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2025-02-28T17:37:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음하는데 mmr이 높아요",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188889831",
+          "text": "유희왕 처음하는 사람한테 불친절한 ㅄ겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2025-02-28T05:43:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유희왕 처음하는 사람한테 불친절한 ㅄ겜",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183168333",
+          "text": "개인적으로 유희왕 게임 중에서 가장 재밌는거 같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2024-12-20T14:21:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180441364",
+          "text": "유희왕을 좋아한다면 마스터 듀얼 추천함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2024-11-28T23:10:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178988000",
+          "text": "와 이것 진짜 족같이 하네 내가원하는 것이 나오지\n않고 상대방이 계속 소환 가능한것이 나우고\n나는 계속 마법 카드나 소환 할 수없는 카드 만나우게 \n게족 같은 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 90,
+          "created_at": "2024-11-14T17:15:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "와 이것 진짜 족같이 하네 내가원하는 것이 나오지",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "않고 상대방이 계속 소환 가능한것이 나우고",
+                  "start": 28,
+                  "end": 51
+                },
+                {
+                  "text": "나는 계속 마법 카드나 소환 할 수없는 카드 만나우게",
+                  "start": 52,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176600657",
+          "text": "하스가 더 나은듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2024-10-08T10:51:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "173188120",
+          "text": "어..음.. 현질유도",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2024-08-24T17:16:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "현질유도",
+                  "start": 7,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172954363",
+          "text": "1 10  100 1000 10000 만죠메 썬더",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2024-08-22T19:28:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "165388863",
+          "text": "정신 사나움, 이거 하지말고 그냥 드라스틱 옛날 유희왕 월드 챔피언십 하러가셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2024-05-15T13:40:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "163932442",
+          "text": "이 게임 하지마세요 상대 ㅈㄴ 답답하고 너무 느리게 플레이 해서 답답해서  미치겠음 이게임 하는 그리고 먼저 잘뜨는 사람이 1턴 만에 게임 끝남 생각 할것도 아닌 부분에서도 상대는 고민하는척 10 오짐 그걸로 시간 ㅈㄴ 잡아 먹는다 한국인은 하지마셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2024-05-01T04:10:08+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이게임 하는 그리고 먼저 잘뜨는 사람이 1턴 만에 게임 끝남 생각 할것도 아닌 부분에서도 상대는 고민하는척 10 오짐 그걸로 시간 ㅈㄴ 잡아 먹는다",
+                  "start": 47,
+                  "end": 129
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "상대 ㅈㄴ 답답하고 너무 느리게 플레이 해서 답답해서  미치겠음",
+                  "start": 11,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158416947",
+          "text": "잘 재현했지만 실제 만화처럼 몬스터 소환시 그래픽으로 몬스터를 표현했으면\n더 재미있을텐데 아쉬웠음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2024-02-16T11:52:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "잘 재현했지만 실제 만화처럼 몬스터 소환시 그래픽으로 몬스터를 표현했으면",
+                  "start": 0,
+                  "end": 40
+                },
+                {
+                  "text": "더 재미있을텐데 아쉬웠음",
+                  "start": 41,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156702762",
+          "text": "어떻게 하는지는 모르겠고, 뭘 하라는지 말도 안해주는 좆망겜\n\n\n\n\n\n\n\n\n\n\n\n\n\n이라는걸 듀얼로 증명해라!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2024-01-24T23:16:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어떻게 하는지는 모르겠고, 뭘 하라는지 말도 안해주는 좆망겜",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": 127380,
+      "top_aspects": [
+        {
+          "aspect_id": "balance",
+          "review_count": 16
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243186230",
+          "text": " 정신병 걸리는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 160806,
+          "created_at": "2026-12-06T18:56:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242977221",
+          "text": "몇 판 안해봤는데 재밌네요\n\n그래서 코인 이기면 이기는 게임 맞죠?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 253422,
+          "created_at": "2026-12-03T21:35:51+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래서 코인 이기면 이기는 게임 맞죠?",
+                  "start": 16,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233480319",
+          "text": "진짜 할거임?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 183577,
+          "created_at": "2026-08-23T12:44:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233019851",
+          "text": "장점 : 잘 만듬\n단점 : 유희왕",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 139991,
+          "created_at": "2026-08-17T11:45:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232115036",
+          "text": "점검직후에 계정락 잔뜩걸어놓아서 특정 계정은 껏다키는거 프리패스급으로 접속이 자유로운데\n계정락 걸리면 이유도 모르고 접속불가능한 클릭질만 계속하는거임\n1시간쯤 지나니까 계정락걸린거 공지띄우더라\n씨발 1시간동안 접속하려고 광클질한 사람들 전부 바보로 만듬",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 160025,
+          "created_at": "2026-08-05T21:56:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "점검직후에 계정락 잔뜩걸어놓아서 특정 계정은 껏다키는거 프리패스급으로 접속이 자유로운데",
+                  "start": 0,
+                  "end": 48
+                },
+                {
+                  "text": "계정락 걸리면 이유도 모르고 접속불가능한 클릭질만 계속하는거임",
+                  "start": 49,
+                  "end": 83
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1시간쯤 지나니까 계정락걸린거 공지띄우더라",
+                  "start": 84,
+                  "end": 107
+                },
+                {
+                  "text": "씨발 1시간동안 접속하려고 광클질한 사람들 전부 바보로 만듬",
+                  "start": 108,
+                  "end": 141
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230483642",
+          "text": "게임아니야ㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 188068,
+          "created_at": "2026-07-15T05:37:35+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227622996",
+          "text": "요약 : 12시 전개하기 시작하면 서렌치는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 161780,
+          "created_at": "2026-06-10T16:55:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "요약 : 12시 전개하기 시작하면 서렌치는 게임",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225028763",
+          "text": "코인 뒷면만 졸라 나오고 앞면 나와서 선공 잡으면 아무것도 못 하는 패 주는 병신같은 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 212483,
+          "created_at": "2026-05-08T21:05:53+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "코인 뒷면만 졸라 나오고 앞면 나와서 선공 잡으면 아무것도 못 하는 패 주는 병신같은 게임",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224969251",
+          "text": "나한텐 운빨겜이고 누구한텐 실력겜임. 타스쿠 도대체 뭐하는 사람이냐...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 127583,
+          "created_at": "2026-05-08T00:36:18+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "나한텐 운빨겜이고 누구한텐 실력겜임.",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219708064",
+          "text": "병신겜 그냥 메타관리 안하고 쌘것만 쌔게하고\n수급되는 재화 잠수함패치로 점점 줄이고\n돈 점점 쓰게하고 개노잼 메타만 계속된다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 139331,
+          "created_at": "2026-03-03T22:36:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "병신겜 그냥 메타관리 안하고 쌘것만 쌔게하고",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "돈 점점 쓰게하고 개노잼 메타만 계속된다",
+                  "start": 47,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "수급되는 재화 잠수함패치로 점점 줄이고",
+                  "start": 25,
+                  "end": 46
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "병신겜 그냥 메타관리 안하고 쌘것만 쌔게하고",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "수급되는 재화 잠수함패치로 점점 줄이고",
+                  "start": 25,
+                  "end": 46
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "돈 점점 쓰게하고 개노잼 메타만 계속된다",
+                  "start": 47,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217312627",
+          "text": "인생이 즐겁다면, 모든 세상이 나를 위해서 돌아가고 있는 것 같다면, 세상에서 고통이란 걸 받아보지 않았다고 생각이 든다면 이 게임을 해보세요. 세상의 진실을 알 수 있을 겁니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 192165,
+          "created_at": "2026-02-01T13:26:00+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213544332",
+          "text": "주년 이벤트가 유저들한테 무언가를 해주는게 아니라\n유저가 돈 쓰는게 이벤트인 정신 나간 게임\n다른 게임들은 주년 이벤트 때 유저들한테 감사하다며 이것저것 퍼주던데 여기는 그런거 없음\n불만 있으면 접어 하고 있는 수준\n\n카타오카 : 우리 열심히 해서 생긴 기념일인데 유저가 돈을 내야지 우리가 왜 유저한테 줘야해?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 192238,
+          "created_at": "2025-12-18T13:10:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유저가 돈 쓰는게 이벤트인 정신 나간 게임",
+                  "start": 28,
+                  "end": 51
+                },
+                {
+                  "text": "다른 게임들은 주년 이벤트 때 유저들한테 감사하다며 이것저것 퍼주던데 여기는 그런거 없음",
+                  "start": 52,
+                  "end": 101
+                },
+                {
+                  "text": "불만 있으면 접어 하고 있는 수준",
+                  "start": 102,
+                  "end": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "212993348",
+          "text": "개ㅈ망 선공 쓰레기겜\r\n제재를 얼마나 안 먹이면 메타가 티어덱 아니면 리시드 메타비트 밖에 없냐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 131172,
+          "created_at": "2025-12-11T01:50:48+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개ㅈ망 선공 쓰레기겜\r\n제재를 얼마나 안 먹이면 메타가 티어덱 아니면 리시드 메타비트 밖에 없냐",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개ㅈ망 선공 쓰레기겜\r\n제재를 얼마나 안 먹이면 메타가 티어덱 아니면 리시드 메타비트 밖에 없냐",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "211807868",
+          "text": "이거 선후공 코인토스 앞뒤 통계좀 내봐라 진짜 몇번 연속 뒷면나오는지 모르겠다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 146607,
+          "created_at": "2025-11-30T13:56:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이거 선후공 코인토스 앞뒤 통계좀 내봐라 진짜 몇번 연속 뒷면나오는지 모르겠다",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "210350952",
+          "text": "매번 패치때마다 접속과부화 시켜서 못들어가게함 서버를 어따 팔아치웠는데 맨날 유저들 양해만 구함 점검시간이 의미없는 운빨게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 162310,
+          "created_at": "2025-11-25T16:42:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "점검시간이 의미없는 운빨게임",
+                  "start": 54,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매번 패치때마다 접속과부화 시켜서 못들어가게함",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "서버를 어따 팔아치웠는데 맨날 유저들 양해만 구함",
+                  "start": 26,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207331858",
+          "text": "매 시즌 펜듈럼으로 마1 찍는 펜신병자입니다.\n감사합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 188370,
+          "created_at": "2025-10-23T03:44:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203449120",
+          "text": "그냥 애정덱 맞추고 하는게 정신건강에 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 181300,
+          "created_at": "2025-09-04T00:21:07+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202909448",
+          "text": "선공 좆망 개쓰래기게임\n턴제 카드게임인데\n카드 효과들이 점점 말도 안되게 사기급 인플레가 와서 \n상대와의 상호작용 하나하나가 ㅈㄴ불쾌함 \n\n그래서 이게임은\n지혼자 전개 딸딸이 존1나 치다가\n상대방 묶어놓고 \n응~ 너 그거 효과 쓰지마 이것도 쓰지마 저것도 쓰지마 그냥 다 하지마 숨쉬지마\n아무것도 못하게 묶어놓고 줘패는게임임\n\n최근에는 내턴에 지가 전개하거나 \n내 패를보고 버리게 만들거나 \n다음 턴 내가 드로우로 뭐뽑게할지 덱 주작까지 함 ㅋㅋㅋ\n\n아주 가~끔 가다가 후공 돌파에 뚫리긴하는데\n뚫렸으면 지지뭐~ 하고 상대 재미 못보게 서랜 쳐버리는것까지 ㅋㅋㅋ \n\n이제는 그냥 신물이 나서\n저티어에서 즐겜하려고해도 모든 티어에서 개사기 티어덱들을 만남\n\n장점이라고는 무과금으로도 쌉가능 이라는것뿐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 127572,
+          "created_at": "2025-08-26T20:01:37+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "카드 효과들이 점점 말도 안되게 사기급 인플레가 와서",
+                  "start": 23,
+                  "end": 52
+                },
+                {
+                  "text": "아무것도 못하게 묶어놓고 줘패는게임임",
+                  "start": 161,
+                  "end": 181
+                },
+                {
+                  "text": "이제는 그냥 신물이 나서\n저티어에서 즐겜하려고해도 모든 티어에서 개사기 티어덱들을 만남",
+                  "start": 317,
+                  "end": 365
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점이라고는 무과금으로도 쌉가능 이라는것뿐",
+                  "start": 367,
+                  "end": 390
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198513805",
+          "text": "병신같은 게임\r\n덱을 아무리 좋게 짜도 게임이 그냥 지라고 하면 질수밖에 없음,\r\n뭐 확률 게임이니까 그럴수 있는데 그게 10판 20판 연속으로 지속되면 문제가 있는거 아니냐?\r\n코인토스도 10판 연속 후공, 1판 선공 이렇게 반복되는데 내가 이상한 거냐?\r\n또 후공덱 잡으면 그게 반전되요...\r\n\r\n이겜은 신규유입 없이 그냥 고인물들끼리 놀다 망하면 딱인 게임이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 134474,
+          "created_at": "2025-06-30T10:53:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "병신같은 게임\r\n덱을 아무리 좋게 짜도 게임이 그냥 지라고 하면 질수밖에 없음,",
+                  "start": 0,
+                  "end": 44
+                },
+                {
+                  "text": "뭐 확률 게임이니까 그럴수 있는데 그게 10판 20판 연속으로 지속되면 문제가 있는거 아니냐?",
+                  "start": 46,
+                  "end": 98
+                },
+                {
+                  "text": "코인토스도 10판 연속 후공, 1판 선공 이렇게 반복되는데 내가 이상한 거냐?",
+                  "start": 100,
+                  "end": 143
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198225446",
+          "text": "여긴 BM이 그냥 고트임. 딴게임하다가 마듀에 젬 지르려고 다시 와봤더니 진짜 저렴하드라. 거기에다가 할인젬까지 주기적으로 뿌리는데 그거도 평소에 파는 젬이랑 비교하면 꽤 저렴한 수준이구. 게임 내에서 파는 악세서리들도 너무 비싸지 않은 선에서 적당히 잘 팔기 때문에 이런거저런거 산 뒤에도 남는 재화가지고 게임에 집중할수 있는게 정말 좋음. 밸런스만 잘 잡으면 참 좋겠는데 그거는 카드를 만들어야되는데 카드를 만들지 않고 싸버린애들 문제겠지 그건?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128813,
+          "created_at": "2025-06-27T08:03:58+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "밸런스만 잘 잡으면 참 좋겠는데 그거는 카드를 만들어야되는데 카드를 만들지 않고 싸버린애들 문제겠지 그건?",
+                  "start": 192,
+                  "end": 251
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여긴 BM이 그냥 고트임.",
+                  "start": 0,
+                  "end": 14
+                },
+                {
+                  "text": "딴게임하다가 마듀에 젬 지르려고 다시 와봤더니 진짜 저렴하드라.",
+                  "start": 15,
+                  "end": 50
+                },
+                {
+                  "text": "게임 내에서 파는 악세서리들도 너무 비싸지 않은 선에서 적당히 잘 팔기 때문에 이런거저런거 산 뒤에도 남는 재화가지고 게임에 집중할수 있는게 정말 좋음.",
+                  "start": 106,
+                  "end": 191
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194284836",
+          "text": "최근 유회왕이 어떤 게임인지 알고 플레이한다면, 이보다 완성도 있게 개발된 카드 게임을 찾기 어렵다고 할 수 있다. 복잡한 룰과 메커니즘을 고려해보면 버그가 거의 없고, 현금 결제 요소도 생각보다 크게 강요되진 않는다. 비쥬얼과 오디오가 꽤 찰지게 구성되어있어서 카드 치는 맛이 난다.\n\n근데! 유희왕 카드 게임을 모른다면, (실제 평가와는 다르게) 추천해주고 싶진 않다. 지금 유희왕 메타는 선공이 집을 지어서 후공을 이기기 쉽다. 그 과정에서 심하면 5분 내내 상대가 필드를 전개하는 모습을 그대로 지켜보고 있어야 한다. 그나마 후공이 선공을 이기기 위해서 \"패 유발\"이라 하는 카드로 상대 턴에 행동을 방해할 순 하는데, 메타에 따라선 모든 방해 카드를 대처하는 비합리적인 덱도 존재하고, 거꾸로 생각해보면 내가 선공을 잡았는데 내 턴에 던진 상대 카드에 불쾌하게 무력화 당해서 지는 경우도 흔하다. 이 게임 내용은 '정석적인' 것으로, 반대로 비정석적인 게임 내용, 가령 후공이 쎈 덱 또는 패 유발 싸움을 피하는 덱과 싸울 경우, 차라리 아까 말한 '정석적인' 유희왕이 미녀로 보일 수도 있다. (루닉은...없어져라 그냥)\n\n이 모든 상황을 유희왕 특유의 게임성이라 생각하며 감당할 수 있다면, 코나미가 아무 예고도 없이 띡 출시한 것치고는 훌륭한 완성도로 개발되어 지금까지도 순항 중인 이 게임을 재밌게 즐길 수 있다. 하지만 그래도 어쩔 수 없이 흘러넘치는 표독함이 있고, 따라서 하다보니 좀 컨디션이 안 좋으면 행복하게 할 수 있는 게임으로 잠깐 도피하길 추천한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 170214,
+          "created_at": "2025-05-05T21:43:29+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "지금 유희왕 메타는 선공이 집을 지어서 후공을 이기기 쉽다.",
+                  "start": 209,
+                  "end": 242
+                },
+                {
+                  "text": "그 과정에서 심하면 5분 내내 상대가 필드를 전개하는 모습을 그대로 지켜보고 있어야 한다.",
+                  "start": 243,
+                  "end": 293
+                },
+                {
+                  "text": "거꾸로 생각해보면 내가 선공을 잡았는데 내 턴에 던진 상대 카드에 불쾌하게 무력화 당해서 지는 경우도 흔하다.",
+                  "start": 389,
+                  "end": 450
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "비쥬얼과 오디오가 꽤 찰지게 구성되어있어서 카드 치는 맛이 난다.\n\n근데!",
+                  "start": 123,
+                  "end": 164
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "비쥬얼과 오디오가 꽤 찰지게 구성되어있어서 카드 치는 맛이 난다.\n\n근데!",
+                  "start": 123,
+                  "end": 164
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "복잡한 룰과 메커니즘을 고려해보면 버그가 거의 없고, 현금 결제 요소도 생각보다 크게 강요되진 않는다.",
+                  "start": 65,
+                  "end": 122
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "복잡한 룰과 메커니즘을 고려해보면 버그가 거의 없고, 현금 결제 요소도 생각보다 크게 강요되진 않는다.",
+                  "start": 65,
+                  "end": 122
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194264431",
+          "text": "카드만 팔지말고 밸런스도 좀 같이 팔아라.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 157123,
+          "created_at": "2025-05-05T12:45:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "카드만 팔지말고 밸런스도 좀 같이 팔아라.",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "카드만 팔지말고 밸런스도 좀 같이 팔아라.",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193831711",
+          "text": "코인 토스 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 132964,
+          "created_at": "2025-04-29T19:21:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "코인 토스 게임",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192129884",
+          "text": "증지 아니면 후와로스 상대가 통과 시키면 짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 266881,
+          "created_at": "2025-04-06T20:49:08+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "증지 아니면 후와로스 상대가 통과 시키면 짐",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192099305",
+          "text": "이딴겜 하지마라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 317923,
+          "created_at": "2025-04-06T11:29:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190789532",
+          "text": "벽보고 딸치는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 127395,
+          "created_at": "2025-03-21T19:16:59+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190364342",
+          "text": "이거 쓰레기 게임임... 하지만 못접겠음...\r\n후우... 너희는 이런거 하지마라...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 129041,
+          "created_at": "2025-03-16T22:56:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183259804",
+          "text": "너무 어려워요 잘 모르겠어요 좀 더 해 봐야 할 것 같아요\r\n게임 자체는 재밌어요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 206855,
+          "created_at": "2024-12-21T16:05:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어려워요 잘 모르겠어요",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182957522",
+          "text": "코인토스 ㅈ같은거 씨발 뒷면만 주구장창 쳐나오는데 앞면 좀 나온다 싶으면 뒷면일때 나오지도 않는 천배만 쳐나오네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 138216,
+          "created_at": "2024-12-17T22:24:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "코인토스 ㅈ같은거 씨발 뒷면만 주구장창 쳐나오는데 앞면 좀 나온다 싶으면 뒷면일때 나오지도 않는 천배만 쳐나오네",
+                  "start": 0,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155687810",
+          "text": "즐거운게임\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 136567,
+          "created_at": "2024-01-10T22:43:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "balance",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243768832",
+          "text": "단언컨데 카드게임의 정점.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4182,
+          "created_at": "2026-12-14T11:26:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243705353",
+          "text": "너무 어려워",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6500,
+          "created_at": "2026-12-13T17:24:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어려워",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243616278",
+          "text": "동전 던지기를 합니다 오 후공 이시군요! 당장 게임을 종료하거나 항복하지 않으면 상대방과 좆같은 퍼미션 효과를 체험하게됩니다! 시간 5분 넘게 날리는건 덤이고요!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17852,
+          "created_at": "2026-12-12T15:38:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오 후공 이시군요!",
+                  "start": 12,
+                  "end": 22
+                },
+                {
+                  "text": "당장 게임을 종료하거나 항복하지 않으면 상대방과 좆같은 퍼미션 효과를 체험하게됩니다!",
+                  "start": 23,
+                  "end": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243563905",
+          "text": "처음해보면 나의 덱을 짜고 내 덱의 전개 방식을 외우기로 시작을 했다. 이것만해도 처음 입문하는 사람들에겐 상당한 벽인데 이걸 넘어가면 수많은 패트랩과 수많은 카드효과를 가진 카드들을 만나면서 벽에 박혀 죽어버렸다. 이 모든 것을 한 턴에 거의 전부 전개하는데 뉴비는 어느타이밍에 어떤 카드로 막아야하는지를 알 길이 없다. 그냥 맞아보면서 가장 괜찮은 타이밍을 알 뿐이다. 그렇게 남의 덱들도 하나 둘 이해가 되어가면서 유희왕이 어떤 게임인지 알았다. 카드의 효과를 하나도 모르는 유희왕을 모르는 뉴비에게는 매우나도 힘든 게임이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4760,
+          "created_at": "2026-12-12T00:23:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이것만해도 처음 입문하는 사람들에겐 상당한 벽인데 이걸 넘어가면 수많은 패트랩과 수많은 카드효과를 가진 카드들을 만나면서 벽에 박혀 죽어버렸다.",
+                  "start": 40,
+                  "end": 120
+                },
+                {
+                  "text": "이 모든 것을 한 턴에 거의 전부 전개하는데 뉴비는 어느타이밍에 어떤 카드로 막아야하는지를 알 길이 없다.",
+                  "start": 121,
+                  "end": 180
+                },
+                {
+                  "text": "카드의 효과를 하나도 모르는 유희왕을 모르는 뉴비에게는 매우나도 힘든 게임이다.",
+                  "start": 253,
+                  "end": 297
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243356485",
+          "text": "엄청난 인플레로 인한 늘어나는 전개시간 + 그걸 막기위한 패트랩의 싸움.\n우리의 추억이 유린당하는 수준.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35583,
+          "created_at": "2026-12-09T04:44:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "엄청난 인플레로 인한 늘어나는 전개시간 + 그걸 막기위한 패트랩의 싸움.",
+                  "start": 0,
+                  "end": 40
+                },
+                {
+                  "text": "우리의 추억이 유린당하는 수준.",
+                  "start": 41,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243261590",
+          "text": "사이버 드래곤까지만 아는 나에겐 너무나도 어렵다.... 걍 모르겠는데 효과 계속 발동되더니 한턴에 끝나버리고 게임을 지웠다..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-12-07T20:56:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 모르겠는데 효과 계속 발동되더니 한턴에 끝나버리고 게임을 지웠다..",
+                  "start": 31,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사이버 드래곤까지만 아는 나에겐 너무나도 어렵다....",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243200145",
+          "text": "사실상 가챠게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21839,
+          "created_at": "2026-12-06T23:03:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사실상 가챠게임",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243186230",
+          "text": " 정신병 걸리는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 160806,
+          "created_at": "2026-12-06T18:56:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243185895",
+          "text": "이거하면 그냥 싸패임; 거르셈\r\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1507,
+          "created_at": "2026-12-06T18:49:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242990529",
+          "text": "패트랩 없어? 벽보고 전개딸 칠께~\n이거 안 막아? 선턴킬 할께~\n파괴하려고? 면역이야~\n지정하려고? 면역이야~\n제외하려고? 면역이야~\n너 효과 쓰려고? 무효~ x5\n너 서치 하려고? 드롤~\n너 특소 하려고? 증g~\n너 필드 다 만들었어? 니비루~\n너 패트랩 썼어? X명자~",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 843,
+          "created_at": "2026-12-04T01:36:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패트랩 없어?",
+                  "start": 0,
+                  "end": 7
+                },
+                {
+                  "text": "벽보고 전개딸 칠께~",
+                  "start": 8,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242977221",
+          "text": "몇 판 안해봤는데 재밌네요\n\n그래서 코인 이기면 이기는 게임 맞죠?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 253422,
+          "created_at": "2026-12-03T21:35:51+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래서 코인 이기면 이기는 게임 맞죠?",
+                  "start": 16,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242961921",
+          "text": "코인 조작 좀 그만해주세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4782,
+          "created_at": "2026-12-03T14:27:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "코인 조작 좀 그만해주세요",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242789960",
+          "text": "이 게임을 왜하는지 모르겠습니다.출시일부터 애정을 가지고 하던 게임인데 지명자 금지 이후 특히 게임이 불쾌해졌습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3237,
+          "created_at": "2026-12-01T02:58:22+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임을 왜하는지 모르겠습니다.출시일부터 애정을 가지고 하던 게임인데 지명자 금지 이후 특히 게임이 불쾌해졌습니다",
+                  "start": 0,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242739369",
+          "text": "초보자 인데요.\n상대방 3~5분 동안 전개하더니 공격력 3000넘는 몬스터 필드에 3마리 넘게 있는거 보고 접습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1509,
+          "created_at": "2026-11-30T20:20:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "상대방 3~5분 동안 전개하더니 공격력 3000넘는 몬스터 필드에 3마리 넘게 있는거 보고 접습니다.",
+                  "start": 9,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242395723",
+          "text": "이 앞은 듀얼 지옥이다. 처참한 미래가 기다린다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54996,
+          "created_at": "2026-11-28T20:29:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242314076",
+          "text": "좆게이 새끼가 추천했어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 384,
+          "created_at": "2026-11-28T13:04:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242287642",
+          "text": "옛날 생각 나서 시작한건대 꽤 오래즐겨서 그럭저럭 할만 하지만\n금제는 좀더 쌔개 떄려도 좋을거 같은데 왜 매달 간보면서 찔끔찔끔 주는거지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113520,
+          "created_at": "2026-11-28T09:29:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "금제는 좀더 쌔개 떄려도 좋을거 같은데 왜 매달 간보면서 찔끔찔끔 주는거지",
+                  "start": 35,
+                  "end": 76
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242082347",
+          "text": "섬도희 지원 좀",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7041,
+          "created_at": "2026-11-27T09:03:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "섬도희 지원 좀",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241678070",
+          "text": "관심도 있는 분야가 아니었는데 생각보다 재미있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25727,
+          "created_at": "2026-11-25T20:52:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241602006",
+          "text": "운빨겜 + 과금겜 갈수록 덱구성이 버거운데 플레이마저 까다로워진다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17532,
+          "created_at": "2026-11-25T14:17:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "운빨겜 + 과금겜 갈수록 덱구성이 버거운데 플레이마저 까다로워진다",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "운빨겜 + 과금겜 갈수록 덱구성이 버거운데 플레이마저 까다로워진다",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "운빨겜 + 과금겜 갈수록 덱구성이 버거운데 플레이마저 까다로워진다",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241591135",
+          "text": "천장이 없는 가챠게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50542,
+          "created_at": "2026-11-25T13:14:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "천장이 없는 가챠게임",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240744069",
+          "text": "채용률은 왜 알려주는 걸까?\n\n여러 복잡한 정보들이 화면에서 오가는 도중에 효용성을 잘 모르겠는 것은 카드의 '채용률'이다.\n그 카드가 현재 메타에서 정배인지 역배인지를 알려주는지는 잘 몰라도 필드에 나온 이상 다 그럴만한 이유가 있다는 생각이 든다. 하다못해 카드풀이 못 받쳐줘 있는 것 중에 대체 카드를 찾았나 보다 하기도 한다. 상대방 또는 본인이 쓴 카드가 얼마 만큼의 채용률을 지니는지는 별로 중요한 정보라고 생각들지 않는다.\n\n두번째가 등장 시 승률이다.\n\n카드의 승률이 뭐가 그렇게 대단한 정보인지 잘 모르겠다.\n\n세번째인 덱에서 카드를 평균적으로 몇 장 채용하는지는 생각보다 유용할 수 있겠다는 생각이 든다.\n\n이 게임의 가장 큰 단점이라고 한다면, 서비스한 기간이 길어 복잡한 특수 효과가 여럿있는 것을 제외하고도 내가 발휘할 효과가 나에게 좋은 것인지 또는 안 좋은 것인지를 직관적으로 안내하지 않는 것에 있다. 앞에 상술한 두 가지의 별 효용성 없어 보이는 정보들이 큼지막하게 제공되는 것을 차치하더라도. 복잡하게 굴러가는 딜사이클의 어느 시점 또는 방향성을 알아서 알아오지 않으면 안된다는 점에서 갈라파고스적인 부분이 있다.\n\n물론 카드의 픽율이라거나 승률과 같은 누적된 정보들을 유저들에게 알려주기 위해 내부에 쌓아놓고 분류하며, 만들어 띄우는 일련의 노고가 데이터 관리의 관점에서 섬세한 면이 있구나 하는 생각을 들게하지만 (1. 내부에서 이런 것도 관리 하는구나 2. 그걸 유저들에게 의미있게 전달하기 위해 노력한 부분도 있구나) 다시 돌아와서 내가 하려는 플레이의 과정에서 해당 정보를 띄우는 건 별 의미 있어 보이지 않고 내가 하려는 플레이가 나의 목표를 방해하는 행위인지 안내하지 않거나 또는 해당 알림이 불필요할 정도로 자주 출력 되어 피로감을 야기한다. (그러면, 곧바로 드는 의문은 그럼 어쩌자는 것이냐? 하는 점이다. 카드에는 분명한 효과가 있고 그 효과가 발휘될 지점마다 안내를 하는 것인데 무슨 문제가 있나 하는 점인데. 물론 그것도 맞지만. 단순명료한 것에 있어서 놓치는 지점이 많다는 점을 이야기 하고 싶은 것이다.)\n\n텍스트 위주의 특수효과 사기치기랑 벽 덱과 다름없는 돌려막기 신공으로 몬스터들이 쉼없이 생겼다 사라졌다를 반복하는 어지러운 플레이에서 오랜만에 들어온 유저가 자리붙이고 정 들이기에 게임이 너무 거칠다.\n\n하다못해 줄 글로 내용을 빽뺵이 넣어야 된다면, 중요한 부분은 볼드처리나 밑줄로 보기 쉽게 하거나, 내부에 백과사전이 더 잘되어 있으면 좋겠다는 생각이 들 뿐이다.\n\n쉬운 예시를 들어보자\n\n팬텀 나이트 디케이클로크의 효과가 발동되었을때 내가 크리보를 체인할지에 대한 알림이 뜬다고 보자. 그러면 내가 상대방이 유발한 어떤 효과에 정확히 대응해 행동하는지 바로 알 방도가 없다. 화면 왼편에 크게 띄워주는 팬텀 나이트 디케이클로크의 정보는 해당 카드가 소유한 모든 텍스트 정보일 뿐이고 가운데 알람은 그저 그 상황에서 내가 할 수 있는 모든 가능한 선택지의 일부일 뿐이며, 정작 내가 어떤 효과에 대응해 선택해야 되는지는 오른쪽 하단 부의 로그창을 뒤져가며 발생이력을 확인해 방금 수행된 효과 항목이 무엇인지 뒤져본 뒤에야 알게되는 것이다.\n카드 픽율이 큼지막하게 노출되는 뒷편에 그보다 잠시 안내되는 해당 카드의 발생 정보는 그 중요성이 굉장히 높은 정보임에도 잠시 안내되고 사라지고 만다.\n그 많은 텍스트 정보가 전달되는 중인데도 내가 한 무한포영과 우라라가 어떤 효과를 방해하고 저지할지를 알기 어려운 것이다. 그런면이 불친절하다고 느껴지는 지점이다.\n물론 내가 하는 행위에 대해서 자세하게 다루는 영역 또한 존재한다.\n어떤 카드가 1턴에서 1,2,3의 효과 중 한가지만 사용가능하다고 안내될 때에 내가 유발하려는 순번의 효과가 개별적으로 안내되는 좋은 시인성을 지닌 부분 또한 내부에 존재한다.\n그런 면에서 이 게임은 상대방을 저지하는 것 보다 내가 하는 컨셉덱은 전개하는데 더 초점이 맞춰져있지 않나 싶기도 하다. (내 멋있는 모습 봐주지 않을래? 카드 게임)\n또 다른 예를 들어 설명하자면, 친구랑 놀자고 같이 모였는데. 각자 다른 게임기를 들고와서 승부를 보자는 식으로도 느껴진다. 내가 게임보이 어드밴스를 들고와서 컬러를 자랑할 때에 친구는 엑스박스 엑스나 플스 프로를 들고와서 최신 게임을 보여주며 자랑하는 격이다.\n내가 들고 있는 게임이 만족스럽다면야 남들 자랑하는거 다 봐주면서 게임하겠지만, 그닥 친절하지 않은 안내에 내가 가지고 온 게임팩도 어렵사리 꽂아 게임하는 상황에서는 눈앞에 휙휙 스쳐가는 그 많은 화려한 정보들이 상대방 한테나 의미있지 플레이어에게는 잘 눈여겨 보이지 않는 단점이 존재해 보인다.\n차라리 선공 주고 손가락 까딱 안하는 벽덱, 원펀덱이야 차력쇼하나보다 하고 그냥 지켜보다 다음판 가면 되지만, 그렇지 않은 경우 상대편의 카드 차력쇼만 열심히 보다가 끝나는 게임이 되어서 아쉬운 부분이 있다. 내가 사용하는 효과카드는 몬스터 효과에 막혀서 양손 묶인채 벙쪄야되는건 덤이다.\n\n그에 비해서 놀라운 부분은 시리즈를 거듭하면서 소환 방식이 매우 다채로워졌는데 그걸 한 게임에 다 담아낸다는 점에서 놀랍게 생각되는 부분이 있다. 어떠한 시기별로 나눠서 서비스 할 것 같은 것들이 한 게임안에서 다 다뤄진다는 것은 놀라운 경험이다.\n듀얼 몬스터즈나 GX, 5Ds 처럼 새로운 컨셉 또는 소환방식에 따로 묶어서 서비스 할 것 같이 느껴지는 것들 말이다.\n\n대신 설명란 단어 크기가 큼지막한 것은 매우 마음에 든다.\n\n시즌 이벤트에 맞춰 듀얼패스의 성장이 후하게 설정된 부분이 있다. 플래닛 런의 최고 보상을 획득하는 12회 완주와 거의 비슷하게 듀얼패스의 무료보상의 최고 상한 레벨인 50레벨에 근접해 마무리 할 수 있다는 점을 볼 때에 아직 덱을 맞추지 못하는 초보 듀얼리스트가 게임사에서 제공하는 이벤트용 번들 덱 중 가장 기초인 블랙매지션 덱을 가지고도 충분한 수준으로 이벤트에 같이 어울리게 설계해 놨음을 짐작해 볼 수 있다. 또한 주기적으로 루키 &컴백 상호 팔로우 이벤트를 통해 특정 덱 테마를 온전히 확보할 수 있게 배려한 부분은 해당 IP에 관심있어 게임을 설치한 초보 유저들도 쉽게 녹아들 수 있는 여지로 작동한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2762,
+          "created_at": "2026-11-22T08:27:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그렇지 않은 경우 상대편의 카드 차력쇼만 열심히 보다가 끝나는 게임이 되어서 아쉬운 부분이 있다.",
+                  "start": 2356,
+                  "end": 2410
+                },
+                {
+                  "text": "내가 사용하는 효과카드는 몬스터 효과에 막혀서 양손 묶인채 벙쪄야되는건 덤이다.",
+                  "start": 2411,
+                  "end": 2455
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그에 비해서 놀라운 부분은 시리즈를 거듭하면서 소환 방식이 매우 다채로워졌는데",
+                  "start": 2457,
+                  "end": 2500
+                },
+                {
+                  "text": "어떠한 시기별로 나눠서 서비스 할 것 같은 것들이 한 게임안에서 다 다뤄진다는 것은 놀라운 경험이다.",
+                  "start": 2539,
+                  "end": 2595
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시즌 이벤트에 맞춰 듀얼패스의 성장이 후하게 설정된 부분이 있다.",
+                  "start": 2698,
+                  "end": 2734
+                },
+                {
+                  "text": "플래닛 런의 최고 보상을 획득하는 12회 완주와 거의 비슷하게 듀얼패스의 무료보상의 최고 상한 레벨인 50레벨에 근접해 마무리 할 수 있다는 점을 볼 때에 아직 덱을 맞추지 못하는 초보 듀얼리스트가 게임사에서 제공하는 이벤트용 번들 덱 중 가장 기초인 블랙매지션 덱을 가지고도 충분한 수준으로 이벤트에 같이 어울리게 설계해 놨음을 짐작해 볼 수 있다.",
+                  "start": 2735,
+                  "end": 2931
+                },
+                {
+                  "text": "또한 주기적으로 루키 &컴백 상호 팔로우 이벤트를 통해 특정 덱 테마를 온전히 확보할 수 있게 배려한 부분은 해당 IP에 관심있어 게임을 설치한 초보 유저들도 쉽게 녹아들 수 있는 여지로 작동한다.",
+                  "start": 2932,
+                  "end": 3042
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임의 가장 큰 단점이라고 한다면, 서비스한 기간이 길어 복잡한 특수 효과가 여럿있는 것을 제외하고도 내가 발휘할 효과가 나에게 좋은 것인지 또는 안 좋은 것인지를 직관적으로 안내하지 않는 것에 있다.",
+                  "start": 350,
+                  "end": 464
+                },
+                {
+                  "text": "내부에서 이런 것도 관리 하는구나 2. 그걸 유저들에게 의미있게 전달하기 위해 노력한 부분도 있구나) 다시 돌아와서 내가 하려는 플레이의 과정에서 해당 정보를 띄우는 건 별 의미 있어 보이지 않고 내가 하려는 플레이가 나의 목표를 방해하는 행위인지 안내하지 않거나 또는 해당 알림이 불필요할 정도로 자주 출력 되어 피로감을 야기한다.",
+                  "start": 703,
+                  "end": 889
+                },
+                {
+                  "text": "그런면이 불친절하다고 느껴지는 지점이다.",
+                  "start": 1727,
+                  "end": 1749
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240679877",
+          "text": "흠 뭐 재밌네요 별로 안 해봤지만",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5679,
+          "created_at": "2026-11-21T12:57:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240577131",
+          "text": "오랜만에 다시 할랬는데 진입장벽은 더 높아진듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 15809,
+          "created_at": "2026-11-20T00:37:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240495667",
+          "text": "너무 재밌다 ㄹㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1012,
+          "created_at": "2026-11-18T19:54:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240493658",
+          "text": "개 씹장애인같은 게임 시발 드롤메타로 쳐 만들거면 지명자를 금지 보내지를 말던가 이래놓고 십련들이 어트랙터는 암튼 불쾌하니깐 금지 시킬게~ ㅇㅈㄹ 선공에 온갖 락은 기본이고 패털이에 선턴킬까지 이딴거 막을 생각 ㅈ도 없고 가루주기 아까워서 sr만 존나 금지 쳐 보내는게 십련들이 존나 짜증남",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33420,
+          "created_at": "2026-11-18T19:05:21+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅇㅈㄹ 선공에 온갖 락은 기본이고 패털이에 선턴킬까지 이딴거 막을 생각 ㅈ도 없고 가루주기 아까워서 sr만 존나 금지 쳐 보내는게 십련들이 존나 짜증남",
+                  "start": 78,
+                  "end": 162
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개 씹장애인같은 게임 시발 드롤메타로 쳐 만들거면 지명자를 금지 보내지를 말던가 이래놓고 십련들이 어트랙터는 암튼 불쾌하니깐 금지 시킬게~",
+                  "start": 0,
+                  "end": 77
+                },
+                {
+                  "text": "ㅇㅈㄹ 선공에 온갖 락은 기본이고 패털이에 선턴킬까지 이딴거 막을 생각 ㅈ도 없고 가루주기 아까워서 sr만 존나 금지 쳐 보내는게 십련들이 존나 짜증남",
+                  "start": 78,
+                  "end": 162
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240410937",
+          "text": "쓰레기 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 43284,
+          "created_at": "2026-11-17T17:27:32+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240354810",
+          "text": "점점 할수록 재미가 없어지고 미래시를 봐도 그냥 할 맘이 더 없어짐(스카레드 버닝 소울 이나 사천의 용 스타브 베놈 흑마도의 커튼 보면 오버 프레임 있는 카드 주는것도 있고 안주는것도 있는데 무슨 차별임??? ) 게다가 왜 시간타임을 180초 해도 되는데 왜 300초임???",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 65517,
+          "created_at": "2026-11-16T22:45:15+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": ") 게다가 왜 시간타임을 180초 해도 되는데 왜 300초임???",
+                  "start": 117,
+                  "end": 153
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "점점 할수록 재미가 없어지고 미래시를 봐도 그냥 할 맘이 더 없어짐(스카레드 버닝 소울 이나 사천의 용 스타브 베놈 흑마도의 커튼 보면 오버 프레임",
+                  "start": 0,
+                  "end": 82
+                },
+                {
+                  "text": "있는 카드 주는것도 있고 안주는것도 있는데 무슨 차별임???",
+                  "start": 83,
+                  "end": 116
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240268015",
+          "text": "나 언제 94시간을 한거지 그렇게 많이 한적이 없는데",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5658,
+          "created_at": "2026-11-15T19:53:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239636565",
+          "text": "절대 하지마셈 병신겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19088,
+          "created_at": "2026-11-08T03:36:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

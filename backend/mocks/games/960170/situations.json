@@ -1,0 +1,2587 @@
+{
+  "app_id": 960170,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243533887",
+          "text": "현 대한민국 리듬게이머들의 교양이자 중추, 소중한 보금자리",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-12-11T14:35:57+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243500840",
+          "text": "젠레스존제로화이팅",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2026-12-11T03:48:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242319374",
+          "text": "이 겜 하나에 5만원은 말도 안됨. DLC 장사하면서 본체겜 하나 5만원은 양심 버린 거 아닌가 싶음. 정 하고 싶으면 세일기간 노려야 할 듯함.\n살 거면 꼭 DLC 껴서 사셈. 기본만으로는 리겜 오래전부터 옛날 때부터 했던 사람들이 환장할만한 곡들만 있는 것 같음.\n곡 엄청나다? 채보 미쳤다? 내가 모르는 곡인데 뭔 상관임.\n심지어 DLC 사지도 않았는데 본체가 91GB다? ㅋㅋㅋㅋㅋ 뭔 이런 겜이 다 있나 싶음.\n돈 버렸음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-11-28T13:48:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "기본만으로는 리겜 오래전부터 옛날 때부터 했던 사람들이 환장할만한 곡들만 있는 것 같음.",
+                  "start": 100,
+                  "end": 149
+                },
+                {
+                  "text": "내가 모르는 곡인데 뭔 상관임.",
+                  "start": 166,
+                  "end": 183
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "심지어 DLC 사지도 않았는데 본체가 91GB다?",
+                  "start": 184,
+                  "end": 211
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 겜 하나에 5만원은 말도 안됨.",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "DLC 장사하면서 본체겜 하나 5만원은 양심 버린 거 아닌가 싶음.",
+                  "start": 20,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240500117",
+          "text": "진작 해봤어야햇는데 ;;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 114,
+          "created_at": "2026-11-18T21:36:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240496485",
+          "text": "Psp부터 디맥 시리즈를 했습니다. 4와 6버튼으로만 오랫동안 했으니 코어 플레이어라곤 할 수 없지만요. \n라이트하게 즐긴 90년대생들에게 디맥을 지금 다시 하는 이유는 추억을 되짚어보는 느낌이랄까요. 못하게 되던 곡을 어느순간 넘어가면서 순간 내가 리듬 게임에 소질이 있을지도 모른단 착각도 하며 리듬천국이나 태고의 달인 등등을 시도해본적도 있지요. 저와 같은 사람들이 많을지도 모른단 생각을 하면 한국인 게이머에게는 리듬 게임의 통로를 열어준 게임이기도 하겠습니다. \n\n한가지 아쉬운점은 과거의 노트 구성을 만나지 못한다는 점입니다.  그것은 발전이란 이유겠습니다만 예전에 하나하나 소화해나갔던, 익숙하게 움직이던 내 손의 기억이 지금보는것과는 다르다는 점은 어딘가 아쉽습니다. \n\n나중에는 스위치2 버전도 내어주면 좋겠어요. 들고 다니면서 했던 감각이 그립더군요.  새로운 곡들은 dl로 발매 하더라도 오래전 있던 곡들을 레거시 에디션의 형태로라도 전부 수록되면 더 좋겠고 말이죠.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-11-18T20:14:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한가지 아쉬운점은 과거의 노트 구성을 만나지 못한다는 점입니다.",
+                  "start": 265,
+                  "end": 300
+                },
+                {
+                  "text": "그것은 발전이란 이유겠습니다만 예전에 하나하나 소화해나갔던, 익숙하게 움직이던 내 손의 기억이 지금보는것과는 다르다는 점은 어딘가 아쉽습니다.",
+                  "start": 302,
+                  "end": 381
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237832045",
+          "text": "감히 4키 리듬게임을 4키로 하려고 해?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-10-16T16:00:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237011583",
+          "text": "PSP UMD 시절 때 하던 게임을 잘 살렸네요. 라떼는 왜 DLC가 없었는지 알려주는 게임입니다. ㅠㅠ (게임 소프트 하나 갖고 최소 6개월은 하던 시절.) UI도 많아 바뀌었고, 일본 오락실로 수출나가도 괜찮은 것 같은데 ㅎㅎ 짧은 제 생각일지도.\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-10-06T09:18:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "UI도 많아 바뀌었고, 일본 오락실로 수출나가도 괜찮은 것 같은데 ㅎㅎ",
+                  "start": 89,
+                  "end": 128
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "라떼는 왜 DLC가 없었는지 알려주는 게임입니다. ㅠㅠ",
+                  "start": 28,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235752070",
+          "text": "내 손가락이 말을 안들어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-09-21T19:03:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231509867",
+          "text": "리겜 중에선 최고라 생각하지만.. 용량이 너무 많아서 부담돼요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-07-28T21:23:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "용량이 너무 많아서 부담돼요.",
+                  "start": 19,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230174703",
+          "text": "재밌다 근데 용량 너무 많이차지함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-07-11T11:05:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌다 근데 용량 너무 많이차지함",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229612307",
+          "text": "손가락이 따로 놀아요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-07-05T03:25:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229136559",
+          "text": "리듬게임을 더 메이저하게 즐기고싶다면, 할인할 때 사기 좋은 게임. 80% 할인하면 1만원이니 그때 사면 더 개이덕",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-06-29T18:14:08+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "리듬게임을 더 메이저하게 즐기고싶다면, 할인할 때 사기 좋은 게임.",
+                  "start": 0,
+                  "end": 37
+                },
+                {
+                  "text": "80% 할인하면 1만원이니 그때 사면 더 개이덕",
+                  "start": 38,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229115064",
+          "text": "리듬게임? 리듬스타는 내가 좀 했지 라고 생각하며 호기롭게 구매하고 40분 하고 접음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-06-29T10:48:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228651321",
+          "text": "좋네요 ^^\n용량조금 크긴 한데 다 좋아용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-06-24T01:07:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좋네요 ^^\n용량조금 크긴 한데 다 좋아용",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228303211",
+          "text": "초딩때 했었던 탭소닉이 생각나서 한번 구매해봤는데  노래도 생각 의외로 좋은것도 있고\n재미로 시작했는데 하다보니까 동체시력 키우는 느낌이라 10분만 해도 눈이 너무 침침하다. \n\n솔직리뷰: 리듬게임 잘 못하면 구매 ㄴㄴ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2026-06-19T12:42:36+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "솔직리뷰: 리듬게임 잘 못하면 구매 ㄴㄴ",
+                  "start": 100,
+                  "end": 122
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "초딩때 했었던 탭소닉이 생각나서 한번 구매해봤는데  노래도 생각 의외로 좋은것도 있고",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226378594",
+          "text": "게임은 너무 재밌어요 근데 저장공간을 너무 많이 먹는 거 같아요 ㅠㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2026-05-25T19:59:16+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 저장공간을 너무 많이 먹는 거 같아요 ㅠㅠㅠ",
+                  "start": 12,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225349933",
+          "text": "제일 쉬운단계 염라 109개틀렸음 \r\n 저 리겜에 재능이 없죠? 그런거죠? \r\n사실 알아용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-05-13T01:35:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224950057",
+          "text": "한시간 남짓 쉬운 모드로 해봤지만, 그럼에도 유입하기 좋은 리겜이라 생각이 들어요. 근데 DLC가 쌓인 갯수가 너무 무시무시하네요;;; DLC들은 천천히 구매해봐야겠고.. \n지난 시즌 같은건 그냥 패스되는건가보네요?\n겜 콜라보도 많이 하고있던데 명조나 니케도 한번 해주셨으면 좋겠어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-05-07T18:37:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 DLC가 쌓인 갯수가 너무 무시무시하네요;;;",
+                  "start": 47,
+                  "end": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224826502",
+          "text": "재밌네요. DEEMO랑 더 콜라보해서 Deemo 곡 많이 나오면 좋겠습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2026-05-05T22:41:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224818641",
+          "text": "저능아 배려 2버튼도 만들어주세요...제발......급함.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-05-05T19:55:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222594188",
+          "text": "더럽게 비싼데 재미없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-04-06T01:13:06+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "더럽게 비싼데 재미없음",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221424726",
+          "text": "전체적으로.. 짜쳐요..\n기어, 노트, 이펙트 디자인 별로예요..\n남성향 선정적인 로리 컨셉 일러스트 별로예요..\n콜라보 선곡이나 디자인들이 주 타겟층 따라갈 수밖에 없다고 이해하고 그냥 디맥에 대한 추억이 있으니 샀는데요..\n곡 선택 화면이나 클리어 이후 로딩창 등에 나오는 SD볼빵빵 캐릭터 이모티콘들이 너무 보기 싫어요..  온오프 기능이 있으면 좋겠어요\n환불하려다가 꾹 참고 씁니다..\n국밥집와서 국밥 맛없다고 하는게 아니라 반찬이랑 인테리어 때문에 재방문이 꺼려지는 느낌이라고 보면 될듯 합니다... 너무........짜쳐요.......\n사실 출시 때 부터 디맥 자체에 설렜지만 메인으로 내세우는 애니메이션 때문에 그동안 구매를 꺼리고 있었습니다... 취향차이 맞습니다..\n구매해보니까 알았지만 내부가 이렇게 노골적으로 ㄷㅅ스러울 줄 몰랐죠...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2026-03-23T05:00:10+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "기어, 노트, 이펙트 디자인 별로예요..",
+                  "start": 14,
+                  "end": 36
+                },
+                {
+                  "text": "남성향 선정적인 로리 컨셉 일러스트 별로예요..",
+                  "start": 37,
+                  "end": 63
+                },
+                {
+                  "text": "곡 선택 화면이나 클리어 이후 로딩창 등에 나오는 SD볼빵빵 캐릭터 이모티콘들이 너무 보기 싫어요..",
+                  "start": 127,
+                  "end": 183
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218526510",
+          "text": "커플끼리 하면 항상 난 등신같이 뚱땅거리는데 남자친구는 잘하더라.. 좀 져주지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2026-02-17T18:54:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218220703",
+          "text": "리듬겜 입문했고 광탈했습니다. 하지만 재미있었다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-02-13T23:39:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218144068",
+          "text": "나만못해리듬게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-02-12T21:42:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216337962",
+          "text": "dlc를 안사서 씹덕 노래를 플레이 못함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-01-20T01:14:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "dlc를 안사서 씹덕 노래를 플레이 못함.",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216139573",
+          "text": "할인할때 사라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-01-17T15:23:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "할인할때 사라",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215559917",
+          "text": "이 게임의 팬덤은 지들 노래 대주는 작곡가를 사이버불링 하며 개발사는 이를 보호해주지 않습니다.\n또한 공식 디스코드는 사이버불링이 일상이기에 일반인분들은 접근하지 마시길 바랍니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-01-09T22:20:04+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임의 팬덤은 지들 노래 대주는 작곡가를 사이버불링 하며 개발사는 이를 보호해주지 않습니다.",
+                  "start": 0,
+                  "end": 53
+                },
+                {
+                  "text": "또한 공식 디스코드는 사이버불링이 일상이기에 일반인분들은 접근하지 마시길 바랍니다.",
+                  "start": 54,
+                  "end": 100
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 게임의 팬덤은 지들 노래 대주는 작곡가를 사이버불링 하며 개발사는 이를 보호해주지 않습니다.",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215038997",
+          "text": "생각보다 잘만들어진 웰메이드 작품.\n하지만 너무 비싼 DLC 팔이와 루즈한 게임 진행 방식으로 포기",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-01-04T02:29:53+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 너무 비싼 DLC 팔이와 루즈한 게임 진행 방식으로 포기",
+                  "start": 20,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 너무 비싼 DLC 팔이와 루즈한 게임 진행 방식으로 포기",
+                  "start": 20,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213838054",
+          "text": "진짜 추억에 오락실에서 즐겻던 디맥 또는 피시방에서 즐겻던 추억의 겜 \n확실히 추억 보정이 있어서 재밋게 느껴진다\n할인을 해서 싸게 구매해서 즐기고 있다\n보정이 좋은듯함 \n왠만해선 깰만함 어떤 난이도건 ㄹㅇ\n잼슴",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2025-12-22T01:25:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "왠만해선 깰만함",
+                  "start": 96,
+                  "end": 104
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": 77100,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238545168",
+          "text": "재미슴니다 저의 인생게임이에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86306,
+          "created_at": "2026-10-25T23:38:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238215683",
+          "text": "스팀이 디맥 실행기가 되어버렸따!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112591,
+          "created_at": "2026-10-21T12:56:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230622114",
+          "text": "망이쿠션 쪼아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91995,
+          "created_at": "2026-07-17T02:47:49+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228847891",
+          "text": "우주갓겜 디제이맥스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 137229,
+          "created_at": "2026-06-26T14:59:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228611875",
+          "text": "너 없으면 게임 망해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93511,
+          "created_at": "2026-06-23T11:03:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227631873",
+          "text": "게임을 실행했는데 \"해당 계정은 부정 행위가 감지되어 접속이 제한되었습니다.\"라고 뜨면서 더 이상 진행이 안됩니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 158205,
+          "created_at": "2026-06-10T20:00:24+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임을 실행했는데 \"해당 계정은 부정 행위가 감지되어 접속이 제한되었습니다.\"라고 뜨면서 더 이상 진행이 안됩니다.",
+                  "start": 0,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227185891",
+          "text": "츄니즘콜라보2기원1일차",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83084,
+          "created_at": "2026-06-05T05:33:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225264570",
+          "text": "좋은 게임 위대한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 121919,
+          "created_at": "2026-05-11T19:37:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224936819",
+          "text": "평생 함께야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 303587,
+          "created_at": "2026-05-07T12:21:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219258061",
+          "text": "조금밖에 플레이해보진 않았지만 그럭저럭 재미있네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 158956,
+          "created_at": "2026-02-26T19:12:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218534360",
+          "text": "얼마 안해봤는데 어렵네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131565,
+          "created_at": "2026-02-17T21:52:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "얼마 안해봤는데 어렵네요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216443073",
+          "text": "깔짝 해봤는데 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119999,
+          "created_at": "2026-01-21T10:00:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215109840",
+          "text": "잠깐 해봤는데 할만하네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95544,
+          "created_at": "2026-01-04T19:35:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214311303",
+          "text": "제시작 버그 제보가 여러번 올라온거같은데 빠른 조취 못한거에 매우 실망입니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 107688,
+          "created_at": "2025-12-27T15:02:51+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제시작 버그 제보가 여러번 올라온거같은데 빠른 조취 못한거에 매우 실망입니다.",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213697425",
+          "text": "현재 꾸준히 플레이하고있는 유일한 리듬게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 90489,
+          "created_at": "2025-12-20T13:54:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201459426",
+          "text": "곡 선택도 편하고 기본 패턴부터 차근차근 적응할 수 있게 되어 있음\n\n난이도가 올라가면 확실히 어렵긴 하지만\n억지스럽다는 느낌보다는 연습하면 늘 수 있는 구조임\n\nDLC가 많아서 부담은 되지만\n굳이 다 살 필요는 없고 천천히 골라서 즐겨도 충분함\n리듬게임 처음이거나 복귀한 유저에게도 무난하게 추천할 수 있는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 120987,
+          "created_at": "2025-08-05T05:47:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "곡 선택도 편하고 기본 패턴부터 차근차근 적응할 수 있게 되어 있음",
+                  "start": 0,
+                  "end": 37
+                },
+                {
+                  "text": "억지스럽다는 느낌보다는 연습하면 늘 수 있는 구조임",
+                  "start": 61,
+                  "end": 89
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "곡 선택도 편하고 기본 패턴부터 차근차근 적응할 수 있게 되어 있음",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "DLC가 많아서 부담은 되지만",
+                  "start": 91,
+                  "end": 107
+                },
+                {
+                  "text": "굳이 다 살 필요는 없고 천천히 골라서 즐겨도 충분함",
+                  "start": 108,
+                  "end": 137
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197631358",
+          "text": "디맥이 한 건 했구나 ㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 284184,
+          "created_at": "2025-06-20T01:39:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197231234",
+          "text": "해킹범씨발련아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109436,
+          "created_at": "2025-06-15T01:57:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해킹범씨발련아",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197121367",
+          "text": "게임 접은지는 오래 되었지만, 그래도 리듬게임 재밌게 했던 사람으로써 디제이멕스에서 정말 아쉬운점은, 페미논란에 있어서 과거를 완전히 청산시키지 못하고 나서 나아가기로 했다면 현재 진행형으로 논란을 없애려고 하는 노력이라도 보여야 하는데, 이놈의 게임은 그런 생각이 전혀 있는거 같지도 않고, 앞으로도 페미 논란에서 벗어나고 싶지도 않아 보임. \n\n이쯤되면 유저를 개 좃으로 보는건지, 페미 논란 없는 작곡가들한테 미안하지도 않나?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 128256,
+          "created_at": "2025-06-13T19:58:50+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "페미논란에 있어서 과거를 완전히 청산시키지 못하고 나서 나아가기로 했다면 현재 진행형으로 논란을 없애려고 하는 노력이라도 보여야 하는데,",
+                  "start": 57,
+                  "end": 133
+                },
+                {
+                  "text": "이놈의 게임은 그런 생각이 전혀 있는거 같지도 않고, 앞으로도 페미 논란에서 벗어나고 싶지도 않아 보임.",
+                  "start": 134,
+                  "end": 192
+                },
+                {
+                  "text": "이쯤되면 유저를 개 좃으로 보는건지, 페미 논란 없는 작곡가들한테 미안하지도 않나?",
+                  "start": 195,
+                  "end": 241
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197106802",
+          "text": "디맥은 신이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77142,
+          "created_at": "2025-06-13T14:55:27+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197106209",
+          "text": "리버티 3 기대합니다!.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82512,
+          "created_at": "2025-06-13T14:41:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197099316",
+          "text": "제발 생각을 하고 곡을 가져와주세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 101953,
+          "created_at": "2025-06-13T12:12:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제발 생각을 하고 곡을 가져와주세요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197095401",
+          "text": "2018년도에 전반적인 게임사들의 사상검증 시기땐 불안했지만 그러려니 했다.. 어차피 과거에 작곡한 곡들 위주였던 데다가 신곡이어도 외주였으니까\n\n2020년도에 키보드 사태때도 그러려니 했다.. 어차피 안사면 그만인데다가 품질검사에 그냥 미숙한 회사문제일 뿐이었으니까..\n\n2023년에 또 사상검증으로 불탔을 당시에도 그러려니 했다.. 대처를 잘 했으니까..\n\n근데 2025년 지금 시점은 상황이 다르다고 생각한다.\n\n지금은 사상을 떠나서 게임사 자체의 유저소통을 거의 안하고 여론조사가 똑바로 진행되지 않는 게임사의 행태 자체의 문제로 넘어가게 됐으니까.\n\n조금이라도 소통할 여지가 있고 더 나아가 게임의 이름(리스펙트)에 먹칠을 할 거 아니라면 오늘(금요일) 안에 빨리 사태수습을 잘 해주시기 바랍니다.\n\n2017년도 플스버전 리스펙트 출시 때부터 지금까지 여러 난관이 있었어도 흔들리지 않고 쭉 해왔었는데\n\n현 작곡가 유입 흐름과 업데이트 행보, 그리고 소통단절 문제에 이젠 질릴 때도 됐나봅니다..\n\n심지어 매일 야근해가면서도 꾸준히 해와서 1600시간이 넘어가는데도 말이죠..\n\n제발 유저들 말 잘 들어주시고 전 당분간은 이 게임을 떠나겠습니다. 수고하십쇼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96828,
+          "created_at": "2025-06-13T10:51:15+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "지금은 사상을 떠나서 게임사 자체의 유저소통을 거의 안하고 여론조사가 똑바로 진행되지 않는 게임사의 행태 자체의 문제로 넘어가게 됐으니까.",
+                  "start": 234,
+                  "end": 311
+                },
+                {
+                  "text": "현 작곡가 유입 흐름과 업데이트 행보, 그리고 소통단절 문제에 이젠 질릴 때도 됐나봅니다..",
+                  "start": 455,
+                  "end": 506
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197085143",
+          "text": "잘 좀 합시다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86476,
+          "created_at": "2025-06-13T07:23:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197067186",
+          "text": "DJMAX RESPECT V는 DJMAX 시리즈의 모든 작품을 기리는 작품으로, 크고 작은 사건 사고가 종종 일어나지만 그럼에도 잘 만들었음이 확실한 그런 게임입니다.\n해당 게임 시리즈는 매 작품(현재는 오리지널 DLC)마다 일정량만큼 대중성을 고려한 악곡들이 수록되고 있으며,\n리듬 게임 중에서도 다양한 장르를 커버하는 게임이라고 할 수 있습니다.\n(물론 '딱 듣자마자 리듬 게임에 들어가면 되겠다 싶은 악곡'들 역시 수록되고 있습니다.)\n\n게임 운영에 관련된 큰 사건 사고가 일어나면 한시적으로 평가 내용과 엄지손가락의 방향이 바뀔 수도 있습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 249144,
+          "created_at": "2025-06-13T02:50:58+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "해당 게임 시리즈는 매 작품(현재는 오리지널 DLC)마다 일정량만큼 대중성을 고려한 악곡들이 수록되고 있으며,",
+                  "start": 94,
+                  "end": 155
+                },
+                {
+                  "text": "리듬 게임 중에서도 다양한 장르를 커버하는 게임이라고 할 수 있습니다.",
+                  "start": 156,
+                  "end": 195
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197058421",
+          "text": "수정: 2025 06 13 오후 3시경, 디제이맥스 팀의 공식 입장문이 나왔습니다. 전문에서 중요한 부분만 발췌하겠습니다.\n\"먼저, 6월 19일 출시 예정인 V LIBERTY 3 팩 수록곡 중 KIDDING 곡을 선정함에 있어 최근의 상황을 면밀히 파악하지 못한 것에 대해 유저 여러분께 진심으로 사과드립니다. ...[중략] 아울러, 이후의 정규 DLC 곡들은 라이선스 곡을 제외한, 오리지널 곡들로만 편성하기로 결정하였습니다.  ...\"\n\n수정.2 : 2025 06 16 월요일 오후 2시경, 왁제이맥스가 법의 철퇴를 맞고 과징금을 내게 되었습니다. 이 외에도, 그동안 있었던 논란들(아트디렉터 남성혐오 발언 논란, 레나 엔터 보컬 버튜버 논란(+페미 논란)의 논란이 있었습니다만, 엔터에 관해서는 해명이 되었고, 실언에 대해서는 발언자의 사과문이 나온 상태입니다. \n\n개인적으로는 남성혐오 발언에 대해 사과문 선에서 끝나서는 안된다고 생각합니다만, 나머지 사태의 대처와 더불어 2차창작이면서 동시에 원작을 하나도 존중하지 않았던 WJMAX에 대한 철퇴를 내리는 것에 동의한 네오위즈에 감사한 마음을 담아 평가를\n\n'긍정'으로 바꾸겠습니다.\n\n다만, 사람의 마음은 한 번 잃으면 다시 얻기 매우 힘들다는 것을 알아주시길 바랍니다.\n\n아래는 06월 13일 첫 공지가 뜨기 이전의 상황입니다. 참고해주시길 바랍니다.\n----------------------------------------------------------------------------------------------------------------\n\n저는 디맥을 시즌 7인가 9부터 시작했습니다. 그 때부터 클리어패스도 꾸준히 샀구요, 곡 dlc는 하나도 빠짐없이 다 있습니다.\n\n저는 남들이 투온팩을 욕했을 때도 마음에 안드는 부분이 많긴 했지만 그래도 구곡들을 대체적으로 무난하게 즐겼습니다.\n\n팔콤팩이 미묘하다는 평가를 받았을 때에도 저는 취향에 맞아서 재밌게 즐겼습니다.\n\n메이플팩이 리믹스 관련해서 말이 나왔을 때도 저는 그럭저럭 즐겼습니다.\n\n철권팩도 마찬가지로, 내키진 않았지만 적당히 즐겼습니다.\n\n리버티1이 나왔을 때 패턴의 질에 대한 논란이 크게 일었을 때도, 익텐4 다인이 논란이 됐을 때도, 비판을 했을 지언정 저는 꾹 참았습니다.\n\nDPC(디맥 패턴 디자인 대회)가 작년에 논란에 휩쌓였을 때에도 저는 게임을 즐겼습니다.\n\n이번 DLC, 리버티 3도 전처럼 상당한 기대를 품고 방송을 시청했습니다. 다 좋았는데요,\n\n이세계아이돌 그룹의 특정 곡이 온다고 하더군요. 그런데 살펴보니 그 쪽의 수장이신 분이 디맥에 대한 험담을 했다는 내용이 사실이었습니다.\n\n디제이맥스 팀에게 묻겠습니다. 생각이 있는겁니까? 자기 게임을 그냥 몰개성하고 재미 없다고, 딱히 논리적인 근거를 들어서 까지도 않은 사람이 지휘하는 곳과 콜라보 하는 것이 맞습니까? 이게 진정 팬들을 위한 길이고, 팬을 \"RESPECT\" 하는 길이라고 생각하십니까? 제가 참다 참다가 리뷰를 남깁니다.\n\n디제이맥스 팀은 콜라보 하는 상대에 대한 기초적인 조사조차 하지 않은 겁니까? 막말로 상대가 어떠한 평가를 내렸는지는 스팀 프로필 검색에서 이름만 찾아서 봐도 알 수 있습니다. 제가 찾는 데에도 10분이 걸리지 않았습니다. 대체 뭘 한 거죠? 우왁굳과 이세돌은 유명하니 아무 문제가 없을 것이라는 안일한 생각으로 그냥 골라서 준비만 하신 건가요? 디맥 팀 여러분들이 바쁘다는 것은 압니다. 하지만 이건 그런 것으로는 도저히 실드가 불가능할 정도의 큰 문제입니다.\n\n그리고 현재, 공식 방송이 9시인지 10시쯤인지 지나고 약 2~3시간이 지나 시간은 자정을 넘겼습니다만, 아직도 아무런 입장도, 사과문도, 해명도 없습니다. 의견을 모으고 있으신가요? 민심이 뒤집어진 것은 물론 올드 유저들, 심지어 해외 유저들까지 한국 유저들에 대해 \"Feel sorry\"라는 표현을 하고 있습니다. 안타깝다는 겁니다. 투온 들크 때 이 정도 반응은 아니었던 걸로 저는 기억합니다. 지금 의견을 모아야 할 정도로 민심이 애매한가요? 아니면 이렇게 기초적인 대응조차 늦어져야 할 정도로 눈치가 없는 것인가요?\n\n솔직히 지칩니다. 분명 개발진은 유저들에게 지속적으로 더 나은 소통을 하겠다고 했습니다. 유저들 의견을 귀 기울여 듣겠다고 했습니다. 물론, 완전 무시한 것은 아닙니다. 그렇지만, 솔직히 말해서 지금 래더 시즌 전체 기간동안 익스텐디드 믹스가 계속 래더 매치에 나타나는 현상이라던가, 사인코드로 인한 크래시 등 버그에 대한 대처가 느린 것도 그렇고, 이에 대해 진행상황은 일언반구도 없었으며(이번 6/12일 방송에서야 상황을 공유했음), 작년 DPC에 대한 논란도 해명이 충분치 않았습니다. 그리고 디맥은 작년과 올해의 사태 이전에도 이러한 일을 여러 번 겪은 바가 있습니다.  디제이맥스 개발팀 여러분, 디제이맥스 리스펙트 V는 이제 햇수로는 5년차입니다. 처음엔 콘솔로 출시했으니, 콘솔 기간을 포함하면 무려 8년에 달하는 장수 게임입니다. 8년을 운영하면서 아직도 이러한 운영을 한다는 것은 이해가 가지 않을 뿐더러 오히려 기존 팬층에 대한 배신이라고 생각이 드네요.\n\n모든 게임이 완벽하지 않고 니즈도 완벽히 충족시키는 건 불가능 하다고 여겨 저는 항상 유보적인 입장을 취했습니다만, 이번에는 저도 부정적 평가에 동참을 해야겠다는 생각이 들어서 장문의 글을 남깁니다. 디제이맥스 팀은 정신 차리시길 바랍니다. 이번 사태에 대해 해명과 사과문, 이에 따른 적절한 대처가 동반되지 않는다면 추후 DLC를 '전부' 구매하지 않도록 하겠습니다.\n\n마지막으로 다시 한 번 묻고 싶습니다. 디제이맥스 팀은 유저들을 리스펙트 하기 위해 이 게임을 운영하고 있는 것이 맞습니까? 이 게임의 RESPECT라는 단어는 허울뿐인 것입니까? 유저를 존중, 리스펙트 한다면서 도대체 어떻게 이러한 결정을 내릴 수 있는 거죠? 디제이맥스 리스펙트 V가 상업적으로 큰 성공을 거뒀으니, 이제는 그 이름표를 돈을 벌기 위한 수단으로서 사용하는 것입니까? 그런 것은 아닐 것이라고 전 믿습니다. 아니, 믿고 싶습니다. 디제이맥스 리스펙트 V는 제게는 PC에서 제대로 된 리듬 게임을 접하게 해주고, 세대를 넘나들며 디제이맥스의 다양한 구/신곡들에 대해 서로 이야기 하면서 좋은 곡과 좋은 기분을 얻을 수 있었던 자리와 더불어 이를 통해 영감과 행복을 느낄 수 있게 해준 고마운 게임이었습니다. 그렇기에 더욱 리스펙트 시리즈가 이끌어온 지금까지의 서사들(글로리데이 부터 이어지는 스토리)이 마음에 들었고, 이제는 제가 자주 하는 게임이라고 당당히 말 할 수 있는 게임이 되었습니다.\n\n그렇기에, 더욱 디제이맥스를 폄하하고 이 게임이 지닌 가치를 폄하하는 사람과 협업을 했다는 것이 저는 너무나 착잡하고 화가 납니다. 그리고 슬픕니다. 디제이맥스가 이것 밖에 안되는 게임입니까? 디제이맥스가 돈을 위해 팬심도 갖다 팔아야 할 정도로 궁한 상황이었습니까? 너무 충격적이다 못해 슬픔과 분노가 동시에 느껴지는 것은 정말 오랜만인 것 같습니다. 그 만큼 제가 이 게임을 좋아했다는 소리겠죠. 이 리뷰도 계속 쓸 거리가 생각나서 보고 고치고 하고 있는데, 볼 떄마다 가슴이 미어터집니다. 제가 지인에게 디제이맥스 리스펙트 V를 추천하여 해를 넘어서 지금까지 계속 같이 하고 있는데, 작금의 사태를 경험하니 후회가 밀려옵니다. \n'게임을 플레이 하는 유저들을 존중해주지도 않는 게임이면서, 리스펙트라는 타이틅을 달고 있다'는 생각에... 이걸 내가 추천했다니, 하는 생각이 듭니다.\n\n이런 글을 내가 좋아하는 게임에 적어야 하는 것이 너무나 마음이 아픕니다. 이 외에도 할 말이 더 있지만, 이미 충분히 너무나 긴 글일 뿐더러 이걸 쓰는 저도 힘들기 때문에라도, 더 수정하지 않고 이걸로 마무리 하겠습니다. 긴 글 읽어주신 분들 감사합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 130234,
+          "created_at": "2025-06-13T00:57:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그렇기에 더욱 리스펙트 시리즈가 이끌어온 지금까지의 서사들(글로리데이 부터 이어지는 스토리)이 마음에 들었고,",
+                  "start": 3143,
+                  "end": 3204
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좋은 곡과 좋은 기분을 얻을 수 있었던 자리와 더불어 이를 통해 영감과 행복을 느낄 수 있게 해준 고마운 게임이었습니다.",
+                  "start": 3075,
+                  "end": 3142
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "나머지 사태의 대처와 더불어 2차창작이면서 동시에 원작을 하나도 존중하지 않았던 WJMAX에 대한 철퇴를 내리는 것에 동의한 네오위즈에 감사한 마음을 담아 평가를",
+                  "start": 477,
+                  "end": 567
+                },
+                {
+                  "text": "'긍정'으로 바꾸겠습니다.",
+                  "start": 569,
+                  "end": 583
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197053344",
+          "text": "8버튼이 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117904,
+          "created_at": "2025-06-12T23:58:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "8버튼이 재밌어요",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197041539",
+          "text": "노노 디맥 하는사람한테 뭐하려고 빌빌기면서까지 메인 dlc에 곡 넣어줌?\n펜타비전냄새 몇년만에 맡아보는지 모르겠네 ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83370,
+          "created_at": "2025-06-12T21:17:36+09:00",
+          "helpful_votes": 148,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노노 디맥 하는사람한테 뭐하려고 빌빌기면서까지 메인 dlc에 곡 넣어줌?",
+                  "start": 0,
+                  "end": 40
+                },
+                {
+                  "text": "펜타비전냄새 몇년만에 맡아보는지 모르겠네 ㅋㅋ",
+                  "start": 41,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192473716",
+          "text": "압도적 중독성",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 136433,
+          "created_at": "2025-04-11T12:02:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185014993",
+          "text": "슬럼프는 있을지언정 \n재미가 없던적은 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86220,
+          "created_at": "2025-01-07T21:34:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 6,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "price",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "222594188",
+          "text": "더럽게 비싼데 재미없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-04-06T01:13:06+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "더럽게 비싼데 재미없음",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215038997",
+          "text": "생각보다 잘만들어진 웰메이드 작품.\n하지만 너무 비싼 DLC 팔이와 루즈한 게임 진행 방식으로 포기",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-01-04T02:29:53+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 너무 비싼 DLC 팔이와 루즈한 게임 진행 방식으로 포기",
+                  "start": 20,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 너무 비싼 DLC 팔이와 루즈한 게임 진행 방식으로 포기",
+                  "start": 20,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207452209",
+          "text": "게임 할인할때 사는걸 추천, dlc 없으면 컨텐츠 부족함\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2025-10-24T19:33:18+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 할인할때 사는걸 추천, dlc 없으면 컨텐츠 부족함",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "게임 할인할때 사는걸 추천, dlc 없으면 컨텐츠 부족함",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205757572",
+          "text": "재밋긴한데 ㅈ1ㄴ 비싸요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-10-03T18:34:57+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밋긴한데 ㅈ1ㄴ 비싸요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198980184",
+          "text": "게임 자체는 좋았으나 수록곡이 너무 별로네요;; DLC에만 좋은 곡이 너무 많아요 가격 부담됩니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2025-07-05T11:36:49+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 자체는 좋았으나 수록곡이 너무 별로네요;;",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC에만 좋은 곡이 너무 많아요",
+                  "start": 27,
+                  "end": 45
+                },
+                {
+                  "text": "가격 부담됩니다.",
+                  "start": 46,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198810772",
+          "text": "캐릭터가 이뻐서 샀지만 너무 어려워서 환불",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2025-07-03T17:18:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캐릭터가 이뻐서 샀지만 너무 어려워서 환불",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터가 이뻐서 샀지만 너무 어려워서 환불",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197076934",
+          "text": "사상최악의 굴유입. 그게 바로 나임\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 329,
+          "created_at": "2025-06-13T05:08:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183384937",
+          "text": "씹고인물게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2024-12-22T23:08:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "씹고인물게임",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "179831365",
+          "text": "좀더 유명한 JPOP도 많이 넣어주면 좋게따",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2024-11-26T14:42:49+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176749090",
+          "text": "사실 내 노트북이 구린거긴 한데 렉걸려서 환불함 ㅋㅋ 게임은 재밌는데...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2024-10-10T19:58:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사실 내 노트북이 구린거긴 한데 렉걸려서 환불함 ㅋㅋ",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169821315",
+          "text": "그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라그랄가레로그랄라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 614,
+          "created_at": "2024-07-14T13:21:16+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "165398428",
+          "text": "할인할때만 사자\n\n할인할때 샀습니다\n\n 정상화는 역시 네오위즈 앞으로 논란만 생기지 않으면 좋겠네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1048,
+          "created_at": "2024-05-15T18:42:53+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "정상화는 역시 네오위즈 앞으로 논란만 생기지 않으면 좋겠네요",
+                  "start": 22,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "할인할때만 사자\n\n할인할때 샀습니다",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154988325",
+          "text": "리듬겜 좋아하는편인데 수록곡들이 맘에 안들어서 환불때림 dlc도 사서 해봤는데 수록곡이 내 취향이 아닌듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2024-01-02T01:44:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "리듬겜 좋아하는편인데 수록곡들이 맘에 안들어서 환불때림 dlc도 사서 해봤는데 수록곡이 내 취향이 아닌듯",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146540009",
+          "text": "재밌읍니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 185,
+          "created_at": "2023-09-19T00:51:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "146046872",
+          "text": "과할 정도로 많은 DLC",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2023-09-10T20:08:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "과할 정도로 많은 DLC",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141281591",
+          "text": "어제 까지만해도 잘있었는데 갑자기 게임이 환불 됐는데 돈은 안들어오고 이게 뭔일인지 모르겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2023-07-04T19:29:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "139504602",
+          "text": "음 그저그럼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2023-06-04T06:56:21+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "134928049",
+          "text": "씹덕게임 무슨노래인지 하나도 모르겟음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2023-03-19T09:31:42+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "씹덕게임 무슨노래인지 하나도 모르겟음",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "134901647",
+          "text": "재밋는데 넘무어려워ㅗㅇ용ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 251,
+          "created_at": "2023-03-19T01:59:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밋는데 넘무어려워ㅗㅇ용ㅠㅠ",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120979692",
+          "text": "아, 나는 리듬게임을 못하는구나",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2022-08-21T15:04:42+09:00",
+          "helpful_votes": 43,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "114858140",
+          "text": "십 환불 괜히 했나 -얼- 빼고 할 리듬겜이 없어",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2022-05-03T08:32:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "113944313",
+          "text": "빨리 90%할인 해주세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2022-04-16T20:07:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "빨리 90%할인 해주세요.",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "106743542",
+          "text": "시작어떻게해요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126,
+          "created_at": "2021-12-28T23:03:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "101960244",
+          "text": "아니 샀잖아 내돈 내놔 샀는데 왜 다시사라 하냐;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 135,
+          "created_at": "2021-10-31T21:59:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 샀잖아 내돈 내놔 샀는데 왜 다시사라 하냐;;",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "101924164",
+          "text": "최고의 리듬게임입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2021-10-31T09:16:29+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "101707731",
+          "text": "앞으로도 이렇게만",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41818,
+          "created_at": "2021-10-27T21:51:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "88334020",
+          "text": "난 손가락이 10개 달려있는데 왜 6키를 못 하는가..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2021-03-13T11:00:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "86059178",
+          "text": "국내PC리듬게임1황",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50901,
+          "created_at": "2021-02-06T18:19:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "83477132",
+          "text": "생각보다 사양 엄청 탄다.. 싱크도 안맞아서 맞추다가 결국 환불행..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2020-12-29T22:23:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "생각보다 사양 엄청 탄다..",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "싱크도 안맞아서 맞추다가 결국 환불행..",
+                  "start": 16,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "83287397",
+          "text": "좋습니다 최고의 리듬게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 134,
+          "created_at": "2020-12-27T20:27:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243801120",
+          "text": "내장 그래픽 노트북에서도 잘 돌아가요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1145,
+          "created_at": "2026-12-15T00:56:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내장 그래픽 노트북에서도 잘 돌아가요",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243779217",
+          "text": "리듬게임 처음인데 괜찮은듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3590,
+          "created_at": "2026-12-14T16:19:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243717099",
+          "text": "저원래카스밖에안하는데이게임재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 799,
+          "created_at": "2026-12-13T21:04:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243646685",
+          "text": "이게 근본이야\n근본이라는 단어 알지? 응?\nㄱㄱ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 391,
+          "created_at": "2026-12-13T00:25:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243580935",
+          "text": "디 맥 너 무 좋 아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7970,
+          "created_at": "2026-12-12T04:20:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243546158",
+          "text": "야르합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 761,
+          "created_at": "2026-12-11T19:47:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243533887",
+          "text": "현 대한민국 리듬게이머들의 교양이자 중추, 소중한 보금자리",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-12-11T14:35:57+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243500840",
+          "text": "젠레스존제로화이팅",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2026-12-11T03:48:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243492304",
+          "text": "백터방식일때가 좋았는데 너무 선명한 이미지로 다 바뀌어서 치는 맛이 안남. 그래도 유지라도 하는게 어딘가 싶음. 다만 이제는 뜨네기 양아치 옆동네랑 교환하고 하는게 아무리 리듬게임 바닥이 개망했했다고해도 자존심도 없고 뭐도 없어보임. 이전에 콧대 높이 굴던 모습은 싹 잊고 이러니까 더 웃김. 그때 그러지나 말던가. 아무튼 서버유지비라도 버슈.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 903,
+          "created_at": "2026-12-11T01:41:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "백터방식일때가 좋았는데 너무 선명한 이미지로 다 바뀌어서 치는 맛이 안남.",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 이제는 뜨네기 양아치 옆동네랑 교환하고 하는게 아무리 리듬게임 바닥이 개망했했다고해도 자존심도 없고 뭐도 없어보임.",
+                  "start": 63,
+                  "end": 130
+                },
+                {
+                  "text": "이전에 콧대 높이 굴던 모습은 싹 잊고 이러니까 더 웃김.",
+                  "start": 131,
+                  "end": 163
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243172014",
+          "text": "존나재밌음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1559,
+          "created_at": "2026-12-06T13:27:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243032369",
+          "text": "처음엔 사이드가 싫었는데 먹다보니 맛있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12779,
+          "created_at": "2026-12-04T17:03:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음엔 사이드가 싫었는데 먹다보니 맛있어요",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242992137",
+          "text": "한국 고트 리듬겜 하하하하하하\n노래가 맛있고 네오위즈가 일을 잘해요...\n그저 갓",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3930,
+          "created_at": "2026-12-04T02:03:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노래가 맛있고 네오위즈가 일을 잘해요...\n그저 갓",
+                  "start": 17,
+                  "end": 45
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노래가 맛있고 네오위즈가 일을 잘해요...\n그저 갓",
+                  "start": 17,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242983106",
+          "text": "좀 이상한 채보가 많은거 빼면 갓겜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8394,
+          "created_at": "2026-12-03T23:27:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좀 이상한 채보가 많은거 빼면 갓겜임",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242970027",
+          "text": "재밌고 좋은데 SC13부터 손 아프다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10576,
+          "created_at": "2026-12-03T18:36:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242855832",
+          "text": "흥이는 빈유입니다.\n감사합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20327,
+          "created_at": "2026-12-02T01:19:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242830871",
+          "text": "21시즌 특 한 손으로 게임해야됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2999,
+          "created_at": "2026-12-01T17:18:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242732460",
+          "text": "PC 리겜 중에는 제일 무난하고 재밌다고 생각해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19305,
+          "created_at": "2026-11-30T19:01:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242726270",
+          "text": "잠깐 해봤는데 재미있네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18111,
+          "created_at": "2026-11-30T17:43:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242559188",
+          "text": "초보에게는 이만한 리겜이 없음 ㄹㅇ로.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4663,
+          "created_at": "2026-11-29T17:46:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242425795",
+          "text": "격겜 병행하니까 안해도 실력이 늚",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4470,
+          "created_at": "2026-11-28T23:38:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242405774",
+          "text": "게임은 재미있음.\n근데 용량이?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14400,
+          "created_at": "2026-11-28T21:37:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 용량이?",
+                  "start": 10,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242184261",
+          "text": "재밌는 ㅆㅅㅌㅊ 리듬겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10208,
+          "created_at": "2026-11-27T23:09:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242045328",
+          "text": "리듬게임 GOAT\n근데 소부렘님은 피아노를 정박으로 쳐주세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3229,
+          "created_at": "2026-11-27T04:20:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241960569",
+          "text": "내가 시간 버리고싶고 시력버리고싶고 돈버리고 싶다면 추천합니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22035,
+          "created_at": "2026-11-26T21:38:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내가 시간 버리고싶고 시력버리고싶고 돈버리고 싶다면 추천합니다",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241935182",
+          "text": "나는 흑우다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11498,
+          "created_at": "2026-11-26T19:08:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241928606",
+          "text": "리듬게임 중 가장 무난함. 결국 여기로 돌아오게 됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19301,
+          "created_at": "2026-11-26T18:23:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241767404",
+          "text": "리겜중에 디멕만한게 있나?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55221,
+          "created_at": "2026-11-26T02:09:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241643766",
+          "text": "언젠간 실력이 늘겠지...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1365,
+          "created_at": "2026-11-25T18:41:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241643305",
+          "text": "스팀 리듬액션 게임 중 최고의 작품!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25214,
+          "created_at": "2026-11-25T18:38:54+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241642145",
+          "text": "좋은 노래많고 하다보면 계속하게됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5419,
+          "created_at": "2026-11-25T18:32:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좋은 노래많고 하다보면 계속하게됨",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좋은 노래많고 하다보면 계속하게됨",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

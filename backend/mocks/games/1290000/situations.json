@@ -1,0 +1,2319 @@
+{
+  "app_id": 1290000,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 13
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 6
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "230906709",
+          "text": "이거 하지 말고 크라임 씬 클리너나 하우스 플리퍼 하셈. 이건 쾌감도 없고 스토리도 없고 청소 속도도 느려 터져서 뿌듯함은 커녕 빡침 밖에 없음. 청소 게임 중 제일 재미없음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-07-20T22:40:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이건 쾌감도 없고 스토리도 없고 청소 속도도 느려 터져서 뿌듯함은 커녕 빡침 밖에 없음.",
+                  "start": 32,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이건 쾌감도 없고 스토리도 없고 청소 속도도 느려 터져서 뿌듯함은 커녕 빡침 밖에 없음.",
+                  "start": 32,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226467490",
+          "text": "아니 멀티로 냈으면 멀티가 되게는 해줘야지 \n얘 진행상태 다르고 얘 진행상태 다르고 난리임\n멀티로 하는데 사람이랑 하는거같지가 않아 무슨 npc랑 하는거같음\n벽장 청소 30분전에 했는데 상대방한테 나는 아직도 벽장 청소하는거처럼 보임\n그리고 준나게 팅김\n게임 로딩도 느리고 들어가는거 엄청나게 느린데 팅기기는 잘 팅겨서\n솔로로 할거면 그나마 추천인데 멀티로 할거면 개비추\n이거 고치지도않아놓고 파워워시2 낸게 좀 역함\n그리고 기껏해봤자 앉기 엎드리기가 전부인데 자잘한 소품 틈 사이는\n대체 어떻게 닦아야하는건지 모르겠음\n분사를 바꿔봐도 닦기가 빡셈...\n게임성이 너무좋은데 버그가 너무심해서 게임 진행이 안됨 비추임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-05-26T23:21:16+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 기껏해봤자 앉기 엎드리기가 전부인데 자잘한 소품 틈 사이는",
+                  "start": 234,
+                  "end": 270
+                },
+                {
+                  "text": "대체 어떻게 닦아야하는건지 모르겠음",
+                  "start": 271,
+                  "end": 290
+                },
+                {
+                  "text": "분사를 바꿔봐도 닦기가 빡셈...",
+                  "start": 291,
+                  "end": 309
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "얘 진행상태 다르고 얘 진행상태 다르고 난리임",
+                  "start": 25,
+                  "end": 50
+                },
+                {
+                  "text": "그리고 준나게 팅김\n게임 로딩도 느리고 들어가는거 엄청나게 느린데 팅기기는 잘 팅겨서",
+                  "start": 131,
+                  "end": 178
+                },
+                {
+                  "text": "게임성이 너무좋은데 버그가 너무심해서 게임 진행이 안됨 비추임",
+                  "start": 310,
+                  "end": 344
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이거 고치지도않아놓고 파워워시2 낸게 좀 역함",
+                  "start": 208,
+                  "end": 233
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224810885",
+          "text": "버그 씨발적이네요 개새끼들아 게임사 병신 가는것들 ㅡㅡ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-05-05T16:30:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그 씨발적이네요",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218077113",
+          "text": "재밌는데 10분이상하면 멀미 심하게남....다른게임 할때 멀미난적 거의 없는데... 왜이럴까요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2026-02-11T23:08:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌는데 10분이상하면 멀미 심하게남....다른게임 할때 멀미난적 거의 없는데...",
+                  "start": 0,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216836371",
+          "text": "아니 ㅅㅂ 왜 시작을 안해 개븅신같은 겜아\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2026-01-26T17:50:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 ㅅㅂ 왜 시작을 안해 개븅신같은 겜아",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214542566",
+          "text": "3D 멀미 심하면 사지마셈.. 우욱",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-12-29T22:37:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3D 멀미 심하면 사지마셈.. 우욱",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208333249",
+          "text": "청소 완료 후 깨끗해진 모습을 보니 정말 뿌듯하네요\n이런 청소 게임은 역시 아무 생각 없이 하기에 좋은 것 같습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-11-04T03:08:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "청소 완료 후 깨끗해진 모습을 보니 정말 뿌듯하네요",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206616789",
+          "text": "청소하다 졸 뻔",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2025-10-13T16:41:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206462576",
+          "text": "무료로 해봤는데 재밌어요 근데 멀미가 좀 나서 힘들었어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2025-10-12T01:56:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 멀미가 좀 나서 힘들었어요.",
+                  "start": 14,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206440291",
+          "text": "일단 여러명이서 하는데 만날수가 없어요 계속 로딩뜨고 돌아가면서 방을 만들어보는데 다 모일수가 없고 네트워크가 문제인건지 모르겠는데 사람 움직이는게 뚝뚝끊김 근데 모두가 다 그럼 시간만버리고 다신안할듯 ㅃㅇ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2025-10-11T22:04:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 여러명이서 하는데 만날수가 없어요",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "계속 로딩뜨고 돌아가면서 방을 만들어보는데 다 모일수가 없고 네트워크가 문제인건지 모르겠는데",
+                  "start": 22,
+                  "end": 73
+                },
+                {
+                  "text": "사람 움직이는게 뚝뚝끊김 근데 모두가 다 그럼 시간만버리고 다신안할듯 ㅃㅇ",
+                  "start": 74,
+                  "end": 115
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206440266",
+          "text": "이 병신게임은 같이할수가 없게 만들었어요\n4명이상 할려면 돈주고 사야되나봐요\n절대 하지마세요 시간 존나 낭비입니다\n그냥 혼자 앰생인생사는 사람들만 하세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2025-10-11T22:04:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 병신게임은 같이할수가 없게 만들었어요",
+                  "start": 0,
+                  "end": 22
+                },
+                {
+                  "text": "4명이상 할려면 돈주고 사야되나봐요",
+                  "start": 23,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206406401",
+          "text": "멀미 지수 7/10",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2025-10-11T13:28:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀미 지수 7/10",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206341379",
+          "text": "5명이서 게임 했더니 동료가 제가 닦은 곳을 자꾸 닦길래 뭔가 했더니 핑이 5분 정도 차이가 나네요.\n멀티 게임을 표방한 싱글 게임 같은데 혼자나 2인이서 하는 거 아니면 비추천드립니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-10-11T00:11:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "5명이서 게임 했더니 동료가 제가 닦은 곳을 자꾸 닦길래 뭔가 했더니 핑이 5분 정도 차이가 나네요.",
+                  "start": 0,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206341337",
+          "text": "멀티플레이 동기화가 한문철급 레전드임\n분명 나는 외벽을 내가 다 닦았는데 사람들이 왜 안 닦고 놀고 있냐 그래서 확인해보니까\n사람들 시점에는 5~10분 전의 내 행동이 보이고,\n애초에 다른 사람들 움직이는 모습이 핸드 시뮬레이터마냥 겁나 끊기듯이 보임.\n이러고 2가 나온다는 게 납득할 수가 없음.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2025-10-11T00:11:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티플레이 동기화가 한문철급 레전드임",
+                  "start": 0,
+                  "end": 20
+                },
+                {
+                  "text": "사람들 시점에는 5~10분 전의 내 행동이 보이고,",
+                  "start": 70,
+                  "end": 98
+                },
+                {
+                  "text": "애초에 다른 사람들 움직이는 모습이 핸드 시뮬레이터마냥 겁나 끊기듯이 보임.",
+                  "start": 99,
+                  "end": 141
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206341327",
+          "text": "서버 렉인지 동기화가 안되니까 같이 하는 사람끼리 한 곳만 계속 닦고 있음.\n이게 무한 반복되면서 게임의 최종 목표까지의 진도가 나가질 않음.\n약간 트레드밀 위에서 파티원끼리 계속 달리는 느낌?\nㄹㅇ 뻥 안 치고 겜 10분하고 끈듯 ㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-10-11T00:10:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "서버 렉인지 동기화가 안되니까 같이 하는 사람끼리 한 곳만 계속 닦고 있음.",
+                  "start": 0,
+                  "end": 42
+                },
+                {
+                  "text": "이게 무한 반복되면서 게임의 최종 목표까지의 진도가 나가질 않음.",
+                  "start": 43,
+                  "end": 79
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206322861",
+          "text": "멀티플레이시 게스트는 호스트의 장비만 이용 가능합니다라는데 기본장비밖에 못쓰는 버그있어서 접음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2025-10-10T18:45:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티플레이시 게스트는 호스트의 장비만 이용 가능합니다라는데 기본장비밖에 못쓰는 버그있어서 접음",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206275840",
+          "text": "멀티 플레이 시 플레이어간 지연시간이 거진 5초에서 길게는 10초까지 발생한다. 특히 사다리, 의자 등의 오브젝트와 상호작용 시 아무것도 하지 못하는 버그도 발생",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2025-10-10T02:34:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티 플레이 시 플레이어간 지연시간이 거진 5초에서 길게는 10초까지 발생한다.",
+                  "start": 0,
+                  "end": 44
+                },
+                {
+                  "text": "특히 사다리, 의자 등의 오브젝트와 상호작용 시 아무것도 하지 못하는 버그도 발생",
+                  "start": 45,
+                  "end": 90
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206086870",
+          "text": "남쟈틴구랑 둘이서 했는데 시간 순삭댓어요 한 1시간 했나? 싶었는데 두시간이 지나감",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2025-10-07T11:33:00+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "남쟈틴구랑 둘이서 했는데 시간 순삭댓어요 한 1시간 했나?",
+                  "start": 0,
+                  "end": 32
+                },
+                {
+                  "text": "싶었는데 두시간이 지나감",
+                  "start": 33,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204405684",
+          "text": "스트레스 풀림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2025-09-16T00:47:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201886977",
+          "text": "드러운 물건을 닦는건 힐링이 되는데 내 집을 치우는건 불행이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2025-08-11T12:29:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "드러운 물건을 닦는건 힐링이 되는데 내 집을 치우는건 불행이다.",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201759430",
+          "text": "멀티 플레이 기준 호스트만 상점에서 장비랑 세척액 이용 가능함\n그리고 정원에서 좆뺑이 쳤는데 호스트 돈 500 벌때 왜 나는 125 그대로냐고 시발년아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2025-08-09T17:50:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 정원에서 좆뺑이 쳤는데 호스트 돈 500 벌때 왜 나는 125 그대로냐고 시발년아",
+                  "start": 35,
+                  "end": 84
+                },
+                {
+                  "text": "멀티 플레이 기준 호스트만 상점에서 장비랑 세척액 이용 가능함",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199099437",
+          "text": "게임은 진짜 재밌는데, fov를 90으로 올려도 멀미가 가시지를 않아서 도저히 못하겠음... 게임은 재밌어서 추천줌",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2025-07-06T20:04:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임은 진짜 재밌는데, fov를 90으로 올려도 멀미가 가시지를 않아서 도저히 못하겠음...",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199063546",
+          "text": "손아퍼유 혼자하면 씹힘들어유 친구끼리하면좋아요 시키면돼요./ 지시만하고 ㅋ\n게임에서 사장행세할수있어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2025-07-06T09:24:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "손아퍼유 혼자하면 씹힘들어유 친구끼리하면좋아요",
+                  "start": 0,
+                  "end": 25
+                },
+                {
+                  "text": "게임에서 사장행세할수있어요.",
+                  "start": 42,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198744777",
+          "text": "너무 불친절함 기본적인 조작법을 가르쳐주지 않는 것은 기본이고 필요한 요소들에 대한 설명이 전혀 없음 무엇보다 멀티플레이가 오류가 심각하게 많음\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-07-03T00:06:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무엇보다 멀티플레이가 오류가 심각하게 많음",
+                  "start": 57,
+                  "end": 80
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 불친절함",
+                  "start": 0,
+                  "end": 7
+                },
+                {
+                  "text": "기본적인 조작법을 가르쳐주지 않는 것은 기본이고 필요한 요소들에 대한 설명이 전혀 없음",
+                  "start": 8,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198244299",
+          "text": "멀미좆되네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2025-06-27T13:58:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀미좆되네",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194869114",
+          "text": "멀티 장애인 병신 게임임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2025-05-14T17:54:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티 장애인 병신 게임임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194818219",
+          "text": "멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-05-13T23:42:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!멀티 딜레이 개선 좀 해주세요!",
+                  "start": 0,
+                  "end": 765
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191550422",
+          "text": "내방이나이렇게청소하라고잔소리들음\n내방청소도이렇게재밌으면진작에깔끔떨었음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2025-03-30T19:16:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191216552",
+          "text": "스트레스를 날려버리세요? C-빠꺼 저혈압이 나아버렸음.\n.\n압도적 긍정 남긴애들은 다 혼자플레이 하는 애들인지\n멀티하려 했더니 멀티가 개병신임.\n게임참가 하려하니까 오염만드는중 삼십분동안 기다리게 하고, 겨우들어가니까\n청소 진행도가다름.\n왜??????? 도대체가 왜???????????????????\n왠줄암????? 내가 보고있는 친구들이 다른시간대에 일하고있던 2분전에 애들임.\n왜 내가 청소한곳을 청소하는거지??????????????\n내가 존나 못미더웠나????????????????????\n그래서 그새끼가 뭐청소하고있나 가서 봤는데 존나 깨끗한 바닥만 계속 닦고있음.\n난 아직 73펀데 방장새끼는 이미 완료해서 돈쳐받고 \n이게 말이되나 진짜. \n스트레스를 날려버리세요????\n나온지가 언젠데 할인도 잘안때리면서 배가 존나불렀음 진짜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-03-26T20:15:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "청소 진행도가다름.",
+                  "start": 122,
+                  "end": 132
+                },
+                {
+                  "text": "내가 보고있는 친구들이 다른시간대에 일하고있던 2분전에 애들임.",
+                  "start": 177,
+                  "end": 212
+                },
+                {
+                  "text": "왜 내가 청소한곳을 청소하는거지??????????????",
+                  "start": 213,
+                  "end": 244
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나온지가 언젠데 할인도 잘안때리면서 배가 존나불렀음 진짜",
+                  "start": 381,
+                  "end": 412
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191216423",
+          "text": "친구들과 힐링 멀티게임 하려고 찾다가 하게됐습니다.\n하지만 인게임에서의 친구들은 전부 과거의 잔상일 뿐 2분 느린 평행지구에서 같이 청소를 하고 있었습니다.\n또한 호스트를 제외한 인력은 전부 노예...읍읍\n\n결론 : 멀티생각하고 산거면 당장 환불하세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2025-03-26T20:12:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 인게임에서의 친구들은 전부 과거의 잔상일 뿐 2분 느린 평행지구에서 같이 청소를 하고 있었습니다.",
+                  "start": 29,
+                  "end": 87
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "또한 호스트를 제외한 인력은 전부 노예...읍읍",
+                  "start": 88,
+                  "end": 114
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 18,
+      "years_used": 6,
+      "is_short": true,
+      "threshold_minutes": 13140,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "228709517",
+          "text": "아무 생각 없이 무언가를 깨끗하게 하고 싶을 때, 깨끗해지는 모습을 보고 힐링하고 싶어질 때, 그런 때 정말 추천드리는 게임입니다. 스토리는 엄청 중요하지 않더라도 점점 여러 맵을 보면 재미있고 스토리와 이렇게 연결되는구나 하고 볼 수 있습니다. 만약 모든 맵을 다 깨끗하게 했더라도 0도, 25도 노즐 챌린지와 같은 여러분이 스스로 하는 챌린지도 게임을 계속해서 하게 만드는 묘미가 될 수 있습니다.\r\n멀티플레이는 스토리 1~2인, 자유 플레이가 1~6인이나 3인 이상이 되면 서버에 따라서 진행이 잘 안되기도 합니다. 특히나 아시아+유럽 서버는 거의 플레이를 못해요. 멀티플레이에서 버그가 아직도 좀 남아있기는 하나 전반적으로는 함께 즐길 수도 있는 즐거운 게임입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25515,
+          "created_at": "2026-06-24T21:17:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아무 생각 없이 무언가를 깨끗하게 하고 싶을 때, 깨끗해지는 모습을 보고 힐링하고 싶어질 때, 그런 때 정말 추천드리는 게임입니다.",
+                  "start": 0,
+                  "end": 73
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "만약 모든 맵을 다 깨끗하게 했더라도 0도, 25도 노즐 챌린지와 같은 여러분이 스스로 하는 챌린지도 게임을 계속해서",
+                  "start": 138,
+                  "end": 203
+                },
+                {
+                  "text": "하게 만드는 묘미가 될 수 있습니다.",
+                  "start": 204,
+                  "end": 224
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리는 엄청 중요하지 않더라도 점점 여러 맵을 보면 재미있고 스토리와 이렇게 연결되는구나 하고 볼 수 있습니다.",
+                  "start": 74,
+                  "end": 137
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티플레이는 스토리 1~2인, 자유 플레이가 1~6인이나 3인 이상이 되면 서버에 따라서 진행이 잘 안되기도 합니다.",
+                  "start": 226,
+                  "end": 291
+                },
+                {
+                  "text": "특히나 아시아+유럽 서버는 거의 플레이를 못해요.",
+                  "start": 292,
+                  "end": 319
+                },
+                {
+                  "text": "멀티플레이에서 버그가 아직도 좀 남아있기는 하나 전반적으로는 함께 즐길 수도 있는 즐거운 게임입니다.",
+                  "start": 320,
+                  "end": 376
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "멀티플레이에서 버그가 아직도 좀 남아있기는 하나 전반적으로는 함께 즐길 수도 있는 즐거운 게임입니다.",
+                  "start": 320,
+                  "end": 376
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "멀티플레이는 스토리 1~2인, 자유 플레이가 1~6인이나 3인 이상이 되면 서버에 따라서 진행이 잘 안되기도 합니다.",
+                  "start": 226,
+                  "end": 291
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "209750646",
+          "text": "정말 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18991,
+          "created_at": "2025-11-21T17:07:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "209203002",
+          "text": "갓겜!! 2 하러감",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14710,
+          "created_at": "2025-11-15T00:48:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "208335901",
+          "text": "취향이 맞으면 재밌다\r\n\r\n근데 dlc는 세일할 때 사자\r\n세일해도 워해머는 사지 말자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16408,
+          "created_at": "2025-11-04T03:47:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "세일해도 워해머는 사지 말자",
+                  "start": 33,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "근데 dlc는 세일할 때 사자",
+                  "start": 15,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205377730",
+          "text": "몇몇 버그 있으나 게임 진행에 문제없고(껐다켜야해서 가~끔 귀찮을 뿐) 재밌습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 246974,
+          "created_at": "2025-09-28T16:00:27+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "몇몇 버그 있으나 게임 진행에 문제없고(껐다켜야해서 가~끔 귀찮을 뿐) 재밌습니다",
+                  "start": 0,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202783627",
+          "text": "버그 있는데도 안 고치는 병신 겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23145,
+          "created_at": "2025-08-24T21:41:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그 있는데도 안 고치는 병신 겜",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193906895",
+          "text": "재밌어요. 몇몇 DLC는 찰흙 씻는 느낌이었지만 그래도 만족!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19924,
+          "created_at": "2025-04-30T23:08:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "몇몇 DLC는 찰흙 씻는 느낌이었지만 그래도 만족!",
+                  "start": 6,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193762195",
+          "text": "아주아주 재미있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17949,
+          "created_at": "2025-04-28T16:27:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177194919",
+          "text": "2가 나왔어도 1을 다시 플레이하는 데 부족함이 없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47273,
+          "created_at": "2024-10-17T15:10:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176082228",
+          "text": "[h2]처음으로 ALL DLC 구매한 게임[/h2]\n청소게임은 처음이라서 하루종일 밥도 안먹고\n미친듯이 했었음.\nDLC도 왠만하면 구매 안하는편인데\n처음으로 모든 DLC를 구매하게만든 게임.\n인크리멘탈,아이들러에도 자연스럽게 관심가지게 만들었음.\n게임초기화 하면서까지 씹고뜯고맛보고 재밌었음.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25286,
+          "created_at": "2024-09-30T19:34:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168015097",
+          "text": "나 왜 도대체 이거에 빠져잇냐\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19255,
+          "created_at": "2024-06-24T00:10:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "166129963",
+          "text": "업뎃 언제함?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35489,
+          "created_at": "2024-05-27T07:41:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "139992535",
+          "text": "이만한 인생게임이 없어서 DLC 새로 나올때까지 초기화하고 계속 하는중.. \n한 다섯번 초기화한듯\n주기적으로 맵 추가해줘서 좋지만 더 더 자주 내줬으면 좋겠어용\n기다리기 힘들어..\n\n그리고 문의를 어디다 해야할지 모르겠는데\n초기화 한 이후로 자유플레이 도장깨기가 안됩니다 ㅠ.ㅠ\n전엔 분명 모든맵 100퍼 찍기 가능했던거같은데\n갑자기 다른맵 시작하면 이전 작업이 0퍼가 되어버려요. (자유플레이만)\n기억조작인가.. 내가 너무 이 게임에 절여진건가 ..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29759,
+          "created_at": "2023-06-13T21:44:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해야할지 모르겠는데\n초기화 한 이후로 자유플레이 도장깨기가 안됩니다",
+                  "start": 114,
+                  "end": 151
+                },
+                {
+                  "text": "갑자기 다른맵 시작하면 이전 작업이 0퍼가 되어버려요.",
+                  "start": 183,
+                  "end": 213
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "주기적으로 맵 추가해줘서 좋지만 더 더 자주 내줬으면 좋겠어용",
+                  "start": 55,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "134586718",
+          "text": "제가 물청소 게임을 200시간 넘게 했어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14536,
+          "created_at": "2023-03-13T16:36:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "126311735",
+          "text": "청소게임 최고.. 데모때부터 맵 나오기전에 다 깨면 초기화하고 다시하고를 무한반복 하다보니 이렇게까지 하게됐는데 아직 난 더 하고 싶습니다.. 맵 더 던져주세요...ㅠㅠㅠㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13886,
+          "created_at": "2022-11-23T21:33:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "125361654",
+          "text": "업데이트 자주 해주세요 ㅠㅠ 건물 청소가 제일 재밌는 것 같아요.. DLC까지 다 끝내고 다음 업데이트까지 했던 거 또 하고 무한반복.. 새로운 맵 나올때까지 기다리는거 너무 힘듦 ,, 업데이트 자주 plz",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20669,
+          "created_at": "2022-11-13T02:05:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "건물 청소가 제일 재밌는 것 같아요..",
+                  "start": 16,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트 자주 해주세요 ㅠㅠ",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "새로운 맵 나올때까지 기다리는거 너무 힘듦 ,, 업데이트 자주 plz",
+                  "start": 77,
+                  "end": 115
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "116205122",
+          "text": "비세라 이후로 처음 구매해 본 청소 게임. \n홀로 시간 때울 게임 찾는 겸 멀티 가능하대서 지인과 같이 샀는데, 정작 베타라 그런가 청소 퍼센테이지 공유 안 돼서 혼자 하는 중.\n그래도 뇌 비우고 킬링 타임용으론 나쁘지 않은 듯.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42862,
+          "created_at": "2022-05-30T02:50:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "홀로 시간 때울 게임 찾는 겸 멀티 가능하대서 지인과 같이 샀는데, 정작 베타라 그런가 청소 퍼센테이지 공유 안 돼서 혼자 하는 중.",
+                  "start": 25,
+                  "end": 99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "101548517",
+          "text": "이 게임 하면서 나의 청소 욕구를 만족시켰기 때문에 방을 못치우게 되엇다......",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16599,
+          "created_at": "2021-10-24T20:48:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 9,
+      "years_used": 6,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "206322861",
+          "text": "멀티플레이시 게스트는 호스트의 장비만 이용 가능합니다라는데 기본장비밖에 못쓰는 버그있어서 접음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2025-10-10T18:45:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티플레이시 게스트는 호스트의 장비만 이용 가능합니다라는데 기본장비밖에 못쓰는 버그있어서 접음",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176765104",
+          "text": "친구와 함께 하고싶어 구매하였으나\n내가 보고있는게 친구의 2분전 과거라는것을 깨닫곤\n뒤쳐지지 않기 위해 과감하게 환불\n\n게임 소개 영상에도 싱글뿐이 아닌 멀티플레이 영상도 열심히 홍보해놓고\n이런식으로 통수치면 안되지!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2024-10-11T01:11:33+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내가 보고있는게 친구의 2분전 과거라는것을 깨닫곤",
+                  "start": 19,
+                  "end": 46
+                },
+                {
+                  "text": "뒤쳐지지 않기 위해 과감하게 환불",
+                  "start": 47,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160979556",
+          "text": "재밌긴 한데 짜증나는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2024-03-20T19:24:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "122533534",
+          "text": "니네집은 니가 청소해라 시x 할때마다 멀미나서 죽는줄 알았음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 150,
+          "created_at": "2022-09-20T20:34:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "니네집은 니가 청소해라 시x 할때마다 멀미나서 죽는줄 알았음",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "121463975",
+          "text": "닦이는 쾌감보단 안닦이는 고통이 더 큰겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2022-08-30T18:21:54+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "닦이는 쾌감보단 안닦이는 고통이 더 큰겜",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "115777963",
+          "text": "아니; 이게임 진짜 재미없네;;; 진짜 왜 내가 돈주고 청소해야하는거임???? 너무 싫네요;; 따봉드리게스비낟",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2022-05-21T18:32:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "113498456",
+          "text": "물뿌리는게 다임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2022-04-08T08:05:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "물뿌리는게 다임",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "99409407",
+          "text": "지웠는데 애매하게 남는 그 기분\n정말 불쾌하고 짜증남\n\n그리고 나무격자울타리에서 cpu를 오지게 잡아먹어서\n그 부분에 물뿌리면 겜 바로 튕겨버림\n내 컴퓨터 문제가 크겠지만 \n인터넷 방송에서도 그 부분에서 유독 랙이 걸리는 현상이 발생함\n나무격자 울타리를 포기하던가 수정 좀 했으면 좋겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2021-09-16T04:30:16+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "지웠는데 애매하게 남는 그 기분",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "정말 불쾌하고 짜증남\n\n그리고 나무격자울타리에서 cpu를 오지게 잡아먹어서",
+                  "start": 18,
+                  "end": 59
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 부분에 물뿌리면 겜 바로 튕겨버림",
+                  "start": 60,
+                  "end": 80
+                },
+                {
+                  "text": "내 컴퓨터 문제가 크겠지만 \n인터넷 방송에서도 그 부분에서 유독 랙이 걸리는 현상이 발생함",
+                  "start": 81,
+                  "end": 131
+                },
+                {
+                  "text": "정말 불쾌하고 짜증남\n\n그리고 나무격자울타리에서 cpu를 오지게 잡아먹어서",
+                  "start": 18,
+                  "end": 59
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "92724404",
+          "text": "버그인지 모르겠는데 청소가 안되네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2021-05-28T20:09:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그인지 모르겠는데 청소가 안되네요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243812407",
+          "text": "친구랑 노가리하면서 뇌 빼고 하기 딱 좋은 겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 749,
+          "created_at": "2026-12-15T04:10:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 노가리하면서 뇌 빼고 하기 딱 좋은 겜",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243809935",
+          "text": "2를 먼저하고 와서 그런가\n99%일때 어디 못했는지 핑이 안찍혀서 살짝불편합니다 ...\n\n그것외에는 무기 마지막거사면 너무 단순노동이 되어버리는점\n\n그래도 킬링타임으로 청소하는 맛은 좋습니다 다하고 깨끗해진거 보면 기분도 좋아져요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 130,
+          "created_at": "2026-12-15T03:27:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래도 킬링타임으로 청소하는 맛은 좋습니다",
+                  "start": 83,
+                  "end": 106
+                },
+                {
+                  "text": "다하고 깨끗해진거 보면 기분도 좋아져요",
+                  "start": 107,
+                  "end": 128
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그것외에는 무기 마지막거사면 너무 단순노동이 되어버리는점",
+                  "start": 50,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2를 먼저하고 와서 그런가\n99%일때 어디 못했는지 핑이 안찍혀서 살짝불편합니다 ...",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243476819",
+          "text": "한 장소 청소하는데 오랜 시간이 걸리고 힘들지만 끝나고 나면 다시 찾게 되는 게임\r\n게임 내 줄거리도 흥미진진하게 진행이 되어서 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1838,
+          "created_at": "2026-12-10T21:49:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 내 줄거리도 흥미진진하게 진행이 되어서 재밌음",
+                  "start": 47,
+                  "end": 75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243039056",
+          "text": "내 인생 최초로 100시간을 넘긴 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6415,
+          "created_at": "2026-12-04T20:04:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242616166",
+          "text": "친구들이 안해줘서 비추",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 2936,
+          "created_at": "2026-11-30T00:29:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242582827",
+          "text": "뇌빼고 시간 녹이기 나쁘지 않음. 근데 다른 게임은 잘 안그러는데 이 게임은 유독 멀미가 생김. 머리 계속 흔들어야해서 그런것 같음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 622,
+          "created_at": "2026-11-29T20:56:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 다른 게임은 잘 안그러는데 이 게임은 유독 멀미가 생김.",
+                  "start": 19,
+                  "end": 53
+                },
+                {
+                  "text": "머리 계속 흔들어야해서 그런것 같음",
+                  "start": 54,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242529252",
+          "text": "청소좋아하면 추천 ㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1440,
+          "created_at": "2026-11-29T12:52:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240909077",
+          "text": "최고의 힐링 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12878,
+          "created_at": "2026-11-24T04:13:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240840891",
+          "text": "물청소하는 게임. 저는 2보다 1을 추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9110,
+          "created_at": "2026-11-23T16:56:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240714119",
+          "text": "방송인들이 너무 재밌게 플레이 하길래 함 사서 해본 뇌빼고 물청소하는 겜. 2편까지 다 즐기고 굳이굳이 1편와서 후기씀\n\n기본적으로 인크리멘탈적 요소가 강하다기 보다는 구역 완료할때 돈들어오는 소리랑 타임랩스 보는 맛으로 함\n\n단점이라면 최고 등급 청소기에 노즐 길이조절 길이까지 추가되면 사실상 노즐 하나로 처음부터 끝까지 청소만 하다 끝남. 비누도 가격 대비 효용성이 너무 떨어져서 돈이 썩어 넘쳐도 사고 쓰는게 시간이 아까워숴 안 쓰게 됨. 비누의 재질구분도 사실상 크게 의미가 없음\n\n그래도 하다보면 그런건 별 생각 안들고 청소 끝난거 흐뭇하게 보는 것만으로도 즐길만 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2862,
+          "created_at": "2026-11-22T00:27:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "기본적으로 인크리멘탈적 요소가 강하다기 보다는 구역 완료할때 돈들어오는 소리랑 타임랩스 보는 맛으로 함",
+                  "start": 68,
+                  "end": 125
+                },
+                {
+                  "text": "그래도 하다보면 그런건 별 생각 안들고 청소 끝난거 흐뭇하게 보는 것만으로도 즐길만 함",
+                  "start": 275,
+                  "end": 323
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단점이라면 최고 등급 청소기에 노즐 길이조절 길이까지 추가되면 사실상 노즐 하나로 처음부터 끝까지 청소만 하다 끝남.",
+                  "start": 127,
+                  "end": 192
+                },
+                {
+                  "text": "비누도 가격 대비 효용성이 너무 떨어져서 돈이 썩어 넘쳐도 사고 쓰는게 시간이 아까워숴 안 쓰게 됨.",
+                  "start": 193,
+                  "end": 249
+                },
+                {
+                  "text": "비누의 재질구분도 사실상 크게 의미가 없음",
+                  "start": 250,
+                  "end": 273
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "기본적으로 인크리멘탈적 요소가 강하다기 보다는 구역 완료할때 돈들어오는 소리랑 타임랩스 보는 맛으로 함",
+                  "start": 68,
+                  "end": 125
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240239044",
+          "text": "집 청소도 이만큼 재밌었으면 맨날 했지.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 736,
+          "created_at": "2026-11-15T10:19:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239923993",
+          "text": "지저분한 얼룩과 녹으로 뒤덮인 것들을 고압 세척기로 시원하게 씻어내는 맛이 일품입니다. 청소를 하며 잡념을 비워내고, 깨끗해진 결과물을 뒤돌아보는 성취감이 대단히 뛰어납니다.\n\n하지만 맵이 커질수록 숨어 있는 마지막 1%의 얼룩을 찾는 과정은 재미가 아닌 고통으로 변질되기도 합니다. 게다가 추가 DLC의 퀄리티마저 실망스러운 수준이라, 본편과 무료로 추가된 콘텐츠만 즐기고 마무리하는 것을 권장합니다. 무료 업데이트 분량만으로도 이 게임이 의도한 휴식의 가치는 충분히 느낄 수 있어, 그 이상의 시간과 비용 투자는 아깝게 느껴집니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2890,
+          "created_at": "2026-11-11T19:03:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "지저분한 얼룩과 녹으로 뒤덮인 것들을 고압 세척기로 시원하게 씻어내는 맛이 일품입니다.",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "청소를 하며 잡념을 비워내고, 깨끗해진 결과물을 뒤돌아보는 성취감이 대단히 뛰어납니다.",
+                  "start": 49,
+                  "end": 97
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "게다가 추가 DLC의 퀄리티마저 실망스러운 수준이라, 본편과 무료로 추가된 콘텐츠만 즐기고 마무리하는 것을 권장합니다.",
+                  "start": 159,
+                  "end": 225
+                },
+                {
+                  "text": "무료 업데이트 분량만으로도 이 게임이 의도한 휴식의 가치는 충분히 느낄 수 있어, 그 이상의 시간과 비용 투자는 아깝게 느껴집니다.",
+                  "start": 226,
+                  "end": 299
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 맵이 커질수록 숨어 있는 마지막 1%의 얼룩을 찾는 과정은 재미가 아닌 고통으로 변질되기도 합니다.",
+                  "start": 99,
+                  "end": 158
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무료 업데이트 분량만으로도 이 게임이 의도한 휴식의 가치는 충분히 느낄 수 있어, 그 이상의 시간과 비용 투자는 아깝게 느껴집니다.",
+                  "start": 226,
+                  "end": 299
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239327779",
+          "text": "물소리를 들으며 깨끗해지는 모습을 보고 있으면 힐링되는 기분..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2504,
+          "created_at": "2026-11-04T14:09:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "물소리를 들으며 깨끗해지는 모습을 보고 있으면 힐링되는 기분..",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "물소리를 들으며 깨끗해지는 모습을 보고 있으면 힐링되는 기분..",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239105825",
+          "text": "방청소보다 더 열심히 했어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6277,
+          "created_at": "2026-11-01T22:58:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238933169",
+          "text": "(파워워셔를) 비벼... ㅈㄴ비벼!! 아주 싹싹 비벼!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4722,
+          "created_at": "2026-10-31T01:40:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238243019",
+          "text": "내 인생에서 평생 할 청소보다 여기서 한 청소가 더 많을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8938,
+          "created_at": "2026-10-22T00:21:23+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237635498",
+          "text": "태초에 삼지창이 있었다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3819,
+          "created_at": "2026-10-14T01:01:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237452513",
+          "text": "DLC 너무 비쌈 :(\n그 외엔 굳",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6712,
+          "created_at": "2026-10-11T19:46:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC 너무 비쌈 :(\n그 외엔 굳",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237372930",
+          "text": "킬링타임용으로 딱...아무생각없이 할 수 있어서 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1064,
+          "created_at": "2026-10-10T22:59:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237073691",
+          "text": "멍....물 멍,,,, 취향이면 긔",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 915,
+          "created_at": "2026-10-07T03:56:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236957901",
+          "text": "나두 사고싶당\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 375,
+          "created_at": "2026-10-05T19:26:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236905235",
+          "text": "아니 뭐했는데 4시간 지남;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 241,
+          "created_at": "2026-10-05T03:06:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236728820",
+          "text": "정가 주고 살거냐 묻는다면 굳이..라는 생각이 들지만\n\n세일할때 미리 사둔다면 \n\n언젠가 해볼만한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2059,
+          "created_at": "2026-10-03T05:51:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "정가 주고 살거냐 묻는다면 굳이..라는 생각이 들지만",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "세일할때 미리 사둔다면 \n\n언젠가 해볼만한 게임",
+                  "start": 31,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236444295",
+          "text": "시간 순삭 게임. 시커먼 스케치북에 흰색 크레파스로 그림 그리는 느낌 듦. 왼쪽은 청소 안 하고 오른쪽만 청소 하면 비포에프터 느낌 들어서 더 재밌음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3533,
+          "created_at": "2026-09-29T12:46:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시커먼 스케치북에 흰색 크레파스로 그림 그리는 느낌 듦.",
+                  "start": 10,
+                  "end": 41
+                },
+                {
+                  "text": "왼쪽은 청소 안 하고 오른쪽만 청소 하면 비포에프터 느낌 들어서 더 재밌음.",
+                  "start": 42,
+                  "end": 84
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236214683",
+          "text": "그저 물 뿌리는 게임인데 힐링되는 이상한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1420,
+          "created_at": "2026-09-26T16:16:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235577175",
+          "text": "도전과제를 돈주고 파는 미친놈들은 처음본다 dlc를 도전과제에 왜포함시키는거냐 에휴",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3361,
+          "created_at": "2026-09-19T11:15:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "도전과제를 돈주고 파는 미친놈들은 처음본다",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "dlc를 도전과제에 왜포함시키는거냐 에휴",
+                  "start": 24,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235469878",
+          "text": "시간 사라짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2098,
+          "created_at": "2026-09-18T00:07:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235425991",
+          "text": "우울증 치료제 정병 치료제 멘헤라 치료제 아무생각 없이 물 뿌리며 청소하기",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1803,
+          "created_at": "2026-09-17T06:47:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234976620",
+          "text": "커리어 모드 다깨고 무료분만 즐기고 완칠만한 게임\n진짜 이 겜에 빠지거나 미친 사람만 dlc 사는 거추천(ㅈㄴ비쌈)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1220,
+          "created_at": "2026-09-11T11:04:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 이 겜에 빠지거나 미친 사람만 dlc 사는 거추천(ㅈㄴ비쌈)",
+                  "start": 28,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234751409",
+          "text": "뇌비우면서 하기 좋은게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 338,
+          "created_at": "2026-09-08T13:46:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

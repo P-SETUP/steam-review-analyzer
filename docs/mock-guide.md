@@ -28,9 +28,9 @@ uvicorn backend.main:app --reload
 
 - 기본 주소: `http://localhost:8000`, API 문서(Swagger): `http://localhost:8000/docs`
 - CORS는 `http://localhost:5173`을 허용해요. 다른 포트는 `CORS_ORIGINS="http://localhost:5173,http://localhost:3000"`처럼 지정해 주세요.
-- 기본은 mock 모드예요(`DATA_MODE=mock`): mock 게임 전부(AI 실데이터 61개 + 테스트용 가짜 게임 5개).
+- 기본은 mock 모드예요(`DATA_MODE=mock`): mock 게임 전부(AI 실데이터 85개 + 테스트용 가짜 게임 5개).
 - 실데이터 모드: `DATA_MODE=real uvicorn backend.main:app --reload`
-  - `ai_data/`에 있고 `backend/catalog/`에 상점 정보가 있는 게임만 나와요(2026-12-14 기준 61개). 다른 app_id는 404예요.
+  - `ai_data/`에 있고 `backend/catalog/`에 상점 정보가 있는 게임만 나와요(2026-12-15 기준 85개). 다른 app_id는 404예요.
   - 응답 모양과 값은 mock 모드의 같은 게임과 똑같아요.
   - 업데이트 요청은 빈 목록에서 시작하고 `backend/data/update_requests.json`에 저장돼요.
   - `ai_data/`가 바뀌면 서버를 다시 켜 주세요(`--reload`는 .py 파일만 감시해요).
@@ -52,9 +52,9 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 
 ---
 
-## 3. Mock 게임 목록 (66개)
+## 3. Mock 게임 목록 (90개)
 
-### AI 실데이터 게임 (61개, 2026-12-14 기준)
+### AI 실데이터 게임 (85개, 2026-12-15 기준)
 
 `ai_data/`의 게임 전부예요. 게임당 리뷰 최대 600건이고(한국어 리뷰가 적은 게임은 그보다 적어요), AI 원본 파일을 실데이터 모드와 **같은 코드**로 바꾼 것이라 mock 모드와 실데이터 모드의 응답이 같아요. AI 담당자가 게임을 더 올리면 이 목록도 늘어나요.
 
@@ -98,6 +98,30 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 | 553850 | HELLDIVERS™ 2 | 2·2 | `too_few_after` (이후 7건) | 업데이트 이후 반전 사례로 받은 게임 |
 | 3321460 | 붉은사막 Enhanced | 3·3 | 표시 (2026-10-30, 이후 42건) | 업데이트 이후 반전 사례로 받은 게임 |
 | 275850 | No Man's Sky | 3·3 | 표시 (2026-10-28, 이후 30건) | 업데이트 이후 반전 사례로 받은 게임 |
+| 570 | Dota 2 | **0**·1 | `too_few_after` (이후 1건) | 무료. 장점 없음 |
+| 620 | Portal 2 | 3·1 | `no_major_update` |  |
+| 227300 | Euro Truck Simulator 2 | 2·1 | 표시 (2026-09-17, 이후 119건) |  |
+| 359550 | 톰 클랜시의 레인보우식스 시즈 | **0**·3 | 표시 (2026-10-15, 이후 81건) | 무료. 장점 없음 |
+| 391540 | Undertale | 2·**0** | `no_major_update` | 주의 없음 |
+| 394360 | Hearts of Iron IV | **0**·3 | 표시 (2026-06-12, 이후 304건) | 장점 없음 |
+| 548430 | Deep Rock Galactic | 3·1 | `too_few_after` (이후 5건) |  |
+| 728880 | Overcooked! 2 | 1·**0** | `before_sample_period` | 주의 없음 |
+| 960170 | DJMAX RESPECT V | 3·3 | 표시 (2026-06-24, 이후 251건) |  |
+| 990080 | 호그와트 레거시 | 3·3 | `no_major_update` |  |
+| 1142710 | 토탈워: 워해머 3 | 2·3 | 표시 (2026-09-24, 이후 97건) |  |
+| 1145350 | Hades II | 3·2 | 표시 (2025-09-26, 이후 510건) |  |
+| 1290000 | PowerWash Simulator | 3·3 | 표시 (2024-02-27, 이후 578건) |  |
+| 1332010 | Stray | 3·3 | `before_sample_period` |  |
+| 1426210 | It Takes Two | 3·**0** | `before_sample_period` | 주의 없음 |
+| 1449850 | Yu-Gi-Oh! Master Duel | **0**·3 | 표시 (2026-08-28, 이후 100건) | 무료. 장점 없음 |
+| 1551360 | Forza Horizon 5 | 3·3 | `before_sample_period` |  |
+| 1623730 | Palworld / 팰월드 | 3·2 | 표시 (2026-07-10, 이후 426건) |  |
+| 1778820 | 철권 8 | **0**·3 | `no_major_update` | 장점 없음 |
+| 1817070 | Marvel’s Spider-Man Remastered | 3·1 | `no_major_update` |  |
+| 2050650 | BIOHAZARD RE:4 | 3·**0** | `before_sample_period` | 주의 없음 |
+| 2358720 | 검은 신화: 오공 | 3·3 | `before_sample_period` |  |
+| 2669320 | EA SPORTS FC™ 25 | 1·3 | 표시 (2025-06-07, 이후 330건) | 단품 판매 중단(EA Play 구독으로만 이용). 가격은 미제공(`price: null`) |
+| 2767030 | 마블 라이벌즈 | 2·3 | `too_few_after` (이후 8건) | 무료 |
 | 949230 | Cities: Skylines II | 1·3 | `too_few_after` (이후 7건) | 업데이트 이후 반전 사례로 받은 게임 |
 | 2950790 | IRON NEST: Heavy Turret Simulator | 3·2 | `no_major_update` | **리뷰 296건**. 환불 묶음 0건 |
 | 1814170 | Lingo | **0·0** | `too_few_after` (이후 4건) | **리뷰 5건**. 거의 모든 요소가 표본 부족. 상황별 묶음도 거의 비어 있음. `korean_supported: false` |
@@ -146,7 +170,7 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 - **Steam 추천 수(`steam_score`):** 예시 값이에요.
 - **기준 업데이트:** 가짜 공지에 실데이터와 같은 규칙을 적용했어요.
 
-장점·주의, 대표 리뷰, 구간 경계, 건수는 66개 모두 **같은 코드**로 계산해요. 장점·주의 기준은 표본의 5%(최소 10건), 업데이트 이후 최소 건수는 20건이에요(2026-12-14 결정).
+장점·주의, 대표 리뷰, 구간 경계, 건수는 90개 모두 **같은 코드**로 계산해요. 장점·주의 기준은 표본의 5%(최소 10건), 업데이트 이후 최소 건수는 20건이에요(2026-12-14 결정).
 
 ### 게임별로 확인할 수 있는 화면 상태
 
@@ -209,7 +233,7 @@ P1·P2 API(`/api/admin/login`, 요청 상태 조회·변경, `/api/aspects`)는 
 
 ## 4. 업데이트 요청은 서버 메모리에 저장돼요
 
-- 관리자 화면의 게임 업데이트 목록(`/api/admin/game-updates`)은 mock 모드에서 손으로 만든 9개 게임(578080, 1627720, 1091500, 730, 9999001~9999005)만 있어요. 그 밖의 AI 게임 57개는 이 목록에 없어요. 실데이터 모드에서는 61개 게임이 모두 나와요.
+- 관리자 화면의 게임 업데이트 목록(`/api/admin/game-updates`)은 mock 모드에서 손으로 만든 9개 게임(578080, 1627720, 1091500, 730, 9999001~9999005)만 있어요. 그 밖의 AI 게임 81개는 이 목록에 없어요. 실데이터 모드에서는 85개 게임이 모두 나와요.
 
 - POST로 만든 요청은 바로 `/api/admin/update-requests` 목록과 `/api/admin/game-updates`의 `open_request_count`에 반영돼요.
 - **서버를 다시 켜면(`--reload` 재시작 포함) 시작 상태로 돌아가요.**

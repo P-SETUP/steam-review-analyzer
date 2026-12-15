@@ -1,0 +1,682 @@
+{
+  "app_id": 2669320,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:23:10+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2363,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1023,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1023,
+      "max_minutes_exclusive": 4527,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 4527,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2428,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 91,
+        "evaluated_count": 97,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 31,
+          "evaluated_count": 34,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 32,
+          "evaluated_count": 34,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 28,
+          "evaluated_count": 29,
+          "info_count": 1
+        }
+      ],
+      "summary": "선수 움직임과 조작감이 뻑뻑하고 아군 AI의 판단력이 답답하다는 불만이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#현실적움직임",
+          "#1인칭시점"
+        ],
+        "negative": [
+          "#아군AI",
+          "#조작체감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2753,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 15,
+        "evaluated_count": 20,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "팀 전술에 맞춘 영입과 실제 축구 같은 시스템이 좋다는 평도 있지만, 파울·오프사이드 판정과 전술·포지션 설정 축소가 아쉽다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#전술영입",
+          "#실축반영"
+        ],
+        "negative": [
+          "#심판판정",
+          "#전술설정축소"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2926,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 8,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "난이도가 올라가 할 만해졌다는 의견이 있는 반면, AI 난이도 조절 방식이 부자연스럽고 후반으로 갈수록 너무 쉬워진다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 5341,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 16,
+        "evaluated_count": 16,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "능력치와 무관하게 패스가 빗나가거나 수비가 무너지는 이른바 '억까'와 보정 현상이 심하다는 불만만 제기돼요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#억까현상",
+          "#능력치보정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2083,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 4,
+        "negative_count": 24,
+        "evaluated_count": 59,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 19,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 19,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 11,
+          "evaluated_count": 21,
+          "info_count": 1
+        }
+      ],
+      "summary": "감독·선수 커리어와 5v5 Rush 모드가 재밌다는 호평과 전작과 달라진 점 없는 반복적인 구성 및 남녀 혼성 선수 도입에 대한 불만이 함께 나타나요.",
+      "tags": {
+        "positive": [
+          "#커리어모드",
+          "#러쉬모드"
+        ],
+        "negative": [
+          "#전작과동일",
+          "#남녀혼성구성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 22382,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1625,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1454,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "경기 전 입장 연출과 그래픽·모션이 좋아졌다는 평과 한국 선수 페이스온 퀄리티나 어색한 체형·커스터마이징이 아쉽다는 평이 비슷해요.",
+      "tags": {
+        "positive": [
+          "#경기전연출",
+          "#모션그래픽"
+        ],
+        "negative": [
+          "#한국선수페이스온",
+          "#어색한체형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 5662,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국어 해설 추가를 반기는 리뷰가 있는 반면, 해설 톤이 어색하고 정적이 잦아 박진감이 떨어진다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2546,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 221,
+        "evaluated_count": 224,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 68,
+          "evaluated_count": 68,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 78,
+          "evaluated_count": 78,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 2,
+          "negative_count": 75,
+          "evaluated_count": 78,
+          "info_count": 3
+        }
+      ],
+      "summary": "실행 불가, 잦은 튕김, 프레임 드랍과 각종 인게임 버그 등 최적화 문제를 지적하는 리뷰가 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#실행불가",
+          "#잦은버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1711,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 19,
+        "evaluated_count": 21,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "직관적이지 않고 반응이 느린 메뉴 구성과 커리어 화면, 부실한 설정 및 화면 가림 등 인터페이스 불편을 토로하는 목소리가 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불편한인터페이스",
+          "#느린메뉴반응"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 1681,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "매칭이 빨라졌다는 의견도 있지만, 프로클럽의 긴 대기 시간과 서버 연결 끊김 및 비매너 유저 문제를 지적하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 4508,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 72,
+        "evaluated_count": 72,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 29,
+          "evaluated_count": 29,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 36,
+          "evaluated_count": 36,
+          "info_count": 0
+        }
+      ],
+      "summary": "후속작 홍보 화면으로 본게임 진입을 막고 고질적인 버그와 서버 문제를 방치하는 운영 태도에 대한 비판이 지배적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#후속작강제홍보",
+          "#버그방치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1397,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 1,
+        "negative_count": 48,
+        "evaluated_count": 72,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 32,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 15,
+          "evaluated_count": 23,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 17,
+          "info_count": 1
+        }
+      ],
+      "summary": "대폭 할인된 가격에는 즐길 만하다는 평도 있지만, 정가가 너무 비싸고 전작 대비 발전이 없으며 카드팩 확률이 아쉽다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#비싼정가",
+          "#낮은카드팩확률"
+        ]
+      }
+    }
+  ]
+}

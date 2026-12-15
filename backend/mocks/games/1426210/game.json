@@ -1,0 +1,127 @@
+{
+  "app_id": 1426210,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "It Takes Two",
+  "name_en": "It Takes Two",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_koreana.jpg?t=1796999535",
+  "genres": [
+    "액션",
+    "어드벤처"
+  ],
+  "play_modes": [
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 44000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Intel Core i3-2100T or AMD FX 6100 / 8 GB RAM / Nvidia GeForce GTX 660 or AMD R7 260x / 50 GB 사용 가능 공간",
+    "recommended": "Intel Core i5 3570K or AMD Ryzen 3 1300x / 16 GB RAM / Nvidia GeForce GTX 980 or AMD R9 290X / 50 GB 사용 가능 공간"
+  },
+  "headline": "인형으로 변한 부부 코디와 메이가 깨진 관계를 회복하기 위해 힘을 합치는 협동 전용 플랫폼 어드벤처 게임",
+  "description": "마법에 걸려 인형이 된 부부 코디와 메이가 환상적인 세계에 갇혀 예상치 못한 장애물을 헤쳐 나가는 게임이에요. 친구 패스나 로컬·화면 분할 온라인 협동으로 두 사람이 함께 참여하며, 레벨마다 새롭게 주어지는 캐릭터의 능력을 연결해 도전을 극복해요. 다람쥐와 싸우거나 속옷을 조종하는 등 기발한 상황 속에서 서로의 차이를 좁혀 나가는 여정을 그려요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 911,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-16T05:04:27+09:00",
+    "newest_review_at": "2026-12-14T18:01:31+09:00",
+    "collected_at": "2026-12-15T02:20:14+09:00"
+  },
+  "reference_update": {
+    "date": "2024-05-30T01:10:02+09:00",
+    "title": "Steam Friends and Deck Verified — EA Launcher No Longer Required",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 8329,
+      "negative_count": 279,
+      "total_count": 8608,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 265227,
+      "negative_count": 12639,
+      "total_count": 277866,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 43,
+      "evaluated_count": 45,
+      "playtime_median_minutes": 804,
+      "summary": "아기자기한 캐릭터와 시계탑·스노우볼 같은 화려하고 아름다운 배경 그래픽, 세심한 디테일이 매우 뛰어나다는 평가가 지배적이에요.",
+      "representative_review": {
+        "review_id": "238521250",
+        "text": "스토리 : ★★★★★\n(이혼을 준비하는 부부와, 모든게 자기의 잘못이라 생각하는 아이의 이야기)\n\n사운드 : ★★★★\n(장르별, 분위기별 달라지는 BGM을 사용, 후반부 \"유저가 런치패드를 이용하여 직접 제작하는 BGM\"이라는 독특한 아이디어는 정말이지 경악을 금치 못함)\n\n그래픽 : ★★★★★\n(시계 테마와, 스노우볼 테마의 경우 눈이 부실정도로 아름다운 그래픽을 선사하였음)\n\n최적화 : ★★★★★\n(아름다운 그래픽과 더불어 완벽한 최적화.)\n\n창의성 : ★★★★★\n(로프액션, 분할화면, 각종 미니게임과, 플랫포머, 퍼즐 등 다양한 기믹들을 적재적소에 사용하였음)\n\n난이도 : ★★★★★\n(스토리와, 플레이를 완벽한 5:5 비율로 맞춰 조작에서의 불편함등이 일체 없었으며. 다양한 장르와 테마를 결합한 만큼 쉽지도 어렵지도 않은 적절한 레벨 디자인)\n\n조작감 : ★★★★★\n\n가성비 : ★★★\n(50% 할인할때 구매 추천)\n\n추천도 : ★★★★★\n(단순히 게이머로서의 클리어를 목표로 지향하기 보다는 한편의 애니메이션을 플레이하는 듯한 경험. 참신한 아이디어와 기믹, 아름다운 그래픽, 완성도 높은 레벨디자인과 최적화. 게임이라는 매체를 통해 가족과 관계에 대한 이야기를 효과적으로 전달해 주는 뛰어난 작품. 게이머라면 누구에게나 자신있게 추천할수 있는 명작)",
+        "evidence": [
+          {
+            "text": "그래픽 : ★★★★★\n(시계 테마와, 스노우볼 테마의 경우 눈이 부실정도로 아름다운 그래픽을 선사하였음)",
+            "start": 154,
+            "end": 212
+          },
+          {
+            "text": "참신한 아이디어와 기믹, 아름다운 그래픽, 완성도 높은 레벨디자인과 최적화.",
+            "start": 532,
+            "end": 574
+          }
+        ],
+        "playtime_at_review_minutes": 1558,
+        "helpful_votes": 2
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 147,
+      "evaluated_count": 157,
+      "playtime_median_minutes": 761,
+      "summary": "연인이나 친구, 가족과 함께 대화하며 유대감을 쌓기에 최고의 2인 협동 게임이라는 찬사가 압도적이지만 같이 할 사람이 필수라는 점이 진입장벽으로 꼽혀요.",
+      "representative_review": {
+        "review_id": "225043851",
+        "text": "무조건 걍 친구랑 처하셈 애인이랑 하지말고ㅇㅇ 헤어지면 마음이 씨발로 개처아파서 게임 자체를 못켜겠음 아오씨발 존나괴롭다 그냥; 씹쌔끼야보고싶어",
+        "evidence": [
+          {
+            "text": "무조건 걍 친구랑 처하셈",
+            "start": 0,
+            "end": 13
+          }
+        ],
+        "playtime_at_review_minutes": 811,
+        "helpful_votes": 13
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 53,
+      "evaluated_count": 58,
+      "playtime_median_minutes": 797,
+      "summary": "챕터마다 달라지는 플레이 방식과 다채로운 미니게임, 넉넉한 분량이 큰 호평을 받지만 플레이타임이 너무 길게 느껴진다는 반응도 일부 있어요.",
+      "representative_review": {
+        "review_id": "221926743",
+        "text": "질리지 않게 챕터마다 다른 플레이를 하니깐 더 재밌어요\r\n힐링 멀티 게임을 원한다면 꼭 해보시길",
+        "evidence": [
+          {
+            "text": "질리지 않게 챕터마다 다른 플레이를 하니깐 더 재밌어요",
+            "start": 0,
+            "end": 30
+          }
+        ],
+        "playtime_at_review_minutes": 771,
+        "helpful_votes": 6
+      }
+    }
+  ],
+  "cautions": []
+}
