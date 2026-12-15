@@ -1,0 +1,380 @@
+[
+  {
+    "appid": 1426210,
+    "name": "It Takes Two",
+    "headline": "인형으로 변한 부부 코디와 메이가 깨진 관계를 회복하기 위해 힘을 합치는 협동 전용 플랫폼 어드벤처 게임",
+    "description": "마법에 걸려 인형이 된 부부 코디와 메이가 환상적인 세계에 갇혀 예상치 못한 장애물을 헤쳐 나가는 게임이에요. 친구 패스나 로컬·화면 분할 온라인 협동으로 두 사람이 함께 참여하며, 레벨마다 새롭게 주어지는 캐릭터의 능력을 연결해 도전을 극복해요. 다람쥐와 싸우거나 속옷을 조종하는 등 기발한 상황 속에서 서로의 차이를 좁혀 나가는 여정을 그려요.",
+    "collected_at": 1797268814,
+    "steam_score": {
+      "korean": {
+        "positive": 8329,
+        "negative": 279,
+        "total": 8608,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 265227,
+        "negative": 12639,
+        "total": 277866,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "간단한 조작과 후한 판정, 개성 있는 보스전이 좋다는 의견이 많지만 일부 구간의 조작감과 시점 전환이 불편하다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#후한판정",
+            "#쉬운조작"
+          ],
+          "negative": [
+            "#일부구간조작감"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 3,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "두 플레이어가 서로 다른 역할과 능력을 조합해 퍼즐과 기믹을 풀어나가는 협동 방식이 참신하다는 평가가 있어요.",
+        "tags": {
+          "positive": [
+            "#역할분담",
+            "#협동기믹"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "입문자나 컨트롤이 서툰 사람도 즐길 만큼 전반적으로 적당한 난이도를 갖췄지만 특정 챕터는 어렵거나 반대로 너무 쉬워 지루하다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#적당한난이도",
+            "#입문추천"
+          ],
+          "negative": [
+            "#난이도편차"
+          ]
+        },
+        "n": 33,
+        "counts": {
+          "positive": 28,
+          "neutral": 0,
+          "negative": 5,
+          "info": 18
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 3
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "챕터마다 달라지는 플레이 방식과 다채로운 미니게임, 넉넉한 분량이 큰 호평을 받지만 플레이타임이 너무 길게 느껴진다는 반응도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#풍부한분량",
+            "#미니게임"
+          ],
+          "negative": [
+            "#긴플레이타임"
+          ]
+        },
+        "n": 58,
+        "counts": {
+          "positive": 53,
+          "neutral": 1,
+          "negative": 4,
+          "info": 11
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "다채로운 테마의 넓은 맵과 곳곳에 숨겨진 상호작용 요소, 직관적인 레벨 디자인을 긍정적으로 평가하는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#레벨디자인",
+            "#상호작용요소"
+          ],
+          "negative": []
+        },
+        "n": 10,
+        "counts": {
+          "positive": 9,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "관계와 가족을 다룬 이야기가 영화처럼 깊은 감동과 여운을 준다는 호평이 많지만 주인공 부부의 행동이나 특정 잔인한 장면에 반감을 표하는 의견도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#감동적인스토리",
+            "#긴여운"
+          ],
+          "negative": [
+            "#비호감주인공",
+            "#잔인한장면"
+          ]
+        },
+        "n": 98,
+        "counts": {
+          "positive": 75,
+          "neutral": 6,
+          "negative": 17,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "아기자기한 캐릭터와 시계탑·스노우볼 같은 화려하고 아름다운 배경 그래픽, 세심한 디테일이 매우 뛰어나다는 평가가 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#아름다운배경",
+            "#세심한디테일"
+          ],
+          "negative": []
+        },
+        "n": 45,
+        "counts": {
+          "positive": 43,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "장르와 분위기에 맞춰 변하는 BGM과 엔딩 노래, 직접 음악을 만드는 요소 등 사운드 연출이 훌륭하다는 의견이 있어요.",
+        "tags": {
+          "positive": [
+            "#분위기있는BGM"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "최적화가 잘 되어 있다는 칭찬도 일부 있지만 클라우드 동기화와 저장 오류, 진행 불가 버그, 실행 및 연동 문제를 겪었다는 불만이 훨씬 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#저장동기화오류",
+            "#진행불가버그"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 15,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "직관적인 동선 안내와 촘촘한 체크포인트, 상대방 화면 공유 덕분에 진행이 편하지만 스토리 스킵이나 미니게임 선택 기능이 없어 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#체크포인트",
+            "#직관적안내"
+          ],
+          "negative": [
+            "#스킵기능부재"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "연인이나 친구, 가족과 함께 대화하며 유대감을 쌓기에 최고의 2인 협동 게임이라는 찬사가 압도적이지만 같이 할 사람이 필수라는 점이 진입장벽으로 꼽혀요.",
+        "tags": {
+          "positive": [
+            "#커플친구추천",
+            "#2인협동"
+          ],
+          "negative": [
+            "#2인필수진입장벽"
+          ]
+        },
+        "n": 157,
+        "counts": {
+          "positive": 147,
+          "neutral": 2,
+          "negative": 8,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "한 명만 구매해도 둘이 함께할 수 있고 할인 시 가성비가 매우 뛰어나 돈이 아깝지 않다는 평가가 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#1명구매2인플레이",
+            "#할인가성비"
+          ],
+          "negative": [
+            "#정가부담"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 30,
+          "neutral": 4,
+          "negative": 3,
+          "info": 5
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765829067,
+      "period_to": 1797238891,
+      "window_from": 1765732814,
+      "window_to": 1797268814,
+      "years_used": 1,
+      "population_count": 911,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": false,
+        "threshold_minutes": 2460
+      },
+      "refunded": {
+        "count": 14,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 6,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 8608,
+      "invalid_short": 1694,
+      "invalid_spam": 11,
+      "kept_short_with_keyword": 16,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "appid": 1623730,
+    "name": "Palworld / 팰월드",
+    "headline": "신비한 생물 '팰'을 수집해 전투와 건축, 공장 자동화까지 즐기는 멀티 지원 오픈월드 서바이벌 크래프트 게임",
+    "description": "위험이 도사리는 드넓은 세계에서 팰에 올라타 육지와 바다, 하늘을 탐험하고 밀렵꾼과 맞서 싸우며 살아남는 게임이에요. 팰을 번식시켜 특성을 물려주거나 농업과 공장에 투입해 거점을 자동화하고 쾌적한 생활을 꾸려 나갈 수 있어요.",
+    "collected_at": 1797269730,
+    "steam_score": {
+      "korean": {
+        "positive": 24025,
+        "negative": 1203,
+        "total": 25228,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 487588,
+        "negative": 26875,
+        "total": 514463,
+        "desc": "Very Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "팰과 함께 사냥하고 총기를 활용하는 전투의 자유도와 손맛을 좋게 평가하지만, 조작감이나 적 AI, 보스 배치를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#총기전투",
+            "#전투자유도"
+          ],
+          "negative": [
+            "#조작감"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 8,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "팰을 활용한 거점 자동화와 건축, 교배 등 다양한 생존 크래프팅 시스템을 결합한 자유도를 크게 호평해요.",
+        "tags": {
+          "positive": [
+            "#거점자동화",
+            "#팰교배"
+          ],
+          "negative": [
+            "#후반제작복잡도"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 27,
+          "neutral": 3,
+          "negative": 7,
+          "info": 8
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "초반 진입과 일반적인 운영은 무난하다는 평도 있지만, 후반 엔드 콘텐츠와 탑 보스, 상위 팰 포획의 높은 난이도와 캐릭터의 약한 내구도를 아쉽다고 보는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#입문난이도"
+          ],
+          "negative": [
+            "#보스난이도",
+            "#포획난이도"
+          ]
+        },
+        "n": 13,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 9,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 3
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "정식 출시 이후 풍부해진 볼륨과 수집, 건축, 탐험 등 할 거리가 넘친다는 호평이 많지만, 엔딩 이후의 엔드 콘텐츠 부족을 아쉬워하는 시선도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한볼륨",
+            "#파고들기요소"
+          ],
+          "negative": [
+            "#엔드콘텐츠부족"
+          ]
+        },
+        "n": 65,
+        "counts": {
+          "positive": 49,
+          "neutral": 0,
+          "negative": 16,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "정식 출시로 편의성이 개선되고 성취감이 빠르다는 의견도 있으나, 중후반부 상위 재료 파밍과 반복적인 노가다, 높은 테크 장벽으로 진행이 루즈해진다는 지적이 많아요.",
+        "tags": {
+          "positive": [
+            "#빠른성취감"
+          ],
+          "negative": [
+            "#재료파밍노가다",
+            "#반복작업"
+          ]
+        },
+        "n": 31,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 20,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "젤다나 엘든링이 떠오르는 넓은 맵과 지역별 보스·팰을 찾아가는 탐험의 재미를 높게 평가해요.",
+        "tags": {
+          "positive": [
+            "#오픈월드탐험",
+            "#레벨디자인"
+          ],
+          "negative": [
+            "#고정맵구조"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 14,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "스토리가 추가되어 목표가 생겼다는 의견도 있으나, 서사의 깊이와 연출이 부족하고 엔딩이 허무하다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#부실한서사",
+            "#허무한엔딩"
+          ]
+        },
+        "n": 7,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 6,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "개성 넘치고 귀여운 팰들의 디자인과 살아 있는 모션 디테일을 매력적으로 꼽는 리뷰가 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#귀여운팰디자인",
+            "#모션디테일"
+          ],
+          "negative": [
+            "#배경과캐릭터이질감"
+          ]
+        },
+        "n": 50,
+        "counts": {
+          "positive": 45,
+          "neutral": 0,
+          "negative": 5,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "일부 저사양에서도 잘 돌아간다는 평이 있지만, 대다수 리뷰어가 렉과 튕김, 팰 끼임 버그, 클라우드 저장 오류 등 불안정한 최적화와 기술적 결함을 강하게 지적해요.",
+        "tags": {
+          "positive": [
+            "#저사양구동"
+          ],
+          "negative": [
+            "#최적화렉",
+            "#버그와튕김"
+          ]
+        },
+        "n": 50,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 47,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "정식 출시 후 튜토리얼과 편의성, 창작마당 지원이 좋아졌다는 평과 팰상자 검색 기능 부재, 인벤토리 칸수 제한, 멀미 유발 등 불편함을 지적하는 의견이 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#친절한튜토리얼",
+            "#창작마당지원"
+          ],
+          "negative": [
+            "#검색기능부재",
+            "#인벤토리불편"
+          ]
+        },
+        "n": 15,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 8,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구, 연인과 협동하거나 서버를 열어 함께 즐길 때 재미가 배가 된다는 긍정적인 평가가 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#친구협동플레이",
+            "#커플게임추천"
+          ],
+          "negative": [
+            "#호스트접속의존"
+          ]
+        },
+        "n": 43,
+        "counts": {
+          "positive": 38,
+          "neutral": 1,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "유저 피드백을 적극 반영한 빠른 개선과 꾸준한 대규모 업데이트, 창작마당 개편 등 개발사의 운영을 긍정적으로 평가해요.",
+        "tags": {
+          "positive": [
+            "#꾸준한업데이트",
+            "#피드백반영"
+          ],
+          "negative": []
+        },
+        "n": 11,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가 대비 압도적인 플레이타임과 콘텐츠 볼륨을 제공해 가성비가 뛰어나고 돈값을 톡톡히 한다는 호평이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#가격대비볼륨"
+          ],
+          "negative": []
+        },
+        "n": 24,
+        "counts": {
+          "positive": 21,
+          "neutral": 1,
+          "negative": 2,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765881881,
+      "period_to": 1797223923,
+      "window_from": 1765733730,
+      "window_to": 1797269730,
+      "years_used": 1,
+      "population_count": 3003,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 1,
+        "short": false,
+        "threshold_minutes": 38880
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 24912,
+      "invalid_short": 8032,
+      "invalid_spam": 49,
+      "kept_short_with_keyword": 93,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

@@ -1,0 +1,395 @@
+[
+  {
+    "appid": 2358720,
+    "name": "검은 신화: 오공",
+    "headline": "중국 신화 《서유기》를 기반으로 전설 속 진실을 밝히기 위해 서역으로 떠나는 액션 RPG",
+    "description": "중국 신화를 배경으로 하는 판타지 세계에서 '천명을 지닌 자'가 되어 위험과 놀라움이 가득한 서역으로의 여정을 떠나요. 수많은 마왕 및 요괴들과 목숨을 건 전투를 벌이며 각 인물의 숨겨진 사연을 알아가요. 봉술과 더불어 법술, 변화술, 법보, 특성, 무기, 장비 등을 자유롭게 조합해 자신만의 방식으로 싸워요.",
+    "collected_at": 1797269648,
+    "steam_score": {
+      "korean": {
+        "positive": 3455,
+        "negative": 430,
+        "total": 3885,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 1176673,
+        "negative": 43155,
+        "total": 1219828,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "스타일리시한 액션과 다채로운 보스전을 즐기는 호평이 많지만, 가벼운 타격감과 회피 조작의 답답함을 아쉬워하는 목소리도 있어요.",
+        "tags": {
+          "positive": [
+            "#보스전",
+            "#액션감"
+          ],
+          "negative": [
+            "#타격감",
+            "#회피조작"
+          ]
+        },
+        "n": 173,
+        "counts": {
+          "positive": 100,
+          "neutral": 10,
+          "negative": 63,
+          "info": 9
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "사망 시 패널티가 없고 스킬 초기화와 장비·법술 조합으로 공략하는 자유로운 빌드 구성이 좋다는 평가가 많아요.",
+        "tags": {
+          "positive": [
+            "#데스페널티없음",
+            "#빌드조합"
+          ],
+          "negative": []
+        },
+        "n": 14,
+        "counts": {
+          "positive": 12,
+          "neutral": 0,
+          "negative": 2,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "법보와 술법을 활용해 소울라이크 입문자도 도전하기 적당하다는 의견과 난이도 조절이 없어 보스전이 지나치게 어렵다는 불만이 팽팽하게 갈려요.",
+        "tags": {
+          "positive": [
+            "#적절한난이도",
+            "#술법활용"
+          ],
+          "negative": [
+            "#난이도조절부재",
+            "#높은보스난이도"
+          ]
+        },
+        "n": 81,
+        "counts": {
+          "positive": 37,
+          "neutral": 2,
+          "negative": 42,
+          "info": 78
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "파밍과 레벨 가이드를 따라가면 무난하게 진행할 수 있다는 의견과 특정 술법 유무나 스킬 간 성능 격차가 크다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 4,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다채로운 보스전과 방대한 플레이 타임, 다회차 요소를 만족스러워하는 반응이 많지만 일부 후반 챕터나 무기의 다양성은 아쉽다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#방대한분량",
+            "#다회차요소"
+          ],
+          "negative": [
+            "#후반챕터",
+            "#무기종류부족"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 20,
+          "neutral": 2,
+          "negative": 5,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "빠른 레벨업과 자유로운 특성 초기화, 다회차 윤회 시스템으로 성장하는 재미가 있지만 보상 부족과 다회차 강제를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#특성초기화",
+            "#빠른성장"
+          ],
+          "negative": [
+            "#보상부족",
+            "#다회차강제"
+          ]
+        },
+        "n": 18,
+        "counts": {
+          "positive": 11,
+          "neutral": 0,
+          "negative": 7,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "아름다운 맵 디자인과 숨겨진 요소를 찾는 재미를 좋아하는 의견도 있으나, 길을 막는 투명벽과 복잡한 길찾기를 불편해하는 반응이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#맵디자인",
+            "#숨겨진요소"
+          ],
+          "negative": [
+            "#투명벽",
+            "#길찾기"
+          ]
+        },
+        "n": 78,
+        "counts": {
+          "positive": 15,
+          "neutral": 2,
+          "negative": 61,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "《서유기》를 재해석한 흡입력 있는 스토리와 연출에 호평이 압도적이지만, 원작 배경지식이 없으면 서사와 고유명사를 이해하기 어렵다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#서유기세계관",
+            "#스토리몰입감"
+          ],
+          "negative": [
+            "#원작지식필요",
+            "#난해한고유명사"
+          ]
+        },
+        "n": 117,
+        "counts": {
+          "positive": 96,
+          "neutral": 2,
+          "negative": 19,
+          "info": 10
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "동양 판타지 분위기를 살린 압도적인 그래픽과 화려한 컷신 연출을 극찬하는 리뷰가 대다수예요.",
+        "tags": {
+          "positive": [
+            "#고퀄리티그래픽",
+            "#컷신연출"
+          ],
+          "negative": []
+        },
+        "n": 147,
+        "counts": {
+          "positive": 144,
+          "neutral": 1,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "웅장한 배경 음악과 중국어 음성이 주는 몰입감을 호평하는 의견이 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#웅장한음악",
+            "#중국어음성"
+          ],
+          "negative": []
+        },
+        "n": 27,
+        "counts": {
+          "positive": 26,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "쾌적한 프레임과 최적화를 칭찬하는 의견과 프레임 드랍, 스터터링, 튕김 현상 등 불안정한 최적화를 지적하는 의견이 비슷하게 나뉘어요.",
+        "tags": {
+          "positive": [
+            "#쾌적한프레임",
+            "#최적화만족"
+          ],
+          "negative": [
+            "#프레임드랍",
+            "#튕김현상"
+          ]
+        },
+        "n": 41,
+        "counts": {
+          "positive": 18,
+          "neutral": 2,
+          "negative": 21,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "빠른 이동 등 일부 편의 기능은 좋지만, 미니맵 부재와 불친절한 길 안내, 난해한 번역·스킬 설명을 불편해하는 의견이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#빠른이동"
+          ],
+          "negative": [
+            "#미니맵부재",
+            "#불친절한안내"
+          ]
+        },
+        "n": 37,
+        "counts": {
+          "positive": 3,
+          "neutral": 1,
+          "negative": 33,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "풍부한 분량과 퀄리티 덕분에 정가를 주고 사도 돈값이 아깝지 않다는 평가가 많지만, 비싼 가격 탓에 할인을 기다리라는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#돈값함",
+            "#정가추천"
+          ],
+          "negative": [
+            "#높은가격",
+            "#할인추천"
+          ]
+        },
+        "n": 44,
+        "counts": {
+          "positive": 31,
+          "neutral": 2,
+          "negative": 11,
+          "info": 1
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765920942,
+      "period_to": 1797213327,
+      "window_from": 1765733648,
+      "window_to": 1797269648,
+      "years_used": 1,
+      "population_count": 656,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": false,
+        "threshold_minutes": 12240
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 3884,
+      "invalid_short": 835,
+      "invalid_spam": 5,
+      "kept_short_with_keyword": 26,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

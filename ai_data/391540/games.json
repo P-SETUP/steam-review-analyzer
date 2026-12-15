@@ -1,0 +1,361 @@
+[
+  {
+    "appid": 391540,
+    "name": "Undertale",
+    "headline": "괴물들의 지하 세계로 떨어진 인간이 탈출구를 찾아 나서는 인디 RPG",
+    "description": "지하 세계에 갇힌 인간을 조종해 지상으로 돌아갈 길을 찾는 게임이에요. 적을 쓰러뜨리지 않고 협상해 위기를 넘길 수 있으며, 타이밍에 맞춰 공격하거나 탑다운 슈터처럼 적의 탄막을 피하며 전투해요. 유머와 개성 넘치는 캐릭터들의 이야기를 따라가며 모든 보스와 친구가 될 수도 있어요.",
+    "collected_at": 1797269023,
+    "steam_score": {
+      "korean": {
+        "positive": 10591,
+        "negative": 358,
+        "total": 10949,
+        "desc": "Overwhelmingly Positive"
+      },
+      "all": {
+        "positive": 338411,
+        "negative": 12221,
+        "total": 350632,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "탄막 회피와 자비 요소가 어우러진 턴제 전투와 샌즈전 등 보스전을 재밌게 본 리뷰가 많지만, 일부 패턴과 전투 방식이 지루하거나 짜증 난다는 반응도 있어요.",
+        "tags": {
+          "positive": [
+            "#보스전",
+            "#탄막전투"
+          ],
+          "negative": []
+        },
+        "n": 18,
+        "counts": {
+          "positive": 14,
+          "neutral": 0,
+          "negative": 4,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "플레이어의 선택과 행동에 따라 대사와 엔딩이 달라지고 이전 행동을 기억하는 메타 시스템과 퍼즐이 신선하다는 호평이 많아요.",
+        "tags": {
+          "positive": [
+            "#선택지변화",
+            "#메타시스템"
+          ],
+          "negative": []
+        },
+        "n": 17,
+        "counts": {
+          "positive": 17,
+          "neutral": 0,
+          "negative": 0,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "적절한 난이도와 도전 욕구를 부른다는 의견도 있지만, 몰살 루트나 언다인·샌즈전 등의 높은 난이도가 너무 어렵고 힘들다는 불만이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#몰살루트",
+            "#보스난이도"
+          ]
+        },
+        "n": 11,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 8,
+          "info": 52
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "리뷰에서 밸런스·운에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "노말·불살·몰살 등 다양한 멀티 엔딩과 방대한 이스터에그, 모드 덕분에 분량과 파고들 거리가 풍부하다는 평이 많아요.",
+        "tags": {
+          "positive": [
+            "#멀티엔딩",
+            "#이스터에그"
+          ],
+          "negative": []
+        },
+        "n": 16,
+        "counts": {
+          "positive": 16,
+          "neutral": 0,
+          "negative": 0,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "몰살 루트 진행 시 몬스터가 잘 나오지 않아 킬 카운트를 채우는 과정이 지루한 노가다라는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#몰살노가다"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 1,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "유머와 감동, 개성 있는 캐릭터와 메타 연출이 어우러진 탄탄한 서사를 극찬하는 리뷰가 압도적이지만, 일부는 전개가 지루하거나 기대에 못 미친다고 느껴요.",
+        "tags": {
+          "positive": [
+            "#감동스토리",
+            "#개성있는캐릭터"
+          ],
+          "negative": [
+            "#지루한전개"
+          ]
+        },
+        "n": 96,
+        "counts": {
+          "positive": 86,
+          "neutral": 3,
+          "negative": 7,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "아기자기한 도트 그래픽과 귀여운 캐릭터, 인상적인 배경 연출이 눈을 즐겁게 한다는 긍정적인 평가가 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#도트그래픽",
+            "#배경연출"
+          ],
+          "negative": []
+        },
+        "n": 11,
+        "counts": {
+          "positive": 10,
+          "neutral": 1,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "각 캐릭터의 개성을 살린 OST와 몰입감을 높이는 BGM이 매우 뛰어나다는 호평이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#개성있는OST",
+            "#몰입감있는BGM"
+          ],
+          "negative": []
+        },
+        "n": 31,
+        "counts": {
+          "positive": 30,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "저사양 컴퓨터에서도 잘 돌아간다는 의견도 있으나, 튕김 현상이나 렉, 인풋렉, 실행 오류 등을 겪었다는 의견도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#게임튕김",
+            "#인풋렉"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "공식 한국어 미지원으로 유저 한글 패치를 설치해야 하는 번거로움과 세로 대사 가독성, 보스전 재도전 동선이 불편하다는 의견이 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#공식한글화미지원",
+            "#한글패치불편"
+          ]
+        },
+        "n": 12,
+        "counts": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 10,
+          "info": 5
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "리뷰에서 멀티플레이·유저 환경에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "리뷰에서 업데이트·운영에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "정가와 할인 가격 모두 대비 볼륨과 재미가 뛰어나 가성비가 훌륭하다는 호평이 주를 이뤄요.",
+        "tags": {
+          "positive": [
+            "#뛰어난가성비",
+            "#할인추천"
+          ],
+          "negative": []
+        },
+        "n": 13,
+        "counts": {
+          "positive": 13,
+          "neutral": 0,
+          "negative": 0,
+          "info": 2
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765887478,
+      "period_to": 1797265381,
+      "window_from": 1765733023,
+      "window_to": 1797269023,
+      "years_used": 1,
+      "population_count": 772,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 4,
+        "short": false,
+        "threshold_minutes": 6960
+      },
+      "refunded": {
+        "count": 23,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 11,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 10948,
+      "invalid_short": 3797,
+      "invalid_spam": 38,
+      "kept_short_with_keyword": 41,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

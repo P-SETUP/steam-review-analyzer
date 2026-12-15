@@ -1,0 +1,371 @@
+[
+  {
+    "appid": 394360,
+    "name": "Hearts of Iron IV",
+    "headline": "제2차 세계대전 당시 국가의 수장이 되어 역사를 새로 쓰는 대전략 전쟁 시뮬레이션 게임",
+    "description": "제2차 세계대전 시기를 배경으로 원하는 국가를 선택해 정치, 경제, 군사를 총괄하며 역사의 흐름을 바꾸어 나가는 게임이에요. 사단 편제와 무기 연구부터 공장 지침 정리, 외교 동맹 구축까지 전쟁 수행의 세밀한 부분까지 직접 계획하고 지휘해요.",
+    "collected_at": 1797310592,
+    "steam_score": {
+      "korean": {
+        "positive": 6988,
+        "negative": 954,
+        "total": 7942,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 339807,
+        "negative": 112697,
+        "total": 452504,
+        "desc": "Mostly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "전쟁을 세밀하게 지휘하는 맛을 긍정적으로 본 리뷰도 있지만, 공군·육군 운용과 전선 시스템의 전투 방식이 복잡하고 매끄럽지 못하며 AI 수준이 아쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#전선시스템",
+            "#전투복잡성"
+          ]
+        },
+        "n": 9,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 7,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "역사적 또는 비역사적 루트로 국가를 운영하며 자유롭게 전략을 펼치는 재미를 호평하는 반면, 시스템이 지나치게 복잡하고 잦은 개편으로 인한 해군·상륙 작전 및 석탄 시스템의 변화와 불합리한 평화협정·AI에 대한 불만도 적지 않아요.",
+        "tags": {
+          "positive": [
+            "#대체역사",
+            "#국가운영"
+          ],
+          "negative": [
+            "#평화협정",
+            "#해군개편"
+          ]
+        },
+        "n": 24,
+        "counts": {
+          "positive": 11,
+          "neutral": 0,
+          "negative": 13,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "전반적으로 입문 장벽과 난이도가 지나치게 높아 초반 적응에 큰 어려움을 겪는다는 부정적인 반응이 압도적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#높은입문장벽",
+            "#과도한난이도"
+          ]
+        },
+        "n": 15,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 13,
+          "info": 96
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "DLC 출시와 석탄 자원 도입 이후 국가 간 자원 격차나 병종 비용, 현실 고증과 어긋나는 소련군의 방어력 등 게임 균형이 무너졌다는 지적이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#국가밸런스",
+            "#자원밸런스"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 6,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "다양한 국가의 중점 루트와 대체 역사, 그리고 창작마당의 다채로운 모드를 통해 즐길 거리가 풍부하다는 긍정적인 평가가 많지만, DLC 없이는 본편 콘텐츠가 부족하다는 의견도 일부 있어요.",
+        "tags": {
+          "positive": [
+            "#창작마당모드",
+            "#대체역사루트"
+          ],
+          "negative": [
+            "#본편콘텐츠부족",
+            "#DLC의존도"
+          ]
+        },
+        "n": 27,
+        "counts": {
+          "positive": 19,
+          "neutral": 0,
+          "negative": 8,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "게임을 통해 세계사와 지리를 배우고 치밀한 역사 구현을 체험할 수 있다는 긍정적인 의견이 있는 반면, DLC 위주의 방향으로 역사 고증이 무너졌다는 지적도 있어요.",
+        "tags": {
+          "positive": [
+            "#세계사학습",
+            "#역사고증"
+          ],
+          "negative": []
+        },
+        "n": 9,
+        "counts": {
+          "positive": 7,
+          "neutral": 0,
+          "negative": 2,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "리뷰에서 그래픽·아트에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": true
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "리뷰에서 사운드·분위기에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "중후반 연도에 진입하거나 전선이 확대될 때 발생하는 극심한 렉과 프레임 드랍, 잦은 크래시 및 런처 오류 등 최적화와 버그 문제를 지적하는 부정적인 리뷰가 매우 많아요.",
+        "tags": {
+          "positive": [
+            "#저사양구동"
+          ],
+          "negative": [
+            "#후반렉",
+            "#크래시버그"
+          ]
+        },
+        "n": 49,
+        "counts": {
+          "positive": 4,
+          "neutral": 2,
+          "negative": 43,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "완전 한글화 지원은 긍정적으로 평가받지만, 기초조차 제대로 알려주지 않는 부실한 튜토리얼과 비직관적이고 복잡한 UI 때문에 외부 공략 없이는 입문이 어렵다는 불만이 압도적이에요.",
+        "tags": {
+          "positive": [
+            "#한글화지원"
+          ],
+          "negative": [
+            "#부실한튜토리얼",
+            "#비직관적UI"
+          ]
+        },
+        "n": 36,
+        "counts": {
+          "positive": 5,
+          "neutral": 2,
+          "negative": 29,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구와 함께 즐기면 시간 가는 줄 모른다는 의견이 있는 한편, 숙련자 위주의 폐쇄적인 분위기와 유저 환경이 아쉽다는 리뷰도 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#유저환경"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "고질적인 평화협정 버그와 기존 강대국·해군 업데이트 방치, 기존 모드를 망가뜨리는 업데이트 방식 등 개발사의 운영과 패치 방향에 대한 비판이 일색이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#버그방치",
+            "#모드호환성"
+          ]
+        },
+        "n": 14,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 14,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "구독제를 활용하거나 할인을 노려 구매하면 괜찮다는 의견도 일부 있으나, 본편에 있어야 할 기능을 수십만 원대 DLC로 지나치게 쪼개어 파는 과금 정책에 대한 불만이 지배적이에요.",
+        "tags": {
+          "positive": [
+            "#구독제추천"
+          ],
+          "negative": [
+            "#DLC쪼개기",
+            "#과도한DLC가격"
+          ]
+        },
+        "n": 65,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 58,
+          "info": 10
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1765787597,
+      "period_to": 1797309244,
+      "window_from": 1765774592,
+      "window_to": 1797310592,
+      "years_used": 1,
+      "population_count": 611,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 3,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 30,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": false,
+        "threshold_minutes": 199020
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 8,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 7505,
+      "invalid_short": 2120,
+      "invalid_spam": 21,
+      "kept_short_with_keyword": 106,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

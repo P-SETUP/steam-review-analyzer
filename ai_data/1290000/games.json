@@ -1,0 +1,397 @@
+[
+  {
+    "appid": 1290000,
+    "name": "PowerWash Simulator",
+    "headline": "고압 세척기로 도시 곳곳의 오염을 씻어내며 나만의 청소 사업을 키우는 시뮬레이션 게임",
+    "description": "먼지투성이 머킹엄 도시의 테라스, 차량, 공원 등에 쌓인 얼룩과 이끼를 고압 물줄기로 깨끗하게 세척하는 게임이에요. 세척기와 노즐, 세정기 같은 장비를 전략적으로 활용해 오염을 제거하고 새로운 도구를 잠금 해제해요. 커리어 모드 외에도 자유 플레이와 시간·물 도전 모드, 친구와 함께하는 온라인 협동 모드를 즐길 수 있어요.",
+    "collected_at": 1797310821,
+    "steam_score": {
+      "korean": {
+        "positive": 2210,
+        "negative": 137,
+        "total": 2347,
+        "desc": "Very Positive"
+      },
+      "all": {
+        "positive": 56986,
+        "negative": 2141,
+        "total": 59127,
+        "desc": "Overwhelmingly Positive"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "물줄기로 때를 씻어낼 때의 쾌감과 성취감을 좋아하지만, 3D 멀미와 장시간 조작으로 인한 손목 피로를 아쉬워하는 의견도 많아요.",
+        "tags": {
+          "positive": [
+            "#세척쾌감",
+            "#힐링플레이"
+          ],
+          "negative": [
+            "#3D멀미",
+            "#손목통증"
+          ]
+        },
+        "n": 71,
+        "counts": {
+          "positive": 30,
+          "neutral": 3,
+          "negative": 38,
+          "info": 4
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "시간 제한 없이 단순하게 청소하며 성취감을 느끼는 점을 높게 평가하지만, 깐깐한 완료 기준과 단조로운 방식이 아쉽다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#단순힐링",
+            "#청소성취감"
+          ],
+          "negative": [
+            "#깐깐한완료기준",
+            "#단조로운방식"
+          ]
+        },
+        "n": 39,
+        "counts": {
+          "positive": 32,
+          "neutral": 2,
+          "negative": 5,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "누구나 쉽게 즐길 수 있다는 긍정적 의견과 진행할수록 억지가 심해진다는 부정적 의견이 함께 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": []
+        },
+        "n": 3,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 1,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "세제의 효용성이 떨어지고 상위 장비를 얻으면 물청소만 반복하게 된다는 밸런스 불만 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#세제효용성"
+          ]
+        },
+        "n": 5,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 5,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "넉넉한 플레이 타임과 다양한 DLC 추가를 반기는 편이지만, 스테이지 분량이 길어 지루하거나 기본 콘텐츠가 부족하다는 의견도 함께 있어요.",
+        "tags": {
+          "positive": [
+            "#풍부한DLC",
+            "#넉넉한플레이타임"
+          ],
+          "negative": [
+            "#긴스테이지분량",
+            "#기본콘텐츠부족"
+          ]
+        },
+        "n": 32,
+        "counts": {
+          "positive": 16,
+          "neutral": 3,
+          "negative": 13,
+          "info": 7
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "장비 업그레이드 후 시원해지는 세척 쾌감을 좋아하지만, 초반의 답답한 성능과 후반 재화 사용처 부족 등을 아쉬워하는 의견이 조금 더 많아요.",
+        "tags": {
+          "positive": [
+            "#장비업그레이드"
+          ],
+          "negative": [
+            "#초반답답함",
+            "#후반재화잉여"
+          ]
+        },
+        "n": 10,
+        "counts": {
+          "positive": 4,
+          "neutral": 0,
+          "negative": 6,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "콜라보 맵과 배경 볼거리가 멋지다는 의견과 맵이 지나치게 넓어 지루하다는 의견이 함께 있어요.",
+        "tags": {
+          "positive": [
+            "#다채로운맵"
+          ],
+          "negative": [
+            "#넓은맵피로"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "의뢰인들과 소통하며 세계관의 비밀을 풀어가는 의외의 줄거리와 엔딩에 만족하는 리뷰가 많아요.",
+        "tags": {
+          "positive": [
+            "#의뢰인스토리",
+            "#감동엔딩"
+          ],
+          "negative": []
+        },
+        "n": 12,
+        "counts": {
+          "positive": 10,
+          "neutral": 0,
+          "negative": 2,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "물줄기와 세척 후 드러나는 질감 표현이 깔끔하다는 긍정적 의견이 있으며, 의상 디자인을 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#깔끔한질감표현"
+          ],
+          "negative": []
+        },
+        "n": 8,
+        "counts": {
+          "positive": 6,
+          "neutral": 1,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "시원한 물소리와 청소 완료 효과음이 주는 평화롭고 힐링되는 분위기가 좋다는 의견이 대부분이에요.",
+        "tags": {
+          "positive": [
+            "#시원한물소리",
+            "#완료효과음"
+          ],
+          "negative": []
+        },
+        "n": 18,
+        "counts": {
+          "positive": 16,
+          "neutral": 2,
+          "negative": 0,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "멀티플레이 동기화 지연과 완료 판정 오류 등 각종 버그로 진행이 막힌다는 불만이 압도적으로 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#멀티동기화오류",
+            "#완료판정버그"
+          ]
+        },
+        "n": 40,
+        "counts": {
+          "positive": 2,
+          "neutral": 0,
+          "negative": 38,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "구역별 청결도 표시와 타임랩스 기능은 호평받지만, 마지막 1%의 미완료 부위를 찾기가 너무 힘들다는 불만이 훨씬 많아요.",
+        "tags": {
+          "positive": [
+            "#타임랩스",
+            "#청결도표시"
+          ],
+          "negative": [
+            "#마지막1퍼센트찾기",
+            "#불친절한안내"
+          ]
+        },
+        "n": 35,
+        "counts": {
+          "positive": 7,
+          "neutral": 1,
+          "negative": 27,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "친구와 대화하며 함께 청소하는 협동 플레이를 즐기는 리뷰가 많지만, 게스트의 장비·보수 제한과 공개 매칭 부재를 아쉬워하는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#친구협동수다"
+          ],
+          "negative": [
+            "#게스트보수장비제한",
+            "#친구전용멀티"
+          ]
+        },
+        "n": 44,
+        "counts": {
+          "positive": 30,
+          "neutral": 2,
+          "negative": 12,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "오래된 멀티 버그를 고치지 않은 채 후속작을 출시한 운영이 아쉽다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#버그방치"
+          ]
+        },
+        "n": 3,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "할인 시 가격 대비 만족도가 높다는 의견도 있지만, 본편 정가와 DLC 가격이 비싸고 도전과제에 유료 DLC가 포함된 점을 아쉬워하는 의견이 더 많아요.",
+        "tags": {
+          "positive": [
+            "#할인구매추천"
+          ],
+          "negative": [
+            "#비싼DLC가격",
+            "#도전과제DLC포함"
+          ]
+        },
+        "n": 35,
+        "counts": {
+          "positive": 8,
+          "neutral": 5,
+          "negative": 22,
+          "info": 4
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1702990572,
+      "period_to": 1797275459,
+      "window_from": 1702702821,
+      "window_to": 1797310821,
+      "years_used": 3,
+      "population_count": 815,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 18,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 6,
+        "short": true,
+        "threshold_minutes": 13140
+      },
+      "refunded": {
+        "count": 9,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 6,
+        "short": true
+      }
+    },
+    "filter": {
+      "fetched": 2346,
+      "invalid_short": 338,
+      "invalid_spam": 10,
+      "kept_short_with_keyword": 11,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]

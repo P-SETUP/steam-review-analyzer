@@ -1,0 +1,381 @@
+[
+  {
+    "appid": 2669320,
+    "name": "EA SPORTS FC™ 25",
+    "headline": "5v5 Rush 모드와 FC IQ 전술 컨트롤을 도입해 클럽을 승리로 이끄는 스포츠 시뮬레이션 게임",
+    "description": "EA SPORTS FC™ 25는 다양한 방식으로 클럽을 운영하며 승리를 향해 나아가는 축구 게임이에요. 새롭게 추가된 5v5 Rush로 친구들과 팀을 구성하고, FC IQ가 제공하는 전술 컨트롤로 경기를 조율해요. 게임 내 가상 화폐를 사용해 확률형 아이템을 포함한 다양한 가상 아이템도 구매할 수 있어요.",
+    "collected_at": 1797268604,
+    "steam_score": {
+      "korean": {
+        "positive": 828,
+        "negative": 1128,
+        "total": 1956,
+        "desc": "Mixed"
+      },
+      "all": {
+        "positive": 57185,
+        "negative": 50278,
+        "total": 107463,
+        "desc": "Mixed"
+      }
+    },
+    "aspect_summaries": [
+      {
+        "code": "control_combat",
+        "name": "조작·전투",
+        "summary": "선수 움직임과 조작감이 뻑뻑하고 아군 AI의 판단력이 답답하다는 불만이 압도적으로 많아요.",
+        "tags": {
+          "positive": [
+            "#현실적움직임",
+            "#1인칭시점"
+          ],
+          "negative": [
+            "#아군AI",
+            "#조작체감"
+          ]
+        },
+        "n": 97,
+        "counts": {
+          "positive": 6,
+          "neutral": 0,
+          "negative": 91,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "rules",
+        "name": "규칙·전략",
+        "summary": "팀 전술에 맞춘 영입과 실제 축구 같은 시스템이 좋다는 평도 있지만, 파울·오프사이드 판정과 전술·포지션 설정 축소가 아쉽다는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#전술영입",
+            "#실축반영"
+          ],
+          "negative": [
+            "#심판판정",
+            "#전술설정축소"
+          ]
+        },
+        "n": 20,
+        "counts": {
+          "positive": 4,
+          "neutral": 1,
+          "negative": 15,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "difficulty",
+        "name": "난이도",
+        "summary": "난이도가 올라가 할 만해졌다는 의견이 있는 반면, AI 난이도 조절 방식이 부자연스럽고 후반으로 갈수록 너무 쉬워진다는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#AI난이도조절",
+            "#후반난이도하락"
+          ]
+        },
+        "n": 8,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 7,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "balance",
+        "name": "밸런스·운",
+        "summary": "능력치와 무관하게 패스가 빗나가거나 수비가 무너지는 이른바 '억까'와 보정 현상이 심하다는 불만만 제기돼요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#억까현상",
+            "#능력치보정"
+          ]
+        },
+        "n": 16,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 16,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "content",
+        "name": "콘텐츠",
+        "summary": "감독·선수 커리어와 5v5 Rush 모드가 재밌다는 호평과 전작과 달라진 점 없는 반복적인 구성 및 남녀 혼성 선수 도입에 대한 불만이 함께 나타나요.",
+        "tags": {
+          "positive": [
+            "#커리어모드",
+            "#러쉬모드"
+          ],
+          "negative": [
+            "#전작과동일",
+            "#남녀혼성구성"
+          ]
+        },
+        "n": 59,
+        "counts": {
+          "positive": 31,
+          "neutral": 4,
+          "negative": 24,
+          "info": 3
+        },
+        "sample_short": false
+      },
+      {
+        "code": "progression",
+        "name": "성장·진행 속도",
+        "summary": "리뷰에서 성장·진행 속도에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 1,
+          "neutral": 0,
+          "negative": 1,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "world",
+        "name": "맵·월드",
+        "summary": "리뷰에서 맵·월드에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 0,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "story",
+        "name": "스토리·세계관·캐릭터",
+        "summary": "리뷰에서 스토리·세계관·캐릭터에 대한 평가가 거의 없어요.",
+        "tags": null,
+        "n": 2,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 2,
+          "info": 0
+        },
+        "sample_short": true
+      },
+      {
+        "code": "art",
+        "name": "그래픽·아트",
+        "summary": "경기 전 입장 연출과 그래픽·모션이 좋아졌다는 평과 한국 선수 페이스온 퀄리티나 어색한 체형·커스터마이징이 아쉽다는 평이 비슷해요.",
+        "tags": {
+          "positive": [
+            "#경기전연출",
+            "#모션그래픽"
+          ],
+          "negative": [
+            "#한국선수페이스온",
+            "#어색한체형"
+          ]
+        },
+        "n": 17,
+        "counts": {
+          "positive": 8,
+          "neutral": 1,
+          "negative": 8,
+          "info": 2
+        },
+        "sample_short": false
+      },
+      {
+        "code": "sound",
+        "name": "사운드·분위기",
+        "summary": "한국어 해설 추가를 반기는 리뷰가 있는 반면, 해설 톤이 어색하고 정적이 잦아 박진감이 떨어진다는 의견도 있어요.",
+        "tags": {
+          "positive": [
+            "#한국어해설"
+          ],
+          "negative": [
+            "#해설박진감부족"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 3,
+          "neutral": 0,
+          "negative": 3,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "tech",
+        "name": "최적화·버그·서버",
+        "summary": "실행 불가, 잦은 튕김, 프레임 드랍과 각종 인게임 버그 등 최적화 문제를 지적하는 리뷰가 압도적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#실행불가",
+            "#잦은버그"
+          ]
+        },
+        "n": 224,
+        "counts": {
+          "positive": 1,
+          "neutral": 2,
+          "negative": 221,
+          "info": 6
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ui",
+        "name": "UI·편의·안내",
+        "summary": "직관적이지 않고 반응이 느린 메뉴 구성과 커리어 화면, 부실한 설정 및 화면 가림 등 인터페이스 불편을 토로하는 목소리가 많아요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#불편한인터페이스",
+            "#느린메뉴반응"
+          ]
+        },
+        "n": 21,
+        "counts": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 19,
+          "info": 1
+        },
+        "sample_short": false
+      },
+      {
+        "code": "multiplayer",
+        "name": "멀티플레이·유저 환경",
+        "summary": "매칭이 빨라졌다는 의견도 있지만, 프로클럽의 긴 대기 시간과 서버 연결 끊김 및 비매너 유저 문제를 지적하는 의견이 있어요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#긴매칭대기",
+            "#서버연결끊김"
+          ]
+        },
+        "n": 6,
+        "counts": {
+          "positive": 1,
+          "neutral": 1,
+          "negative": 4,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "ops",
+        "name": "업데이트·운영",
+        "summary": "후속작 홍보 화면으로 본게임 진입을 막고 고질적인 버그와 서버 문제를 방치하는 운영 태도에 대한 비판이 지배적이에요.",
+        "tags": {
+          "positive": [],
+          "negative": [
+            "#후속작강제홍보",
+            "#버그방치"
+          ]
+        },
+        "n": 72,
+        "counts": {
+          "positive": 0,
+          "neutral": 0,
+          "negative": 72,
+          "info": 0
+        },
+        "sample_short": false
+      },
+      {
+        "code": "price",
+        "name": "가격·과금",
+        "summary": "대폭 할인된 가격에는 즐길 만하다는 평도 있지만, 정가가 너무 비싸고 전작 대비 발전이 없으며 카드팩 확률이 아쉽다는 의견이 많아요.",
+        "tags": {
+          "positive": [
+            "#할인가성비"
+          ],
+          "negative": [
+            "#비싼정가",
+            "#낮은카드팩확률"
+          ]
+        },
+        "n": 72,
+        "counts": {
+          "positive": 23,
+          "neutral": 1,
+          "negative": 48,
+          "info": 3
+        },
+        "sample_short": false
+      }
+    ],
+    "stats_sample": {
+      "count": 600,
+      "period_from": 1734241236,
+      "period_to": 1797133112,
+      "window_from": 1734196604,
+      "window_to": 1797268604,
+      "years_used": 2,
+      "population_count": 1050,
+      "min_mentions_for_summary": 3
+    },
+    "situations": {
+      "beginner": {
+        "count": 30,
+        "rule": "작성 당시 플레이타임 120분 미만",
+        "years_used": 2,
+        "short": false
+      },
+      "top_playtime": {
+        "count": 13,
+        "rule": "한국어 리뷰 작성 당시 플레이타임 상위 1%",
+        "years_used": 3,
+        "short": true,
+        "threshold_minutes": 55260
+      },
+      "refunded": {
+        "count": 30,
+        "rule": "refunded = true, 플레이타임 무관",
+        "years_used": 3,
+        "short": false
+      }
+    },
+    "filter": {
+      "fetched": 1956,
+      "invalid_short": 501,
+      "invalid_spam": 3,
+      "kept_short_with_keyword": 17,
+      "review_bombs_included": true,
+      "received_for_free_included": true
+    },
+    "labeling": {
+      "prompt_version": "v0.9.6",
+      "codes": [
+        "control_combat",
+        "rules",
+        "difficulty",
+        "balance",
+        "content",
+        "progression",
+        "world",
+        "story",
+        "art",
+        "sound",
+        "tech",
+        "ui",
+        "multiplayer",
+        "ops",
+        "price"
+      ]
+    }
+  }
+]
