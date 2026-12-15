@@ -11,6 +11,11 @@ services:
     environment:
       DATA_MODE: ${DATA_MODE:-mock}
       CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:5173}
+      # 관리자 로그인. 값은 .env에 적는다 (비어 있으면 로그인 불가)
+      ADMIN_LOGIN_ID: ${ADMIN_LOGIN_ID:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ADMIN_TOKEN_SECRET: ${ADMIN_TOKEN_SECRET:-}
+      ADMIN_READ_REQUIRES_AUTH: ${ADMIN_READ_REQUIRES_AUTH:-true}
       # 아래 경로는 컨테이너 안의 경로라 고정이다. 실제 데이터 위치는 volumes에서 바꾼다
       AI_DATA_DIR: /data/ai_data
       CATALOG_DIR: /data/catalog

@@ -16,7 +16,7 @@
 | 실행 방법 | ① 로컬에서 uvicorn 직접 실행 ② Docker(`docker compose`) |
 | 설정 | 환경변수만 쓴다. 코드에 비밀값은 없다 |
 | 헬스체크 | `GET /health` → `{"status": "ok"}` |
-| 인증 | **없다.** 관리자 API도 누구나 호출할 수 있다(8절) |
+| 인증 | 관리자 API만 로그인 필요(계정 1개, 환경변수). 사용자용 API는 없음(8절) |
 
 두 실행 방법은 같은 코드를 쓴다. 따라서 응답도 같다. 2026-12-15에 경로 1,264개를 비교해 확인했다(mock·real 모두 바이트 단위로 같음).
 
@@ -64,7 +64,7 @@ DATA_MODE=real uvicorn backend.main:app --reload      # real 모드
 
 **테스트**
 ```bash
-pytest                     # 2026-12-15 기준 1086개 통과 (약 17초)
+pytest                     # 2026-12-15 기준 1114개 통과 (약 17초)
 python -m backend.check_data   # real 데이터 점검 (5절)
 ```
 
@@ -263,27 +263,33 @@ FE는 `frontend/src/api/client.ts`에서 `VITE_API_BASE_URL`을 읽는다. 값�
 
 ---
 
-## 8. 보안: 관리자 API에 인증이 없다
+## 8. 보안: 관리자 로그인
 
-**지금 관리자 API는 인증 없이 누구나 호출할 수 있다.** 개발 단계에서 일부러 열어 둔 상태다(`backend/routers/admin.py`).
+**(갱신 2026-12-15)** 관리자 로그인과 요청 상태 변경을 추가했다. API 모양은 `docs/admin-api-spec.md`에 있다.
 
-| API | 노출되는 것 |
+| API | 로그인 |
 |---|---|
-| `GET /api/admin/game-updates` | 게임별 수집·분석 기록, 미처리 요청 수 |
-| `GET /api/admin/update-requests` | 업데이트 요청 목록(요청 ID, 게임, 시각, 상태) |
+| `POST /api/admin/login` | 없음 (여기서 토큰을 받는다) |
+| `PATCH /api/admin/update-requests/{request_id}` | 항상 필요 |
+| `GET /api/admin/game-updates`, `GET /api/admin/update-requests` | `ADMIN_READ_REQUIRES_AUTH`가 `true`(기본)일 때 필요 |
 
-- 요청자는 모두 `anonymous`라서 개인정보는 없다. 하지만 운영 정보가 외부에 공개된다.
-- 상태를 바꾸는 관리자 API는 아직 없다.
-- `POST /api/games/{app_id}/update-requests`도 인증 없이 열려 있다.
-  - 같은 게임에 미처리 요청이 있으면 새로 만들지 않는다. 그래서 요청 파일은 게임 수만큼만 늘어난다.
-  - 요청 횟수 제한(429)은 없다.
+환경변수:
+
+| 이름 | 설명 |
+|---|---|
+| `ADMIN_LOGIN_ID`, `ADMIN_PASSWORD` | 관리자 계정 1개 |
+| `ADMIN_TOKEN_SECRET` | 토큰 서명용 비밀값. 바꾸면 이미 발급한 토큰이 모두 무효가 된다 |
+| `ADMIN_READ_REQUIRES_AUTH` | `true`(기본) 또는 `false`. 다른 값이면 서버가 켜지지 않는다 |
+
+- 세 값(`ADMIN_LOGIN_ID`, `ADMIN_PASSWORD`, `ADMIN_TOKEN_SECRET`) 중 하나라도 비면 로그인이 항상 실패한다. 시작 로그에 `WARNING: [admin] ... 관리자 로그인이 항상 실패해요`가 찍힌다.
+- `ADMIN_READ_REQUIRES_AUTH=false`는 발표용 임시 설정이다. 관리자 조회 API가 누구나 볼 수 있게 열린다. 시작 로그에 경고가 찍힌다. **공개 배포 전에는 `true`로 둔다.**
+- 값은 `.env`에 적는다(git 제외). 코드나 `.env.example`에 실제 값을 넣지 않는다.
+- 토큰은 8시간 뒤 만료된다. 서버가 토큰을 저장하지 않으므로 서버를 다시 켜도 만료 전 토큰은 그대로 쓸 수 있다.
+
+아직 남은 점:
+- `POST /api/games/{app_id}/update-requests`는 사용자용이라 로그인 없이 열려 있다. 같은 게임에 미처리 요청이 있으면 새로 만들지 않아서 요청 파일은 게임 수만큼만 늘어난다. 요청 횟수 제한(429)은 없다.
+- 로그인 시도 횟수 제한이 없다. 비밀번호를 길게 정한다.
 - `/docs`와 `/openapi.json`(API 문서)도 공개된다.
-
-**공개 배포 전에 관리자 API에 대한 접근 제한이 반드시 필요하다.** 방법은 팀이 정해야 한다(BE_TODO T-05). 예를 들면 다음과 같다.
-- 관리자 API를 외부에 노출하지 않는다. 클라우드의 접근 제한이나 프록시에서 `/api/admin/*`를 막는다.
-- 관리자 로그인을 구현한다. 설계는 `docs/db-design.md`에 있다.
-
-이 중 어느 것도 **아직 구현하지 않았다.**
 
 ---
 
@@ -292,9 +298,9 @@ FE는 `frontend/src/api/client.ts`에서 `VITE_API_BASE_URL`을 읽는다. 값�
 | 항목 | 상태 |
 |---|---|
 | 실제 클라우드 배포 | 안 함. 서비스도 정하지 않았다 |
-| 관리자 인증과 접근 제한 | 안 함(8절) |
+| 관리자 인증 | 계정 1개, 환경변수로 설정(8절). 여러 계정·DB 저장은 안 함 |
 | 업데이트 요청의 DB 저장 | 안 함. 파일로 저장한다(`docs/db-design.md`) |
-| 요청 상태 변경 API, 사용자 요청 상태 조회 API | 없음 |
+| 사용자 요청 상태 조회 API | 없음. 관리자 상태 변경 API는 있다(8절) |
 | 요청 횟수 제한(429) | 없음 |
 | 서버 재시작 없는 데이터 갱신 | 없음. 재시작으로 반영한다 |
 | Steam 리뷰 자동 수집과 AI 재분석 | 범위 밖 |

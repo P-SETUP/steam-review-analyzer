@@ -64,11 +64,24 @@ def list_update_requests() -> list[dict]:
 
 
 def add_update_request(request: dict) -> None:
-    requests = list_update_requests()
-    requests.append(request)
+    list_update_requests().append(request)
+    _save_update_requests()
+
+
+def update_request_status(request_id: str, status: str) -> None:
+    """요청 한 건의 상태를 바꾼다. 있는 요청인지는 서비스가 먼저 확인한다."""
+    for request in list_update_requests():
+        if request["request_id"] == request_id:
+            request["status"] = status
+    _save_update_requests()
+
+
+def _save_update_requests() -> None:
+    """real 모드만 파일에 쓴다. mock 모드는 메모리에만 두므로 재시작하면 처음 상태로 돌아간다."""
     if DATA_MODE == "real":
         UPDATE_REQUESTS_FILE.parent.mkdir(parents=True, exist_ok=True)
-        UPDATE_REQUESTS_FILE.write_text(json.dumps(requests, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        UPDATE_REQUESTS_FILE.write_text(
+            json.dumps(list_update_requests(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def reset_update_requests() -> None:
