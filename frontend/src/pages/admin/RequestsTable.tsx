@@ -1,7 +1,15 @@
 import type { RequestStatus, UpdateRequestItem } from '../../api/types'
 import { adminTime, pageCount, pageRangeText, REQUEST_STATUS_LABEL, requesterText } from '../../lib/admin'
 
-const HEADS = ['게임명', '요청 시각', '요청자', '처리 상태'] as const
+const HEADS = ['게임명', '요청 시각', '요청자', '처리 상태', '상태 변경'] as const
+const STATUSES: readonly RequestStatus[] = ['pending', 'progress', 'done']
+
+/** 상태 변경 결과 안내 한 줄. 바꾼 그 줄에만 보인다 */
+export interface StatusNote {
+  requestId: string
+  kind: 'ok' | 'error'
+  text: string
+}
 
 /** 처리 상태 표시. 접수는 색 없음, 처리 중은 파랑, 완료는 초록(v22와 같은 구분) */
 export function RequestBadge({ status }: { status: RequestStatus }) {
@@ -11,9 +19,27 @@ export function RequestBadge({ status }: { status: RequestStatus }) {
 
 /**
  * 사용자 업데이트 요청 표(v22 '사용자 업데이트 요청'). 서버가 최신 요청부터 주므로 다시 정렬하지 않는다.
- * 처리 상태를 바꾸는 칸은 없다: 상태 변경 API(PATCH, P1)가 아직 없다(2026-12-13 FE 담당자 결정: 보기만).
+ * 2026-12-13에는 보기만 했다. 2026-12-15부터 '상태 변경' 칸에서 바꾼다(experiments/admin-api-spec.md 3절, 세 상태 사이 어느 방향이든).
+ * 고르기 칸의 값은 늘 서버가 준 상태다. 고르면 요청만 보내고, 성공 응답이 와야 값과 '처리 상태' 표시가 바뀐다.
+ * 하나를 바꾸는 중(saving)이거나 목록을 다시 받는 중(busy)에는 모든 칸을 꺼서 겹쳐 보내지 않는다.
  */
-export function RequestsTable({ items, busy, mine }: { items: UpdateRequestItem[]; busy: boolean; mine: ReadonlySet<string> }) {
+export function RequestsTable({
+  items,
+  busy,
+  mine,
+  onStatus,
+  saving,
+  note,
+}: {
+  items: UpdateRequestItem[]
+  busy: boolean
+  mine: ReadonlySet<string>
+  onStatus: (item: UpdateRequestItem, status: RequestStatus) => void
+  /** 지금 바꾸는 요청 번호 */
+  saving: string | null
+  note: StatusNote | null
+}) {
+  const locked = busy || saving !== null
   return (
     <table className="admintable" aria-busy={busy || undefined}>
       <thead>
@@ -47,6 +73,33 @@ export function RequestsTable({ items, busy, mine }: { items: UpdateRequestItem[
               <td data-label="요청자">{requesterText(item.requester_type, own)}</td>
               <td data-label="처리 상태">
                 <RequestBadge status={item.status} />
+              </td>
+              <td className="astatus" data-label="상태 변경">
+                <select
+                  disabled={locked}
+                  value={item.status}
+                  aria-label={`${item.name_ko} 요청의 처리 상태 바꾸기`}
+                  onChange={(event) => {
+                    const next = event.target.value as RequestStatus
+                    if (next !== item.status) onStatus(item, next)
+                  }}
+                >
+                  {STATUSES.map((status) => (
+                    <option key={status} value={status}>
+                      {REQUEST_STATUS_LABEL[status]}
+                    </option>
+                  ))}
+                </select>
+                {saving === item.request_id && (
+                  <small className="anote" role="status">
+                    바꾸는 중…
+                  </small>
+                )}
+                {note?.requestId === item.request_id && saving !== item.request_id && (
+                  <small className={note.kind === 'error' ? 'anote err' : 'anote'} role={note.kind === 'error' ? 'alert' : 'status'}>
+                    {note.text}
+                  </small>
+                )}
               </td>
             </tr>
           )

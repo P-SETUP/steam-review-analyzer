@@ -4,12 +4,15 @@ import { describe, expect, it } from 'vitest'
 import type { GameDetail, GameUpdateItem, GameUpdates, UpdateRequestItem, UpdateRequestPage } from '../api/types'
 import { UpdateRequest } from '../components/UpdateRequest'
 import { formatKst } from '../lib/format'
-import { AdminView, type AdminViewProps } from './AdminPage'
+import { AdminPage, AdminView, type AdminViewProps } from './AdminPage'
+import { AdminLoginView, type AdminLoginViewProps } from './admin/AdminLogin'
 import type { QueryState } from './admin/useAdminQuery'
 import { GameHero } from './summary/GameHero'
 
 // 관리자 화면(2026-12-13 FE 담당자 요청): 화면 구성은 v22 프로토타입의 관리자 부분,
 // 모양은 지금 SETUP 프론트. FE 담당자 결정(2026-12-13): 로그인 화면 없이 안내만, 처리 상태는 보기만, 게임 화면 위쪽에 업데이트 요청 줄.
+// 2026-12-15 바뀜(서현 요청, 백엔드와 협의한 두 기능): 관리자 로그인과 요청 상태 변경(experiments/admin-api-spec.md).
+// 그래서 '로그인 없음'·'보기만'을 확인하던 시험 3개를 새 동작을 확인하는 시험으로 바꿨다(기록 docs/TASKS.md 2026-12-15).
 // 정적 렌더링으로 글자와 구조를 본다. 누름·요청·화면 너비는 브라우저 검사에서 따로 본다. 값은 FE가 지어낸 시험용이다.
 
 const noop = () => {}
@@ -69,6 +72,10 @@ function view(over: Partial<AdminViewProps> = {}) {
     onPage: noop,
     mine: new Set<string>(),
     onRetry: noop,
+    onLogout: noop,
+    onStatusChange: noop,
+    statusSaving: null,
+    statusNote: null,
     ...over,
   }
   return renderToStaticMarkup(
@@ -93,12 +100,13 @@ describe('관리자 화면의 틀', () => {
     expect(textOf(html)).toContain('게임별 리뷰 분석 업데이트와 사용자 요청을 확인해요. 모든 시각은 한국시간(KST)이에요.')
   })
 
-  it('로그인 화면 없이(FE 담당자 결정) 인증이 없다는 안내만 있다. 비밀번호 칸이나 테스트 계정은 없다', () => {
-    expect(textOf(html)).toContain('개발 단계라 관리자 인증이 없어요. 로그인과 권한 검사는 공개 배포 전에 정해요(협의 중).')
+  it('로그인한 뒤의 관리 화면: 위쪽 줄에 로그아웃 단추 하나, 로그인 상태 안내. 비밀번호 칸이나 테스트 계정은 없다', () => {
+    expect(html).toMatch(/<header class="adminhead">[\s\S]*<button type="button" class="adminout">로그아웃<\/button>[\s\S]*<\/header>/)
+    expect(countOf(html, '로그아웃</button>')).toBe(1)
+    expect(textOf(html)).toContain('관리자로 로그인했어요. 이 창을 닫거나 로그아웃하면 다시 로그인해야 해요.')
+    expect(textOf(html)).not.toContain('관리자 인증이 없어요')
     expect(html).not.toContain('type="password"')
     expect(html).not.toContain('demo1234')
-    expect(html).not.toContain('로그인</button>')
-    expect(html).not.toContain('로그아웃')
   })
 
   it('KPI 3개는 응답의 kpi 값 그대로(검색·필터와 관계없는 전체 기준)', () => {
@@ -238,12 +246,14 @@ describe('사용자 요청 관리 탭', () => {
     expect(html).toContain('<select aria-label="처리 상태로 거르기"><option value="" selected="">전체 상태</option><option value="pending">접수</option><option value="progress">처리 중</option><option value="done">완료</option></select>')
   })
 
-  it('표 머리줄 4칸. 상태 변경 칸은 없다(FE 담당자 결정: 처리 상태는 보기만)', () => {
+  it('표 머리줄 5칸. 마지막 칸이 상태 변경이고, 줄마다 상태 고르기 칸이 하나씩(명세 3절의 세 값)', () => {
     const heads = [...html.matchAll(/<th scope="col">([^<]+)<\/th>/g)].map((m) => m[1])
-    expect(heads).toEqual(['게임명', '요청 시각', '요청자', '처리 상태'])
-    expect(html).not.toContain('상태 변경')
+    expect(heads).toEqual(['게임명', '요청 시각', '요청자', '처리 상태', '상태 변경'])
     const table = html.slice(html.indexOf('<table'), html.indexOf('</table>'))
-    expect(table).not.toContain('<select')
+    expect(countOf(table, '<select')).toBe(3)
+    expect(table).toContain(
+      '<td class="astatus" data-label="상태 변경"><select aria-label="P의 거짓 요청의 처리 상태 바꾸기"><option value="pending">접수</option><option value="progress" selected="">처리 중</option><option value="done">완료</option></select></td>',
+    )
   })
 
   it('요청 한 줄: 게임 이름과 App ID, 요청 시각(KST), 요청자, 처리 상태', () => {
@@ -294,9 +304,10 @@ describe('사용자 요청 관리 탭', () => {
     expect(textOf(one)).toContain('전체 3건 중 1–3번째')
   })
 
-  it('표 아래 안내: 상태는 보기만, 상태를 바꿔도 수집·분석이 실행되지 않음, 로그인 없이 요청', () => {
+  it('표 아래 안내: 상태 변경 칸, 완료로 바꿔도 수집·분석이 실행되지 않음(명세 3절), 로그인 없이 요청', () => {
     const text = textOf(html)
-    expect(text).toContain('처리 상태를 바꾸는 API가 아직 없어 상태는 보기만 해요.')
+    expect(text).not.toContain('상태는 보기만 해요')
+    expect(text).toContain("처리 상태는 '상태 변경' 칸에서 바꿔요. 완료로 바꿔도 수집·분석은 실행되지 않고, 수집·반영 시각도 그대로예요.")
     expect(text).toContain('요청을 받아도 수집·분석이 자동으로 실행되지는 않아요.')
     expect(text).toContain('일반 사용자는 로그인 없이 요청할 수 있어요.')
     expect(text).toContain("'이 브라우저에서 보냄'은 이 창에서 보낸 요청에만 붙고, 새로고침하면 사라져요.")
@@ -304,13 +315,111 @@ describe('사용자 요청 관리 탭', () => {
 
   it('조건에 맞는 요청이 없으면 안내 한 줄', () => {
     const empty = requestsView(ready(page([])))
-    expect(empty).toContain('<td colSpan="4" class="aempty">조건에 맞는 요청이 없어요.</td>')
+    expect(empty).toContain('<td colSpan="5" class="aempty">조건에 맞는 요청이 없어요.</td>')
   })
 
   it('요청 목록을 불러오지 못하면 안내(게임 현황 KPI는 그대로)', () => {
     const failed = requestsView({ status: 'error', message: '일시적인 서버 오류가 발생했어요. 다시 시도해 주세요.', retryable: true })
     expect(textOf(failed)).toContain('관리자 정보를 불러오지 못했어요')
     expect(textOf(failed)).toContain('관리 대상 게임9개')
+  })
+})
+
+describe('요청 상태 변경(admin-api-spec.md 3절, 2026-12-15)', () => {
+  const items = [request('r-1', { status: 'pending' }), request('r-2', { app_id: 1627720, name_ko: 'P의 거짓', status: 'done' })]
+  const rowOf = (html: string, id: string) => {
+    const start = html.indexOf(`<tr data-request="${id}"`)
+    return html.slice(start, html.indexOf('</tr>', start))
+  }
+
+  it('바꾸는 중에는 모든 줄의 고르기 칸이 꺼지고, 그 줄에만 진행 안내. 처리 상태 표시는 서버 값 그대로', () => {
+    const html = requestsView(ready(page(items)), { statusSaving: 'r-1' })
+    expect(countOf(html, '<select disabled=""')).toBe(2)
+    expect(rowOf(html, 'r-1')).toContain('<small class="anote" role="status">바꾸는 중…</small>')
+    expect(rowOf(html, 'r-1')).toContain('<span class="astate">접수</span>')
+    expect(rowOf(html, 'r-2')).not.toContain('바꾸는 중')
+  })
+
+  it('목록을 다시 받는 중(aria-busy)에도 고르기 칸이 꺼진다', () => {
+    const html = requestsView({ status: 'loading', previous: page(items) })
+    expect(countOf(html, '<select disabled=""')).toBe(2)
+  })
+
+  it('실패 안내는 그 줄에만 경고로(role="alert")', () => {
+    const html = requestsView(ready(page(items)), { statusNote: { requestId: 'r-2', kind: 'error', text: '같은 게임에 처리하지 않은 다른 요청이 있어 완료를 되돌릴 수 없어요.' } })
+    expect(rowOf(html, 'r-2')).toContain('<small class="anote err" role="alert">같은 게임에 처리하지 않은 다른 요청이 있어 완료를 되돌릴 수 없어요.</small>')
+    expect(rowOf(html, 'r-2')).toContain('<span class="astate ok">완료</span>')
+    expect(rowOf(html, 'r-1')).not.toContain('class="anote')
+  })
+
+  it('성공 안내는 그 줄에만(role="status")', () => {
+    const html = requestsView(ready(page(items)), { statusNote: { requestId: 'r-1', kind: 'ok', text: "처리 상태를 '처리 중'으로 바꿨어요." } })
+    expect(rowOf(html, 'r-1')).toContain('<small class="anote" role="status">처리 상태를 &#x27;처리 중&#x27;으로 바꿨어요.</small>')
+  })
+
+  it('게임 탭에는 상태 고르기 칸이 없다', () => {
+    const html = view()
+    const table = html.slice(html.indexOf('<table'), html.indexOf('</table>'))
+    expect(table).not.toContain('<select')
+  })
+})
+
+describe('관리자 로그인 화면(admin-api-spec.md 1·2절, 2026-12-15)', () => {
+  function loginView(over: Partial<AdminLoginViewProps> = {}) {
+    const props: AdminLoginViewProps = { loginId: '', password: '', busy: false, error: null, notice: null, onLoginId: noop, onPassword: noop, onSubmit: noop, ...over }
+    return renderToStaticMarkup(
+      <MemoryRouter>
+        <AdminLoginView {...props} />
+      </MemoryRouter>,
+    )
+  }
+  const html = loginView()
+
+  it('관리 화면과 같은 위쪽 줄(로고, ADMIN, 사용자 화면으로). 로그아웃 단추는 없다', () => {
+    expect(html).toMatch(/<header class="adminhead">[\s\S]*<a class="logo" href="\/"[^>]*>SETUP_<\/a>/)
+    expect(textOf(html)).toContain('ADMIN')
+    expect(html).toMatch(/<a class="adminback" href="\/"[^>]*>사용자 화면으로<\/a>/)
+    expect(html).not.toContain('로그아웃')
+  })
+
+  it('제목, 아이디 칸, 비밀번호 칸(가려 보임), 로그인 단추. 미리 채운 계정은 없다', () => {
+    expect(html).toContain('<h1>관리자 로그인</h1>')
+    const inputs = [...html.matchAll(/<input[^>]*>/g)].map((m) => m[0])
+    expect(inputs).toHaveLength(2)
+    for (const part of ['name="login_id"', 'autoComplete="username"', 'value=""']) expect(inputs[0]).toContain(part)
+    expect(inputs[0]).not.toContain('type="password"')
+    for (const part of ['type="password"', 'name="password"', 'autoComplete="current-password"', 'value=""']) expect(inputs[1]).toContain(part)
+    expect(html).toMatch(/<button type="submit"[^>]*>로그인<\/button>/)
+  })
+
+  it('둘 중 하나라도 비었으면 로그인 단추가 꺼진다. 둘 다 있으면 켜진다', () => {
+    expect(html).toContain('<button type="submit" class="aloginbtn" disabled="">로그인</button>')
+    expect(loginView({ loginId: 'a', password: '' })).toContain('disabled="">로그인</button>')
+    expect(loginView({ loginId: 'a', password: 'b' })).toContain('<button type="submit" class="aloginbtn">로그인</button>')
+  })
+
+  it('보내는 중에는 단추와 칸이 꺼지고 글자가 바뀐다(두 번 보내지 않게)', () => {
+    const busy = loginView({ loginId: 'a', password: 'b', busy: true })
+    expect(busy).toContain('<button type="submit" class="aloginbtn" disabled="">로그인 중…</button>')
+    expect(countOf(busy, 'disabled=""')).toBe(3)
+  })
+
+  it('실패 안내는 경고로, 만료·로그아웃 안내는 상태 알림으로', () => {
+    expect(loginView({ error: '아이디 또는 비밀번호가 올바르지 않아요' })).toContain('<p class="aerror" role="alert">아이디 또는 비밀번호가 올바르지 않아요</p>')
+    expect(loginView({ notice: '로그인이 만료됐어요. 다시 로그인해 주세요.' })).toContain('<p class="adminnote" role="status">로그인이 만료됐어요. 다시 로그인해 주세요.</p>')
+    expect(html).not.toContain('role="alert"')
+  })
+
+  it('/admin은 저장된 로그인 정보가 없으면 로그인 화면을 보이고 관리 목록을 그리지 않는다', () => {
+    const page = renderToStaticMarkup(
+      <MemoryRouter initialEntries={['/admin']}>
+        <AdminPage />
+      </MemoryRouter>,
+    )
+    expect(page).toContain('<h1>관리자 로그인</h1>')
+    expect(page).not.toContain('<h1>서비스 운영 관리</h1>')
+    expect(page).not.toContain('class="kpis"')
+    expect(page).not.toContain('<table')
   })
 })
 

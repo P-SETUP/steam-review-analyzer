@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { ApiError } from '../api/client'
 import type { GameUpdateItem } from '../api/types'
 import {
   ADMIN_PAGE_SIZE,
@@ -6,6 +7,7 @@ import {
   newReviewText,
   pageCount,
   pageRangeText,
+  statusChangeErrorMessage,
   REQUEST_STATUS_LABEL,
   requesterText,
   runResultText,
@@ -94,5 +96,21 @@ describe('관리자 화면의 탭 주소', () => {
     expect(tabOf('games')).toBe('games')
     expect(tabOf(null)).toBe('games')
     expect(tabOf('아무거나')).toBe('games')
+  })
+})
+
+// 요청 상태 변경 실패 안내(admin-api-spec.md 3절의 오류 표). 401은 화면에서 로그인으로 돌려보내므로 여기서 다루지 않는다
+describe('요청 상태 변경 실패 안내', () => {
+  it('없는 요청(404), 되돌릴 수 없는 완료(409), 잘못된 상태(422)', () => {
+    expect(statusChangeErrorMessage(new ApiError(404, 'REQUEST_NOT_FOUND', ''))).toBe('이 요청을 찾을 수 없어요. 목록을 새로 불러와 주세요.')
+    expect(statusChangeErrorMessage(new ApiError(409, 'CONFLICT', ''))).toBe('같은 게임에 처리하지 않은 다른 요청이 있어 완료를 되돌릴 수 없어요.')
+    expect(statusChangeErrorMessage(new ApiError(422, 'INVALID_PARAMETER', ''))).toBe('바꿀 수 없는 상태 값이에요.')
+  })
+
+  it('서버에 닿지 못함·서버 오류·그 밖', () => {
+    expect(statusChangeErrorMessage(new ApiError(0, null, ''))).toBe('서버에 연결할 수 없어요. 연결 상태를 확인해 주세요.')
+    expect(statusChangeErrorMessage(new ApiError(503, null, ''))).toBe('일시적인 서버 오류가 발생했어요. 다시 시도해 주세요.')
+    expect(statusChangeErrorMessage(new ApiError(400, null, ''))).toBe('상태를 바꾸지 못했어요. 다시 시도해 주세요.')
+    expect(statusChangeErrorMessage(new Error('x'))).toBe('상태를 바꾸지 못했어요. 다시 시도해 주세요.')
   })
 })
