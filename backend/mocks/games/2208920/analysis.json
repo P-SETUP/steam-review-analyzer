@@ -1,0 +1,724 @@
+{
+  "app_id": 2208920,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2670,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1067,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1067,
+      "max_minutes_exclusive": 4709,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 4709,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 3272,
+      "overall": {
+        "positive_count": 48,
+        "neutral_count": 12,
+        "negative_count": 57,
+        "evaluated_count": 117,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 26,
+          "evaluated_count": 36,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 2,
+          "negative_count": 18,
+          "evaluated_count": 33,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 27,
+          "neutral_count": 8,
+          "negative_count": 13,
+          "evaluated_count": 48,
+          "info_count": 3
+        }
+      ],
+      "summary": "쌍수 무기와 처형 모션을 활용한 시원한 바이킹 액션은 호평받지만, 무겁고 엉성한 조작감과 스태미나 시스템, 존재감이 옅은 암살 플레이에 대한 아쉬움도 커요.",
+      "tags": {
+        "positive": [
+          "#쌍수무기",
+          "#처형모션"
+        ],
+        "negative": [
+          "#조작감",
+          "#암살시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 4073,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 20,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "정착지 발전과 세분화된 능력 트리, 수배 시스템 삭제는 좋은 반응을 얻었지만, 바이킹 설정과 맞지 않는 민간인 살해 패널티와 반복적인 문·상자 열기 방식에 불만이 많아요.",
+      "tags": {
+        "positive": [
+          "#정착지시스템",
+          "#능력트리"
+        ],
+        "negative": [
+          "#민간인살해패널티",
+          "#강제습격기믹"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 6859,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 12,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 4
+        }
+      ],
+      "summary": "실력으로 레벨 차이를 극복할 수 있다는 긍정적 시각도 있으나, 퀘스트 권장 전투력 설정의 불균형과 지나치게 쉬워지는 중후반 보스전, 고난도 숙련 챌린지에 대한 부정적 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#권장전투력",
+          "#숙련챌린지"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 4413,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 12,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 2
+        }
+      ],
+      "summary": "완벽한 밸런스라는 소수 의견도 있지만, 창과 활 등 특정 무기에 치우친 성능과 잠입보다 정면 돌파가 훨씬 유리한 구조에 대한 지적이 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#무기밸런스",
+          "#정면돌파편중"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 5824,
+      "overall": {
+        "positive_count": 20,
+        "neutral_count": 13,
+        "negative_count": 97,
+        "evaluated_count": 130,
+        "info_count": 11
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 2,
+          "negative_count": 13,
+          "evaluated_count": 17,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 3,
+          "negative_count": 27,
+          "evaluated_count": 39,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 8,
+          "negative_count": 57,
+          "evaluated_count": 74,
+          "info_count": 8
+        }
+      ],
+      "summary": "방대한 게임 볼륨과 습격·수집 요소는 장점으로 꼽히지만, 반복적인 퍼즐과 돌쌓기, 상자 찾기 등으로 플레이 타임을 억지로 늘렸다는 부정적 평가가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#약탈습격"
+        ],
+        "negative": [
+          "#반복퍼즐",
+          "#돌쌓기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 3465,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 3,
+        "negative_count": 59,
+        "evaluated_count": 72,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 3,
+          "negative_count": 26,
+          "evaluated_count": 32,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 24,
+          "evaluated_count": 29,
+          "info_count": 4
+        }
+      ],
+      "summary": "장비 업그레이드와 스킬 재분배 시스템을 긍정적으로 보는 시각도 있으나, 지나친 재료 파밍 노가다와 부실한 상자 보상, 강제 동맹 퀘스트로 인해 진행이 지루하다는 비판이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#스킬재분배",
+          "#장비업그레이드"
+        ],
+        "negative": [
+          "#파밍노가다",
+          "#부실한보상"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 4063,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 42,
+        "evaluated_count": 55,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 19,
+          "evaluated_count": 23,
+          "info_count": 4
+        }
+      ],
+      "summary": "광대한 맵과 탐험 요소 자체를 즐기는 리뷰도 있지만, 황량한 배경과 부족한 빠른 이동 지점, 과도하게 숨겨진 보물상자로 탐험이 피로하다는 의견이 우세해요.",
+      "tags": {
+        "positive": [
+          "#광활한오픈월드",
+          "#숨겨진길탐험"
+        ],
+        "negative": [
+          "#황량한배경",
+          "#상자찾기피로"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 5086,
+      "overall": {
+        "positive_count": 45,
+        "neutral_count": 18,
+        "negative_count": 75,
+        "evaluated_count": 138,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 2,
+          "negative_count": 10,
+          "evaluated_count": 19,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 3,
+          "negative_count": 28,
+          "evaluated_count": 48,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 21,
+          "neutral_count": 13,
+          "negative_count": 37,
+          "evaluated_count": 71,
+          "info_count": 3
+        }
+      ],
+      "summary": "북유럽 신화와 바이킹 역사 배경, 매력적인 등장인물은 호평받지만, 지역별로 흩어진 옴니버스식 전개와 어색한 PC 요소, 허무한 엔딩에 대한 아쉽다는 평가가 더 많아요.",
+      "tags": {
+        "positive": [
+          "#북유럽신화",
+          "#바이킹역사"
+        ],
+        "negative": [
+          "#산만한전개",
+          "#PC요소"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 4063,
+      "overall": {
+        "positive_count": 42,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 59,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 21,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 24,
+          "info_count": 0
+        }
+      ],
+      "summary": "북유럽과 설원 풍경을 생생하게 담아낸 뛰어난 배경 그래픽과 환경 묘사는 호평받지만, 아쉽다는 평가를 받는 NPC 외형 디자인과 모션, 빛번짐 등에 대한 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#배경그래픽",
+          "#북유럽풍경"
+        ],
+        "negative": [
+          "#NPC외형",
+          "#부자연스러운모션"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3424,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 11,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "시대적 분위기를 살린 배경음악과 성우 연기, 시원한 타격음을 좋게 본 리뷰가 있지만, 먹먹한 오디오 음질을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#배경음악",
+          "#성우연기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2870,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 232,
+        "evaluated_count": 239,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 73,
+          "evaluated_count": 76,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 76,
+          "evaluated_count": 80,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 83,
+          "evaluated_count": 83,
+          "info_count": 4
+        }
+      ],
+      "summary": "최적화가 잘 되었다는 소수 의견도 있으나, 시도 때도 없이 발생하는 게임 튕김 현상과 진행 불가 버그에 대한 불만이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#최적화"
+        ],
+        "negative": [
+          "#잦은튕김",
+          "#진행버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1434,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 29,
+        "evaluated_count": 32,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 11,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "난이도 세부 옵션과 마커 시스템을 긍정적으로 본 리뷰도 있지만, 전작보다 퇴보한 까마귀 정찰 기능과 불편한 오딘의 시야, 불친절한 길 안내에 대한 비판이 대부분이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#까마귀기능퇴보",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 2991,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 20,
+        "evaluated_count": 22,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "스팀 도전과제 추가를 반기는 의견도 있지만, 출시 후 오랜 시간이 지나도록 튕김과 치명적 버그를 방치하는 사후 관리에 대한 불만이 지배적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#버그방치",
+          "#미흡한사후지원"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2142,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 2,
+        "negative_count": 19,
+        "evaluated_count": 40,
+        "info_count": 21
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 18,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 10
+        }
+      ],
+      "summary": "대폭 할인 기간에 구매하면 방대한 분량 대비 가성비가 훌륭하다는 긍정적 평가와, 정가 구매는 돈이 아깝고 싱글 게임 내 유료 스킨 상술이 과하다는 부정적 평가가 팽팽하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#할인가성비",
+          "#방대한분량"
+        ],
+        "negative": [
+          "#정가비추천",
+          "#유료스킨상술"
+        ]
+      }
+    }
+  ]
+}

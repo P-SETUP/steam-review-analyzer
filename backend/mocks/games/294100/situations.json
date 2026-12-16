@@ -1,0 +1,1889 @@
+{
+  "app_id": 294100,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "235754381",
+          "text": "ㅈㄴ재밌어서 추석비행기표 취소함ㅋㅋㅋ dlc사기전인데도 시간이 녹네;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-09-21T20:04:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235454680",
+          "text": "평가도 좋고 그래서 다운해봤는데 초반 20분 해보고 나무 캐기 광석 캐기 운반하기 명령 시키기만 계속 반복하고 재미를 느껴 볼수가 없어서 저는 환불 하겠습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-09-17T19:02:48+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "평가도 좋고 그래서 다운해봤는데 초반 20분 해보고 나무 캐기 광석 캐기 운반하기 명령 시키기만 계속 반복하고 재미를 느껴 볼수가 없어서 저는 환불 하겠습니다",
+                  "start": 0,
+                  "end": 88
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230598097",
+          "text": "... 멀 하라구요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2026-07-16T20:11:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225017398",
+          "text": "놀랜드가 림월드보고 만든거 아닌가 싶음 시대적 배경은 다르지만 유사게임류",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-05-08T16:32:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223516042",
+          "text": "조작감이 구리고 뭐 단축키 외우기도 힘들고 게임하는게아니라 공부하는기분 때려쳐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2026-04-18T17:59:11+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 구리고 뭐 단축키 외우기도 힘들고 게임하는게아니라 공부하는기분 때려쳐",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 구리고 뭐 단축키 외우기도 힘들고 게임하는게아니라 공부하는기분 때려쳐",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222665796",
+          "text": "재밋을것같아요 사고싶어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-04-06T22:21:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221581464",
+          "text": "1인 개발 게임인가? 싶을 정도로 UI가 참 불친절하다. \n그래도 이게 재밌다고 하는사람들은 \n컴퓨터 사양 떄문에 어짜피 이런 게임말고는 못해서 \n\"림월드는 정말 재밌는거야\" 라고 정신승리 하는거라고 의심 해볼만하다. \n이런 장르가 좋으면 차라리 포코피아를 해라.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-03-24T23:46:11+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1인 개발 게임인가? 싶을 정도로 UI가 참 불친절하다.",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219055316",
+          "text": "매우 재미있는 게임이었을 것 같다. 출시한 시점에 즐겼다면...\n안타깝지만 지금은 맞지 않습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-02-24T02:13:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218755410",
+          "text": "이거 하다가 현생 영향 올 거 같아서 안하는 중.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2026-02-20T16:06:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218569012",
+          "text": "림월드 평이 엄청 좋아서 이번 세일에 dlc 포함해서 다 샀는데 아직 재미는 못 느낌,, \n본편만 사서 해보고 재밌으면 dlc 사는 똑똑이가 될 것!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2026-02-18T06:37:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "본편만 사서 해보고 재밌으면 dlc 사는 똑똑이가 될 것!",
+                  "start": 51,
+                  "end": 83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218322077",
+          "text": "어릴 때 단순구조의 유아용 블럭이나 싸구려 장난감으로도 즐거웠던 시절 있지?\n놀이 환경이 열악해도 상상력과 자기만의 세상에서 컨셉질만 해도 재밌던 시절 말이야.\n딱 거기서 아직도 벗어나지 못했다면 이 게임이 재미 있을 거야.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-02-15T04:17:24+09:00",
+          "helpful_votes": 7,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218151659",
+          "text": "인생망할거같아서 환불함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-02-12T23:59:36+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217478647",
+          "text": "처음1시간 했을때 너무 어려워서 접고 환불까지 했습니다. 하지만 영상으로 보면 너무 재밌어서 다시 사서 해봐용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-02-03T17:26:21+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음1시간 했을때 너무 어려워서 접고 환불까지 했습니다.",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216411783",
+          "text": "아시발 환불 안할걸",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-01-21T01:36:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215141501",
+          "text": "그냥 이거 좋아하는 사람은 확실히 몇백시간 하겠다 느끼는데 이런류 안좋아해서 난 그냥 접고 가는듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-01-05T02:08:11+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "212316650",
+          "text": "재밌다. 무조건 해보길",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2025-12-01T23:42:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "211663377",
+          "text": "취향만 맞으면 시간 녹는 게임.......",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2025-11-29T23:53:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "208763042",
+          "text": "자유도는 너무 높지만 너무 어려워요\n게임 잘 못 하는 사람들에게는 자유도를 보고 구입했지만 아무것도 못하고 끄는 엔딩을 맞을수도 있다는(나)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-11-09T09:40:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "자유도는 너무 높지만 너무 어려워요",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "게임 잘 못 하는 사람들에게는 자유도를 보고 구입했지만 아무것도 못하고 끄는 엔딩을 맞을수도 있다는(나)",
+                  "start": 20,
+                  "end": 78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203910611",
+          "text": "존나재밌네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2025-09-09T08:39:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201554665",
+          "text": "튜토리얼에서 벽 느끼고 하차.\n적 상대로 총 쏘는데 헤드샷맞고 개한테 물려서 죽는거 보고\n2등신 캐릭이지만 끔찍하다고 생각댐/\n\n진짜 이런겜이 재밌다고?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2025-08-06T16:39:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼에서 벽 느끼고 하차.",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "적 상대로 총 쏘는데 헤드샷맞고 개한테 물려서 죽는거 보고",
+                  "start": 17,
+                  "end": 49
+                },
+                {
+                  "text": "2등신 캐릭이지만 끔찍하다고 생각댐/",
+                  "start": 50,
+                  "end": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200485045",
+          "text": "조작감도 구리고 설명도 불친절함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2025-07-24T13:19:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감도 구리고 설명도 불친절함",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감도 구리고 설명도 불친절함",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199500723",
+          "text": "진입장벽이 상당히 높습니다.\n\n저같이 생존게임을 찾다가 들어온 뉴비들이나, 유튜브에서 재밌게 보다가 온사람들에게 직접 해볼만한 게임이 아닙니다.\n\n제일 문제는 방향성 제시가 없다는겁니다.\n게임 내에서 듀토리얼을 잠시 조작키 조금 알려주는 정도고, 유튜브에 공략을 찾아보더라도 그냥 뉴비들은 이대로만 하세요. 라는 방식이 많습니다.\n\n편의성도 난이도도 그냥 여러가지를 모드를 통해서 해결하라고 합니다. 네..? 바닐라버전은 그럼 뭐죠..? 껍데기?\n\n이거랑 똑같이 듀토리얼 개판인 게임중에 유명한건 돈스타브가 있습니다.\n그래도 그건 내가 배가고파지면 체력이 낮아져서 죽고, 밤이 찾아오면 갑자기 어둠에 맞아서 죽어서 빠르게 내가 어떤걸 해야하는지 직관적으로 알 수 있습니다.\n생존게임인걸 모두가 들어서 알고 있기 때문에 듀토리얼이 없더라도 일단 죽었으니까 살아남기 위해 방법을 찾고 빠르게 방향성을 찾고, 먹을걸 구합니다.\n그 뒤에 밤에도 안전해지고, 식량을 구하고 나서 생존게임의 구색을 갖추고 난 뒤, 죽지 않게 되면 근데 이제 뭐함? 상태가 됩니다. 거기서 뭘 좀 해보려고 찾거나 하면서 게임의 재미를 붙이죠.\n\n그리고 림월드에 있는 시간설정이나 우선순위 설정, 기지를 짓고 생존을 하며 기지를 관리 제대로 못하면 이유를 알 수 없이 터진다.. 이런건 산소미포함 게임에서도 똑같이 플레이할 수 있습니다.\n그 게임 또한 듀토리얼이 개판이지만  내 기지에 무엇이 필요한지, 어떤걸 해야하는지 뭘 지어야하는지 적당히 퀘스트 형식으로 알려줍니다.\n여기도 기지가 안정되고나면 이제 뭐함? 상태가 되는데 방향성 제시를 따라가면 최소한 기지의 구색은 갖출 수 있죠.\n\n림월드는? 듀토리얼이 자원줍기, 창고범위, 주거지범위등 지정, 무기줍기, 밥만들기, 연구하는법, 적쳐들어오면 막는법 알려주고 끝납니다.\n\n그뒤에 알아서 살으라고 던져놔요. 고인물들은 이것만 알려주면 다한거지! 생존게임이 원래 그렇잖아? 라고 말하는데.. 아닙니다.. 이것만 알려주면 게임의 재미 못붙여요...\n거기다 듀토리얼 중에 어떤건 아무것도 못하게 강제로 딴거 못하게 해놓고 어떤거 짓는건 자유롭게 움직이게 해놔서 딴거 누르거나 수확하거나 하면 듀토리얼 진행안되고.. 둘중 하나만 하세요...\n\n림들의 결격사유와 뭐가 중요한지 직관적이지 않기 때문에 중요한 결격사유는 빼고 진행해야하는데 뉴비는 직관적이지 않으면 뭘 빼야하는지 모릅니다. 나중에 문제가 터졌을때 결격사유때문에 기지 터지는 경우도 나오는데 그때가서 이걸 알게되면 그저 그냥 억울합니다.\n\n과거에는 이정도의 세세한 시스템이 림월드만의 특별한 시스템이였습니다.\n하지만 지금은 아니에요. 여러가지 요소의 시스템이 다른 생존게임에 단점을 보완하고 적용되어있습니다.\n\n그러면 볼맛이라도 있냐.. 그것도 아닙니다. 방대한 양의 자유도와 랜덤요소의 시스템을 넣기 위해서인지 그래픽이 단세포 움직이는급입니다.\n이런 단세포 움직이는 그래픽에는 팩토리오도 있습니다. 그 게임조차 진입장벽이 높다고 하지만 지금의 게임처럼 방향성을 아예 없애버리진 않았습니다.\n\n찾아보면 찾아볼수록 엄청난 스토리와 다양한 변수를 체험 가능한 시뮬레이션입니다.\n취향에 맞으면 중간마다 찾아오는 다양한 변수와, 그 여러가지 상황을 내가 기지를 꾸미고, 설계하며 중간중간마다 찾아오는 다양한 변수를 체험할 수 있다는건 아주 흥미롭습니다.\n\n시간이 지나서 진입장벽이 조금 더 완화된다면 다시 돌아올 의향은 있습니다.\n\n문제는.. 이런 종류의 게임이 계속 하나씩 나와서 더이상 림월드만의 특별한 시스템이 아니게 되고 있다는게 문제겠죠..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2025-07-11T10:47:08+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "취향에 맞으면 중간마다 찾아오는 다양한 변수와, 그 여러가지 상황을 내가 기지를 꾸미고,",
+                  "start": 1540,
+                  "end": 1589
+                },
+                {
+                  "text": "설계하며 중간중간마다 찾아오는 다양한 변수를 체험할 수 있다는건 아주 흥미롭습니다.",
+                  "start": 1590,
+                  "end": 1636
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "찾아보면 찾아볼수록 엄청난 스토리와 다양한 변수를 체험 가능한 시뮬레이션입니다.",
+                  "start": 1495,
+                  "end": 1539
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "방대한 양의 자유도와 랜덤요소의 시스템을 넣기 위해서인지 그래픽이 단세포 움직이는급입니다.",
+                  "start": 1362,
+                  "end": 1412
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제일 문제는 방향성 제시가 없다는겁니다.",
+                  "start": 82,
+                  "end": 104
+                },
+                {
+                  "text": "그뒤에 알아서 살으라고 던져놔요.",
+                  "start": 894,
+                  "end": 912
+                },
+                {
+                  "text": "림들의 결격사유와 뭐가 중요한지 직관적이지 않기 때문에 중요한 결격사유는 빼고 진행해야하는데 뉴비는 직관적이지 않으면 뭘 빼야하는지 모릅니다.",
+                  "start": 1097,
+                  "end": 1176
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196950555",
+          "text": "재미는 재미대로 없으면서 해야하는건 개많고 캐릭 일일이 조정하면서 멀티태스킹이 돼야돼는데 게임 난이도는 ㅈㄴ 어려운데다 튜토리얼도 복잡해서 뭔가 시간끄는 느낌드면서 쌔해서 그냥 환불함 진짜 그냥                     사                 지                   마",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2025-06-11T17:10:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미는 재미대로 없으면서 해야하는건 개많고 캐릭 일일이 조정하면서 멀티태스킹이 돼야돼는데 게임 난이도는 ㅈㄴ 어려운데다",
+                  "start": 0,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미는 재미대로 없으면서 해야하는건 개많고 캐릭 일일이 조정하면서 멀티태스킹이 돼야돼는데 게임 난이도는 ㅈㄴ 어려운데다",
+                  "start": 0,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼도 복잡해서 뭔가 시간끄는 느낌드면서 쌔해서 그냥 환불함",
+                  "start": 67,
+                  "end": 102
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195047011",
+          "text": "유튜버들의  스토리 영상들과 가끔씩보이는 림월드 갤러리 짤들을 보며 구매를했지만 더럽게 복잡하네.. 구경만 해야겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2025-05-17T12:08:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유튜버들의  스토리 영상들과 가끔씩보이는 림월드 갤러리 짤들을 보며 구매를했지만 더럽게 복잡하네..",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194986445",
+          "text": "할인좀 팍팍해라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-05-16T13:29:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인좀 팍팍해라",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191655548",
+          "text": "스팀덱 완벽호환 이라면서 한글폰트는 안되는 게임 비추",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2025-04-01T00:38:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스팀덱 완벽호환 이라면서 한글폰트는 안되는 게임 비추",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188714949",
+          "text": "진입 장벽만 넘기면 계속 할 것 같아서 묵히는 중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2025-02-25T18:39:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187272926",
+          "text": "친구가 이 게임을 시작하고 저랑 놀아주지 않아요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-02-06T14:21:01+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "184204440",
+          "text": "정말 이런 짚신벌레 구경하는 게임이 재밌냐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2024-12-30T18:52:30+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정말 이런 짚신벌레 구경하는 게임이 재밌냐?",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183566483",
+          "text": "플래시게임같은 UI로 뭘 하겠다는 거지?\n나는 림월드가 UI를 최신화할 때까지 절대로 플레이하지 않겠다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2024-12-24T22:37:35+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플래시게임같은 UI로 뭘 하겠다는 거지?",
+                  "start": 0,
+                  "end": 22
+                },
+                {
+                  "text": "나는 림월드가 UI를 최신화할 때까지 절대로 플레이하지 않겠다.",
+                  "start": 23,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": 241080,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240346375",
+          "text": "아직 잘 못하긴 하는데 재미는 있는 것 같네요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 619403,
+          "created_at": "2026-11-16T19:47:26+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234262968",
+          "text": "컨텐츠가 마르질 않음\n플탐 복사버그 습ㅂ박;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 465119,
+          "created_at": "2026-09-02T06:15:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "컨텐츠가 마르질 않음\n플탐 복사버그 습ㅂ박;;",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232707747",
+          "text": "살짝 찍먹중인데 할만하네요.\r\n림린이라 모드는 있어야하지만ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 272062,
+          "created_at": "2026-08-13T14:38:17+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230577725",
+          "text": "잠깐 해봤는데 꽤 빠르게 질리네요.......",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 436859,
+          "created_at": "2026-07-16T11:42:12+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228238690",
+          "text": "인생 그자체",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 286661,
+          "created_at": "2026-06-18T17:22:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226936552",
+          "text": "플레이 시간이 모든 것을 말해준다고 생각합니다.\n\n이제와선 거의 분재겜으로 즐기고 있지만 여전히 재미있고, 요즘엔 AI로 정착지 주민들간의 대화를 만들어내는 모드도 나와 더욱 재미있게 즐기고 있습니다.\n\n모드 관련 최적화 문제를 제외하면 부족한 것 하나 없이 정말 만족하고 있습니다만, 제가 주변사람에게 이 게임을 추천할 떄 항상 말씀드리는 게 이 게임이 취향이 맞지 않으면 정말 재미 없을 수 있습니다.\n\n자신이 즐기는 게임이 무엇인지 잘보시고, 이 게임과 취향에 잘 맞을 것 같다는 생각이 드실때는,\n\n절대 구매하지 마시고 도망치시기 바랍니다.\n\n-변방계 주민 1-",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 602091,
+          "created_at": "2026-06-01T20:50:37+09:00",
+          "helpful_votes": 47,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이제와선 거의 분재겜으로 즐기고 있지만 여전히 재미있고, 요즘엔 AI로 정착지 주민들간의 대화를 만들어내는 모드도 나와 더욱 재미있게 즐기고 있습니다.",
+                  "start": 28,
+                  "end": 112
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "모드 관련 최적화 문제를 제외하면 부족한 것 하나 없이 정말 만족하고 있습니다만,",
+                  "start": 114,
+                  "end": 159
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222857852",
+          "text": "이 게임을 하기 전에 직장을 구하는 걸 추천한다. 안되면 알바라고 구하고서 하는게 좋다. 입맛에 맞는 순간 시간을 빨아먹는 빨대가 된다. 퇴근 후, 주말이나 휴가 낸 날에 하는 식으로 해야 안전하다. 당신이 이 게임에 재미를 느끼는 중에 제동을 걸어줄 삶이 없으면 플레이타임 2000시간이 햄버거 먹다가 마시는 콜라급으로 빨아먹힐 수 있다.\n바닐라에 DLC 컨텐츠 만으로도 충분히 재밌고, 자신의 플레이 성향 및 선호하는 외형의 모드들이 추가되는 순간부터는 괴라는 나물이 되는 건 순식간이다.\n\n물론 취향에 맞지 않는 플레이어는 똥겜으로 느낄 수 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 358074,
+          "created_at": "2026-04-09T15:14:27+09:00",
+          "helpful_votes": 32,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바닐라에 DLC 컨텐츠 만으로도 충분히 재밌고, 자신의 플레이 성향 및 선호하는 외형의 모드들이 추가되는 순간부터는 괴라는 나물이 되는 건 순식간이다.",
+                  "start": 191,
+                  "end": 275
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222379972",
+          "text": "이 게임은 정말 완벽함. 모드를 안 해도 재미있고 모드를 수십개 깔아도 더 재미있어요. 더 재미있는 건 신처럼 행세를 할 수 있어요 림을 신처럼 만들어서 림들을 통제하고 정신조작과 유전자조작까지 특히 우주선 모드(개인적으로 좋아함)를 깔아서 지상에 림들을 내려다보는 신의 기분을 느낄 수 있어요. 꼭 해보세요 재미있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 347641,
+          "created_at": "2026-04-03T13:48:59+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "더 재미있는 건 신처럼 행세를 할 수 있어요",
+                  "start": 49,
+                  "end": 73
+                },
+                {
+                  "text": "림을 신처럼 만들어서 림들을 통제하고 정신조작과 유전자조작까지 특히 우주선 모드(개인적으로 좋아함)를 깔아서",
+                  "start": 74,
+                  "end": 134
+                },
+                {
+                  "text": "지상에 림들을 내려다보는 신의 기분을 느낄 수 있어요.",
+                  "start": 135,
+                  "end": 165
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드를 안 해도 재미있고 모드를 수십개 깔아도 더 재미있어요.",
+                  "start": 14,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221215900",
+          "text": "컨텐츠가 모자라네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 260408,
+          "created_at": "2026-03-21T09:43:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컨텐츠가 모자라네요.",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220983506",
+          "text": "타이난 그는...신이야!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 288299,
+          "created_at": "2026-03-19T00:01:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215505115",
+          "text": "늘 새로워 짜릿해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 269938,
+          "created_at": "2026-01-09T04:32:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214900493",
+          "text": "일단 추천은 하겠는데 아직 조금밖에 못해봐서 잘 모르겠음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 248803,
+          "created_at": "2026-01-02T18:11:22+09:00",
+          "helpful_votes": 35,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214792278",
+          "text": "무한에 가까운 자유도와 강한 중독성과 확장성은 당신을 이 게임에서 헤어나오지 못하게 만들 것입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 456371,
+          "created_at": "2026-01-01T14:12:29+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무한에 가까운 자유도와 강한 중독성과 확장성은 당신을 이 게임에서 헤어나오지 못하게 만들 것입니다.",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202853831",
+          "text": "간단하게 즐길수 있는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 245160,
+          "created_at": "2025-08-25T22:40:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202645981",
+          "text": "인생의 낭비 (4천시간 하며)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 272848,
+          "created_at": "2025-08-22T21:31:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201258494",
+          "text": "여태 dlc중에 오딧세이가 제일 재밌어요. 타이난~!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 601212,
+          "created_at": "2025-08-02T13:07:52+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여태 dlc중에 오딧세이가 제일 재밌어요.",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197766577",
+          "text": "좀더 해봐야 할꺼 같다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 310897,
+          "created_at": "2025-06-21T16:17:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192018946",
+          "text": "아직까지 엔딩을 보지 못했지만, 아마 플레이 타임이 부족한 탓인 것 같습니다.\n몇년 안해봤지만 아직 재밌어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 269706,
+          "created_at": "2025-04-05T15:09:39+09:00",
+          "helpful_votes": 24,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180213920",
+          "text": "컨텐츠가 너무 부족하네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 325848,
+          "created_at": "2024-11-28T12:24:03+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컨텐츠가 너무 부족하네요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175359193",
+          "text": "별로 재미 없네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 306966,
+          "created_at": "2024-09-20T17:51:12+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "174785368",
+          "text": "문명보다 뛰어난 최고의 게임. 모드 깔면 항상 새로운 맛이 납니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 403886,
+          "created_at": "2024-09-12T18:44:21+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드 깔면 항상 새로운 맛이 납니다.",
+                  "start": 17,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "173998041",
+          "text": "튜토리얼 끝냈어요~^^ 정말 재밌네요~\n\n아직도 잘 모르겠어요. 근데 재밌네요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 255842,
+          "created_at": "2024-09-02T00:37:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "165544168",
+          "text": "음 이제 게임을 좀 알 것 같아요~!\n\n+ 아 1만 시간해도 게임을 잘 모르겠다;; 좀 더 해봐야지...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 615509,
+          "created_at": "2024-05-18T02:39:04+09:00",
+          "helpful_votes": 44,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162725322",
+          "text": "자기가 하고 싶은거는 다 할수 있는 미친자유도와 타이난의 씹적화가 갓과 씹을 비등하게 나눈 갓씹겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 263472,
+          "created_at": "2024-04-12T23:12:11+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "자기가 하고 싶은거는 다 할수 있는 미친자유도와 타이난의 씹적화가 갓과 씹을 비등하게 나눈 갓씹겜",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "자기가 하고 싶은거는 다 할수 있는 미친자유도와 타이난의 씹적화가 갓과 씹을 비등하게 나눈 갓씹겜",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "162672848",
+          "text": "시간당 10원에 플레이할 수 있는 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 435040,
+          "created_at": "2024-04-12T02:03:40+09:00",
+          "helpful_votes": 141,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시간당 10원에 플레이할 수 있는 갓겜",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160826596",
+          "text": "아직 뉴비지만 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 356028,
+          "created_at": "2024-03-18T15:58:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160759559",
+          "text": "살짝 맛봤는데 할만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 341865,
+          "created_at": "2024-03-17T21:49:23+09:00",
+          "helpful_votes": 79,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "149179094",
+          "text": "사랑해요. 림월드.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 354388,
+          "created_at": "2023-10-30T16:30:38+09:00",
+          "helpful_votes": 30,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "136932368",
+          "text": "너무 재밌어요 !  인생게임으로 남을듯 ㅋㅋ 아직 쪼끔밖에안해서 더해바야할꺼같아용\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 370404,
+          "created_at": "2023-04-19T08:28:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "129152815",
+          "text": "재밌었습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 600176,
+          "created_at": "2022-12-24T16:16:42+09:00",
+          "helpful_votes": 255,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 25,
+      "years_used": 8,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "218322077",
+          "text": "어릴 때 단순구조의 유아용 블럭이나 싸구려 장난감으로도 즐거웠던 시절 있지?\n놀이 환경이 열악해도 상상력과 자기만의 세상에서 컨셉질만 해도 재밌던 시절 말이야.\n딱 거기서 아직도 벗어나지 못했다면 이 게임이 재미 있을 거야.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-02-15T04:17:24+09:00",
+          "helpful_votes": 7,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218151659",
+          "text": "인생망할거같아서 환불함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-02-12T23:59:36+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217478647",
+          "text": "처음1시간 했을때 너무 어려워서 접고 환불까지 했습니다. 하지만 영상으로 보면 너무 재밌어서 다시 사서 해봐용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-02-03T17:26:21+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "처음1시간 했을때 너무 어려워서 접고 환불까지 했습니다.",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216411783",
+          "text": "아시발 환불 안할걸",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-01-21T01:36:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215141501",
+          "text": "그냥 이거 좋아하는 사람은 확실히 몇백시간 하겠다 느끼는데 이런류 안좋아해서 난 그냥 접고 가는듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-01-05T02:08:11+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201275631",
+          "text": "모르는게 많은데도 재밌다.\n\n그래도 37500원은 너무 비싸긴 하다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 149,
+          "created_at": "2025-08-02T19:37:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래도 37500원은 너무 비싸긴 하다..",
+                  "start": 16,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195047011",
+          "text": "유튜버들의  스토리 영상들과 가끔씩보이는 림월드 갤러리 짤들을 보며 구매를했지만 더럽게 복잡하네.. 구경만 해야겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2025-05-17T12:08:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유튜버들의  스토리 영상들과 가끔씩보이는 림월드 갤러리 짤들을 보며 구매를했지만 더럽게 복잡하네..",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194986445",
+          "text": "할인좀 팍팍해라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-05-16T13:29:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인좀 팍팍해라",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187272926",
+          "text": "친구가 이 게임을 시작하고 저랑 놀아주지 않아요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-02-06T14:21:01+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183566483",
+          "text": "플래시게임같은 UI로 뭘 하겠다는 거지?\n나는 림월드가 UI를 최신화할 때까지 절대로 플레이하지 않겠다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2024-12-24T22:37:35+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플래시게임같은 UI로 뭘 하겠다는 거지?",
+                  "start": 0,
+                  "end": 22
+                },
+                {
+                  "text": "나는 림월드가 UI를 최신화할 때까지 절대로 플레이하지 않겠다.",
+                  "start": 23,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176623413",
+          "text": "할게 너무 많앙",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2024-10-08T20:37:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "할게 너무 많앙",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175792399",
+          "text": "튜토리얼이 부족해요. 따로 공략을 찾아보지 않고서는 게임을 원할하게 진행하기 힘들어요. 좋게 말하면 자유도가 높고, 전략게임 뉴비인 나연킴은 불친절하다고 느꼈어요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2024-09-26T15:15:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼이 부족해요.",
+                  "start": 0,
+                  "end": 11
+                },
+                {
+                  "text": "따로 공략을 찾아보지 않고서는 게임을 원할하게 진행하기 힘들어요.",
+                  "start": 12,
+                  "end": 48
+                },
+                {
+                  "text": "좋게 말하면 자유도가 높고, 전략게임 뉴비인 나연킴은 불친절하다고 느꼈어요.",
+                  "start": 49,
+                  "end": 91
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160632078",
+          "text": "게임성이나 무언가 따지기전 기본 UI와 그래픽이 너무 떨어진다\n이런류 게임을 많이 좋아해서 소문을 타고 구입해봤지만 적정 수준의 그래픽적인 표현은 있어야 되는거 아닌가?\n진심으로 그래픽요소와 UI는 앞서해보기 수준임 정발했으면 정리해야 맞는거 아닌가 싶다\n결국 환불해버림",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2024-03-16T11:37:55+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임성이나 무언가 따지기전 기본 UI와 그래픽이 너무 떨어진다",
+                  "start": 0,
+                  "end": 34
+                },
+                {
+                  "text": "이런류 게임을 많이 좋아해서 소문을 타고 구입해봤지만 적정 수준의 그래픽적인 표현은 있어야 되는거 아닌가?",
+                  "start": 35,
+                  "end": 94
+                },
+                {
+                  "text": "진심으로 그래픽요소와 UI는 앞서해보기 수준임",
+                  "start": 95,
+                  "end": 120
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임성이나 무언가 따지기전 기본 UI와 그래픽이 너무 떨어진다",
+                  "start": 0,
+                  "end": 34
+                },
+                {
+                  "text": "진심으로 그래픽요소와 UI는 앞서해보기 수준임",
+                  "start": 95,
+                  "end": 120
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155618678",
+          "text": "재밌게 했는데\n짱깨놈이 해킹하고 환불요청 해서\n할인가 주고 샀는데, 정가주고 삼 시1111111111111111111발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 171,
+          "created_at": "2024-01-09T21:26:40+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "151255712",
+          "text": "수능 치고 돌아온다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11908,
+          "created_at": "2023-11-23T15:53:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "129829548",
+          "text": "림월드 재미있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2023-01-01T14:24:04+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "129436427",
+          "text": "존나 어려움\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2022-12-28T00:33:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "존나 어려움",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "125382719",
+          "text": "할인 다시 하면 삽니다 기간 놓쳤어요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2022-11-13T09:52:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "120226221",
+          "text": "할게 ㅈㄴ 많은건 알겠는데 뭘 해야되는지 모르겠음 튜토리얼을 다 깨도 게임 진행을 어떻게 해야되는지 이해가 안됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 189,
+          "created_at": "2022-08-08T00:39:21+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "할게 ㅈㄴ 많은건 알겠는데 뭘 해야되는지 모르겠음",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할게 ㅈㄴ 많은건 알겠는데 뭘 해야되는지 모르겠음",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "튜토리얼을 다 깨도 게임 진행을 어떻게 해야되는지 이해가 안됨",
+                  "start": 28,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "115693142",
+          "text": "난 이게 뭔재미로 하는지 모르겠다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2022-05-20T00:43:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "103192424",
+          "text": "타이쿤 , 문명류 등 경영 게임을 싫어하거나 잘 못한다면 비추\n친구가 림월드는 다르대서 찍먹해봤는데 잘 안맞는듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2021-11-21T16:35:28+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "97551591",
+          "text": "재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2021-08-14T23:06:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "89560519",
+          "text": "기대보다는 별로라서 환불했는데 \n똥내가 생각보다 뇌리에 강하게 남았나봐요\n다시 구매해서 잘 즐기고 있습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4716,
+          "created_at": "2021-04-02T21:42:12+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "83191464",
+          "text": "너무나 복잡하고 어렵다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2020-12-26T20:11:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무나 복잡하고 어렵다",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무나 복잡하고 어렵다",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "49224972",
+          "text": "별로 ㅠㅠ 게임이 불친절함. 심즈나 타이쿤 좋아해서 이것도 재밌게 할 줄 알았는데 배워야 할게 너무 많고 뭘해야 할지도 모르겠음.. 남들은 재밌다하지만 개인적으로 별로였다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 146,
+          "created_at": "2019-02-25T15:24:55+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 불친절함.",
+                  "start": 6,
+                  "end": 15
+                },
+                {
+                  "text": "심즈나 타이쿤 좋아해서 이것도 재밌게 할 줄 알았는데 배워야 할게 너무 많고 뭘해야 할지도 모르겠음..",
+                  "start": 16,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

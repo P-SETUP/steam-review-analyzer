@@ -1,0 +1,2328 @@
+{
+  "1627720": {
+    "store": {
+      "name_ko": "P의 거짓",
+      "name_en": "Lies of P",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1627720/header.jpg",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 64800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 8GB RAM / RX 560 4GB, GTX 960 4GB",
+        "recommended": "Windows 10 64비트 / AMD Ryzen 3 1200, Intel Core i3-6300 / 16GB RAM / RX 6500 XT 4GB, GTX 1660 6GB"
+      }
+    },
+    "published_at": "2026-12-13T11:00:00+09:00"
+  },
+  "1091500": {
+    "store": {
+      "name_ko": "사이버펑크 2077",
+      "name_en": "Cyberpunk 2077",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+      "genres": [
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 66000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64비트 / Core i7-6700, Ryzen 5 1600 / 12GB RAM / GTX 1060 6GB, RX 580 8GB / SSD 70GB",
+        "recommended": "Windows 10 64비트 / Core i7-12700, Ryzen 7 7800X3D / 16GB RAM / RTX 2060 SUPER, RX 5700 XT / SSD 70GB"
+      }
+    },
+    "published_at": "2026-12-13T11:00:00+09:00"
+  },
+  "730": {
+    "store": {
+      "name_ko": "카운터 스트라이크 2",
+      "name_en": "Counter-Strike 2",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5 750 이상 (4코어) / 8GB RAM / VRAM 1GB 이상, DirectX 11 / 85GB",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-13T11:00:00+09:00"
+  },
+  "105600": {
+    "store": {
+      "name_ko": "Terraria",
+      "name_en": "Terraria",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 11000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows Xp, Vista, 7, 8/8.1, 10 / 2.0 Ghz / 2.5GB / 128mb Video Memory, capable of Shader Model 2.0+ / 200MB",
+        "recommended": "Windows 7, 8/8.1, 10 / Dual Core 3.0 Ghz / 4GB / 256mb Video Memory, capable of Shader Model 2.0+ / 200MB"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "230410": {
+    "store": {
+      "name_ko": "Warframe",
+      "name_en": "Warframe",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "genres": [
+        "액션",
+        "RPG",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core i7 860, Intel Core i5 750 또는 AMD FX-4100 (SSE 4.2 지원 필요) / 4 GB RAM / DirectX 11+ 지원 그래픽 카드",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "268910": {
+    "store": {
+      "name_ko": "Cuphead",
+      "name_en": "Cuphead",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 21000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core2 Duo E8400, 3.0GHz or AMD Athlon 64 X2 6000+, 3.0GHz or higher / 3 GB RAM / Geforce 9600 GT or AMD HD 3870 512MB or higher / 4 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "381210": {
+    "store": {
+      "name_ko": "Dead by Daylight",
+      "name_en": "Dead by Daylight",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 21500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit Operating System / Intel Core i3-4170 or AMD FX-8120 / 8 GB RAM / DX11 Compatible GeForce GTX 460 1GB or AMD HD 6850 1GB / 50 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit Operating System / Intel Core i3-4170 or AMD FX-8300 or higher / 8 GB RAM / DX11 Compatible GeForce 760 or AMD HD 8800 or higher with 4GB of RAM / 50 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "427520": {
+    "store": {
+      "name_ko": "Factorio",
+      "name_en": "Factorio",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+      "genres": [
+        "캐주얼",
+        "인디",
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 40000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 11, 10 / Quad core 3Ghz+ / 8 GB RAM / DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 / 5 GB 사용 가능 공간",
+        "recommended": "Windows 11, 10 / Quad core 4Ghz+ from 2020 or newer / 16 GB RAM / DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc / 10 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "646570": {
+    "store": {
+      "name_ko": "Slay the Spire",
+      "name_en": "Slay the Spire",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/header.jpg?t=1774015376",
+      "genres": [
+        "인디",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 27000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "2.0 Ghz / 2 GB RAM / 1Gb Video Memory, capable of OpenGL 3.0+ support (2.1 with ARB extensions acceptable) / 1 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "814380": {
+    "store": {
+      "name_ko": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "name_en": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 75000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core i3-2100 | AMD FX-6300 / 4 GB RAM / NVIDIA GeForce GTX 760 | AMD Radeon HD 7950 / 25 GB 사용 가능 공간",
+        "recommended": "Intel Core i5-2500K | AMD Ryzen 5 1400 / 8 GB RAM / NVIDIA GeForce GTX 970 | AMD Radeon RX 570 / 25 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "1086940": {
+    "store": {
+      "name_ko": "Baldur's Gate 3",
+      "name_en": "Baldur's Gate 3",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1777363040",
+      "genres": [
+        "어드벤처",
+        "RPG",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 66000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit / Intel I5 4690 / AMD FX 8350 / Snapdragon X Elite / 8 GB RAM / Nvidia GTX 970 / RX 480 / Intel Arc A380 / Qualcomm Adreno X1 (4GB+ of VRAM) / 150 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Intel i7 8700K / AMD r5 3600 / 16 GB RAM / Nvidia 2060 Super / RX 5700 XT / Intel Arc A580 (8GB+ of VRAM) / 150 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "1245620": {
+    "store": {
+      "name_ko": "ELDEN RING",
+      "name_en": "ELDEN RING",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "genres": [
+        "액션",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 64800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 / INTEL CORE I5-8400 or AMD RYZEN 3 3300X / 12 GB RAM / NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB / 60 GB 사용 가능 공간",
+        "recommended": "Windows 10/11 / INTEL CORE I7-8700K or AMD RYZEN 5 3600X / 16 GB RAM / NVIDIA GEFORCE GTX 1070 8 GB or AMD RADEON RX VEGA 56 8 GB / 60 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "2246340": {
+    "store": {
+      "name_ko": "Monster Hunter Wilds",
+      "name_en": "Monster Hunter Wilds",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 45800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows®10 (64-BIT Required)/Windows®11 (64-BIT Required) / Intel® Core™ i5-10400 or Intel® Core™ i3-12100 or AMD Ryzen™ 5 3600 / 16 GB RAM / NVIDIA® GeForce® GTX 1660(VRAM 6GB) or AMD Radeon™ RX 5500 XT(VRAM 8GB) / 75 GB 사용 가능 공간",
+        "recommended": "Windows®10 (64-BIT Required)/Windows®11 (64-BIT Required) / Intel® Core™ i5-10400 or Intel® Core™ i3-12100 or AMD Ryzen™ 5 3600 / 16 GB RAM / NVIDIA® GeForce® RTX 2060 Super(VRAM 8GB) or AMD Radeon™ RX 6600(VRAM 8GB) / 75 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "2379780": {
+    "store": {
+      "name_ko": "Balatro",
+      "name_en": "Balatro",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1790693638",
+      "genres": [
+        "캐주얼",
+        "인디",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 16500,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core i3 / 1 GB RAM / OpenGL 2.1 compatible graphics card, integrated graphics / 150 MB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "4115450": {
+    "store": {
+      "name_ko": "Phantom Blade Zero",
+      "name_en": "Phantom Blade Zero",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4115450/7f882f889630270d3d3fb93825ac6f55b55e7a6c/header.jpg?t=1793261976",
+      "genres": [
+        "액션",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 69800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10/11 (64bit required) / Intel Core i7-8700K / AMD Ryzen 5 3600 / 16 GB RAM / NVIDIA GeForce GTX 1660 6GB / AMD Radeon RX 5500 XT 8GB / 145 GB 사용 가능 공간",
+        "recommended": "Windows 10/11 (64bit required) / Intel Core i5-10600K / AMD Ryzen 5 5600X / 16 GB RAM / NVIDIA GeForce RTX 3060 Ti 8GB / AMD Radeon RX 6700 XT 12GB / 145 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T03:19:03+09:00"
+  },
+  "264710": {
+    "store": {
+      "name_ko": "서브노티카",
+      "name_en": "Subnautica",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1777456112",
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 33700,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Haswell 2 cores / 4 threads @ 2.5Ghz or equivalent / 4 GB RAM / Intel HD 4600 or equivalent - This includes most GPUs scoring greater than 950 points in the 3DMark Fire Strike benchmark / 20 GB 사용 가능 공간",
+        "recommended": "Intel Haswell 4 cores / 4 threads @ 3.2Ghz or equivalent / 8 GB RAM / Nvidia GTX 550 Ti or equivalent, 2GB VRAM / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "333640": {
+    "store": {
+      "name_ko": "Caves of Qud",
+      "name_en": "Caves of Qud",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/3372cf04e4817e749bb274f2b2d780981535bdbb/header.jpg?t=1796680664",
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 31000,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 21H1, Windows 11 21H2 / 1GHz or faster. SSE2 instruction set support. / 4 GB RAM / Graphics card: DX10, DX11, DX12 capable / 2 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "367520": {
+    "store": {
+      "name_ko": "Hollow Knight",
+      "name_en": "Hollow Knight",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 16500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 version 21H1 (build 19043) or newer / Intel Core i3-3240, AMD FX-4300 / 4 GB RAM / GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB) / 9 GB 사용 가능 공간",
+        "recommended": "Windows 10 version 21H1 (build 19043) or newer / Intel Core i5-3470 / 8 GB RAM / GeForce GTX 1050 (2GB), Radeon R9 380 (2GB) / 9 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "632470": {
+    "store": {
+      "name_ko": "Disco Elysium - The Final Cut",
+      "name_en": "Disco Elysium - The Final Cut",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/816ea59d6d8ac525f79a07c3a7afa94eddb3437c/header.jpg?t=1780913406",
+      "genres": [
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 41000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core 2 Duo / 2 GB RAM / DirectX 11 compatible video card (integrated or dedicated with min 512MB memory) / 20 GB 사용 가능 공간",
+        "recommended": "Intel Core i7 or AMD 1800 equivalent / 8 GB RAM / NVIDIA Geforce 1060 or equivalent / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "683320": {
+    "store": {
+      "name_ko": "GRIS",
+      "name_en": "GRIS",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/683320/header.jpg?t=1759429603",
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 16500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core2 Duo E6750 (2 * 2660) or equivalent / AMD Athlon 64 X2 Dual Core 5000+ (2 * 2600) or equivalent / 4 GB RAM / Geforce GT 430 (1024 MB) / Radeon HD 5570 (1024 MB) / 4 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "1057090": {
+    "store": {
+      "name_ko": "Ori and the Will of the Wisps",
+      "name_en": "Ori and the Will of the Wisps",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1057090/header.jpg?t=1759530749",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 29900,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 Version 18362.0 or higher / AMD Athlon X4 | Intel Core i5 4460 / 8 GB RAM / Nvidia GTX 950 | AMD R7 370 / 20 GB 사용 가능 공간",
+        "recommended": "Windows 10 Version 18362.0 or higher / AMD Ryzen 3 | Intel i5 Skylake / 8 GB RAM / Nvidia GTX 970 | AMD RX 570 / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "1158310": {
+    "store": {
+      "name_ko": "Crusader Kings III",
+      "name_en": "Crusader Kings III",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg?t=1796026637",
+      "genres": [
+        "RPG",
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 55000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows® 10 Home 64 bit / Intel Core i5-750 | AMD FX 4300 / 8 GB RAM / NVIDIA GeForce GTX 660 | AMD Radeon HD 7870 | Intel Arc A310 | Intel Iris Plus G7 | AMD Radeon Vega 11 / 20 GB 사용 가능 공간",
+        "recommended": "Windows® 10 Home 64 bit or Windows® 11 / Intel Core i5-8400 | AMD Ryzen 5 1600X / 16 GB RAM / NVIDIA GeForce GTX 970 | AMD Radeon RX 480 | Intel Arc A580 / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "1222670": {
+    "store": {
+      "name_ko": "The Sims™ 4",
+      "name_en": "The Sims™ 4",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222670/header.jpg?t=1796320862",
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "시뮬레이션",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "64 비트 필요. Windows 10 / 3.3 GHz Intel Core i3-3220 (2 코어, 4 스레드), AMD Ryzen 3 1200 3.1 GHz (4 코어) 이상 / 4 GB RAM / NVIDIA GeForce 6600 이상, ATI Radeon X1300 이상, Intel GMA X4500 이상 / 26 GB 사용 가능 공간",
+        "recommended": "64 Bit Windows 10 / Intel core i5 (4 코어), AMD Ryzen 5 이상 / 8 GB RAM / 1 GB 비디오 램, NVIDIA GTX 650, AMD Radeon HD 7750 이상 / 51 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "1721470": {
+    "store": {
+      "name_ko": "Poppy Playtime",
+      "name_en": "Poppy Playtime",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1721470/00ca34a0c863a8d86c6582904249216d6aa263bd/header.jpg?t=1791907814",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5 / 8 GB RAM / Nvidia GeForce GTX 1060 / Radeon RX 580 / 20 GB 사용 가능 공간",
+        "recommended": "Windows 10 / Intel Core i5 / 8 GB RAM / Nvidia GeForce GTX 1060 / Radeon RX 580 / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "1794680": {
+    "store": {
+      "name_ko": "Vampire Survivors",
+      "name_en": "Vampire Survivors",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+      "genres": [
+        "액션",
+        "캐주얼",
+        "인디",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 5000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64bit / x64 architecture with SSE2 instruction set support / 1 GB RAM / DX11, DX12 capable / 2500 MB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "2668510": {
+    "store": {
+      "name_ko": "Red Dead Redemption",
+      "name_en": "Red Dead Redemption",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_koreana.jpg?t=1781132266",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 62000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-Bit / Intel® Core™ i5-4670 / AMD FX-9590 / 8 GB RAM / NVIDIA GeForce GTX 960 / AMD Radeon R7 360 / 12 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-Bit / Intel® Core™ i5-8500 / AMD Ryzen 5 3500X / 8 GB RAM / NVIDIA RTX 2070 / AMD RX 5700 XT / 12 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "3764200": {
+    "store": {
+      "name_ko": "BIOHAZARD requiem",
+      "name_en": "Resident Evil Requiem",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_koreana.jpg?t=1779840172",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 79800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 11 (64bit required) / Intel corei5-8500 / AMD Ryzen 5 3500 / 16 GB RAM / GeForce GTX 1660 6GB / Radeon RX 5500 XT 8GB",
+        "recommended": "Windows 11 (64bit required) / Intel Core i7-8700 / AMD Ryzen 5 5500 / 16 GB RAM / GeForce RTX 2060 Super 8GB / Radeon RX 6600 8GB"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "4019220": {
+    "store": {
+      "name_ko": "Dressmaker",
+      "name_en": "Dressmaker",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1796732691",
+      "genres": [
+        "캐주얼",
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 16000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 10 or later / Intel Core i5 or AMD Ryzen / 8 GB RAM / Intel UHD 630 or Better / 2 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "4225980": {
+    "store": {
+      "name_ko": "하늘의 궤적 the 2nd",
+      "name_en": "Trails in the Sky 2nd Chapter",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/bbb125533001618ca3cc9f3d1f56041a50411b3d/header_koreana.jpg?t=1790979567",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 85900,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10/11 / AMD Ryzen 5 1600 / 8 GB RAM / NVIDIA GeForce GTX 1050 / 52 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "4530370": {
+    "store": {
+      "name_ko": "Football Manager 27",
+      "name_en": "Football Manager 27",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+      "genres": [
+        "시뮬레이션",
+        "스포츠",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 69800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 or 11 with all updates / Desktop: Intel Core i3-530 or AMD FX-4100 Laptop: Intel Core i3-330M or AMD A6-5200 Requires SSE4.2 & SSSE3 / 6 GB RAM / Desktop: NVIDIA GeForce GTX 960 or AMD Radeon R9 380 or Intel HD 530 Laptop: NVIDIA GeForce GTX 960M or AMD Radeon R9 M375 or Intel HD 530 1 GiB VRAM Requires Shader Model 5.0 / 20 GB 사용 가능 공간",
+        "recommended": "Windows 11 with all updates - 64 bit / Desktop: Intel Core i5-9600 or AMD Ryzen 5 2600 Laptop: Intel Core i5-1035G7 or AMD Ryzen 7 3750H / 12 GB RAM / Desktop: NVIDIA GeForce RTX 2060 or AMD Radeon RX 5600 XT Laptop: NVIDIA GeForce RTX 2060 Mobile or AMD Radeon RX 6600M 2 GiB VRAM / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T09:31:12+09:00"
+  },
+  "275850": {
+    "store": {
+      "name_ko": "No Man's Sky",
+      "name_en": "No Man's Sky",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275850/84d0df065c36eb8ded7bdf0d8fccd19d43b6c005/header.jpg?t=1795617043",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 63000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10/11 (64-bit versions) / Intel Core i3 / 8 GB RAM / Nvidia GTX 1060 3GB, AMD RX 470 4GB, Intel UHD graphics 630 / 15 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "526870": {
+    "store": {
+      "name_ko": "Satisfactory",
+      "name_en": "Satisfactory",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/526870/header.jpg?t=1791192059",
+      "genres": [
+        "어드벤처",
+        "인디",
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 42000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 or later (64-Bit) / i5-3570 3.4 GHz 4 Core / 8 GB RAM / Nvidia GTX 1650/GTX 1050-ti, or AMD RX 470/RX 570, or equivalent performance & VRAM / 20 GB 사용 가능 공간",
+        "recommended": "Windows 11 or later (64-Bit) / Ryzen 5 5600X﻿ or ﻿i5-12400 ﻿or equivalent performance, 6 physical cores minimum / 16 GB RAM / Nvidia RTX 2070﻿ or RX 5700, or equivalent performance & VRAM / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "553850": {
+    "store": {
+      "name_ko": "HELLDIVERS™ 2",
+      "name_en": "HELLDIVERS™ 2",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 44800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i7-4790K or AMD Ryzen 5 1500X / 8 GB RAM / NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 470 / 135 GB 사용 가능 공간",
+        "recommended": "Windows 10 / Intel Core i7-9700K or AMD Ryzen 7 3700X / 16 GB RAM / NVIDIA GeForce RTX 2060 or AMD Radeon RX 6600XT / 40 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "570940": {
+    "store": {
+      "name_ko": "DARK SOULS™: REMASTERED",
+      "name_en": "DARK SOULS™: REMASTERED",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "멀티플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 43800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core i5-2300 2.8 GHz / AMD FX-6300, 3.5 GHz / 6 GB RAM / GeForce GTX 460, 1 GB / Radeon HD 6870, 1 GB / 8 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Intel Core i5-4570 3.2 GHz / AMD FX-8350 4.2 GHz / 8 GB RAM / GeForce GTX 660, 2 GB / Radeon HD 7870, 2 GB / 8 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "578080": {
+    "store": {
+      "name_ko": "배틀그라운드",
+      "name_en": "PUBG: BATTLEGROUNDS",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/578080/841ea38bc58cabb70aef65365cf50bc2d79329d9/header.jpg?t=1796284799",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "대규모 멀티플레이어",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "64-bit Windows 10 / Intel Core i5-4430 / AMD FX-6300 / 8 GB RAM / NVIDIA GeForce GTX 960 2GB / AMD Radeon R7 370 2GB / 40 GB 사용 가능 공간",
+        "recommended": "64-bit Windows 10 / Intel Core i5-6600K / AMD Ryzen 5 1600 / 16 GB RAM / NVIDIA GeForce GTX 1060 3GB / AMD Radeon RX 580 4GB / 50 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "892970": {
+    "store": {
+      "name_ko": "Valheim",
+      "name_en": "Valheim",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 32000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 or later / 2.6 GHz Quad Core or similar / 8 GB RAM / GeForce GTX 950 or Radeon HD 7970 / 1 GB 사용 가능 공간",
+        "recommended": "Windows 10 or later / i5 3GHz or Ryzen 5 3GHz / 16 GB RAM / GeForce GTX 1060 or Radeon RX 580 / 1 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "949230": {
+    "store": {
+      "name_ko": "Cities: Skylines II",
+      "name_en": "Cities: Skylines II",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/949230/576a2c7a6c57d01f8abb850235a4fe28489b9e56/header_alt_assets_10_koreana.jpg?t=1796220173",
+      "genres": [
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 55000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows® 10 Home 64 Bit / Intel® Core™ i7-6700K | AMD® Ryzen™ 5 2600X / 8 GB RAM / Nvidia® GeForce™ GTX 970 (4 GB) | AMD® Radeon™ RX 480 (8 GB) / 60 GB 사용 가능 공간",
+        "recommended": "Windows® 10 Home 64 Bit | Windows® 11 / Intel® Core™ i5-12600K | AMD® Ryzen™ 7 5800X / 16 GB RAM / Nvidia® GeForce™ RTX 3080 (10 GB) | AMD® Radeon™ RX 6800 XT (16 GB) / 60 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "1814170": {
+    "store": {
+      "name_ko": "Lingo",
+      "name_en": "Lingo",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1814170/header.jpg?t=1769452915",
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 11000,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 10 / 53 MB 사용 가능 공간",
+        "recommended": "Windows 10 / 53 MB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "2950790": {
+    "store": {
+      "name_ko": "IRON NEST: Heavy Turret Simulator",
+      "name_en": "IRON NEST: Heavy Turret Simulator",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2950790/e6c9e990560078611472e5dab98e79a405ed33f4/header.jpg?t=1796150875",
+      "genres": [
+        "액션",
+        "인디",
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 19900,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "64-bit processor and operating system / Intel Core i5-4460 / AMD FX-8350 / 4 GB RAM / Intel UHD / AMD Vega 8 / 5 GB 사용 가능 공간",
+        "recommended": "64-bit processor and operating system / Intel Core i5-8400 / AMD Ryzen 5 2600 / 8 GB RAM / NVIDIA GTX 1060 6GB / AMD RX 580 8GB / 5 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "3321460": {
+    "store": {
+      "name_ko": "붉은사막 Enhanced",
+      "name_en": "Crimson Desert Enhanced",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/4a895369007efe7cc9da27a999bbca2427d92bb3/header_koreana.jpg?t=1795743151",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 79800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit / Ryzen 5 2600X / i5-8500 / 16 GB RAM / RX 5500 XT / GTX 1060 / 180 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Ryzen 5 5600 / i5-11600K / 16 GB RAM / RX 6700 XT / RTX 2080 / 180 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "1938090": {
+    "store": {
+      "name_ko": "콜 오브 듀티®",
+      "name_en": "Call of Duty®",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1938090/00ee0d1f8e6f3d351695d0d70603afd3eecd68bf/header_koreana.jpg?t=1797010951",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 80000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows® 10 64 Bit (최신 업데이트)* / AMD Ryzen™ 5 1400 또는 Intel® Core™ i5-6600 / 8 GB RAM / AMD Radeon™ RX 470, NVIDIA® GeForce® GTX 970 / 1060 또는 Intel® Arc™ A580 / 115 GB 사용 가능 공간",
+        "recommended": "Windows® 11 64 Bit (최신 업데이트)* / AMD Ryzen™ 5 3600 또는 Intel® Core™ i7-8700K / 16 GB RAM / AMD Radeon™ RX 6600XT 또는 NVIDIA® GeForce® RTX 3060 또는 Intel® Arc™ B580 / 115 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T19:13:01+09:00"
+  },
+  "108600": {
+    "store": {
+      "name_ko": "Project Zomboid",
+      "name_en": "Project Zomboid",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+      "genres": [
+        "인디",
+        "RPG",
+        "시뮬레이션",
+        "앞서 해보기"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 26500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 / 11 - 64 Bit / Intel 2.77GHz Quad-core / 8Gb Ram / Dedicated graphics card with 4 GB of VRAM minimum, OpenGL 2.1 and GLSL 1.2 support (generally 2012 or newer) / 10Gb",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "251570": {
+    "store": {
+      "name_ko": "7 Days to Die",
+      "name_en": "7 Days to Die",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG",
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 47000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 or higher (64-bit) / 2.8 Ghz Quad Core CPU / 8 GB RAM / 2 GB Dedicated Memory / 15 GB 사용 가능 공간",
+        "recommended": "Windows 10 or higher (64-bit) / 3.2 Ghz Quad Core CPU or faster / 12 GB RAM / 4 GB Dedicated Memory / 15 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "289070": {
+    "store": {
+      "name_ko": "Sid Meier’s Civilization® VI",
+      "name_en": "Sid Meier’s Civilization® VI",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/header.jpg?t=1792718069",
+      "genres": [
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 65000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Intel Core i3 2.5 Ghz or AMD Phenom II 2.6 Ghz or greater / 4 GB RAM / 1 GB & AMD 5570 or nVidia 450 or Intel Integrated Graphics 530 / 17 GB 사용 가능 공간",
+        "recommended": "Fourth Generation Intel Core i5 2.5 Ghz or AMD FX8350 4.0 Ghz or greater / 8 GB RAM / 2GB & AMD 7970 or nVidia 770 or greater / 23 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "294100": {
+    "store": {
+      "name_ko": "RimWorld",
+      "name_en": "RimWorld",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+      "genres": [
+        "인디",
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 37500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Core 2 Duo / 4 GB RAM / Intel HD Graphics 4000 or other shader model 4.0 / 1 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "322330": {
+    "store": {
+      "name_ko": "Don't Starve Together",
+      "name_en": "Don't Starve Together",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1793044716",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG",
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 15500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "1.7+ GHz or better / 1 GB RAM / Radeon HD5450 or better; 256 MB or higher / 3 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "413150": {
+    "store": {
+      "name_ko": "Stardew Valley",
+      "name_en": "Stardew Valley",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+      "genres": [
+        "인디",
+        "RPG",
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 16000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "2 Ghz / 2 GB RAM / 256 mb video memory, shader model 3.0+ / 500 MB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "489830": {
+    "store": {
+      "name_ko": "The Elder Scrolls V: Skyrim Special Edition",
+      "name_en": "The Elder Scrolls V: Skyrim Special Edition",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247",
+      "genres": [
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 45000,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel i5-750/AMD Phenom II X4-945 / 8 GB RAM / NVIDIA GTX 470 1GB /AMD HD 7870 2GB / 12 GB 사용 가능 공간",
+        "recommended": "Intel i5-2400/AMD FX-8320 / 8 GB RAM / NVIDIA GTX 780 3GB /AMD R9 290 4GB / 12 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "739630": {
+    "store": {
+      "name_ko": "Phasmophobia",
+      "name_en": "Phasmophobia",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/b43d958e243f086ae7c1903d17e30cc9edd0baaa/header_alt_assets_15.jpg?t=1796737201",
+      "genres": [
+        "액션",
+        "인디",
+        "앞서 해보기"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 21500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64Bit / Intel Core i5-4590 / AMD Ryzen 5 2600 / 8 GB RAM / NVIDIA GTX 970 / AMD Radeon R9 390 / 21 GB 사용 가능 공간",
+        "recommended": "Windows 10 64Bit / Intel Core i5-10600 / AMD Ryzen 5 3600 / 8 GB RAM / NVIDIA RTX 2060 / AMD Radeon RX 5700 / 21 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "753640": {
+    "store": {
+      "name_ko": "Outer Wilds",
+      "name_en": "Outer Wilds",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/079ae4a7ff4b5875adc5c63c4c0b84e5a3e6966b/header.jpg?t=1785424341",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 29500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5-2300 | AMD FX-4350 / 6 GB RAM / Nvidia GeForce GTX 660, 2 GB | AMD Radeon HD 7870, 2 GB / 8 GB 사용 가능 공간",
+        "recommended": "Windows 10 / Intel Core i5-8400 | AMD Ryzen 5 2600X / 8 GB RAM / Nvidia GeForce GTX 1060 | AMD Radeon RX 580 / 8 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1049590": {
+    "store": {
+      "name_ko": "이터널 리턴",
+      "name_en": "Eternal Return",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1049590/cc407c5386e0374e0dca503419847562a53bfbf0/header.jpg?t=1794879050",
+      "genres": [],
+      "play_modes": [
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "WINDOWS® 10 (64Bit) / Intel Core i5-6400, AMD Ryzen 5 2600 / 8 GB RAM / NVIDIA GeForce GTX 650 Ti, AMD Radeon HD 7770 / 20 GB 사용 가능 공간",
+        "recommended": "WINDOWS 11 (64Bit) / Intel Core i5-8400, AMD Ryzen 5 3500X / 16 GB RAM / NVIDIA GeForce GTX 1060, AMD Radeon RX 580 / 20 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1147560": {
+    "store": {
+      "name_ko": "Skul: The Hero Slayer",
+      "name_en": "Skul: The Hero Slayer",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/header.jpg?t=1774420210",
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 20500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Dual core from Intel or AMD at 2.8 GHz / 4 GB RAM / Nvidia 450 GTS / Radeon HD 5750 or better / 1 GB 사용 가능 공간",
+        "recommended": "Dual core from Intel or AMD at 2.8 GHz / 8 GB RAM / Nvidia GTX 460 / Radeon HD 7800 or better / 2 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1172470": {
+    "store": {
+      "name_ko": "Apex 레전드™",
+      "name_en": "Apex Legends™",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "64-bit Windows 10 / AMD FX 4350 or Equivalent, Intel Core i3 6300 or Equivalent / 6 GB RAM / AMD Radeon™ HD 7790 (2 GB), NVIDIA GeForce® GTX 950 / 75 GB 사용 가능 공간",
+        "recommended": "64-bit Windows 10 / Ryzen 5 CPU or Equivalent / 8 GB RAM / AMD Radeon™ R9 290, NVIDIA GeForce® GTX 970 / 75 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1562700": {
+    "store": {
+      "name_ko": "산나비",
+      "name_en": "SANABI",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/header_koreana.jpg?t=1764564242",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 15500,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Dual core from Intel or AMD at 2.8 GHz / 4 GB RAM / Nvidia 450 GTS / Radeon HD 5750 / 1 GB 사용 가능 공간",
+        "recommended": "Windows 10 / Dual core from Intel or AMD at 2.8 GHz / 8 GB RAM / Nvidia GTX 460 / Radeon HD 7800 / 2 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1716740": {
+    "store": {
+      "name_ko": "Starfield",
+      "name_en": "Starfield",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1716740/header.jpg?t=1786648030",
+      "genres": [
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 54300,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 version 21H1 (10.0.19043) / AMD Ryzen 5 2600X, Intel Core i7-6800K / 16 GB RAM / AMD Radeon RX 5700, NVIDIA GeForce 1070 Ti / 125 GB 사용 가능 공간",
+        "recommended": "Windows 10/11 with updates / AMD Ryzen 5 3600X, Intel i5-10600K / 16 GB RAM / AMD Radeon RX 6800 XT, NVIDIA GeForce RTX 2080 / 125 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1868140": {
+    "store": {
+      "name_ko": "데이브 더 다이버",
+      "name_en": "DAVE THE DIVER",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/81bdb3bce15d27ca1b4554a642d91096e89be229/header.jpg?t=1791478061",
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "RPG",
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 24000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64 bit / Intel Core i3 Dual Core / 8 GB RAM / NVIDIA Geforce GTS 450 / AMD Radeon HD 5570 / 10 GB 사용 가능 공간",
+        "recommended": "Windows 10 64 bit / Intel Core i5 (Hexa Core) / i7 (Quad Core) / 16 GB RAM / NVIDIA GTX 1060 3GB / AMD RX 480 / 10 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1966720": {
+    "store": {
+      "name_ko": "Lethal Company",
+      "name_en": "Lethal Company",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg?t=1775380053",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "앞서 해보기"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 11000,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5-7400 CPU @ 3.00GHz ; Shader Model 5 / NVIDIA GForce GTX 1050 / 4 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "1973530": {
+    "store": {
+      "name_ko": "Limbus Company",
+      "name_en": "Limbus Company",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1973530/header.jpg?t=1796719596",
+      "genres": [
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5 / 8 GB RAM / GeForce GT 1030 / 10 GB 사용 가능 공간",
+        "recommended": "Windows 10 / Intel Core i5 / 8 GB RAM / GeForce GT 1030 / 10 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "2208920": {
+    "store": {
+      "name_ko": "Assassin's Creed Valhalla",
+      "name_en": "Assassin's Creed Valhalla",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 65000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 (versions 64 bits uniquement) / AMD Ryzen 3 1200 3.1 GHz / Intel Core i5-4460 3.2 GHz / 8 GB RAM / AMD R9 380 /NVIDIA GeForce GTX 960 / 160 GB 사용 가능 공간",
+        "recommended": "Windows 10 (versions 64 bits uniquement) / AMD Ryzen 5 1600 3.2 GHz / Intel Core i7-4790 3.6 GHz / 8 GB RAM / AMD R9 380 /NVIDIA GeForce GTX 960 / 160 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "2344520": {
+    "store": {
+      "name_ko": "디아블로® IV",
+      "name_en": "Diablo® IV",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2344520/80f21a42e378b93e8fbb68ee43103be8ab84891b/header.jpg?t=1796148026",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "캐주얼",
+        "대규모 멀티플레이어",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 62400,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "64비트 Windows® 10 버전 1909 이상 / Intel® Core™ i5-2500K 또는 AMD™ FX-8350 / 8 GB RAM / NVIDIA® GeForce® GTX 660 또는 Intel® Arc™ A380 또는 AMD Radeon™ R9 280 / 90 GB 사용 가능 공간",
+        "recommended": "64비트 Windows® 10 버전 1909 이상 / Intel® Core™ i5-4670K 또는 AMD Ryzen™ 1300X / 16 GB RAM / NVIDIA® GeForce® GTX 970 또는 Intel® Arc™ A750 또는 AMD Radeon™ RX 470 / 90 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "271590": {
+    "store": {
+      "name_ko": "Grand Theft Auto V 레거시",
+      "name_en": "Grand Theft Auto V Legacy",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/271590/header.jpg?t=1765387725",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 36790,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64비트 / 인텔 코어 2 쿼드 CPU Q6600 @ 2.40GHz (4 CPU) / AMD Phenom 9850 쿼드코어 프로세서(4 CPU) @ 2.5GHz / 4 GB RAM / NVIDIA 9800 GT 1GB / AMD HD 4870 1GB (DX 10, 10.1, 11) / 125 GB 사용 가능 공간",
+        "recommended": "Windows 10 64비트 / 인텔 코어 i5 3470 @ 3.2GHZ (4 CPU) / AMD X8 FX-8350 @ 4GHZ (8 CPU) / 8 GB RAM / NVIDIA GTX 660 2GB / AMD HD7870 2GB / 125 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-14T23:34:18+09:00"
+  },
+  "570": {
+    "store": {
+      "name_ko": "Dota 2",
+      "name_en": "Dota 2",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg?t=1796860592",
+      "genres": [
+        "액션",
+        "전략",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "멀티플레이"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Intel 또는 AMD 2.8GHz 듀얼 코어 프로세서 / 4 GB RAM / NVIDIA GeForce 8600/9600GT, ATI/AMD Radeon HD2600/3600 / 60 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "620": {
+    "store": {
+      "name_ko": "Portal 2",
+      "name_en": "Portal 2",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 11000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "3.0GHz P4, Dual Core 2.0 이상 또는 AMD64X2 이상 / 2 GB RAM / 비디오 카드는 128MB 이상이어야 하며, Pixel Shader 2.0b(ATI Radeon X800 이상 / NVIDIA GeForce 7600 이상 / Intel HD Graphics 2000 이상)를 지원해야 합니다. / 8 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "227300": {
+    "store": {
+      "name_ko": "Euro Truck Simulator 2",
+      "name_en": "Euro Truck Simulator 2",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227300/9a81dc3126c56637297b654f9dcac057cfd79b77/header.jpg?t=1797325380",
+      "genres": [
+        "인디",
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 27000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit / Intel Core i5-6400 or AMD Ryzen 3 1200 or similar / 8 GB RAM / NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM) / 25 GB available space (Euro Truck Simulator 2 base game)",
+        "recommended": "Windows 10 64-bit / Intel Core i5-9600 or AMD Ryzen 5 3600 or similar / 12 GB RAM / NVIDIA GeForce GTX 1660 or AMD Radeon RX 590 (2GB VRAM) / 25 GB available space (Euro Truck Simulator 2 base game)"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "359550": {
+    "store": {
+      "name_ko": "톰 클랜시의 레인보우식스 시즈",
+      "name_en": "Tom Clancy's Rainbow Six Siege",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10, Windows 11 (64-bit versions) / AMD Ryzen 3 3100 / Intel i3-8100 / 8 GB RAM / Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB / 65 GB 사용 가능 공간",
+        "recommended": "Windows 11 (64-bit versions) / AMD Ryzen5 3600 / Intel i5-10400 / 8 GB RAM / NVIDIA RTX 2060 6GB / AMD RX 6600 8GB / 65 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "391540": {
+    "store": {
+      "name_ko": "Undertale",
+      "name_en": "Undertale",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
+      "genres": [
+        "인디",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 10500,
+        "currency": "KRW"
+      },
+      "korean_supported": false,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "2 GB RAM / 128MB / 200 MB 사용 가능 공간",
+        "recommended": "2GHz+ / 3 GB RAM / 512MB / 200 MB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "394360": {
+    "store": {
+      "name_ko": "Hearts of Iron IV",
+      "name_en": "Hearts of Iron IV",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/394360/67bbd0057627fc2244793bcdd09260c2539499cf/header.jpg?t=1795531455",
+      "genres": [
+        "시뮬레이션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 55000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows® 10 Home 64 Bit / Intel® Core™ i5 750 | AMD® FX 4300 / 4 GB RAM / Nvidia® GeForce™ GTX 470 (1.28GB) | AMD® HD 5850 (1GB) | Intel Iris Xe G7 (Tiger Lake) | AMD® Radeon™ RX Vega 11 / 2 GB 사용 가능 공간",
+        "recommended": "Windows® 10 Home 64 bit / Intel® Core™ i5 2500K | AMD® Ryzen 3 2200G / 6 GB RAM / Nvidia® GeForce™ GTX 570 (1.28GB) | AMD® Radeon™ HD 7970 (3GB) | Intel Iris Xe G7 (Tiger Lake) / 2 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "548430": {
+    "store": {
+      "name_ko": "Deep Rock Galactic",
+      "name_en": "Deep Rock Galactic",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/ff69c9bc917aacada138e138000101094d220bf8/header_alt_assets_31_koreana.jpg?t=1796390924",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 32000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel i5, 3rd gen (or equivalent) / 6 GB RAM / NVIDIA GeForce GTX 660 or AMD Radeon HD 7870 / 3 GB 사용 가능 공간",
+        "recommended": "Windows 10 64 Bit / Intel i5, 7th gen (or equivalent) / 8 GB RAM / NVIDIA 970 / AMD Radeon 290 / 3 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "728880": {
+    "store": {
+      "name_ko": "Overcooked! 2",
+      "name_en": "Overcooked! 2",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1789548883",
+      "genres": [
+        "액션",
+        "캐주얼",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 26000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "WIN7-64 bit / Intel i3-2100 / AMD A8-5600k / 4 GB RAM / GeForce GTX 630 / Radeon HD 6570 / 3 GB 사용 가능 공간",
+        "recommended": "Win7 -64 bit / Intel i5-650 / AMD A10-5800K / Nvidia GeForce GTX 650 / Radeon HD 7510"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "960170": {
+    "store": {
+      "name_ko": "DJMAX RESPECT V",
+      "name_en": "DJMAX RESPECT V",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/header.jpg?t=1796274492",
+      "genres": [
+        "액션",
+        "캐주얼",
+        "스포츠"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 49800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10, 11 (64 bit) / Intel Core i5-3570 or AMD FX-6350 / 8 GB RAM / Intel HD Graphics 530, Geforce GT 730, Radeon HD 5670 / 120 GB 사용 가능 공간",
+        "recommended": "Windows 10, 11 (64 bit) / Intel Core i5-6600 or AMD Ryzen 5 1400 / 16 GB RAM / Intel UHD Graphics 630, Geforce GTS 450, Radeon HD 5750 / 120 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "990080": {
+    "store": {
+      "name_ko": "호그와트 레거시",
+      "name_en": "Hogwarts Legacy",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 79800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "64-bit Windows 10 / Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz) / 16 GB RAM / NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB / 85 GB 사용 가능 공간",
+        "recommended": "64-bit Windows 10 / Intel Core i7-8700 (3.2Ghz) or AMD Ryzen 5 3600 (3.6 Ghz) / 16 GB RAM / NVIDIA GeForce 1080 Ti or AMD Radeon RX 5700 XT or INTEL Arc A770 / 85 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1142710": {
+    "store": {
+      "name_ko": "토탈워: 워해머 3",
+      "name_en": "Total War: WARHAMMER III",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045",
+      "genres": [
+        "액션",
+        "전략"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 60000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Intel i3/Ryzen 3 series / 6 GB RAM / Nvidia GTX 900/AMD RX 400 series | Intel Iris Xe Graphics / 120 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Intel i5/Ryzen 5 series / 8 GB RAM / Nvidia GeForce GTX 1660 Ti/AMD RX 5600-XT/Intel Arc A750 / 120 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1145350": {
+    "store": {
+      "name_ko": "Hades II",
+      "name_en": "Hades II",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/91ac334a2c137d08968ccc0bc474a02579602100/header.jpg?t=1779901265",
+      "genres": [
+        "액션",
+        "인디",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 32000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit / Dual Core 2.4 GHz / 8 GB RAM / GeForce GTX 950, Radeon R7 360, or Intel HD Graphics 630 / 11 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Quad Core 2.4ghz / 16 GB RAM / GeForce RTX 2060, Radeon RX 5600 XT, or Intel Arc A580 / 11 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1290000": {
+    "store": {
+      "name_ko": "PowerWash Simulator",
+      "name_en": "PowerWash Simulator",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg?t=1795772985",
+      "genres": [
+        "캐주얼",
+        "인디",
+        "시뮬레이션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 29800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel i5-760 (4*2800), AMD Phenom II / 4 GB RAM / GeForce GTX 760, AMD R7-260X / 6 GB 사용 가능 공간",
+        "recommended": null
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1332010": {
+    "store": {
+      "name_ko": "Stray",
+      "name_en": "Stray",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 32000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 / Intel Core i5-2300 | AMD FX-6350 / 8 GB RAM / NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB / 10 GB 사용 가능 공간",
+        "recommended": "Windows 10 / Intel Core i5-8400 | AMD Ryzen 5 2600 / 8 GB RAM / NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB / 10 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1426210": {
+    "store": {
+      "name_ko": "It Takes Two",
+      "name_en": "It Takes Two",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_koreana.jpg?t=1796999535",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 44000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Intel Core i3-2100T or AMD FX 6100 / 8 GB RAM / Nvidia GeForce GTX 660 or AMD R7 260x / 50 GB 사용 가능 공간",
+        "recommended": "Intel Core i5 3570K or AMD Ryzen 3 1300x / 16 GB RAM / Nvidia GeForce GTX 980 or AMD R9 290X / 50 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1449850": {
+    "store": {
+      "name_ko": "Yu-Gi-Oh! Master Duel",
+      "name_en": "Yu-Gi-Oh! Master Duel",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
+      "genres": [
+        "시뮬레이션",
+        "전략",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": false,
+      "requirements": {
+        "minimum": "Windows 11 Home (64bit) latest revision / Intel Core i5-9400F / 8 GB RAM / NVIDIA GeForce GTX 1650 / 64 GB 사용 가능 공간",
+        "recommended": "Windows 11 Home (64bit) latest revision / Intel Core i5-11400F / 16 GB RAM / NVIDIA GeForce RTX 3060 / 128 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1551360": {
+    "store": {
+      "name_ko": "Forza Horizon 5",
+      "name_en": "Forza Horizon 5",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "레이싱",
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 59900,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 version 18362.0 or higher / Intel i5-4460 or AMD Ryzen 3 1200 / 8 GB RAM / NVidia GTX 970, AMD RX 470, OR Intel Arc A380 / 110 GB 사용 가능 공간",
+        "recommended": "Windows 10 version 18362.0 or higher / Intel i5-8400 or AMD Ryzen 5 1500X / 16 GB RAM / NVidia GTX 1070, AMD RX 590, OR Intel Arc A750 / 110 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1623730": {
+    "store": {
+      "name_ko": "Palworld / 팰월드",
+      "name_en": "Palworld",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 32000,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 (64-Bit) / Intel Core i5-9400F / 16 GB RAM / GeForce GTX 1660 / 40 GB 사용 가능 공간",
+        "recommended": "Windows 11 (64-Bit) / Intel Core i5-12400 / AMD Ryzen 5 5600X / 32 GB RAM / GeForce RTX 3060 Ti / Radeon RX 6700 XT / 40 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1778820": {
+    "store": {
+      "name_ko": "철권 8",
+      "name_en": "TEKKEN 8",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/bb40124a525d6146a7c1ee4848bf3a14aa716224/header.jpg?t=1794438159",
+      "genres": [
+        "액션"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "로컬 멀티"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 49800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-Bit / Intel Core i5-6600K/AMD Ryzen 5 1600 / 8 GB RAM / Nvidia GeForce GTX 1050Ti/AMD Radeon R9 380X / 100 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-Bit / Intel Core i7-7700K/AMD Ryzen 5 2600 / 16 GB RAM / Nvidia GeForce RTX 2070/AMD Radeon RX 5700 XT / 100 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "1817070": {
+    "store": {
+      "name_ko": "Marvel’s Spider-Man Remastered",
+      "name_en": "Marvel’s Spider-Man Remastered",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "캐주얼"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 62800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit / Intel Core i3-4160, 3.6 GHz or AMD equivalent / 8 GB RAM / NVIDIA GTX 950 or AMD Radeon RX 470 / 75 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz / 16 GB RAM / NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB / 75 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "2050650": {
+    "store": {
+      "name_ko": "BIOHAZARD RE:4",
+      "name_en": "Resident Evil 4",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header_koreana.jpg?t=1772502922",
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 49800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10(64bit 필수) / AMD Ryzen 3 1200 / Intel Core i5-7500 / 8 GB RAM / AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+        "recommended": "Windows 10(64bit 필수)/Windows 11(64bit 필수) / AMD Ryzen 5 3600 / Intel Core i7 8700 / 16 GB RAM / AMD Radeon RX 5700 / NVIDIA GeForce GTX 1070"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "2358720": {
+    "store": {
+      "name_ko": "검은 신화: 오공",
+      "name_en": "Black Myth: Wukong",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "play_modes": [
+        "싱글플레이"
+      ],
+      "price": {
+        "is_free": false,
+        "amount": 64800,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit / Intel Core i5-8400 / AMD Ryzen 5 1600 / 16 GB RAM / NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB / 130 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit / Intel Core i7-9700 / AMD Ryzen 5 5500 / 16 GB RAM / NVIDIA GeForce RTX 2060 / AMD Radeon RX 5700 XT / INTEL Arc A750 / 130 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "2767030": {
+    "store": {
+      "name_ko": "마블 라이벌즈",
+      "name_en": "Marvel Rivals",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "캐주얼",
+        "대규모 멀티플레이어",
+        "레이싱",
+        "RPG",
+        "전략",
+        "무료 플레이"
+      ],
+      "play_modes": [
+        "온라인 멀티",
+        "온라인 협동"
+      ],
+      "price": {
+        "is_free": true,
+        "amount": 0,
+        "currency": "KRW"
+      },
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 64-bit (1909 or newer) / Intel Core i5-6600K or AMD Ryzen 5 1600X / 16 GB RAM / NVIDIA GeForce GTX 1060 / AMD RX 580 / Intel Arc A380 / 70 GB 사용 가능 공간",
+        "recommended": "Windows 10 64-bit (1909 or newer) / Intel Core i5-10400 or AMD Ryzen 5 5600X / 16 GB RAM / NVIDIA GeForce RTX 2060 (Super) / AMD RX 5700-XT / Intel Arc A750 / 70 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:12:52+09:00"
+  },
+  "2669320": {
+    "store": {
+      "name_ko": "EA SPORTS FC™ 25",
+      "name_en": "EA SPORTS FC™ 25",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669320/ec3fb7747fd8080ef53d7686e0d98c5abe1f51f1/header.jpg?t=1788548615",
+      "genres": [
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "play_modes": [
+        "싱글플레이",
+        "온라인 멀티",
+        "온라인 협동",
+        "로컬 멀티"
+      ],
+      "price": null,
+      "korean_supported": true,
+      "gamepad_support": true,
+      "requirements": {
+        "minimum": "Windows 10 - 64-Bit (Latest Update) / AMD Ryzen 5 1600 or Intel Core i5 6600k / 8 GB RAM / AMD RX 570 or Nvidia GTX 1050 Ti / 100 GB 사용 가능 공간",
+        "recommended": "Windows 10 - 64-Bit (Latest Update). / AMD Ryzen 7 2700X or Intel Core i7 6700 / 12 GB RAM / AMD RX 5600 XT or Nvidia GTX 1660 / 100 GB 사용 가능 공간"
+      }
+    },
+    "published_at": "2026-12-15T20:23:10+09:00"
+  }
+}

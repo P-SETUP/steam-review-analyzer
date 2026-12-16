@@ -1,0 +1,60 @@
+{
+  "app_id": 1814170,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "name_ko": "Lingo",
+  "name_en": "Lingo",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1814170/header.jpg?t=1769452915",
+  "genres": [
+    "어드벤처",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 11000,
+    "currency": "KRW"
+  },
+  "korean_supported": false,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "Windows 10 / 53 MB 사용 가능 공간",
+    "recommended": "Windows 10 / 53 MB 사용 가능 공간"
+  },
+  "headline": "기하학적인 추상 공간을 탐험하며 비선형적으로 단어 퍼즐을 풀어 나가는 1인칭 퍼즐 어드벤처",
+  "description": "플레이어는 서로 연결된 거대한 추상 세계를 자유롭게 돌아다니며 수백 개의 단어 퍼즐과 숨겨진 비밀을 파헤쳐요. 키보드로 단어를 입력해 규칙을 유추하고 퍼즐을 풀 때마다 새로운 공간이 점차 펼쳐지는 게임이에요.",
+  "stats_sample": {
+    "review_count": 5,
+    "population_count": 5,
+    "years_used": 4,
+    "oldest_review_at": "2023-08-11T23:04:20+09:00",
+    "newest_review_at": "2026-10-15T06:24:50+09:00",
+    "collected_at": "2026-12-14T12:58:15+09:00"
+  },
+  "reference_update": {
+    "date": "2023-10-01T08:56:55+09:00",
+    "title": "The October Update",
+    "before_count": 1,
+    "after_count": 4,
+    "display": false,
+    "hidden_reason": "too_few_after"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 5,
+      "negative_count": 1,
+      "total_count": 6,
+      "label": "6 user reviews"
+    },
+    "all": {
+      "positive_count": 806,
+      "negative_count": 52,
+      "total_count": 858,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [],
+  "cautions": []
+}

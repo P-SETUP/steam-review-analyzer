@@ -1,0 +1,711 @@
+{
+  "app_id": 1091500,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-13T11:00:00+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 4175,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 2531,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 2531,
+      "max_minutes_exclusive": 6571,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 6571,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 3444,
+      "overall": {
+        "positive_count": 41,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 53,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 21,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "총격, 카타나, 해킹 등 빌드에 따라 달라지는 전투를 좋아하지만, 차량 조작감과 보스전은 아쉽다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#빌드별전투",
+          "#타격감"
+        ],
+        "negative": [
+          "#차량조작감",
+          "#보스전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 5135,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 35,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 13,
+          "info_count": 0
+        }
+      ],
+      "summary": "다양한 빌드와 무기, 선택지에 따른 여러 엔딩은 좋아하지만, 빈약한 상호작용과 결과에 큰 영향이 없는 선택은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#빌드다양성",
+          "#멀티엔딩"
+        ],
+        "negative": [
+          "#NPC상호작용",
+          "#선택영향력"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 8308,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "높은 난이도로 용병의 험난한 삶을 느끼거나 컨트롤 부담 없이 즐길 수 있다는 의견이 있고, 강한 적이 부족해 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3658,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "전부 균형 있게 재미있다는 의견이 있는 한편, 특정 무기나 해킹 위주로 흐르게 되어 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 6869,
+      "overall": {
+        "positive_count": 44,
+        "neutral_count": 4,
+        "negative_count": 14,
+        "evaluated_count": 62,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 23,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 27,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 32,
+          "info_count": 3
+        }
+      ],
+      "summary": "팬텀 리버티 확장팩과 개성 있는 서브 퀘스트를 높이 평가하지만, 반복적인 의뢰와 엔딩 이후 즐길 거리 부족은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#팬텀리버티",
+          "#서브퀘스트"
+        ],
+        "negative": [
+          "#반복의뢰",
+          "#엔딩후콘텐츠"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 5858,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 12,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "사이버웨어로 몸을 강화하며 캐릭터를 키우는 재미를 좋아하지만, 특성 초기화 제한과 완성한 캐릭터로 새 회차를 즐길 수 없는 점은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#사이버웨어",
+          "#빌드육성"
+        ],
+        "negative": [
+          "#특성초기화"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 6405,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 28,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 13,
+          "info_count": 1
+        }
+      ],
+      "summary": "밀도 있고 살아 숨 쉬는 듯한 나이트 시티를 걷고 탐험하는 재미를 크게 좋아해요.",
+      "tags": {
+        "positive": [
+          "#나이트시티",
+          "#도시탐험"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 4788,
+      "overall": {
+        "positive_count": 115,
+        "neutral_count": 3,
+        "negative_count": 18,
+        "evaluated_count": 136,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 25,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 34,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 47,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 55,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 43,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 47,
+          "info_count": 1
+        }
+      ],
+      "summary": "몰입감 있는 메인과 사이드 스토리, 매력적인 인물과 세계관을 크게 좋아하지만, 씁쓸하거나 허무한 엔딩은 아쉽다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#캐릭터서사",
+          "#세계관몰입"
+        ],
+        "negative": [
+          "#씁쓸한엔딩"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3183,
+      "overall": {
+        "positive_count": 41,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 51,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "화려한 그래픽과 나이트 시티의 비주얼을 좋아하지만, 인물 외형과 모델링은 아쉽다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#도시야경",
+          "#고품질그래픽"
+        ],
+        "negative": [
+          "#캐릭터외모"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3530,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 28,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "찰진 한국어 더빙과 OST, 도시의 분위기가 몰입감을 높여 준다며 좋아해요.",
+      "tags": {
+        "positive": [
+          "#한국어더빙",
+          "#OST"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 3758,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 7,
+        "negative_count": 91,
+        "evaluated_count": 120,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 3,
+          "negative_count": 32,
+          "evaluated_count": 43,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 3,
+          "negative_count": 34,
+          "evaluated_count": 42,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 25,
+          "evaluated_count": 35,
+          "info_count": 2
+        }
+      ],
+      "summary": "출시 초기보다 버그와 최적화가 나아졌다는 평가도 있지만, 여전한 잔버그와 크래시, 실행 문제, 프레임 저하를 아쉬워하는 반응이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#버그개선",
+          "#최적화개선"
+        ],
+        "negative": [
+          "#잔버그",
+          "#크래시"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 4358,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 22,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "자연스러운 한국어 더빙 지원과 편리한 길 안내 같은 기능을 좋아하지만, 긴 튜토리얼과 불친절한 안내는 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#한국어지원"
+        ],
+        "negative": [
+          "#안내부족",
+          "#긴튜토리얼"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 5816,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 32,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 패치와 업데이트로 게임을 되살린 점을 좋게 보지만, 남은 버그와 지키지 못한 출시 전 약속은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#사후지원",
+          "#대규모패치"
+        ],
+        "negative": [
+          "#미해결버그",
+          "#공약미이행"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 4663,
+      "overall": {
+        "positive_count": 35,
+        "neutral_count": 3,
+        "negative_count": 3,
+        "evaluated_count": 41,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 14,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 13,
+          "info_count": 1
+        }
+      ],
+      "summary": "할인할 때 사면 값어치가 충분하다고 좋게 보지만, 정가는 부담스럽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#할인구매",
+          "#가성비"
+        ],
+        "negative": [
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

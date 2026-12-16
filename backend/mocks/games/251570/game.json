@@ -1,0 +1,199 @@
+{
+  "app_id": 251570,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "7 Days to Die",
+  "name_en": "7 Days to Die",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+  "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "RPG",
+    "시뮬레이션",
+    "전략"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 47000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 or higher (64-bit) / 2.8 Ghz Quad Core CPU / 8 GB RAM / 2 GB Dedicated Memory / 15 GB 사용 가능 공간",
+    "recommended": "Windows 10 or higher (64-bit) / 3.2 Ghz Quad Core CPU or faster / 12 GB RAM / 4 GB Dedicated Memory / 15 GB 사용 가능 공간"
+  },
+  "headline": "언데드로 가득한 포스트 아포칼립스 세계에서 기지를 건설하며 살아남는 좀비 서바이벌 샌드박스 RPG",
+  "description": "플레이어는 나베즈게인을 비롯한 황무지에서 자원을 채굴하고 파밍하며 60종에 가까운 좀비들과 맞서 싸워요. 500개 이상의 레시피로 무기, 장비, 차량을 제작하고 함정과 방어 시설을 배치해 나만의 요새를 구축할 수 있어요. 5가지 주요 속성과 스킬을 육성하며 혼자 또는 다른 플레이어와 함께 살아남아요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 769,
+    "years_used": 3,
+    "oldest_review_at": "2023-12-16T23:34:51+09:00",
+    "newest_review_at": "2026-12-06T18:17:36+09:00",
+    "collected_at": "2026-12-14T23:08:38+09:00"
+  },
+  "reference_update": {
+    "date": "2026-07-28T02:00:09+09:00",
+    "title": "V3.1.0 Henpocalypse Stable Release - MP Invite Bug Hotfixed",
+    "before_count": 551,
+    "after_count": 49,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 3380,
+      "negative_count": 538,
+      "total_count": 3918,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 356496,
+      "negative_count": 57569,
+      "total_count": 414065,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 76,
+      "evaluated_count": 81,
+      "playtime_median_minutes": 4614,
+      "summary": "친구들과 역할을 나누어 기지를 짓고 협동하는 멀티플레이 재미에 대한 호평이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "175371390",
+        "text": "결론 : 개적화 빼면 수작임\n\n근데 혼자서 하는 게임은 절대 아니고 같이 할 친구 최소 2명은 있어야 할맛남\n\n엥? 친구가 있으면 재미없는 게임이 드물다고?\n\n그건 그래",
+        "evidence": [
+          {
+            "text": "근데 혼자서 하는 게임은 절대 아니고 같이 할 친구 최소 2명은 있어야 할맛남\n\n엥?",
+            "start": 17,
+            "end": 64
+          }
+        ],
+        "playtime_at_review_minutes": 1815,
+        "helpful_votes": 7
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 28,
+      "evaluated_count": 46,
+      "playtime_median_minutes": 6269,
+      "summary": "7일마다 몰려오는 블러드문 방어와 자유로운 건축·파밍 시스템이 호평받지만, 후반 목표 부재와 반복적인 구조, 스무디 시스템 등에 대한 불만도 있어요.",
+      "representative_review": {
+        "review_id": "227316584",
+        "text": "★☆☆☆☆\n\n장점\n스탯 찍으면서 성장해나가는 게 즐거움.\n퀘스트 할 때마다 좀비 레이드 뛰게 하는 거 ㄱㅊ았음.\nui가 복잡하지 않고 단순함. 알아보기도 편함.\n\n\n단점\n모션 버그 좆됨\n퀘스트 거의 매번 똑같음\n항상 업데이트 소식은 있으나 이게 과연 업데이트가 맞을까? 싶은 것만 업데이트함.\n과연 이 가격을 줄 정도의 게임이냐? 진짜 아님.\nㄴ차라리 이 가격으로 이거 살 바엔 그냥 더포레랑 선즈더포레 사서 하는 게 나음.\n얼리 시절에 26,000원일 때도 ㅈㄴ 비싸다 생각했는데,\n얼리 끝나니까 쫀득하게 47,000원 된 거 열 받아서 작성하러옴.",
+        "evidence": [
+          {
+            "text": "퀘스트 할 때마다 좀비 레이드 뛰게 하는 거 ㄱㅊ았음.",
+            "start": 32,
+            "end": 62
+          }
+        ],
+        "playtime_at_review_minutes": 2791,
+        "helpful_votes": 9
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "positive_count": 21,
+      "evaluated_count": 36,
+      "playtime_median_minutes": 4668,
+      "summary": "좀비를 처치하는 타격감과 다양한 좀비 AI의 움직임에 호평이 많지만, 행동마다 소모되는 스태미나와 어색한 모션에 대한 아쉽다는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "204220097",
+        "text": "뚝배기 터뜨리는 쾌감 지리는 게임",
+        "evidence": [
+          {
+            "text": "뚝배기 터뜨리는 쾌감 지리는 게임",
+            "start": 0,
+            "end": 18
+          }
+        ],
+        "playtime_at_review_minutes": 6016,
+        "helpful_votes": 1
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 85,
+      "evaluated_count": 86,
+      "playtime_median_minutes": 5644,
+      "summary": "프레임 드랍과 렉이 심한 최적화 문제와 잦은 버그, 튕김 현상에 대한 불만이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "198038951",
+        "text": "2만원이면 모든 불편함이 이해가 가고, 애초에 얼리억세스 였으니까 그러려니 하고 넘어갈 수 있어.\n\n그런데 컨텐츠를 업그레이드 하는게 아니라 새 버전 나올때마다 그냥 옆그레이드만 주구장창 해놓고 \n\"정식발매 했으니 47,000원으로 인상한다 호구들아\" 는 많이 양심 없지않냐?\n\n이 게임을 오래 했지만 여전 사운드도 구리고, 그래픽도 구리고, 최적화도 구리고,  액션도 구리고, 컨텐츠도 너무 부실하고, 좀비 다양성, 모션, AI, 아직도 없는 NPC, UI,UX 기타 등등 각종 문제점들이 한두개도 아니고 뭉텅이로 남아있는데 고칠 생각은 안하고 또 옆그레이드나 하겠지 뭐",
+        "evidence": [
+          {
+            "text": "최적화도 구리고,  액션도 구리고, 컨텐츠도 너무 부실하고,",
+            "start": 192,
+            "end": 225
+          }
+        ],
+        "playtime_at_review_minutes": 31079,
+        "helpful_votes": 13
+      }
+    },
+    {
+      "aspect_id": "price",
+      "negative_count": 75,
+      "evaluated_count": 85,
+      "playtime_median_minutes": 7679,
+      "summary": "정식 출시와 함께 대폭 인상된 가격이 콘텐츠와 퀄리티에 비해 비싸므로 할인을 기다려 구매해야 한다는 불만이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "238249842",
+        "text": "여태 업데이트도 존나게 느리고\n사실상 모드 개발자들이랑 유튜버들덕분에 유지한 새끼들이\n지들이 잘못한거가지고 유튜버 고소하니 뭐하니\n병신들이 지들이 잘해서 게임 여기까지 굴러온줄 아나\n너넨 모드 개발자들 없었으면 진작에 문 쳐닫았어야했어\n패치도 항상 답없이 싸질러놓고 최적화도 못하면서 대체 무슨 자신감으로 계속해서 추가 업데이트만 하는건지\n요즘은 최적화 좀 나아지고 패치 업데이트도 빨라졌다고 좋아했는데 또 운영 찐빠 내는 꼬라지 보니까\n너희는 중소딱 게임이 맞다 ㅇㅇ\n\n솔직히 말해서 유저들이 말하지 않았냐\n최적화 해라\n신규 컨텐츠 업데이트보단 그냥 신규 총기같은거 내달라\n베타때 게임 언저리였던거 꾸준히 사랑해준 유저들에게 잘해주질 못할망정\n고소나 쳐때리질 않나\n새로운 게임 개발하겠다고 기존 겜 버그최적화 안잡고 유기하질 않나\n\n왤케 좀 빨아주면 자기가 뭐라도 된거마냥 나대는 게임사들이 왜이리 많은지\n그리고 그렇게 망한 게임사들 보면서 나는 다르다! 하는 새기들이 많은지 모르겠다\n\n그리고 추가적으로 더 말하자면\n이 병 신새끼들이 항상 유저한테 엿먹이는 패치 방향성을 항상 들고옴\n유저가 편한 꼴은 절대로 못보는 새끼들\n니들이 정출하고 가격 47000원까지 올린게\n나는 그정도 값어치인가 싶다\n\n살거면 걍 50% 할인 이상일 때 사셈",
+        "evidence": [
+          {
+            "text": "니들이 정출하고 가격 47000원까지 올린게",
+            "start": 575,
+            "end": 599
+          },
+          {
+            "text": "나는 그정도 값어치인가 싶다",
+            "start": 600,
+            "end": 615
+          },
+          {
+            "text": "살거면 걍 50% 할인 이상일 때 사셈",
+            "start": 617,
+            "end": 638
+          }
+        ],
+        "playtime_at_review_minutes": 47753,
+        "helpful_votes": 31
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "negative_count": 32,
+      "evaluated_count": 38,
+      "playtime_median_minutes": 3642,
+      "summary": "정식 출시 후 편의성이 일부 개선되었다는 의견도 있지만, 초보자에게 불친절한 안내와 조잡한 UI, 불편한 한글 채팅 및 저장 방식에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "198038951",
+        "text": "2만원이면 모든 불편함이 이해가 가고, 애초에 얼리억세스 였으니까 그러려니 하고 넘어갈 수 있어.\n\n그런데 컨텐츠를 업그레이드 하는게 아니라 새 버전 나올때마다 그냥 옆그레이드만 주구장창 해놓고 \n\"정식발매 했으니 47,000원으로 인상한다 호구들아\" 는 많이 양심 없지않냐?\n\n이 게임을 오래 했지만 여전 사운드도 구리고, 그래픽도 구리고, 최적화도 구리고,  액션도 구리고, 컨텐츠도 너무 부실하고, 좀비 다양성, 모션, AI, 아직도 없는 NPC, UI,UX 기타 등등 각종 문제점들이 한두개도 아니고 뭉텅이로 남아있는데 고칠 생각은 안하고 또 옆그레이드나 하겠지 뭐",
+        "evidence": [
+          {
+            "text": "좀비 다양성, 모션, AI, 아직도 없는 NPC, UI,UX 기타 등등 각종 문제점들이 한두개도 아니고 뭉텅이로 남아있는데",
+            "start": 226,
+            "end": 294
+          }
+        ],
+        "playtime_at_review_minutes": 31079,
+        "helpful_votes": 13
+      }
+    }
+  ]
+}

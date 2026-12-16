@@ -1,0 +1,677 @@
+{
+  "app_id": 949230,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 3338,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1583,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1583,
+      "max_minutes_exclusive": 6920,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 6920,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 677,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "전작에 비해 조작감이 불편하고 지형 평탄화나 도로 및 땅의 높이·각도를 수치에 맞춰 조절하기 까다롭다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 6656,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 6,
+        "negative_count": 52,
+        "evaluated_count": 76,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 16,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 23,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 4,
+          "negative_count": 25,
+          "evaluated_count": 37,
+          "info_count": 2
+        }
+      ],
+      "summary": "원하는 구조대로 도시를 세세하게 꾸미고 현실적인 수요와 공급을 설계하는 재미를 좋아하는 반응도 있지만, 비보호 좌회전·신호 체계 미흡과 시민·차량 AI의 무단횡단 및 교통체증으로 스트레스를 받는다는 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#도시커스터마이징",
+          "#현실적시뮬레이션"
+        ],
+        "negative": [
+          "#교통체증",
+          "#차량시민AI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 8433,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "전작보다 어려워져 재미있다는 평도 있지만, 초반 적자만 넘기면 경영이나 범죄율 관리 난이도가 너무 쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3490,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 33,
+        "evaluated_count": 45,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 22,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 13,
+          "info_count": 2
+        }
+      ],
+      "summary": "전작 DLC 요소가 기본으로 포함되고 모드로 자유도가 높아졌다는 긍정적인 시선도 있으나, 에셋과 건물 종류, 모드 자유도가 전작에 비해 크게 부족하다는 아쉬움이 훨씬 커요.",
+      "tags": {
+        "positive": [
+          "#바닐라콘텐츠",
+          "#모드지원"
+        ],
+        "negative": [
+          "#에셋부족",
+          "#창작마당부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 5045,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "시뮬레이션과 건설 진행 속도가 너무 느리고 마일스톤 레벨업으로 시설 해금을 강제하며 후반 보상이 부족하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 326,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "모드로 한국 맵처럼 자유롭게 꾸밀 수 있다는 긍정적 시각과 함께 맵 타일 크기가 너무 좁아 확장이 답답하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3949,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 36,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "일부 텍스처 표현이나 건축 연출에 대한 아쉬움도 있지만, 전작보다 훨씬 현실적이고 디테일해진 건물 디자인과 살아있는 도시 풍경의 그래픽을 호평하는 반응이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#현실적그래픽",
+          "#건물디테일"
+        ],
+        "negative": [
+          "#텍스처품질",
+          "#건축연출"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1936,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 3567,
+      "overall": {
+        "positive_count": 27,
+        "neutral_count": 6,
+        "negative_count": 267,
+        "evaluated_count": 300,
+        "info_count": 26
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 82,
+          "evaluated_count": 90,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 94,
+          "evaluated_count": 104,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 3,
+          "negative_count": 91,
+          "evaluated_count": 106,
+          "info_count": 9
+        }
+      ],
+      "summary": "패치를 거치며 사양 대비 실행이 안정화되었다는 일부 반응도 있으나, 심각한 최적화 문제와 인구 증가 시 급격한 프레임 드랍, 잦은 강제 종료 및 각종 버그에 대한 불만이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#최적화개선",
+          "#패치안정화"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#잦은강제종료"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2542,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 1,
+        "negative_count": 22,
+        "evaluated_count": 42,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "도로 건설 툴과 전작 모드 기능의 본편 편입으로 편의성이 좋아졌다는 평과, 패러독스 자체 모드 시스템의 불편함·자동저장 기본 비활성화·불친절한 튜토리얼을 지적하는 평이 비슷하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#도로건설툴",
+          "#편의기능편입"
+        ],
+        "negative": [
+          "#패러독스모드불편",
+          "#불친절한튜토리얼"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 5705,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 1,
+        "negative_count": 51,
+        "evaluated_count": 67,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 19,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 21,
+          "evaluated_count": 31,
+          "info_count": 0
+        }
+      ],
+      "summary": "개발사 교체 이후 잦은 패치로 개선되고 있다는 긍정적 반응도 있지만, 미완성 상태의 출시와 느린 업데이트 및 버그 방치 등 개발사의 운영 행보를 비판하는 목소리가 훨씬 커요.",
+      "tags": {
+        "positive": [
+          "#개발사교체",
+          "#꾸준한패치"
+        ],
+        "negative": [
+          "#느린업데이트",
+          "#미완성출시"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2400,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 2,
+        "negative_count": 18,
+        "evaluated_count": 25,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "전작 일부 DLC의 무료화와 플레이 재미 덕분에 돈이 아깝지 않다는 의견도 있으나, 게임 완성도에 비해 정가가 너무 비싸고 콘텐츠를 DLC로 쪼개 판다는 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#전작DLC무료화",
+          "#가격대비만족"
+        ],
+        "negative": [
+          "#높은정가",
+          "#DLC쪼개팔기"
+        ]
+      }
+    }
+  ]
+}

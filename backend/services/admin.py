@@ -8,6 +8,7 @@ import uuid
 from datetime import datetime
 
 from backend import repository
+from backend.errors import AppError
 from backend.schemas.admin import OPEN_REQUEST_STATUSES
 
 RECENT_RUN_LIMIT = 3
@@ -41,6 +42,28 @@ def create_update_request(app_id: int, now: datetime) -> tuple[dict, bool]:
     }
     repository.add_update_request(request)
     return {**_public(request), "is_duplicate": False}, True
+
+
+def change_update_request_status(request_id: str, status: str) -> dict:
+    """요청 한 건의 상태를 바꾸고, 목록 항목과 같은 모양으로 돌려준다.
+
+    세 상태 사이를 어느 방향으로든 바꿀 수 있다(잘못 눌렀을 때 되돌리기).
+    단, 미처리(pending·progress)로 바꿀 때 같은 게임에 다른 미처리 요청이 있으면 409.
+    한 게임에 미처리 요청은 하나만 둔다는 규칙(create_update_request의 중복 처리)을 지키려는 것이다.
+    """
+    requests = repository.list_update_requests()
+    request = next((r for r in requests if r["request_id"] == request_id), None)
+    if request is None:
+        raise AppError(404, "REQUEST_NOT_FOUND", "요청을 찾을 수 없어요")
+
+    if status in OPEN_REQUEST_STATUSES and any(
+        r["app_id"] == request["app_id"] and r["request_id"] != request_id and r["status"] in OPEN_REQUEST_STATUSES
+        for r in requests
+    ):
+        raise AppError(409, "CONFLICT", "이 게임에 처리 중인 다른 요청이 있어요")
+
+    repository.update_request_status(request_id, status)
+    return {**request, "name_ko": _game(request["app_id"])["name_ko"]}
 
 
 def _public(request: dict) -> dict:

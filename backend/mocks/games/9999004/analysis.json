@@ -2,40 +2,37 @@
   "app_id": 9999004,
   "analysis_status": "ready",
   "last_published_at": "2026-12-06T12:30:00+09:00",
+  "review_count": 543,
+  "playtime_median_minutes": 2715,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 1489,
-      "review_count": 200
+      "max_minutes_exclusive": 1566,
+      "review_count": 180
     },
     {
       "bin_id": "b2",
-      "min_minutes": 1489,
-      "max_minutes_exclusive": 2954,
-      "review_count": 130
+      "min_minutes": 1566,
+      "max_minutes_exclusive": 3962,
+      "review_count": 180
     },
     {
       "bin_id": "b3",
-      "min_minutes": 2954,
-      "max_minutes_exclusive": 4419,
-      "review_count": 110
-    },
-    {
-      "bin_id": "b4",
-      "min_minutes": 4419,
+      "min_minutes": 3962,
       "max_minutes_exclusive": null,
-      "review_count": 103
+      "review_count": 180
     }
   ],
   "aspects": [
     {
       "aspect_id": "control_combat",
+      "playtime_median_minutes": 2783,
       "overall": {
-        "positive_count": 84,
-        "neutral_count": 20,
-        "negative_count": 16,
-        "evaluated_count": 120,
+        "positive_count": 63,
+        "neutral_count": 15,
+        "negative_count": 12,
+        "evaluated_count": 90,
         "info_count": 0
       },
       "bins": [
@@ -62,24 +59,28 @@
           "negative_count": 4,
           "evaluated_count": 30,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 21,
-          "neutral_count": 5,
-          "negative_count": 4,
-          "evaluated_count": 30,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 조작·전투에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#손맛"
+        ],
+        "negative": [
+          "#회피판정",
+          "#조작불편"
+        ]
+      }
     },
     {
       "aspect_id": "rules",
+      "playtime_median_minutes": 3028,
       "overall": {
-        "positive_count": 52,
-        "neutral_count": 12,
-        "negative_count": 16,
-        "evaluated_count": 80,
+        "positive_count": 39,
+        "neutral_count": 9,
+        "negative_count": 12,
+        "evaluated_count": 60,
         "info_count": 0
       },
       "bins": [
@@ -106,24 +107,27 @@
           "negative_count": 4,
           "evaluated_count": 20,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 13,
-          "neutral_count": 3,
-          "negative_count": 4,
-          "evaluated_count": 20,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 규칙·전략에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#빌드연구",
+          "#전략성"
+        ],
+        "negative": [
+          "#단순한시스템"
+        ]
+      }
     },
     {
       "aspect_id": "difficulty",
+      "playtime_median_minutes": 2628,
       "overall": {
-        "positive_count": 48,
-        "neutral_count": 16,
-        "negative_count": 36,
-        "evaluated_count": 100,
+        "positive_count": 36,
+        "neutral_count": 12,
+        "negative_count": 27,
+        "evaluated_count": 75,
         "info_count": 0
       },
       "bins": [
@@ -150,24 +154,28 @@
           "negative_count": 9,
           "evaluated_count": 25,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 12,
-          "neutral_count": 4,
-          "negative_count": 9,
-          "evaluated_count": 25,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 난이도에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#도전욕구",
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#불친절한난이도",
+          "#초반벽"
+        ]
+      }
     },
     {
       "aspect_id": "balance",
+      "playtime_median_minutes": 2778,
       "overall": {
-        "positive_count": 32,
-        "neutral_count": 12,
-        "negative_count": 36,
-        "evaluated_count": 80,
+        "positive_count": 24,
+        "neutral_count": 9,
+        "negative_count": 27,
+        "evaluated_count": 60,
         "info_count": 0
       },
       "bins": [
@@ -194,24 +202,27 @@
           "negative_count": 9,
           "evaluated_count": 20,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 8,
-          "neutral_count": 3,
-          "negative_count": 9,
-          "evaluated_count": 20,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 밸런스·운에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [
+          "#무기밸런스"
+        ],
+        "negative": [
+          "#사기무기",
+          "#확률"
+        ]
+      }
     },
     {
       "aspect_id": "content",
+      "playtime_median_minutes": 2770,
       "overall": {
-        "positive_count": 88,
-        "neutral_count": 20,
-        "negative_count": 12,
-        "evaluated_count": 120,
+        "positive_count": 66,
+        "neutral_count": 15,
+        "negative_count": 9,
+        "evaluated_count": 90,
         "info_count": 0
       },
       "bins": [
@@ -238,24 +249,28 @@
           "negative_count": 3,
           "evaluated_count": 30,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 22,
-          "neutral_count": 5,
-          "negative_count": 3,
-          "evaluated_count": 30,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 콘텐츠에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#할거리많음",
+          "#사이드퀘스트"
+        ],
+        "negative": [
+          "#콘텐츠부족",
+          "#반복"
+        ]
+      }
     },
     {
       "aspect_id": "progression",
+      "playtime_median_minutes": 2777,
       "overall": {
-        "positive_count": 44,
-        "neutral_count": 16,
-        "negative_count": 40,
-        "evaluated_count": 100,
+        "positive_count": 33,
+        "neutral_count": 12,
+        "negative_count": 30,
+        "evaluated_count": 75,
         "info_count": 0
       },
       "bins": [
@@ -282,24 +297,27 @@
           "negative_count": 10,
           "evaluated_count": 25,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 11,
-          "neutral_count": 4,
-          "negative_count": 10,
-          "evaluated_count": 25,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 성장·진행 속도에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#성장하는맛"
+        ],
+        "negative": [
+          "#노가다",
+          "#늘어지는중반"
+        ]
+      }
     },
     {
       "aspect_id": "world",
+      "playtime_median_minutes": 2777,
       "overall": {
-        "positive_count": 80,
-        "neutral_count": 11,
-        "negative_count": 9,
-        "evaluated_count": 100,
+        "positive_count": 60,
+        "neutral_count": 8,
+        "negative_count": 7,
+        "evaluated_count": 75,
         "info_count": 0
       },
       "bins": [
@@ -326,24 +344,28 @@
           "negative_count": 2,
           "evaluated_count": 25,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 20,
-          "neutral_count": 3,
-          "negative_count": 2,
-          "evaluated_count": 25,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 맵·월드에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#탐험",
+          "#살아있는월드"
+        ],
+        "negative": [
+          "#빈맵",
+          "#길찾기"
+        ]
+      }
     },
     {
       "aspect_id": "story",
+      "playtime_median_minutes": 3080,
       "overall": {
-        "positive_count": 8,
-        "neutral_count": 8,
-        "negative_count": 8,
-        "evaluated_count": 24,
+        "positive_count": 6,
+        "neutral_count": 7,
+        "negative_count": 6,
+        "evaluated_count": 19,
         "info_count": 0
       },
       "bins": [
@@ -370,24 +392,28 @@
           "negative_count": 2,
           "evaluated_count": 6,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
-          "neutral_count": 2,
-          "negative_count": 2,
-          "evaluated_count": 6,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 스토리·세계관·캐릭터에 대한 평가가 엇갈려요.",
+      "tags": {
+        "positive": [
+          "#몰입감",
+          "#매력적인캐릭터"
+        ],
+        "negative": [
+          "#뻔한전개",
+          "#개연성"
+        ]
+      }
     },
     {
       "aspect_id": "art",
+      "playtime_median_minutes": 2806,
       "overall": {
-        "positive_count": 48,
-        "neutral_count": 16,
-        "negative_count": 16,
-        "evaluated_count": 80,
+        "positive_count": 37,
+        "neutral_count": 12,
+        "negative_count": 12,
+        "evaluated_count": 61,
         "info_count": 0
       },
       "bins": [
@@ -414,24 +440,27 @@
           "negative_count": 4,
           "evaluated_count": 20,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 12,
-          "neutral_count": 4,
-          "negative_count": 4,
-          "evaluated_count": 20,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 그래픽·아트에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#그래픽",
+          "#아트스타일"
+        ],
+        "negative": [
+          "#낡은그래픽"
+        ]
+      }
     },
     {
       "aspect_id": "sound",
+      "playtime_median_minutes": 2873,
       "overall": {
-        "positive_count": 40,
-        "neutral_count": 13,
-        "negative_count": 7,
-        "evaluated_count": 60,
+        "positive_count": 30,
+        "neutral_count": 10,
+        "negative_count": 5,
+        "evaluated_count": 45,
         "info_count": 0
       },
       "bins": [
@@ -458,25 +487,28 @@
           "negative_count": 2,
           "evaluated_count": 15,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 10,
-          "neutral_count": 3,
-          "negative_count": 2,
-          "evaluated_count": 15,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 사운드·분위기에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#배경음악",
+          "#성우연기"
+        ],
+        "negative": [
+          "#단조로운음악"
+        ]
+      }
     },
     {
       "aspect_id": "tech",
+      "playtime_median_minutes": 2460,
       "overall": {
-        "positive_count": 49,
-        "neutral_count": 14,
-        "negative_count": 77,
-        "evaluated_count": 140,
-        "info_count": 5
+        "positive_count": 37,
+        "neutral_count": 10,
+        "negative_count": 59,
+        "evaluated_count": 106,
+        "info_count": 4
       },
       "bins": [
         {
@@ -502,25 +534,28 @@
           "negative_count": 19,
           "evaluated_count": 35,
           "info_count": 1
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 12,
-          "neutral_count": 4,
-          "negative_count": 19,
-          "evaluated_count": 35,
-          "info_count": 1
         }
-      ]
+      ],
+      "summary": "[테스트] 최적화·버그·서버에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#튕김"
+        ]
+      }
     },
     {
       "aspect_id": "ui",
+      "playtime_median_minutes": 2706,
       "overall": {
-        "positive_count": 40,
-        "neutral_count": 16,
-        "negative_count": 24,
-        "evaluated_count": 80,
-        "info_count": 10
+        "positive_count": 30,
+        "neutral_count": 12,
+        "negative_count": 18,
+        "evaluated_count": 60,
+        "info_count": 8
       },
       "bins": [
         {
@@ -546,24 +581,28 @@
           "negative_count": 6,
           "evaluated_count": 20,
           "info_count": 2
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 10,
-          "neutral_count": 4,
-          "negative_count": 6,
-          "evaluated_count": 20,
-          "info_count": 2
         }
-      ]
+      ],
+      "summary": "[테스트] UI·편의·안내에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#깔끔한UI",
+          "#친절한튜토리얼"
+        ],
+        "negative": [
+          "#불편한메뉴",
+          "#안내부족"
+        ]
+      }
     },
     {
       "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2630,
       "overall": {
-        "positive_count": 64,
-        "neutral_count": 15,
-        "negative_count": 41,
-        "evaluated_count": 120,
+        "positive_count": 48,
+        "neutral_count": 11,
+        "negative_count": 31,
+        "evaluated_count": 90,
         "info_count": 0
       },
       "bins": [
@@ -590,24 +629,28 @@
           "negative_count": 10,
           "evaluated_count": 30,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 16,
-          "neutral_count": 4,
-          "negative_count": 10,
-          "evaluated_count": 30,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 멀티플레이·유저 환경에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#친구랑",
+          "#빠른매칭"
+        ],
+        "negative": [
+          "#매칭대기",
+          "#유저분위기"
+        ]
+      }
     },
     {
       "aspect_id": "ops",
+      "playtime_median_minutes": 2886,
       "overall": {
-        "positive_count": 40,
-        "neutral_count": 12,
-        "negative_count": 48,
-        "evaluated_count": 100,
+        "positive_count": 30,
+        "neutral_count": 9,
+        "negative_count": 36,
+        "evaluated_count": 75,
         "info_count": 0
       },
       "bins": [
@@ -634,24 +677,28 @@
           "negative_count": 12,
           "evaluated_count": 25,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 10,
-          "neutral_count": 3,
-          "negative_count": 12,
-          "evaluated_count": 25,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 업데이트·운영에 대해 아쉽다는 의견이 호평보다 많아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트",
+          "#소통"
+        ],
+        "negative": [
+          "#핵방치",
+          "#느린대응"
+        ]
+      }
     },
     {
       "aspect_id": "price",
+      "playtime_median_minutes": 2647,
       "overall": {
-        "positive_count": 64,
-        "neutral_count": 8,
-        "negative_count": 8,
-        "evaluated_count": 80,
+        "positive_count": 48,
+        "neutral_count": 6,
+        "negative_count": 6,
+        "evaluated_count": 60,
         "info_count": 0
       },
       "bins": [
@@ -678,16 +725,18 @@
           "negative_count": 2,
           "evaluated_count": 20,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 16,
-          "neutral_count": 2,
-          "negative_count": 2,
-          "evaluated_count": 20,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": "[테스트] 가격·과금에 대한 호평이 많고, 아쉽다는 의견은 상대적으로 적어요.",
+      "tags": {
+        "positive": [
+          "#가성비"
+        ],
+        "negative": [
+          "#비싼가격",
+          "#할인추천"
+        ]
+      }
     }
   ]
 }

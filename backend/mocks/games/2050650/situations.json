@@ -1,0 +1,1740 @@
+{
+  "app_id": 2050650,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243027582",
+          "text": "쫄보여서 너무 무서워해서 진도가 안나가 환불했지만 조금 강해진 지금 다시 도전해보고 싶은 게임입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-12-04T14:37:05+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "쫄보여서 너무 무서워해서 진도가 안나가 환불했지만 조금 강해진 지금 다시 도전해보고 싶은 게임입니다",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241997093",
+          "text": "구 바하4를 재미있게 했었는데 리메이크도 역시 만족스럽네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2026-11-27T00:28:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240180092",
+          "text": "후기 : 살인마가 ㅈㄴ 많은 데바데 하는 기분",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2026-11-14T21:07:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238732061",
+          "text": "레온이 맛있고 게임이 재밌어요....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2026-10-28T16:40:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레온이 맛있고 게임이 재밌어요....",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238543675",
+          "text": "비록 1시간 12분밖에 안했지만 이 게임은 갓겜 오브 갓겜이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-10-25T23:17:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234054769",
+          "text": "이겜 머임.. 나 왜 멀미함...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-08-30T15:49:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231951321",
+          "text": "매달하나를 못찾아서 30분동안 맵을 뒤져야했지만 재미는 있었음 근데 다시하진 않을거임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2026-08-03T15:40:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228145738",
+          "text": "나이발했다~ 아가망고~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-06-17T10:38:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227654676",
+          "text": "처음부터 막혓다...난 돌대가리인가?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-06-11T02:24:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227239825",
+          "text": "30년전 둠 하는 느낌이네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-06-06T00:13:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222805046",
+          "text": "실행도 제대로 안 되고... 종료도 제대로 안 되서...\n\n몇 번 시도하다 포기합니다.\n\n네이버에 물어보니 무슨 무슨 파일 지우면 된다고 하는데... 굳이 그런 노력까지 해 가며 하고 싶지는 않네요.\n\n평가가 굉장히 좋아 많이 기대했는데... 역시 평가는 주관적인 것 같습니다.\n\n다렉에서 2만원 주고 구입했는데 그냥 2만원 불우이웃 도와줬다 생각하렵니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-04-08T21:46:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "실행도 제대로 안 되고...",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "종료도 제대로 안 되서...",
+                  "start": 16,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219113092",
+          "text": "그렇게 많은 시리즈를 즐긴건 아니고, 리메이크2하고, 리메이크4만 했는데..\r\n김 레온이랑 에이다 눈나 때문에 했음. \r\n2랑 다르게 4에서 발차기랑 패링 있는거 보고, 왜 진작에 2에도 넣어주지 안넣어줬나.. 했음.\r\n일방적인 진행 치고는 여전히 볼거리 피할거리 많아서 재밌고, 세러페이트 웨이즈 기대됨.\r\n솔직히 에이다 눈나 때문에 입문했으니 ㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2026-02-24T21:12:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "2랑 다르게 4에서 발차기랑 패링 있는거 보고, 왜 진작에 2에도 넣어주지 안넣어줬나.. 했음.",
+                  "start": 68,
+                  "end": 121
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일방적인 진행 치고는 여전히 볼거리 피할거리 많아서 재밌고, 세러페이트 웨이즈 기대됨.",
+                  "start": 123,
+                  "end": 171
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "김 레온이랑 에이다",
+                  "start": 44,
+                  "end": 54
+                },
+                {
+                  "text": "눈나 때문에 했음.",
+                  "start": 55,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215804978",
+          "text": "바이오하자드4 : 리메이크\n그냥 오리지널 게임하는게 좋다... 바이오하자드4(2005)\n리메이크 하다가 움직임때문에 열받아서 바로 껐다.\n\n그래도 오리지널에 없던 스텔스킬이나 등등 있는데...\n오리지널 하다가 이거 하면 어렵다.\n얼굴 맞추면 잠시 스턴 걸려야하는게 안걸리고...\n무릎쏘면 앉아야하는데... 전혀...\n\n리메이크가 오리지널보다 못하다...\n다이렉트게임즈에서 바이오하자드 RE:4 골드 에디션 20900원으로 구입하고 플레이 입장으로 평가를 쓴다.\n그래도 게임이 익숙 해지면 좋아지겠지..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-01-12T15:09:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "리메이크 하다가 움직임때문에 열받아서 바로 껐다.",
+                  "start": 49,
+                  "end": 76
+                },
+                {
+                  "text": "얼굴 맞추면 잠시 스턴 걸려야하는게 안걸리고...",
+                  "start": 128,
+                  "end": 155
+                },
+                {
+                  "text": "무릎쏘면 앉아야하는데...",
+                  "start": 156,
+                  "end": 170
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "오리지널 하다가 이거 하면 어렵다.",
+                  "start": 108,
+                  "end": 127
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214083755",
+          "text": "말해모하나?\n레온이랑 에이다가 나오는데\n무조건 추천이지!\n\n꼭 DLC까지 모두 플레이 하는걸\n추천해~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2025-12-24T22:46:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꼭 DLC까지 모두 플레이 하는걸",
+                  "start": 33,
+                  "end": 51
+                },
+                {
+                  "text": "추천해~",
+                  "start": 52,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레온이랑 에이다가 나오는데",
+                  "start": 7,
+                  "end": 21
+                },
+                {
+                  "text": "무조건 추천이지!",
+                  "start": 22,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205505167",
+          "text": "시골인심이 야박하고 할머니 손맛이 존나 맵네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2025-09-30T08:00:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "203001851",
+          "text": "거의 20년 전 어학연수로 갔던 외국 집에 있던 플스로 우연히 접한 바하4, 내 인생 첫 레지던트 이블 관련 작품이었음. 클리어 해보려고 시간만 나면 플스 앞에서 죽치고 있던 추억이 새록새록 떠오름\n\n그 이후로 꾸준히 바하 사랑단으로 남길 잘했다는 생각이 드는 퀄리티, TPS, 숄더뷰의 권위자라는 원작의 명성에 걸맞는 훌륭한 리메이크인 듯 \n\n난 앞으로도 캡콤사랑견할련다, 바하 영상화 좀 더 안해주나 ㅎㅎ... 넷플 시리즈 엎어진건 좀 아쉽네..\n\n\n굳이 단점을 뽑자면, 원체 캡콤이 콘솔이 메인이다보니 PC 환경에서의 UX(특히 키마)가 조금 부족한게 흠이라면 흠. 가령 마우스 감도 조정의 세밀성 부족이라던지. 그래도 꾸준히 발전하고 있어서 바하9 레퀴엠에서는 또 어떤 모습을 보여줄지 기대가 됩니다 그려",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2025-08-28T04:12:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "굳이 단점을 뽑자면, 원체 캡콤이 콘솔이 메인이다보니 PC 환경에서의 UX(특히 키마)가 조금 부족한게 흠이라면 흠.",
+                  "start": 254,
+                  "end": 319
+                },
+                {
+                  "text": "가령 마우스 감도 조정의 세밀성 부족이라던지.",
+                  "start": 320,
+                  "end": 345
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197798168",
+          "text": "십 벌서 부터 재밋음 어케 그래픽도 너무좋앙",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2025-06-22T00:26:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "십 벌서 부터 재밋음 어케 그래픽도 너무좋앙",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196759455",
+          "text": "크래시 리포트땜에 게임을 하고 싶어도 할수가 없음\n사양이 딸리면 그래하고 이해라도 하지 권장 사양을 훌쩍 뛰어넘는데도 이러니\n환장하겠네 진짜 이걸 고칠 생각을 못하는건지 아니면 일부러 안하는건지\n인터넷에 알려진 방법 진짜 어제부터 하루종일 다해봐도 게임이 실행 자체가\n안됨 다렉에서 산거라 이미 시디키 까서 환불도 안되고 돈주고 크래시 리포트만\n산 꼴이 됐네 아오",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2025-06-09T09:07:02+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "크래시 리포트땜에 게임을 하고 싶어도 할수가 없음",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "인터넷에 알려진 방법 진짜 어제부터 하루종일 다해봐도 게임이 실행 자체가\n안됨",
+                  "start": 109,
+                  "end": 152
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "환장하겠네 진짜 이걸 고칠 생각을 못하는건지 아니면 일부러 안하는건지",
+                  "start": 70,
+                  "end": 108
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196596761",
+          "text": "음 잠깐 해봤지만 재미는 있었고 할게 많다보니 지금은 아닌듯해서 환불했습니다\n나중에 더 할인들어가고 그때 해볼게요\n👍",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2025-06-07T14:57:55+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193486910",
+          "text": "근본적으로 옛날 게임이라 리메이크를 해도 좀 옛날 티가 남.. 압도적 긍정까지는 아니고 매우 긍정적이면 이해할 게임. 호불호가 갈릴듯.. 개인적으로 라오어2를 하고 와서 좀 비교가 됨..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-04-25T00:33:45+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193461524",
+          "text": "4060ti 인데 게임실행도 안되고 크래시 리포트 오류는 왜자꾸 뜨는건데?\n시발 돈주고 다운 받아서 할랬더니 실행이 안되잖아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-04-24T16:27:52+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4060ti 인데 게임실행도 안되고 크래시 리포트 오류는 왜자꾸 뜨는건데?",
+                  "start": 0,
+                  "end": 41
+                },
+                {
+                  "text": "시발 돈주고 다운 받아서 할랬더니 실행이 안되잖아",
+                  "start": 42,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187531984",
+          "text": "게임 키고 5분지나면 꺼짐 해결법 찾아본거 다 써봐도 해결 ㅈ도안됨\n다른 고사양 게임들 잘만 돌아가는데 이건 왜 이러는지 모르겠음 걍 게임문제임\n몇분마다 다시시작해가며 깔짝깔짝 하느니 걍 안한다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2025-02-09T16:29:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 키고 5분지나면 꺼짐 해결법 찾아본거 다 써봐도 해결 ㅈ도안됨",
+                  "start": 0,
+                  "end": 37
+                },
+                {
+                  "text": "몇분마다 다시시작해가며 깔짝깔짝 하느니 걍 안한다",
+                  "start": 81,
+                  "end": 108
+                },
+                {
+                  "text": "걍 게임문제임",
+                  "start": 73,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186522813",
+          "text": "같잖음 시작부터 크러쉬 뜨고 실행 안 됨 해결 방법 따라해도 안 됨",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2025-01-27T19:09:42+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "같잖음 시작부터 크러쉬 뜨고 실행 안 됨 해결 방법 따라해도 안 됨",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "181031368",
+          "text": "무서워서 살까말까 ㅈㄴ고민했는데 플레이하길 잘한듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2024-11-30T21:00:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178848695",
+          "text": "오류가있다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2024-11-12T06:06:36+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오류가있다",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160579961",
+          "text": "레온은 딱 봐도 극한직업인데 월급은 얼마인가요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2024-03-15T21:18:44+09:00",
+          "helpful_votes": 21,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157305141",
+          "text": "그래픽 훌륭하나 \n저는 너무 멀미가 났으요 ㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2024-02-01T13:33:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽 훌륭하나 \n저는 너무 멀미가 났으요 ㅠ",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157252687",
+          "text": "아 미치겠다 이거 왜케 팅깁니까ㅠㅠ 겜진행을 못하겠네요 \n검색해서 하란대로 해도 팅기는데 미차불겠네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 57,
+          "created_at": "2024-01-31T20:57:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이거 왜케 팅깁니까ㅠㅠ",
+                  "start": 7,
+                  "end": 19
+                },
+                {
+                  "text": "겜진행을 못하겠네요",
+                  "start": 20,
+                  "end": 30
+                },
+                {
+                  "text": "검색해서 하란대로 해도 팅기는데 미차불겠네요",
+                  "start": 32,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157113404",
+          "text": "갠적으로 모르면 그냥 못깨야한다 이런거 싫어하는데\n선택지나 방법이 자유로운 척 하면서 \n결국 제작사 의도에 억지로 맞춰서 넌센스 풀어나가야 하는 느낌이라 재미없는듯..\n다들 갓겜이다 갓겜이다 해서 바하는 처음해보는데 \n취향 안맞아서 아쉽네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2024-01-29T20:41:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이런거 싫어하는데\n선택지나 방법이 자유로운 척 하면서",
+                  "start": 18,
+                  "end": 47
+                },
+                {
+                  "text": "결국 제작사 의도에 억지로 맞춰서 넌센스 풀어나가야 하는 느낌이라 재미없는듯..",
+                  "start": 49,
+                  "end": 93
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "155674368",
+          "text": "갓겜 아직도 안사?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2024-01-10T16:41:49+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": 18120,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "236035168",
+          "text": "바이오하자드 좋아하는 사람이라면 강력추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25215,
+          "created_at": "2026-09-24T20:49:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235690459",
+          "text": "에이다 목소리 듣기싫고 모델링도 별로;\n원작 똥칠겜ㅇㅇ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 30789,
+          "created_at": "2026-09-20T22:49:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "에이다 목소리 듣기싫고 모델링도 별로;",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "에이다 목소리 듣기싫고 모델링도 별로;",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233636980",
+          "text": "너무 재미있고 다 멋짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18513,
+          "created_at": "2026-08-25T11:10:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232647265",
+          "text": "명작이였던 원작을 뛰어넘는 최고의 명작, 특히나 끊임없이 다회차를 해도 재미있음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26869,
+          "created_at": "2026-08-12T19:41:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231507576",
+          "text": "4편해보고 다른 바이오하자드 시리즈까지 츄라이해주세요. 재밌읍니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19432,
+          "created_at": "2026-07-28T20:39:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228443667",
+          "text": "400시간 정도 하고 있는데 아직 제 기준엔 현역입니다. 더굴릴겁니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25596,
+          "created_at": "2026-06-21T06:43:20+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225727202",
+          "text": "아직까지는 재밌게 하고 있는데 좀 더 해봐야 판단할 수 있을 것 같음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75011,
+          "created_at": "2026-05-17T13:23:00+09:00",
+          "helpful_votes": 22,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224933406",
+          "text": "[h1]6년 전 그날,[/h1]\n레온은 라쿤시티의 참상 속에서 사람들을 구하지 못했다는 트라우마에 시달리고 있다. \n자신에게 칼을 건네주고 끝내 좀비로 변한 마빈 경감, 경찰인 레온에게 울분을 토로하는 총포상 켄도와 그의 어린 딸, 짧은 기간 동안 정을 나누고 마지막 순간에 손을 놓쳐버린 에이다까지. 1998년 첫 신입 경찰 레온의 첫 출근은 그렇게 악몽으로 물들었고, 이후의 삶은 극심한 트라우마와 PTSD, 그리고 후회로 점철되었다. \n라쿤시티의 참상에서 함께 탈출한 셰리의 신변보호를 대가로 미 대통령 직속 요원이 된 레온. 혹독한 훈련이 기다리고 있었지만 레온은 되려 그 고된 육체적 고통 속에서 과거를 잠시나마 잊을 수 있게된다. 하지만 운명은 레온을 가만히 놔두지 않는다. 라쿤시티 참상 6년만에 다시 누군가를 구하기 위해 떠나야만 하는 레온. 이번엔 대통령 영애를 구해야만 한다.\n\n[h3]\"이번엔 다를거야, 달라야만 해\"[/h3]\n레온이 게임 초반과 게임 후반에 내 뱉는 대사이다. 게임 초반부 차 안에서 과거를 회상하며, 그리고 후반부 또 다른 후회를 하지 않기 위해 목숨이 경각에 달린 상황에서 내뱉는 처절한 독백이다.\n과연 레온은 6년 전의 운명에서 벗어나 스스로를 [b]'구원'[/b]할 수 있을까.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29447,
+          "created_at": "2026-05-07T10:56:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "1998년 첫 신입 경찰 레온의 첫 출근은 그렇게 악몽으로 물들었고, 이후의 삶은 극심한 트라우마와 PTSD, 그리고 후회로 점철되었다.",
+                  "start": 169,
+                  "end": 245
+                },
+                {
+                  "text": "라쿤시티 참상 6년만에 다시 누군가를 구하기 위해 떠나야만 하는 레온.",
+                  "start": 384,
+                  "end": 423
+                },
+                {
+                  "text": "이번엔 대통령 영애를 구해야만 한다.",
+                  "start": 424,
+                  "end": 444
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224675512",
+          "text": "89시간 동안 플레이했고, 모든 도전 과제 100% 진행하였습니다.\r\n바이오 하자드 4 오리지널을 처음 입문해서\r\n바이오 하자드 4 오리지널 - 바이오 하자드 5 - 바이오 하자드 6 - 바이오 하자드 7 - 바이오 하자드 리메이크 4 - 바이오 하자드 레퀴엠 - 바이오 하자드 리메이크 2 - 바이오 하자드 리메이크 3 이 순서로 진행했습니다.\r\n\r\n바이오 하자드 오리지널 4보다 훨씬 분위기 · 그래픽 · 게임성 등 어느 것하나 놓치지 않고 상향시켰습니다.\r\n개인적으로 바이오 하자드 시리즈 중 가장 재미있게 플레이했고, 가장 시스템이 좋았고, 스토리가 완벽했다고 생각합니다. 그리고 적들 또한 바이오 하자드 시리즈 중 가장 매력적이고 개성적이라고 생각되어 좋았습니다.\r\n\r\n바이오 하자드 시리즈 중 가장 저에게 완벽하고, 재밌었고, 그렇기에 처음으로 도전 과제 100%를 달성한 게임이기도 합니다.\r\n\r\n저에게 있어서는 최고로 완벽한 인생 게임입니다\r\n\r\n개인 평가 ★★★★★\r\n종합 평가 ★★★★★",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18170,
+          "created_at": "2026-05-03T21:58:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그리고 적들 또한 바이오 하자드 시리즈 중 가장 매력적이고 개성적이라고 생각되어 좋았습니다.",
+                  "start": 325,
+                  "end": 376
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "개인적으로 바이오 하자드 시리즈 중 가장 재미있게 플레이했고, 가장 시스템이 좋았고, 스토리가 완벽했다고 생각합니다.",
+                  "start": 259,
+                  "end": 324
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "개인적으로 바이오 하자드 시리즈 중 가장 재미있게 플레이했고, 가장 시스템이 좋았고, 스토리가 완벽했다고 생각합니다.",
+                  "start": 259,
+                  "end": 324
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바이오 하자드 오리지널 4보다 훨씬 분위기 · 그래픽 · 게임성 등 어느 것하나 놓치지 않고 상향시켰습니다.",
+                  "start": 197,
+                  "end": 257
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바이오 하자드 오리지널 4보다 훨씬 분위기 · 그래픽 · 게임성 등 어느 것하나 놓치지 않고 상향시켰습니다.",
+                  "start": 197,
+                  "end": 257
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223010953",
+          "text": "설명 필요없이 딱 이렇게만 쓸께요 \n인생 겜 .",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94128,
+          "created_at": "2026-04-11T19:40:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222324095",
+          "text": "크래시 레포트 때문에 게임 실행이 안 되는 경우, 게임 폴더에 있는 크래시 레포트 실행 파일을 지우면 크래시 레포트를 생성하지 못하기 때문에 게임 실행이 잘 됩니다. 아주 놀라운 기능이죠.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21763,
+          "created_at": "2026-04-02T21:51:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아주 놀라운 기능이죠.",
+                  "start": 93,
+                  "end": 105
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "크래시 레포트 때문에 게임 실행이 안 되는 경우, 게임 폴더에 있는 크래시 레포트 실행 파일을 지우면 크래시 레포트를 생성하지 못하기 때문에 게임 실행이 잘 됩니다.",
+                  "start": 0,
+                  "end": 92
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220544617",
+          "text": "에이다 웡이란 한 캐릭터 때문에\n구매했습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23502,
+          "created_at": "2026-03-13T14:49:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220108868",
+          "text": "이걸 안 해봤다는 것이 말이 안된다.\n걍 Goat",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21085,
+          "created_at": "2026-03-08T03:48:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218304872",
+          "text": "아.. 이것 때문에 엄청 골머리 썩고 있었는데.. 드디어 원인 파악이 됐군요.. 제 하드웨어가 문제가 아니라 바하RE4가 문제였다는 것을.. 다른 게임은 프레임이 좋고 부드럽게 돌아가는데 유독 바하만 왜이러나 싶었는데 CPU교체이후 제 컴퓨터에 호환성 문제가 생긴 줄 알았습니다. 그런데 그것이 아니라..\n\n바하re4가 3년이 지난 지금 불법복제 방지기술을 적용시킨 것 때문에 느려진 것이었습니다.. 참.. 이것 때문인 줄도 모르고 컴퓨터 부품 판매자가 불량을 팔았나 생각하며 적대감 가지고 있었고 해서 이와 동시에 불만음 품은 채 저 혼자 문제 찾는다고 이것 저것 윈도우, 바이오스 설정 바꾸고 재부팅, 도 재부팅에 또 재부팅 하고 게임도 재시작에 재시작에 또 재시작 별에 별 것 다하고 개고생 했네요..  \n\n너무 하네요 바이오 하자드 캡콥.. 좋게 봤는데 실망이네요. \n\n물론 불법 복제, 불법 무단 수정이 판을 치는 것 때문에 그런 방지 시스템을 만든 것이겠지만요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27380,
+          "created_at": "2026-02-15T00:25:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바하re4가 3년이 지난 지금 불법복제 방지기술을 적용시킨 것 때문에 느려진 것이었습니다.. 참..",
+                  "start": 172,
+                  "end": 227
+                },
+                {
+                  "text": "다른 게임은 프레임이 좋고 부드럽게 돌아가는데 유독 바하만 왜이러나 싶었는데 CPU교체이후 제 컴퓨터에 호환성 문제가 생긴 줄 알았습니다.",
+                  "start": 79,
+                  "end": 156
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바이오 하자드 캡콥..",
+                  "start": 406,
+                  "end": 418
+                },
+                {
+                  "text": "좋게 봤는데 실망이네요.",
+                  "start": 419,
+                  "end": 432
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218293206",
+          "text": "내가 보유한 게임 중 플레이 시간이 가장 깁니다.\r\n그만큼 몇 번을 해도 재미있고 즐거운 게임입니다. 하면 할수록 더 재미있어지는 놀라운 게임\r\n액션과 스토리도 훌륭하고 지루할 틈이 없네요\r\n에이다편도 너무 재미있습니다. \r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24448,
+          "created_at": "2026-02-14T21:30:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션과 스토리도 훌륭하고 지루할 틈이 없네요",
+                  "start": 81,
+                  "end": 105
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "에이다편도 너무 재미있습니다.",
+                  "start": 107,
+                  "end": 123
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션과 스토리도 훌륭하고 지루할 틈이 없네요",
+                  "start": 81,
+                  "end": 105
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218238013",
+          "text": "압도적으로 긍정적\n압도적 추천 그 잡채!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27161,
+          "created_at": "2026-02-14T03:50:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194024635",
+          "text": "이보다 더 뛰어난 리메이크작이 있을까?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23501,
+          "created_at": "2025-05-02T12:45:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193839056",
+          "text": "내 인생 최고의 게임으로 뽑을수 잇을만큼 명작이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 210177,
+          "created_at": "2025-04-29T22:09:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193261129",
+          "text": "너무너무너무 재밌어서 도전과제도 다 깼는데 컨텐츠 좀 더 늘려줘ㅠ 더이상 할 게 없다는게 아쉽다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18317,
+          "created_at": "2025-04-21T21:26:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무너무너무 재밌어서 도전과제도 다 깼는데 컨텐츠 좀 더 늘려줘ㅠ 더이상 할 게 없다는게 아쉽다..",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186996128",
+          "text": "엘든링과 더불어 가장 많이 플레이한 게임\n개인적으로 우주명작이라 생각합니다.\n레퀴엠 레퀴엠 하는데 솔직히 필드구성과 회차플레이에 있어선 4re보다 한참 아래라고 생각합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21075,
+          "created_at": "2025-02-02T23:08:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레퀴엠 레퀴엠 하는데 솔직히 필드구성과 회차플레이에 있어선 4re보다 한참 아래라고 생각합니다.",
+                  "start": 43,
+                  "end": 96
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "레퀴엠 레퀴엠 하는데 솔직히 필드구성과 회차플레이에 있어선 4re보다 한참 아래라고 생각합니다.",
+                  "start": 43,
+                  "end": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182532142",
+          "text": "조작이 좀 불편한 것 빼곤 단점은 없는듯\n\n모드까지해서 단물 쪽 빨았다 꿀잼스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66687,
+          "created_at": "2024-12-12T09:13:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작이 좀 불편한 것 빼곤 단점은 없는듯",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178692643",
+          "text": "일본이 빚어낸 최고의 명작이 뭐냐고 한다면 엘든링, 젤다: 왕국의 눈물, 그리고 이 게임을 기꺼이 꼽는다\r\n\r\n원작부터도 이미 명작이었지만 리메이크는 기대 훨씬 이상이었고 바하 시리즈의 정점이라 할수 있겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21421,
+          "created_at": "2024-11-10T00:35:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178355407",
+          "text": "엔딩크레딧  올라갈떄 스킵버그 개빡침",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24995,
+          "created_at": "2024-11-04T09:57:20+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "엔딩크레딧  올라갈떄 스킵버그 개빡침",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "177888375",
+          "text": "너무재밋습니다~\n\n1300시간 넘게 했는데 바하모든시리즈다해봤지만 단연최고입니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83525,
+          "created_at": "2024-10-28T10:04:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "174009399",
+          "text": "애슐리  이 씌버 줫같은련아 사선에 좀 꺼지라고 이 씨빢!!!!!!!!!!!!!!!!! 라고 할뻔~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22680,
+          "created_at": "2024-09-02T03:10:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "166862477",
+          "text": "1000시간 쌉가능일듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38361,
+          "created_at": "2024-06-07T21:39:33+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160252184",
+          "text": "역대급 게임입니다 최고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18698,
+          "created_at": "2024-03-10T19:42:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "159653637",
+          "text": "힘은 빛을 만든다  그리고 힘찬 기분을 느낀다 \n누가 여기다 다이너마이트를 버려놓았지?  데체 왜  우리는  환경보호를위해 적절히 처리하지 않는거지 인류의 앞날이 어둡다 \n이 괴물들로부터 해방시키려면 진정한 남자와 그의 존나 센 총이 필요하단 말씀이지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21344,
+          "created_at": "2024-03-02T11:50:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "158605458",
+          "text": "원작 팬이라 가볍게 찍먹해봤는데 잼있어요 굳",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38732,
+          "created_at": "2024-02-18T16:48:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "141772935",
+          "text": "모드랑 같이 쓰니까 질릴일이 없네요\n랜더마이저 강추함ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65593,
+          "created_at": "2023-07-11T02:19:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드랑 같이 쓰니까 질릴일이 없네요",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "랜더마이저 강추함ㅋㅋ",
+                  "start": 20,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 7,
+      "years_used": 4,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243027582",
+          "text": "쫄보여서 너무 무서워해서 진도가 안나가 환불했지만 조금 강해진 지금 다시 도전해보고 싶은 게임입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-12-04T14:37:05+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "쫄보여서 너무 무서워해서 진도가 안나가 환불했지만 조금 강해진 지금 다시 도전해보고 싶은 게임입니다",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199522769",
+          "text": "이정도로 압도긍 받는 평점을 이해할 수 없다.\n\n게임의 분위기:\n시종일관 칙칙할 뿐 공포감이 전혀 없다.\n시리즈 중 호러를 살린 편이라는데 그렇다면 다른 작들이 얼마나 안 무서운건지...\n독특한 비주얼 컨셉을 보여주는 경우도 없다.\n그냥 계속 칙칙한 마을의 반복일 뿐.\n\n액션:\n주인공의 움직임이 많이 답답하다.\n기존 액션게임들과 비교했을 때 미묘하게 컨트롤이 다른데,\n그것만의 손맛이 있다면 장점이겠지만 그냥 원하는 움직임을 하기 좀 귀찮고 덜 직관적일 뿐이다.\n예를 들어 패링의 경우 근접 무기를 들고 있어야 적절히 발동되는 것 같은데 근접무기를 빼들고 있는 상태를 만드는 컨트롤이 직관적이지 않다.\n무섭지 않다면 액션이라도 호쾌해야 할 텐데, 타격감도 별로 없고 탄약 아껴야 해서 적이 근접하기까지 기다렸다가 약점 만들고 피니시 반복이다. 덫이나 적의 투척물 등을 활용하는 점은 좋은 요소이지만 답답하고 밋밋한 액션이 모든 것을 잡아먹는다.\n\n스토리:\n차라리 작정하고 만든 병맛 개그물이면 차라리 아주 마음에 들 것이다.\n멀쩡히 본부와 연락이 닿는데 지원 없이 혼자 싸워야 한다는 상황에 대해 게임 내에서 전혀 설명이 없다.\n주인공은 컷신으로만 넘어가면 멍청하게 당한다.\n컷신이 피할 수 없는 지뢰처럼만 느껴진다.\n상인도 아무런 설명 없이 뜬금없이 그냥 등장한다. 왜 거기서 멀쩡히 있고, 왜 장사를 하는건데?\n\n레벨디자인:\n90년대 기술력과 하드웨어 한계로 인해 만들어졌던 굉장히 좁은 통로들만 반복해서 나오는 런앤건류의 레벨디자인으로 구성되어 있다. 그 옛날 하프라이프보다도 못한 구성이다.\n퍼즐 역시 90년대 스타일. \n거의 일자형 통로 맵만 나오기 때문에 은신으로 지나가거나 다른 선택지는 없고 잡몹들을 거의 다 잡아야 한다.\n\n연출:\n그마나 연출이라고 나오는게 탑 무너지는 장면인데...\n굉장히 엉성하게 무너진다.\n케릭터들은 상황에 맞지 않는 오그라드는 일본식 발연기 일색\n\n총평:\n2023년 나온 게임이라고 믿기 어려운 옛날 감성과 옛날 완성도의 게임.\n공포, 분위기, 액션, 스토리 모두 긍정적 평가를 하기에는 조금 어렵다. \n액션+호러라는 카테고리에서 데드스페이스와 비교하면 모든 면에서 한참 부족하다.\n전혀 진행을 하기 싫을 만큼 끔찍한 게임은 아니지만 나는 더 이상 내 시간을 낭비하고 싶지 않았다.\n아마 무난한 리메이크로 시리즈 팬들의 향수를 자극해 긍정적 평가를 받는 것이 아닐까 생각된다.\n시리즈 팬이 아니라면 사서 할 만한 가치는 없다.\n솔직히 똥겜이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 216,
+          "created_at": "2025-07-11T18:30:36+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "액션:\n주인공의 움직임이 많이 답답하다.",
+                  "start": 152,
+                  "end": 174
+                },
+                {
+                  "text": "그것만의 손맛이 있다면 장점이겠지만 그냥 원하는 움직임을 하기 좀 귀찮고 덜 직관적일 뿐이다.",
+                  "start": 207,
+                  "end": 259
+                },
+                {
+                  "text": "무섭지 않다면 액션이라도 호쾌해야 할 텐데, 타격감도 별로 없고 탄약 아껴야 해서 적이 근접하기까지 기다렸다가 약점 만들고 피니시 반복이다.",
+                  "start": 338,
+                  "end": 416
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "퍼즐 역시 90년대 스타일.",
+                  "start": 784,
+                  "end": 799
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "레벨디자인:\n90년대 기술력과 하드웨어 한계로 인해 만들어졌던 굉장히 좁은 통로들만 반복해서 나오는 런앤건류의 레벨디자인으로 구성되어 있다.",
+                  "start": 682,
+                  "end": 760
+                },
+                {
+                  "text": "거의 일자형 통로 맵만 나오기 때문에 은신으로 지나가거나 다른 선택지는 없고 잡몹들을 거의 다 잡아야 한다.",
+                  "start": 801,
+                  "end": 861
+                },
+                {
+                  "text": "그 옛날 하프라이프보다도 못한 구성이다.",
+                  "start": 761,
+                  "end": 783
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀쩡히 본부와 연락이 닿는데 지원 없이 혼자 싸워야 한다는 상황에 대해 게임 내에서 전혀 설명이 없다.",
+                  "start": 519,
+                  "end": 576
+                },
+                {
+                  "text": "주인공은 컷신으로만 넘어가면 멍청하게 당한다.",
+                  "start": 577,
+                  "end": 602
+                },
+                {
+                  "text": "상인도 아무런 설명 없이 뜬금없이 그냥 등장한다.",
+                  "start": 627,
+                  "end": 654
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "독특한 비주얼 컨셉을 보여주는 경우도 없다.",
+                  "start": 105,
+                  "end": 129
+                },
+                {
+                  "text": "굉장히 엉성하게 무너진다.",
+                  "start": 897,
+                  "end": 911
+                },
+                {
+                  "text": "그냥 계속 칙칙한 마을의 반복일 뿐.",
+                  "start": 130,
+                  "end": 150
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임의 분위기:\n시종일관 칙칙할 뿐 공포감이 전혀 없다.",
+                  "start": 27,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196596761",
+          "text": "음 잠깐 해봤지만 재미는 있었고 할게 많다보니 지금은 아닌듯해서 환불했습니다\n나중에 더 할인들어가고 그때 해볼게요\n👍",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2025-06-07T14:57:55+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157305141",
+          "text": "그래픽 훌륭하나 \n저는 너무 멀미가 났으요 ㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2024-02-01T13:33:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽 훌륭하나 \n저는 너무 멀미가 났으요 ㅠ",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153110668",
+          "text": "바하 시리즈는 항상 보면 게임은 좋은거 같은데...\n조작감이 진짜 왜이리 ㅈ같은지...\n조작감도 난이도에 속하냐???ㅋㅋ\nRE2, RE3는 그나마 괜찮은데 \nRE4는 진짜 조작감 ㅅㅂ...심지어 멀미까지 유발함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2023-12-08T19:23:37+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 진짜 왜이리 ㅈ같은지...",
+                  "start": 29,
+                  "end": 48
+                },
+                {
+                  "text": "RE4는 진짜 조작감 ㅅㅂ...심지어 멀미까지 유발함",
+                  "start": 88,
+                  "end": 117
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135737009",
+          "text": "쫄보라 어찌어찌 개초보모드햇는데\n빵봉투보고 환불합니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2023-03-30T21:56:17+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "135308884",
+          "text": "바4RE 메타 92~93점 그동안 캡콤이 만들었던 RE 시리즈들.. 너무나 잼있게 즐겼어요.하지만 이번 RE 4편은 오리지널판의 상자를 부셨을때 나오는 랜덤템과 특정맵 기믹까지 그대로 가져오고오리지널 4편도 조작감이 빅똥이였는데.. 4편 RE 버전은 RE2~3편과 비슷하게 나와서 느낌도 비슷한줄 알았는데케릭 조작감은 움직임 빠른 GTA,  총쏘는 느낌은.. 기존 RE 시리즈와 다른 느낌의 타격감등 이상한 조작감을 제공합니다.4편은 총알이 부족해서 그냥 런을 하거나 체술이라는 기술로 많이 쓰는데.. 체술의 판정도 애매하게 나와서전투의 전체적인 모션이 어색하게 느껴집니다. 이것때문에 타격감도 오리지널판보다 별루구요.아무리 RE 시리즈가 많이 성공했고 리뷰어들이 팬심으로 점수를 좋게 줄 수 있다고 생각하지만..이 게임이 92~93점대의 슈퍼갓겜의 점수는 아닌거 같습니다. 무엇보다 출시 초기버전에서 RT 레이트레이싱을 키게되면 크래쉬가 자주뜨고게임이 그래픽만 좋은 리마스터급 느낌인데 가격이 너무 가성비가 안좋습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2023-03-24T22:58:57+09:00",
+          "helpful_votes": 12,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "기존 RE 시리즈와 다른 느낌의 타격감등 이상한 조작감을 제공합니다.4편은 총알이 부족해서 그냥 런을 하거나 체술이라는 기술로 많이 쓰는데..",
+                  "start": 201,
+                  "end": 280
+                },
+                {
+                  "text": "체술의 판정도 애매하게 나와서전투의 전체적인 모션이 어색하게 느껴집니다.",
+                  "start": 281,
+                  "end": 321
+                },
+                {
+                  "text": "이것때문에 타격감도 오리지널판보다 별루구요.아무리 RE 시리즈가 많이 성공했고 리뷰어들이 팬심으로 점수를 좋게 줄 수 있다고 생각하지만..이 게임이 92~93점대의 슈퍼갓겜의 점수는 아닌거 같습니다.",
+                  "start": 322,
+                  "end": 433
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무엇보다 출시 초기버전에서 RT 레이트레이싱을 키게되면 크래쉬가 자주뜨고게임이 그래픽만 좋은 리마스터급 느낌인데 가격이 너무 가성비가 안좋습니다.",
+                  "start": 434,
+                  "end": 515
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무엇보다 출시 초기버전에서 RT 레이트레이싱을 키게되면 크래쉬가 자주뜨고게임이 그래픽만 좋은 리마스터급 느낌인데 가격이 너무 가성비가 안좋습니다.",
+                  "start": 434,
+                  "end": 515
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무엇보다 출시 초기버전에서 RT 레이트레이싱을 키게되면 크래쉬가 자주뜨고게임이 그래픽만 좋은 리마스터급 느낌인데 가격이 너무 가성비가 안좋습니다.",
+                  "start": 434,
+                  "end": 515
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

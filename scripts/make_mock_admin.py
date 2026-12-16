@@ -10,7 +10,7 @@ FE가 확인할 수 있게 넣은 경우
 - 578080: 미처리 요청이 있음 → 이 게임에 POST하면 중복 응답(200, is_duplicate: true)
 - 9999001: 미처리 요청이 없음 → POST하면 새 요청(201)
 
-실행 순서: make_mock_game_*.py, make_mock_test_games.py 다음 (게임 목록을 확인한다)
+실행 순서: make_mocks.py가 마지막에 이 스크립트를 실행한다 (게임 목록을 확인한다)
 """
 
 import json
@@ -25,7 +25,7 @@ def run(run_at: str, result: str, new_review_count: int = 0, error_summary: str 
 
 
 # 실행 기록 (최신순). last_published_at은 game.json 값과 맞춘다:
-# 578080 2026-12-04T18:15, 1627720 2026-12-03T10:30, 9999001 2026-12-05T09:00, 9999002 null
+# 578080 2026-12-04T18:15, 1627720·1091500·730 2026-12-13T11:00, 9999001 2026-12-05T09:00, 9999002 null
 GAME_UPDATES = [
     {
         "app_id": 578080,
@@ -40,14 +40,29 @@ GAME_UPDATES = [
     },
     {
         "app_id": 1627720,
-        "last_collected_at": "2026-12-03T10:10:00+09:00",  # 실패한 12-06이 아니라 마지막 성공 시각
+        "last_collected_at": "2026-12-12T05:28:45+09:00",  # 실패한 12-13이 아니라 마지막 성공 시각 (AI games.json collected_at)
         "last_new_review_count": 42,
         "last_run_result": "failed",
         "recent_runs": [
-            run("2026-12-06T03:00:00+09:00", "failed", 0, "Steam 리뷰 수집 응답 시간 초과"),
-            run("2026-12-03T10:00:00+09:00", "success", 42),
-            run("2026-11-26T10:00:00+09:00", "success", 37),
+            run("2026-12-13T03:00:00+09:00", "failed", 0, "Steam 리뷰 수집 응답 시간 초과"),
+            run("2026-12-12T05:20:00+09:00", "success", 42),
+            run("2026-12-05T05:20:00+09:00", "success", 37),
         ],
+    },
+    # AI 실데이터 게임: last_collected_at = AI games.json의 collected_at
+    {
+        "app_id": 1091500,
+        "last_collected_at": "2026-12-13T01:10:14+09:00",
+        "last_new_review_count": 671,
+        "last_run_result": "success",
+        "recent_runs": [run("2026-12-13T01:00:00+09:00", "success", 671)],
+    },
+    {
+        "app_id": 730,
+        "last_collected_at": "2026-12-12T23:30:10+09:00",
+        "last_new_review_count": 652,
+        "last_run_result": "success",
+        "recent_runs": [run("2026-12-12T23:20:00+09:00", "success", 652)],
     },
     {
         "app_id": 9999001,

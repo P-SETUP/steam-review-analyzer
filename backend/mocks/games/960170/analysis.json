@@ -1,0 +1,697 @@
+{
+  "app_id": 960170,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 3163,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1490,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1490,
+      "max_minutes_exclusive": 6220,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 6220,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2500,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 39,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 15,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 12,
+          "info_count": 4
+        }
+      ],
+      "summary": "비트에 맞춰 두드리는 손맛과 후한 판정, 다양한 키 모드는 호평받지만 사이드 노트와 강제 변속, 연타 패턴에는 불만이 있어요.",
+      "tags": {
+        "positive": [
+          "#손맛",
+          "#후한판정"
+        ],
+        "negative": [
+          "#사이드노트",
+          "#강제변속"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 11528,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "높은 완성도와 커스터마이징, 다양한 플레이 방식 선택을 좋게 본 리뷰와 랭크전 조건을 아쉬워한 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1532,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 19,
+        "info_count": 32
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 12
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 12
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 8
+        }
+      ],
+      "summary": "널널한 판정과 낮은 진입 장벽으로 입문하기 좋다는 평이 많지만, 고난도 패턴의 벽과 표기 난이도 차이를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#입문난이도",
+          "#후한판정"
+        ],
+        "negative": [
+          "#표기난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1629,
+      "overall": {
+        "positive_count": 38,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 49,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "방대한 수록곡과 다양한 DLC, 타 게임과의 콜라보레이션, 여러 플레이 모드 등 풍부한 콘텐츠에 대한 만족도가 높아요.",
+      "tags": {
+        "positive": [
+          "#다양한DLC",
+          "#콜라보"
+        ],
+        "negative": [
+          "#보컬곡비중"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 5951,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 15,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        }
+      ],
+      "summary": "플레이할수록 실력과 스코어가 오르며 성취감을 느끼는 점은 호평받지만, 재화 사용처와 레벨 제한에 대한 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#실력향상",
+          "#성취감"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 3750,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "흥이와 망이 등 매력적인 캐릭터와 뮤직비디오 속 스토리를 좋게 본 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3077,
+      "overall": {
+        "positive_count": 27,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 30,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "퀄리티 높은 BGA(뮤직비디오)와 깔끔한 UI, 귀여운 캐릭터 그래픽 등 비주얼 요소가 전반적으로 큰 호평을 받아요.",
+      "tags": {
+        "positive": [
+          "#BGA퀄리티",
+          "#캐릭터디자인"
+        ],
+        "negative": [
+          "#일러스트취향"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2385,
+      "overall": {
+        "positive_count": 29,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 34,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "다양하고 품질 높은 수록곡과 음악 감상의 즐거움에 대한 칭찬이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#수록곡퀄리티"
+        ],
+        "negative": [
+          "#키음"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1954,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 31,
+        "evaluated_count": 34,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "사양을 크게 타지 않는다는 의견도 소수 있지만, 지나치게 큰 저장 용량과 프레임 드랍, 싱크 문제 등 최적화에 대한 불만이 매우 많아요.",
+      "tags": {
+        "positive": [
+          "#저사양구동"
+        ],
+        "negative": [
+          "#저장용량",
+          "#최적화"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1569,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 13,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "초보자 가이드와 깔끔한 인터페이스, 편의성은 좋은 평가를 받지만 레인 구조나 상향 스크롤 미지원, DLC 검색 불편을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#깔끔한UI",
+          "#초보자가이드"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 4772,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 1,
+        "negative_count": 12,
+        "evaluated_count": 26,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구와 함께하는 재미와 래더 매치 시스템, 친절한 유저들을 긍정적으로 보지만, 고인물 위주의 매칭과 부캐 문제에 대한 불만도 팽팽해요.",
+      "tags": {
+        "positive": [
+          "#래더매치",
+          "#함께하는재미"
+        ],
+        "negative": [
+          "#고인물매칭",
+          "#부캐문제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 4259,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 16,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 업데이트와 신곡 출시, 소통 노력을 긍정적으로 보는 시각과 버그 대처 및 운영 미숙, 팬덤 문제를 비판하는 시각이 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트"
+        ],
+        "negative": [
+          "#운영미숙"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1679,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 5,
+        "negative_count": 40,
+        "evaluated_count": 64,
+        "info_count": 24
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 2,
+          "negative_count": 22,
+          "evaluated_count": 31,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 11,
+          "evaluated_count": 24,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 4
+        }
+      ],
+      "summary": "잦고 큰 폭의 할인 기간에 사면 가성비가 좋다는 평도 있으나, 정가가 비싸고 필수적인 DLC가 너무 많아 가격 부담이 크다는 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#DLC가격부담"
+        ]
+      }
+    }
+  ]
+}

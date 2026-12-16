@@ -1,0 +1,714 @@
+{
+  "app_id": 1868140,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1950,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1203,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1203,
+      "max_minutes_exclusive": 2706,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2706,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1422,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 23,
+        "evaluated_count": 38,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "간편한 조작과 물고기를 잡는 손맛이 좋다는 의견도 있지만, 느린 이동 속도와 불합리한 보스전 판정이 답답하다는 불만이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#간편한조작",
+          "#사냥손맛"
+        ],
+        "negative": [
+          "#느린이동속도",
+          "#보스전판정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2032,
+      "overall": {
+        "positive_count": 27,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 38,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 15,
+          "info_count": 4
+        }
+      ],
+      "summary": "낮에는 해양 탐사를 하고 밤에는 초밥집을 운영하는 루프가 중독성 있다는 호평이 많지만, 짧은 영업시간과 강제 미니게임 등이 아쉽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#탐험경영루프",
+          "#초밥집운영"
+        ],
+        "negative": [
+          "#짧은영업시간",
+          "#강제미니게임"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 3112,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 2,
+        "negative_count": 3,
+        "evaluated_count": 23,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 2
+        }
+      ],
+      "summary": "초보자도 부담 없이 즐길 수 있는 적당한 난이도라는 호평이 대부분이지만, 일부 보스전이나 미니게임의 난이도 조절이 아쉽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도",
+          "#초보자추천"
+        ],
+        "negative": [
+          "#보스난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3337,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "장비 밸런스를 좋게 본 리뷰도 있지만, 특정 어종이나 미니게임의 운 요소와 밸런스가 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2289,
+      "overall": {
+        "positive_count": 123,
+        "neutral_count": 10,
+        "negative_count": 48,
+        "evaluated_count": 181,
+        "info_count": 13
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 33,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 46,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 40,
+          "neutral_count": 4,
+          "negative_count": 20,
+          "evaluated_count": 64,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 50,
+          "neutral_count": 5,
+          "negative_count": 16,
+          "evaluated_count": 71,
+          "info_count": 5
+        }
+      ],
+      "summary": "메인 스토리부터 미니게임, 양식장, DLC까지 즐길 거리가 풍부하다는 호평이 많지만, 어인족 파트와 반복적인 퀘스트, 과도한 미니게임에 피로감을 느낀다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#풍부한콘텐츠",
+          "#미니게임"
+        ],
+        "negative": [
+          "#어인족파트",
+          "#반복퀘스트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2003,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 21,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 9,
+          "info_count": 1
+        }
+      ],
+      "summary": "장비와 가게를 업그레이드하며 성장하는 재미가 있다는 의견과, 후반부 반복 노가다와 느린 템포로 성장 체감이 떨어진다는 의견이 비슷해요.",
+      "tags": {
+        "positive": [
+          "#장비업그레이드",
+          "#가게성장"
+        ],
+        "negative": [
+          "#반복노가다",
+          "#느린템포"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1805,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 12,
+        "evaluated_count": 23,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "아름다운 바닷속과 심해를 탐험하는 재미가 좋다는 호평과, 랜덤 맵 구조로 인한 길 찾기의 어려움이나 어인족 마을 이동이 지루하다는 불만이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#심해탐험",
+          "#바다구경"
+        ],
+        "negative": [
+          "#랜덤맵구조",
+          "#어인족마을이동"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2021,
+      "overall": {
+        "positive_count": 51,
+        "neutral_count": 4,
+        "negative_count": 19,
+        "evaluated_count": 74,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 29,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 18,
+          "neutral_count": 3,
+          "negative_count": 6,
+          "evaluated_count": 27,
+          "info_count": 0
+        }
+      ],
+      "summary": "유쾌하고 탄탄한 스토리와 개성 있는 캐릭터가 매력적이라는 호평이 많지만, 어인족 구간에서 흐름이 늘어지고 결말이나 일부 인물 설정이 아쉽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#탄탄한스토리",
+          "#개성있는캐릭터"
+        ],
+        "negative": [
+          "#어인족스토리",
+          "#결말아쉬움"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2483,
+      "overall": {
+        "positive_count": 56,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 65,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 21,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 27,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 29,
+          "info_count": 0
+        }
+      ],
+      "summary": "아기자기한 도트 그래픽과 유쾌한 컷씬 연출이 뛰어나다는 호평이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#도트그래픽",
+          "#유쾌한연출"
+        ],
+        "negative": [
+          "#캐릭터외형",
+          "#도트호불호"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2962,
+      "overall": {
+        "positive_count": 24,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 26,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 14,
+          "info_count": 1
+        }
+      ],
+      "summary": "잔잔하고 평화로운 배경음악과 바다 물소리가 힐링된다는 호평이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#힐링BGM",
+          "#평화로운분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2604,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 12,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "스팀덱이나 저사양 환경에서도 잘 돌아가는 최적화를 칭찬하는 의견과, 잦은 로딩 및 세이브·진행 불가 버그를 지적하는 의견이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#저사양최적화",
+          "#스팀덱호환"
+        ],
+        "negative": [
+          "#잦은로딩",
+          "#진행불가버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1518,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 19,
+        "evaluated_count": 23,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국어 지원과 안전장치를 긍정적으로 본 의견도 있지만, 스킵 불가능한 컷씬과 미니맵·레이더 부재, 수동 작업 등 편의성이 부족하다는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#한국어지원"
+        ],
+        "negative": [
+          "#컷씬스킵불가",
+          "#편의성부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 388,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 3834,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 9,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 업데이트와 DLC 출시, 빠른 피드백을 좋게 본 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2523,
+      "overall": {
+        "positive_count": 37,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 39,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 19,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 15,
+          "info_count": 1
+        }
+      ],
+      "summary": "가격 대비 콘텐츠 분량과 퀄리티가 뛰어나 정가나 할인 시 모두 구매할 가치가 충분하다는 호평이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#풍부한분량"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

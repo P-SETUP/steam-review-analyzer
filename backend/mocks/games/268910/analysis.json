@@ -1,0 +1,660 @@
+{
+  "app_id": 268910,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 789,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 537,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 537,
+      "max_minutes_exclusive": 1247,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1247,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 738,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 50,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 13,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 22,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 3
+        }
+      ],
+      "summary": "개성 있는 보스 패턴을 읽고 파훼하는 재미와 패링 손맛이 뛰어나다는 호평이 많지만, 일부 공중전이나 킹 다이스 보스, 시점 이동 및 판정에 불합리함을 느끼는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#보스패턴",
+          "#패링손맛"
+        ],
+        "negative": [
+          "#공중전",
+          "#억까판정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 967,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "보스전 스테이지가 분리되어 재도전 피로감이 적고 장비 조합이 좋다는 의견이 있으며, 무기 간 차별성이 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 731,
+      "overall": {
+        "positive_count": 71,
+        "neutral_count": 5,
+        "negative_count": 31,
+        "evaluated_count": 107,
+        "info_count": 179
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 20,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 37,
+          "info_count": 62
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 27,
+          "neutral_count": 5,
+          "negative_count": 10,
+          "evaluated_count": 42,
+          "info_count": 68
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 28,
+          "info_count": 49
+        }
+      ],
+      "summary": "어렵지만 도전하고 클리어했을 때 성취감과 도파민이 크다는 긍정적 평가가 주를 이루지만, 난이도가 너무 높아 초보자가 즐기기 힘들고 난이도 조절이 필요하다는 불만도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#클리어성취감",
+          "#도전정신"
+        ],
+        "negative": [
+          "#과도한난이도",
+          "#난이도조절"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 1280,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 2
+        }
+      ],
+      "summary": "미스 챌리스 캐릭터의 성능이 지나치게 좋고 발판 생성 등 운 요소가 심하다는 부정적인 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 494,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 12,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        }
+      ],
+      "summary": "다양한 스테이지와 개성 있는 보스, DLC 구성이 알차다는 의견과 전체적인 플레이 타임과 분량이 짧아 아쉽다는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#보스구성",
+          "#DLC분량"
+        ],
+        "negative": [
+          "#짧은분량"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 659,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": "스테이지당 플레이 시간이 짧아 불쾌함이 적고 영혼계약서와 상점 구매로 성취감을 느낀다는 의견이 있는 반면, 보스전 패배 시 리셋되는 점을 아쉬워하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 728,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2504,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 0,
+        "evaluated_count": 4,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "컵헤드 형제 캐릭터와 고전 감성의 스토리 연출을 좋게 본 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 847,
+      "overall": {
+        "positive_count": 113,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 115,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 36,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 37,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 42,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 43,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 35,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 35,
+          "info_count": 2
+        }
+      ],
+      "summary": "1930년대 고전 애니메이션을 연상시키는 수려한 카툰풍 아트와 귀여운 캐릭터 디자인에 대한 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#고전애니감성",
+          "#캐릭터디자인"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 922,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 25,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "고전 카툰 분위기와 완벽하게 어우러지는 신나는 재즈 사운드트랙과 효과음이 몰입감을 높여준다는 호평이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#재즈OST",
+          "#고전효과음"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 513,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "일부 맵의 텍스처 탈락 버그와 컨트롤러 인식 및 오버레이 오류를 지적하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 705,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 2,
+        "negative_count": 3,
+        "evaluated_count": 8,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 2,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "진행도 표시와 빠른 재도전 시스템이 좋다는 의견과 전경 오브젝트가 탄막을 가리고 한국어 지원 안내가 불친절하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 964,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구와 함께 서로 살려주며 웃고 떠드는 2인 코옵 플레이가 매우 재미있다는 호평이 많지만, 패턴 파악이 어려워지거나 온라인 연동이 불편하다는 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#2인코옵",
+          "#친구접대용"
+        ],
+        "negative": [
+          "#협동난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1065,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 8,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "저렴한 가격과 DLC의 구매 가치가 충분하다는 의견이 있는 반면, 가격이 비싸고 돈이 아깝다는 의견도 있어요.",
+      "tags": null
+    }
+  ]
+}

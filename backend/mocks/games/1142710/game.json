@@ -1,0 +1,185 @@
+{
+  "app_id": 1142710,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "토탈워: 워해머 3",
+  "name_en": "Total War: WARHAMMER III",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1142710/header.jpg?t=1795791045",
+  "genres": [
+    "액션",
+    "전략"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 60000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "Intel i3/Ryzen 3 series / 6 GB RAM / Nvidia GTX 900/AMD RX 400 series | Intel Iris Xe Graphics / 120 GB 사용 가능 공간",
+    "recommended": "Windows 10 64-bit / Intel i5/Ryzen 5 series / 8 GB RAM / Nvidia GeForce GTX 1660 Ti/AMD RX 5600-XT/Intel Arc A750 / 120 GB 사용 가능 공간"
+  },
+  "headline": "카오스의 영역을 배경으로 다양한 판타지 종족과 군단을 지휘해 세상을 정복하는 대규모 실시간 전략 액션 게임",
+  "description": "카오스의 영역으로 통하는 차원문이 열린 세계에서 7가지 종족과 10가지 전설적인 군주 중 하나를 선택해 제국을 건설하고 전쟁을 벌여요. 방진과 마법, 다양한 부대를 조합해 실시간으로 대규모 전투를 지휘하며, 신체 부위와 능력을 조합해 나만의 악마 대공을 육성할 수도 있어요. 최대 8인 멀티 플레이 캠페인과 1대1 지배 모드 등 다양한 멀티 플레이 방식도 제공해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 704,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-15T20:34:00+09:00",
+    "newest_review_at": "2026-12-14T12:47:52+09:00",
+    "collected_at": "2026-12-15T02:30:01+09:00"
+  },
+  "reference_update": {
+    "date": "2026-09-24T23:00:51+09:00",
+    "title": "Lords of the End Times is OUT NOW!",
+    "before_count": 503,
+    "after_count": 97,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 2793,
+      "negative_count": 1089,
+      "total_count": 3882,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 111787,
+      "negative_count": 42063,
+      "total_count": 153850,
+      "label": "Mostly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "content",
+      "positive_count": 41,
+      "evaluated_count": 52,
+      "playtime_median_minutes": 13688,
+      "summary": "수많은 종족과 팩션, 불멸의 제국 캠페인과 창작마당 모드까지 방대한 볼륨과 다회차 즐길 거리를 극찬하는 의견이 대부분이에요.",
+      "representative_review": {
+        "review_id": "235327986",
+        "text": "[h1] 놀거리가 가득해요! [/h1]\r\n\r\n이 게임은 마치 빼곡히 가득찬 병정놀이 박스와 같아요\r\n200시간이나 놀았는데 손조차 대지못한 세력이 한가득인걸요\r\n\r\n그만큼 너무나 많은 세력이 있기에 배울 것이 엄청 많아요\r\n한 세력을 간단히 배우는 것 조차 시간과 시행착오가 꽤 들어서\r\n저는 200시간을 하고도 완전 쌩초짜 상태인 요상한 상황이에요\r\n\r\n그럼에도 대규모 군대가 서로 함성을 지르며 실시간으로 꽝! \r\n이 엄청난 시청각적 만족감이 끊임없이 이 게임을 키게 만들어요\r\n시간을 들여 공부(?) 해볼 가치가 있는 게임이라 생각합니다",
+        "evidence": [
+          {
+            "text": "[h1] 놀거리가 가득해요!",
+            "start": 0,
+            "end": 15
+          },
+          {
+            "text": "그만큼 너무나 많은 세력이 있기에 배울 것이 엄청 많아요",
+            "start": 92,
+            "end": 123
+          }
+        ],
+        "playtime_at_review_minutes": 12204,
+        "helpful_votes": 7
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "positive_count": 40,
+      "evaluated_count": 62,
+      "playtime_median_minutes": 9455,
+      "summary": "방진과 마법, 기병·괴수 등을 활용한 대규모 판타지 전투의 재미와 쾌감을 호평하는 의견이 많지만, 적 AI의 멍청한 움직임과 사격 버그, 불편한 공성전 등을 지적하는 목소리도 있어요.",
+      "representative_review": {
+        "review_id": "184349251",
+        "text": "DLC 팔이가 심하지만\r\n판타지 뽕맛 채우는 전투는 일품임",
+        "evidence": [
+          {
+            "text": "DLC 팔이가 심하지만\r\n판타지 뽕맛 채우는 전투는 일품임",
+            "start": 0,
+            "end": 32
+          }
+        ],
+        "playtime_at_review_minutes": 6087,
+        "helpful_votes": 6
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 65,
+      "evaluated_count": 68,
+      "playtime_median_minutes": 15518,
+      "summary": "사격 버그와 AI 멈춤, 공성전 끼임, 튕김 현상과 긴 턴 렉 등 반복되는 버그와 최적화 문제를 비판하는 의견이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "229108356",
+        "text": "구매부터가 공부하면서 구매했는데\n전달해야하는 정보량이 너무 많다보니 글씨도 작고 가독성도 떨어짐\n전투호흡도 굉장히 길고 전투마다 로딩으로 흐름이 끊김\n게임을 공부만 하다 지겨워서 껐다\n스피디한 진행이 취향인 사람한테는 안맞는거같다\n\n",
+        "evidence": [
+          {
+            "text": "전투호흡도 굉장히 길고 전투마다 로딩으로 흐름이 끊김",
+            "start": 54,
+            "end": 83
+          }
+        ],
+        "playtime_at_review_minutes": 55,
+        "helpful_votes": 15
+      }
+    },
+    {
+      "aspect_id": "price",
+      "negative_count": 45,
+      "evaluated_count": 50,
+      "playtime_median_minutes": 4212,
+      "summary": "본편 외에 수많은 유료 DLC와 전작 구매 요구로 전체 구매 비용이 지나치게 비싸다는 비판이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "236881915",
+        "text": "보자보자 하니까 이새기들은 유저를 노골적으로 돈통으로 보네\n\n쪼개팔기도 적당히해야지 나중에는 병종 하나하나씩 쪼개팔겠다 새끼들아",
+        "evidence": [
+          {
+            "text": "보자보자 하니까 이새기들은 유저를 노골적으로 돈통으로 보네",
+            "start": 0,
+            "end": 32
+          },
+          {
+            "text": "쪼개팔기도 적당히해야지 나중에는 병종 하나하나씩 쪼개팔겠다",
+            "start": 34,
+            "end": 66
+          }
+        ],
+        "playtime_at_review_minutes": 5345,
+        "helpful_votes": 27
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "negative_count": 69,
+      "evaluated_count": 78,
+      "playtime_median_minutes": 27021,
+      "summary": "고질적인 버그 방치와 잦은 출시 연기, 유저 의견과 동떨어진 패치 방향성 등 개발사의 미흡한 운영을 비판하는 의견이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "205930301",
+        "text": "때가 왔습니다.\nCA는 엔드타임을 일으켰고 유저들이 힘을 합쳐 이 게임의 평가를 '압도적으로 부정적'까지 떨어뜨려야 합니다.\n\n여러분의 소중한 5초를 사용해서 CA에게 엿을 날려주세요.\n이런다고 게임이 고쳐지진 않습니다. 그럴거면 진작 고쳤겠지.\n그냥 CA에게 엿을 날리고 싶어서 날리는겁니다.",
+        "evidence": [
+          {
+            "text": "CA는 엔드타임을 일으켰고 유저들이 힘을 합쳐 이 게임의 평가를 '압도적으로 부정적'까지 떨어뜨려야 합니다.",
+            "start": 9,
+            "end": 69
+          },
+          {
+            "text": "그럴거면 진작 고쳤겠지.",
+            "start": 124,
+            "end": 137
+          },
+          {
+            "text": "여러분의 소중한 5초를 사용해서 CA에게 엿을 날려주세요.",
+            "start": 71,
+            "end": 103
+          }
+        ],
+        "playtime_at_review_minutes": 111142,
+        "helpful_votes": 76
+      }
+    }
+  ]
+}

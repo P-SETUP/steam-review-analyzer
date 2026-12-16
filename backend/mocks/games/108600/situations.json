@@ -1,0 +1,2911 @@
+{
+  "app_id": 108600,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243573659",
+          "text": "아니 사발 게임 산지 2시간 동안 좀보이드 튕김 해결법만 봤다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-12-12T02:33:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 사발 게임 산지 2시간 동안 좀보이드 튕김 해결법만 봤다",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243392355",
+          "text": "난 히우 안버림ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-12-09T17:20:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243341482",
+          "text": "재미는 있으나 조작이 조금 난잡함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-12-09T01:04:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미는 있으나 조작이 조금 난잡함",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243267014",
+          "text": "히우 버리기 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-12-07T22:54:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242862597",
+          "text": "아 ㅋㅋ 개꿀잼이지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-12-02T02:57:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241445685",
+          "text": "적응만 한다면 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-11-25T03:04:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240758471",
+          "text": "이거 잘하는 사람은 도대체 어떤 삶을 사는 거고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-11-22T13:46:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238826730",
+          "text": "개 븅신 같은 게임 서버 만들어도 친구 초대가 안되고 그냥 설명하나도없는 쓰레기게임 절대하지마셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2026-10-29T22:41:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개 븅신 같은 게임 서버 만들어도 친구 초대가 안되고 그냥 설명하나도없는 쓰레기게임 절대하지마셈",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "개 븅신 같은 게임 서버 만들어도 친구 초대가 안되고 그냥 설명하나도없는 쓰레기게임 절대하지마셈",
+                  "start": 0,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238744857",
+          "text": "친구랑 해도 재밌지만 솔로로 해야 더 좀비스러운 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2026-10-28T22:02:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 해도 재밌지만 솔로로 해야 더 좀비스러운 게임",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238007995",
+          "text": "너무 올드함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2026-10-18T19:42:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237653495",
+          "text": "종결 똥겜\n\n가시성 joat,\n\n인터페이스 joat 아이템 관리 장착이 직관적이지 않음\n\n게임 많이 안 해본 사람들이 게임 한번 만들어보겠다고\n\n그냥 기능들만 대충 달아놓은듯 유저들이 어떻게 해야\n\n편할지 전혀 고려를 안 한 느낌,\n\n조작감 joat,\n\n목표 없음. 그냥 여기서 부터 아웃\n방송에서는 시청자들이 스트리머들이 처한 상황들을 제3자 입장에서 보니 재밌어 보이겠지만 직접 플레이 해보니 위에 단점들이 전부 합쳐져서 아무 목표없는 지루하고 조작감 구리고 편의성 박살난 얼리엑세스 게임이라고 할 수 있음\n\n아무튼 사지 마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-10-14T05:29:07+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 joat,\n\n목표 없음.",
+                  "start": 131,
+                  "end": 148
+                },
+                {
+                  "text": "직접 플레이 해보니 위에 단점들이 전부 합쳐져서 아무 목표없는 지루하고 조작감 구리고 편의성 박살난 얼리엑세스 게임이라고 할 수 있음",
+                  "start": 211,
+                  "end": 285
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 joat,\n\n목표 없음.",
+                  "start": 131,
+                  "end": 148
+                },
+                {
+                  "text": "직접 플레이 해보니 위에 단점들이 전부 합쳐져서 아무 목표없는 지루하고 조작감 구리고 편의성 박살난 얼리엑세스 게임이라고 할 수 있음",
+                  "start": 211,
+                  "end": 285
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "종결 똥겜\n\n가시성 joat,",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "인터페이스 joat 아이템 관리 장착이 직관적이지 않음",
+                  "start": 18,
+                  "end": 48
+                },
+                {
+                  "text": "유저들이 어떻게 해야\n\n편할지 전혀 고려를 안 한 느낌,",
+                  "start": 98,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236181140",
+          "text": "좀비 아포칼립스에서 얼마나 살아남나 해보려고 시작했다\n집 뒤지고 통조림 챙기고 창문에 커튼 치면서 존나 신중하게 살았다\n좀비 한 마리 보여서 잡아보겠다고 나갔다\n두 마리가 됐다\n뒤에서 세 마리가 더 왔다\n도망가다가 집 알람까지 울렸다\n그 뒤로 동네 주민들이 전부 나한테 인사하러 왔다\n생존게임이라길래 해봤는데 \n일단죽는 방법은 여러 개 배웠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-09-26T05:21:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235760700",
+          "text": "조작법 참 좆같네여",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-09-21T22:18:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작법 참 좆같네여",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235340801",
+          "text": "튜토 ㅈ 싸가지 없노",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-09-16T01:43:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토 ㅈ 싸가지 없노",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234217898",
+          "text": "난이도가 빡세유 어캐하는거에요 시팔",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2026-09-01T16:42:11+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "난이도가 빡세유 어캐하는거에요 시팔",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233340094",
+          "text": "모르겠다 난.. 조작감이 너무 불쾌한 게임이였음. 그 부분이 익숙해진다고해도 재밌을진 모르겠다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2026-08-21T21:54:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 너무 불쾌한 게임이였음.",
+                  "start": 9,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233326363",
+          "text": "같이하자매 진우야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-08-21T17:22:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230798098",
+          "text": "진짜 댕노잼임 하지마삼 \n이런걸로 재미를 느낀다면 그 사람은 어떤 겜을 해도 재미를 느낄 사람임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-07-19T09:40:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229228611",
+          "text": "쓰레기같은 게임이라 바로 환불했다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-06-30T19:13:28+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225412734",
+          "text": "나 문경록 지금 28살인데 23살때 이거 사준 김은서 잘지내냐 그때 나 컴퓨터 살 능력 없어서 이거 다운받고 6분밖에 못했는데 지금은 풀옵으로 돌릴만큼 성공했다 잘 지내니 나 그때 너 진짜 사랑했다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-05-14T01:02:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220562223",
+          "text": "게임이 시작하면 몇초도 안되서 마우스 커서 빼고 다 멈춤",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-03-13T21:45:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 시작하면 몇초도 안되서 마우스 커서 빼고 다 멈춤",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220340825",
+          "text": "극도로 불편하고 불친절하다.\n조작감은 엉성하고 편의성은 개나 줬으며 이해할 수 없는 시스템도 보인다.\n최악인 점은 2026년이 됐는데도 아직 정식 출시가 아니라는 점.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-03-10T20:04:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감은 엉성하고 편의성은 개나 줬으며 이해할 수 없는 시스템도 보인다.",
+                  "start": 16,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감은 엉성하고 편의성은 개나 줬으며 이해할 수 없는 시스템도 보인다.",
+                  "start": 16,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "극도로 불편하고 불친절하다.",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "조작감은 엉성하고 편의성은 개나 줬으며 이해할 수 없는 시스템도 보인다.",
+                  "start": 16,
+                  "end": 56
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최악인 점은 2026년이 됐는데도 아직 정식 출시가 아니라는 점.",
+                  "start": 57,
+                  "end": 93
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218388937",
+          "text": "하지마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2026-02-16T00:12:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216421097",
+          "text": "니 자신을 묻을준비가 된다면 겜해라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2026-01-21T03:13:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216247135",
+          "text": "입문하기 어려움. 버그가 너무 많음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 73,
+          "created_at": "2026-01-18T21:45:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "입문하기 어려움.",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그가 너무 많음",
+                  "start": 10,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216074966",
+          "text": "사람들 많이 하니깐 갓겜이겠지? >> 어림도없음 솔직히 이거 왜하는거임?\n조작법구리고 어쩌라는건지 모르겠다\n죽고 리스폰할 수 있게라도 해두지... 뉴비에게 너무 불친절한 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2026-01-16T20:25:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작법구리고 어쩌라는건지 모르겠다",
+                  "start": 41,
+                  "end": 59
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "죽고 리스폰할 수 있게라도 해두지...",
+                  "start": 60,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뉴비에게 너무 불친절한 게임",
+                  "start": 82,
+                  "end": 97
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215069992",
+          "text": "환불 했다가 다시 샀습니다!\n다시 해보니 재밌네요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2026-01-04T08:30:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214975602",
+          "text": "이런 시발 좆망겜!!!!!!!!!!!! 샤갈!!!!!!!!!!! 조! 나! 어려움!!\n하지만 총 나오면 좀 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-01-03T10:32:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "하지만 총 나오면 좀 재밌음",
+                  "start": 48,
+                  "end": 63
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려움!!",
+                  "start": 42,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214908178",
+          "text": "설정할거 디@지게 많네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-01-02T20:22:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "설정할거 디@지게 많네",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213585142",
+          "text": "조작감이 불편해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2025-12-19T03:49:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 불편해요",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": 93480,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "242006557",
+          "text": "모드가 다 살려준 게임\n모드없었으면 3시간 딸깍 하고 삭제했다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102778,
+          "created_at": "2026-11-27T01:09:33+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드가 다 살려준 게임\n모드없었으면 3시간 딸깍 하고 삭제했다",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241963407",
+          "text": "창작마당 모드의 오류가 좀 많음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94330,
+          "created_at": "2026-11-26T21:54:01+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "창작마당 모드의 오류가 좀 많음",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241147806",
+          "text": "발전은 느리지만 꾸준히 성장하고있음을 보여주는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 165541,
+          "created_at": "2026-11-24T14:08:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "발전은 느리지만 꾸준히 성장하고있음을 보여주는 게임",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240478381",
+          "text": "응디스톤은 모더들에게 큰절 올려라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103945,
+          "created_at": "2026-11-18T12:02:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239309193",
+          "text": "욕하면서도 나도 모르게 하고있는게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 216920,
+          "created_at": "2026-11-04T07:41:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237678301",
+          "text": "더 해봐야알겠지만 할만한듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 343600,
+          "created_at": "2026-10-14T14:26:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236655314",
+          "text": "싱글 = 심심함\n멀티 = 좆목이 판침\n게임 = 모드에 기생함\n모드 = 모더의 눈물\n\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 216504,
+          "created_at": "2026-10-02T07:59:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티 = 좆목이 판침\n게임 = 모드에 기생함",
+                  "start": 9,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235818934",
+          "text": "오래할 수 있음 모드깔면 더 재밌어짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 130380,
+          "created_at": "2026-09-22T18:09:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오래할 수 있음",
+                  "start": 0,
+                  "end": 8
+                },
+                {
+                  "text": "모드깔면 더 재밌어짐",
+                  "start": 9,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234143411",
+          "text": "그냥 해보이소 제 인생겜입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 123431,
+          "created_at": "2026-08-31T16:07:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233556837",
+          "text": "좀보이드는 최고의 게임이자 많은시간 나를 위로해주었던 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 144706,
+          "created_at": "2026-08-24T09:23:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224789053",
+          "text": "2000시간을 했지만 아직도 켄터키를 모두 탐험하지 못했다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 143078,
+          "created_at": "2026-05-05T07:20:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "2000시간을 했지만 아직도 켄터키를 모두 탐험하지 못했다.",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224275582",
+          "text": "모드 즐기는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 148926,
+          "created_at": "2026-04-28T20:52:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "모드 즐기는 게임.",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218801125",
+          "text": "업뎃좀 자주해라.,,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118830,
+          "created_at": "2026-02-21T04:32:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업뎃좀 자주해라.,,",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218165444",
+          "text": "불친절 하고 재밌는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119721,
+          "created_at": "2026-02-13T03:37:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "불친절 하고 재밌는 게임.",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216932973",
+          "text": "모자란 점도 많지만 이 게임만의 재미가 있는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 146271,
+          "created_at": "2026-01-27T19:54:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214851084",
+          "text": "이 게임을 재미없게 하고 있다면 취향에 전혀 안 맞는 게임을 억지로 하려고 하고 있거나\n그냥 단순히 즐기는 법을 모를 뿐이다\n\n몇 년 째 플레이하고 있는 나도 놀랍지만\n아직 정식 버전을 안 내면서도 계속 한 달 마다 업데이트하는 인디게임즈도 놀랍고\n업데이트 할 떄 마다 자기 모드 조정하는 모더들도 놀랍다\n\n24시간 루이빌 진입작전을 하든 뛰백 정화작전을 하든 틀어박혀서 생존물을 찍거나 건축을 하든\n다 새롭고 재미있다\n질리지도 않는 이상한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 164572,
+          "created_at": "2026-01-02T05:13:43+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "24시간 루이빌 진입작전을 하든 뛰백 정화작전을 하든 틀어박혀서 생존물을 찍거나 건축을 하든",
+                  "start": 172,
+                  "end": 223
+                },
+                {
+                  "text": "다 새롭고 재미있다",
+                  "start": 224,
+                  "end": 234
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아직 정식 버전을 안 내면서도 계속 한 달 마다 업데이트하는 인디게임즈도 놀랍고",
+                  "start": 94,
+                  "end": 138
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213834673",
+          "text": "빠와 까를 동시에 미치게 한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 156268,
+          "created_at": "2025-12-22T00:46:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213663680",
+          "text": "재밌습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 165511,
+          "created_at": "2025-12-20T03:35:34+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207328277",
+          "text": "나도 좀비가 되어버렷다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 625472,
+          "created_at": "2025-10-23T02:50:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207282345",
+          "text": "좀비게임 하면 명작.... 하지만 언제 얼리 끝나는겆지 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 138498,
+          "created_at": "2025-10-22T11:22:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 언제 얼리 끝나는겆지 ㅋㅋ",
+                  "start": 15,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "206401847",
+          "text": "여러모드 추가하면 더욱더 재미지다.. 하지만 시간 갈수록 목적성이 떨어지는게 단점",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 131896,
+          "created_at": "2025-10-11T12:12:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 시간 갈수록 목적성이 떨어지는게 단점",
+                  "start": 21,
+                  "end": 45
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여러모드 추가하면 더욱더 재미지다..",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205773870",
+          "text": "이 게임을 난 4천시간을 넘게 했다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 293421,
+          "created_at": "2025-10-03T23:09:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "204186116",
+          "text": "음  ~~  엄청 현실에 접근한 게임입니다 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103515,
+          "created_at": "2025-09-13T05:48:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "음  ~~  엄청 현실에 접근한 게임입니다 ㅋㅋ",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202656011",
+          "text": "플레이를 떠나서 그 전에 알아야할 것들이 너무 많음. 근데 그것도 거의 직접 헤딩하면서 쌓아가야 할 것이 대부분임. 플레이보다 모드 구성이나 설정 만지는 것과 에러 뜨는 거 해결하는 것들 때문에 시간이 갈려버림.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 219409,
+          "created_at": "2025-08-23T00:29:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이보다 모드 구성이나 설정 만지는 것과 에러 뜨는 거 해결하는 것들 때문에 시간이 갈려버림.",
+                  "start": 65,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플레이를 떠나서 그 전에 알아야할 것들이 너무 많음.",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "근데 그것도 거의 직접 헤딩하면서 쌓아가야 할 것이 대부분임.",
+                  "start": 30,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189396622",
+          "text": "가끔 이상한 유저 적대적 업데이트가 있음. 제작자 고집이 있는데 그래서 이 정도 게임 만든거 같기도 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100347,
+          "created_at": "2025-03-05T09:07:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "가끔 이상한 유저 적대적 업데이트가 있음.",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "제작자 고집이 있는데 그래서 이 정도 게임 만든거 같기도 함",
+                  "start": 24,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189324535",
+          "text": "개발 단계에서 단기적인 성과를 경영진에 보여줘야 하는 대기업 AAA게임은 구조상 객관화할 수 없는 재미란 요소보다 그래픽에 매몰될 수 밖에 없다. 그런 것에서 자유로운 인디게임 개발사는 다양한 시도를 할 수 있으므로 아주 오랜 기간 얼리엑세스 단계에서 차근차근 요소들을 추가해가며 좀비 아포칼립스 상황 자체를 최대한 구현한다는 초심을 잃지 않은 채 하나하나 상황과 요소들을 구현해나가는, 그러면서 오픈된 모드를 통해 아이디어를 얻고 적극적인 포용을 해나가는 과정만으로도 흥미롭지만 그 중간중간의 결과들은 이 게임에 충성도를 가지게 만든다. 죽을 때 무덤에 가져갈 게임은 고민해봐야겠지만 그게 5개까지 가능하다면 좀보이드를 가져갈 것이고 최소한 좀보이드 세이브 파일은 무덤에 가져갈 것이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 188810,
+          "created_at": "2025-03-04T15:18:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그런 것에서 자유로운 인디게임 개발사는 다양한 시도를 할 수 있으므로 아주 오랜 기간 얼리엑세스 단계에서 차근차근 요소들을 추가해가며 좀비 아포칼립스 상황 자체를 최대한 구현한다는 초심을 잃지 않은 채 하나하나 상황과 요소들을 구현해나가는,",
+                  "start": 82,
+                  "end": 216
+                },
+                {
+                  "text": "그러면서 오픈된 모드를 통해 아이디어를 얻고 적극적인 포용을 해나가는 과정만으로도 흥미롭지만",
+                  "start": 217,
+                  "end": 268
+                },
+                {
+                  "text": "그 중간중간의 결과들은 이 게임에 충성도를 가지게 만든다.",
+                  "start": 269,
+                  "end": 301
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186735131",
+          "text": "최고의게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 120017,
+          "created_at": "2025-01-30T19:09:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "184079603",
+          "text": "42 버전 체험해본 후기:\n결론부터 말하자면 개 쓰래기 같은 업데이트임.\n\n그 이유:\n1. UI가 이전 빌드 41보다 더 ㅈ같게 바뀜\n(41때꺼 그대로 가져와서 항목만 추가해 놨음 됐지 뭔가 전문스럽게 보이려고 했는지 ㅈㄴ보기 ㅈ같게 만들어놨음)\n\n2. 사용법을 간편하게 나둬고 될껄 갖다가 더 복잡하게 꼬아놨음\n(특히 41때 '전부 합치기' 라는 기능을 없에서 '액체 이속' 기능으로 하나하나 일일이 다 합쳐야 하고, 옷 찟기나 전자시계 분해도 41땐 동일한 결과물이 나오는 건 자동으로 진행됬던게 이번 업데이트로 하나하나 일일이 다 지정해야함. 편의성 개 ㅈ 쓰래기됨)\n\n3. 드랍품이 너무 눈에띄게 낮아져서 탐색할 맛이 완전히 사라짐\n(온 집을 뒤져도 음식이 안나오는 곳이 많아 통조림 모으는 맛도 사라짐. 초반에 생존 난이도가 상승함.)\n\n4. 시작시 부여하는 특성들을 대폭 너프시킴\n(뭐 짧은 시야라던가 그런건 이해가 가는데, 비만과 행운을 없에고 퇴역군인의 둔감함 특성이 있어도 당황함 무들이 나옴. 뭐야이게!)\n\n5. 조합법 만드는 법을 완전히 비효율적이게 꼬아버림.\n(예를들어, 모닥불 설치 레시피가 바뀌었는데, 그걸 건축 메뉴 들어가서 모닥불 선택해서 건축하기 ㅇㅈㄹ 해야하고, 손전등 건전지 넣을때라던가 그럴때 즐겨찾기 설정하면 아이템이 없는 것으로 치부함. 뭐냐이게?)\n\n6. 전리품을 모아야 하는 이유가 사라짐\n(특히 손전등. 뭐 가스 등불이 추가됐다곤 하지만, 세월이 지나면 기껏 모아놨던 사용안한 건전지들이 다 앵꼬나있음. 이 업데이트를 왜 한건지 이해가 안감.)\n\n결론: 야생동물과 도시 추가와 지하실 추가 외엔 싹다 쓰래기가 된 개 똥망한 업데이트임. 빌드41 하세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 104358,
+          "created_at": "2024-12-29T18:12:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "4. 시작시 부여하는 특성들을 대폭 너프시킴",
+                  "start": 418,
+                  "end": 442
+                },
+                {
+                  "text": "(뭐 짧은 시야라던가 그런건 이해가 가는데, 비만과 행운을 없에고 퇴역군인의 둔감함",
+                  "start": 443,
+                  "end": 489
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "결론: 야생동물과 도시 추가와 지하실 추가 외엔 싹다",
+                  "start": 779,
+                  "end": 808
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3. 드랍품이 너무 눈에띄게 낮아져서 탐색할 맛이 완전히 사라짐",
+                  "start": 322,
+                  "end": 357
+                },
+                {
+                  "text": "(온 집을 뒤져도 음식이 안나오는 곳이 많아 통조림 모으는 맛도 사라짐.",
+                  "start": 358,
+                  "end": 398
+                },
+                {
+                  "text": "6. 전리품을 모아야 하는 이유가 사라짐",
+                  "start": 667,
+                  "end": 689
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 이유:\n1. UI가 이전 빌드 41보다 더 ㅈ같게 바뀜",
+                  "start": 42,
+                  "end": 74
+                },
+                {
+                  "text": "2. 사용법을 간편하게 나둬고 될껄 갖다가 더 복잡하게 꼬아놨음",
+                  "start": 139,
+                  "end": 174
+                },
+                {
+                  "text": "편의성 개 ㅈ 쓰래기됨)",
+                  "start": 307,
+                  "end": 320
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183276780",
+          "text": "컨텐츠 부족함...\n초반에 깔짝 생존 플레이 끝내고 나면 '근데 이제 뭐함?'이라는 생각이 들면서 팍 식어버림\n목표를 정해놓고 컨셉 플레이하면 덜 지루해지긴 함\n\n모드 없었으면 100시간 겨우 채우고 접었을듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 143765,
+          "created_at": "2024-12-21T20:50:28+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컨텐츠 부족함...",
+                  "start": 0,
+                  "end": 10
+                },
+                {
+                  "text": "초반에 깔짝 생존 플레이 끝내고 나면 '근데 이제 뭐함?'이라는 생각이 들면서 팍 식어버림",
+                  "start": 11,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183113134",
+          "text": "모드 없으면  이미 망한게임\n ㅋㅋㅋ모더들 보다  못한  업데이트  \n먹고 살라고 42빌드  대충 만듬 \n모더들이  돈받고  게임 만들면  더 잘 만들겠다\n쓸데없이 업뎃좀 하지마라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 178226,
+          "created_at": "2024-12-19T22:44:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드 없으면  이미 망한게임\n ㅋㅋㅋ모더들 보다  못한  업데이트",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "모드 없으면  이미 망한게임\n ㅋㅋㅋ모더들 보다  못한  업데이트",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "먹고 살라고 42빌드  대충 만듬",
+                  "start": 39,
+                  "end": 57
+                },
+                {
+                  "text": "쓸데없이 업뎃좀 하지마라",
+                  "start": 87,
+                  "end": 100
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243267014",
+          "text": "히우 버리기 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-12-07T22:54:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241445685",
+          "text": "적응만 한다면 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2026-11-25T03:04:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240267054",
+          "text": "진짜 ㅈㄴ 재밌음 친구들이랑 하는것보다 혼자서 모드없이 하는게 진짜 진또베기임 ㅇㅇ;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 134,
+          "created_at": "2026-11-15T19:36:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238530825",
+          "text": "게임에 목적성이 너무없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 158,
+          "created_at": "2026-10-25T19:56:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임에 목적성이 너무없음",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237925653",
+          "text": "또 사라는데 이거 맞나요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 250,
+          "created_at": "2026-10-17T20:56:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237653495",
+          "text": "종결 똥겜\n\n가시성 joat,\n\n인터페이스 joat 아이템 관리 장착이 직관적이지 않음\n\n게임 많이 안 해본 사람들이 게임 한번 만들어보겠다고\n\n그냥 기능들만 대충 달아놓은듯 유저들이 어떻게 해야\n\n편할지 전혀 고려를 안 한 느낌,\n\n조작감 joat,\n\n목표 없음. 그냥 여기서 부터 아웃\n방송에서는 시청자들이 스트리머들이 처한 상황들을 제3자 입장에서 보니 재밌어 보이겠지만 직접 플레이 해보니 위에 단점들이 전부 합쳐져서 아무 목표없는 지루하고 조작감 구리고 편의성 박살난 얼리엑세스 게임이라고 할 수 있음\n\n아무튼 사지 마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-10-14T05:29:07+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 joat,\n\n목표 없음.",
+                  "start": 131,
+                  "end": 148
+                },
+                {
+                  "text": "직접 플레이 해보니 위에 단점들이 전부 합쳐져서 아무 목표없는 지루하고 조작감 구리고 편의성 박살난 얼리엑세스 게임이라고 할 수 있음",
+                  "start": 211,
+                  "end": 285
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감 joat,\n\n목표 없음.",
+                  "start": 131,
+                  "end": 148
+                },
+                {
+                  "text": "직접 플레이 해보니 위에 단점들이 전부 합쳐져서 아무 목표없는 지루하고 조작감 구리고 편의성 박살난 얼리엑세스 게임이라고 할 수 있음",
+                  "start": 211,
+                  "end": 285
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "종결 똥겜\n\n가시성 joat,",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "인터페이스 joat 아이템 관리 장착이 직관적이지 않음",
+                  "start": 18,
+                  "end": 48
+                },
+                {
+                  "text": "유저들이 어떻게 해야\n\n편할지 전혀 고려를 안 한 느낌,",
+                  "start": 98,
+                  "end": 129
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235609865",
+          "text": "목적이 뭐임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 141,
+          "created_at": "2026-09-19T22:34:21+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234217898",
+          "text": "난이도가 빡세유 어캐하는거에요 시팔",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2026-09-01T16:42:11+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "난이도가 빡세유 어캐하는거에요 시팔",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233340094",
+          "text": "모르겠다 난.. 조작감이 너무 불쾌한 게임이였음. 그 부분이 익숙해진다고해도 재밌을진 모르겠다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2026-08-21T21:54:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작감이 너무 불쾌한 게임이였음.",
+                  "start": 9,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233326363",
+          "text": "같이하자매 진우야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-08-21T17:22:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229228611",
+          "text": "쓰레기같은 게임이라 바로 환불했다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-06-30T19:13:28+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225123636",
+          "text": "좆ㅈ같이 어려움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 173,
+          "created_at": "2026-05-10T01:02:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "좆ㅈ같이 어려움",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218388937",
+          "text": "하지마세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2026-02-16T00:12:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215069992",
+          "text": "환불 했다가 다시 샀습니다!\n다시 해보니 재밌네요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2026-01-04T08:30:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "208118539",
+          "text": "환불 안해주냐 개 망겜아\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2025-11-01T18:57:16+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207937199",
+          "text": "좀비를 잡는다 재밌다 농사가 재밌다 양배추 감자 너무 좋다 씨앗을 조금 쉽게구하면 좋겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-10-30T16:03:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좀비를 잡는다 재밌다",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "농사가 재밌다",
+                  "start": 12,
+                  "end": 19
+                },
+                {
+                  "text": "양배추 감자 너무 좋다",
+                  "start": 20,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "씨앗을 조금 쉽게구하면 좋겠다",
+                  "start": 33,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204845615",
+          "text": "솔직히 진짜 재밌긴한데 힘듦",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 120,
+          "created_at": "2025-09-21T15:45:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "솔직히 진짜 재밌긴한데 힘듦",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198654391",
+          "text": "ui도 별로고 그냥 피로도만 높은 망겜임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2025-07-02T00:37:39+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ui도 별로고 그냥 피로도만 높은 망겜임",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196291379",
+          "text": "친구들이랑 하려고 샀는데 게임 방 만들고 하기가 너무 불친절해서 걍 끄고 환불함ㅇㅇ; 나중에 더 유저 친화적으로 되면 옴",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2025-06-03T14:06:35+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "친구들이랑 하려고 샀는데 게임 방 만들고 하기가 너무 불친절해서 걍 끄고 환불함ㅇㅇ; 나중에 더 유저 친화적으로 되면 옴",
+                  "start": 0,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195475717",
+          "text": "재미없어용\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2025-05-23T23:20:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194287517",
+          "text": "너굴맨 개새끼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-05-05T22:35:34+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187744485",
+          "text": "좀비도 팬티를 입나요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2025-02-12T15:46:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187529989",
+          "text": "멀티플레이를 하는중 있었던 일입니다..\n\n저에겐 어머니와 형이 있었습니다.\n그런데 어디서 뭔갈 구해온다고 한 형이 돌아오지 않더군요.\n\n어머니와 저는 매우 절망했습니다.\n\n근데 뭐 어쩌라고! 이딴 세상에서 누가 죽어도 이상하지 않단다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 454,
+          "created_at": "2025-02-09T15:46:21+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186521594",
+          "text": "재미있기는 한데 멀미가 심해서ㅏ 못하게ㅆ음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2025-01-27T18:38:28+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186156782",
+          "text": "게임이 조작도 똥이고 설명도 똥이고 그냥 똥덩어리 게임 더럽게 어려운데 불친절의 끝판왕임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2025-01-22T23:35:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 조작도 똥이고 설명도 똥이고 그냥 똥덩어리 게임 더럽게 어려운데 불친절의 끝판왕임",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 조작도 똥이고 설명도 똥이고 그냥 똥덩어리 게임 더럽게 어려운데 불친절의 끝판왕임",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 조작도 똥이고 설명도 똥이고 그냥 똥덩어리 게임 더럽게 어려운데 불친절의 끝판왕임",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185486236",
+          "text": "렉만 아니면 재미있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2025-01-13T11:43:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉만 아니면 재미있다",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184110280",
+          "text": "게임 난이도는 고사하고 조작이 넘 어려워여",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2024-12-30T00:53:29+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 난이도는 고사하고 조작이 넘 어려워여",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184053661",
+          "text": "은근 재밌는데 너무어려움...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2024-12-29T11:23:03+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "은근 재밌는데 너무어려움...",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183571153",
+          "text": "재미없어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2024-12-24T23:40:24+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154185531",
+          "text": "너무재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2023-12-23T14:06:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243655202",
+          "text": "장점은 다양한 모드를 통하여 협동과 솔로 모두에게 정말 재미있다는 점입니다 단점은 초보자에게 불친절합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19285,
+          "created_at": "2026-12-13T02:20:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점은 다양한 모드를 통하여 협동과 솔로 모두에게 정말 재미있다는 점입니다",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단점은 초보자에게 불친절합니다",
+                  "start": 42,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243573659",
+          "text": "아니 사발 게임 산지 2시간 동안 좀보이드 튕김 해결법만 봤다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-12-12T02:33:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 사발 게임 산지 2시간 동안 좀보이드 튕김 해결법만 봤다",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243542548",
+          "text": "시간이 삭제된다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2955,
+          "created_at": "2026-12-11T18:22:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243487014",
+          "text": "재밌긴 한데 업뎃한 뒤로 뭐가 뭔지 하나도 모르겠음 정출 언제함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3381,
+          "created_at": "2026-12-11T00:25:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재밌긴 한데 업뎃한 뒤로 뭐가 뭔지 하나도 모르겠음",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정출 언제함",
+                  "start": 29,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243474581",
+          "text": "긍까 형님들 모드는 어떻게 설치하는거에오?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1145,
+          "created_at": "2026-12-10T21:07:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243463900",
+          "text": "솔직히 말해서 재미는 있는데 남들한테 권하고 싶진 않습니다 좀 있으면 얼엑 15주년임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3037,
+          "created_at": "2026-12-10T16:57:33+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좀 있으면 얼엑 15주년임",
+                  "start": 33,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243460617",
+          "text": "시간가는줄 모름",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12569,
+          "created_at": "2026-12-10T15:36:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243392355",
+          "text": "난 히우 안버림ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-12-09T17:20:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243341482",
+          "text": "재미는 있으나 조작이 조금 난잡함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-12-09T01:04:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미는 있으나 조작이 조금 난잡함",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243266354",
+          "text": "뉴비를 벗어날 수 없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37168,
+          "created_at": "2026-12-07T22:41:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243235908",
+          "text": "(4/5)\n즐겁다! 혼자서도, 여럿이서도. 41빌드 때에는 바닐라로 하기 지루했지만 42빌드부터는 바닐라여도 즐거웠다. 그렇지만 레벨들을 거의 다 올리고 나면 더 이상 할게 없어져서 엔딩이 나버리는게 아쉽다. 무언가 마지막을 장식할만한건 없을까",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37317,
+          "created_at": "2026-12-07T08:56:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그렇지만 레벨들을 거의 다 올리고 나면 더 이상 할게 없어져서 엔딩이 나버리는게 아쉽다.",
+                  "start": 67,
+                  "end": 116
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243192928",
+          "text": "이 병신게임은 모드쳐넣으면 충돌쳐일어나서 겜도못하고 개 씨발병신겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1401,
+          "created_at": "2026-12-06T21:04:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이 병신게임은 모드쳐넣으면 충돌쳐일어나서 겜도못하고 개 씨발병신겜",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243186079",
+          "text": "친구들끼리 해야 꿀잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27100,
+          "created_at": "2026-12-06T18:52:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들끼리 해야 꿀잼",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243135168",
+          "text": "재밌는데 한번 몰입깨지는순간 현타와서 몇년간 접속못함 일단 웰메이드는 맞아서 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4008,
+          "created_at": "2026-12-06T02:12:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243127543",
+          "text": "이게임을 100시간을해도 뉴비 500시간을 해도 뉴비 1000시간을 하면 개씹뉴비가 되는겜입니다. \r\n파면 팔수록 나는 얼마나 좆밥인가를 알수있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63466,
+          "created_at": "2026-12-06T00:18:10+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이게임을 100시간을해도 뉴비 500시간을 해도 뉴비 1000시간을 하면 개씹뉴비가 되는겜입니다.",
+                  "start": 0,
+                  "end": 54
+                },
+                {
+                  "text": "파면 팔수록 나는 얼마나 좆밥인가를 알수있음",
+                  "start": 57,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243118324",
+          "text": "진짜 개병 ㅅ 개발사 ㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 4299,
+          "created_at": "2026-12-05T21:50:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243099749",
+          "text": "개같이 만들었네 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1364,
+          "created_at": "2026-12-05T15:15:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243088858",
+          "text": "락스온더락 만들는 방법- 락스10ml,세제20ml,유한락스20ml,수산화 나트륨5ml, 염산10ml, 황산10ml 쉐잌쉨쉐이크쉐잌쉐잌쉨쉐잌쉐이크쉐크 섞어줍니다. 온더락잔에 둥근 얼음을 넣고, 준비된 칵테일을 부어주고 청산가리와 체리를 톡 얹어주면 완성",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 309,
+          "created_at": "2026-12-05T11:02:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242973559",
+          "text": "어려우니까 유튜브에서 기본 가이드보고 오시면 됩니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 192,
+          "created_at": "2026-12-03T20:08:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려우니까 유튜브에서 기본 가이드보고 오시면 됩니다",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242972290",
+          "text": "인생 최고의 좀비 게임 버그가 좀 있지만",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4832,
+          "created_at": "2026-12-03T19:38:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "인생 최고의 좀비 게임 버그가 좀 있지만",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242941380",
+          "text": "뷰포인트는 혁명입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9349,
+          "created_at": "2026-12-03T06:06:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242862597",
+          "text": "아 ㅋㅋ 개꿀잼이지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-12-02T02:57:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242748182",
+          "text": "그래서 언제 출시해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 354,
+          "created_at": "2026-11-30T21:46:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242568087",
+          "text": "계속 하게되지....\r\n혼자하면서 아직 루이빌을 제대로 가보질 못했다\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60024,
+          "created_at": "2026-11-29T19:02:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242537650",
+          "text": "게임이 친절하고 모드가 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5880,
+          "created_at": "2026-11-29T14:17:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임이 친절하고 모드가 재밌어요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임이 친절하고 모드가 재밌어요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242528622",
+          "text": "좀비 많은곳 가는거 아닌 이상 이컴으로도 60프레임 방어됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 332,
+          "created_at": "2026-11-29T12:46:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "좀비 많은곳 가는거 아닌 이상 이컴으로도 60프레임 방어됨",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242412995",
+          "text": "정말 재미있는 좀비 생존 게임입니다. 강력 추천!\n\n단순히 좀비를 잡는 게임이 아니라 식량과 물을 구하고, 안전한 거점을 만들고, 생존에 필요한 기술을 익히면서 하루하루 버텨 나가는 재미가 있습니다.\n\n매번 다른 상황이 펼쳐져서 질리지 않고, 친구들과 멀티플레이를 하면 재미가 몇 배로 늘어납니다. 모드도 다양해서 취향에 맞게 게임을 즐길 수 있다는 점도 큰 장점입니다.\n\n처음에는 어렵지만 익숙해질수록 빠져드는 게임입니다. 생존 게임을 좋아한다면 꼭 해보세요!\n\n강력 추천합니다. 후회 없는 선택입니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40765,
+          "created_at": "2026-11-28T22:24:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "단순히 좀비를 잡는 게임이 아니라 식량과 물을 구하고, 안전한 거점을 만들고,",
+                  "start": 29,
+                  "end": 72
+                },
+                {
+                  "text": "생존에 필요한 기술을 익히면서 하루하루 버텨 나가는 재미가 있습니다.",
+                  "start": 73,
+                  "end": 111
+                },
+                {
+                  "text": "매번 다른 상황이 펼쳐져서 질리지 않고, 친구들과 멀티플레이를 하면 재미가 몇 배로 늘어납니다.",
+                  "start": 113,
+                  "end": 166
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "처음에는 어렵지만 익숙해질수록 빠져드는 게임입니다.",
+                  "start": 209,
+                  "end": 237
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드도 다양해서 취향에 맞게 게임을 즐길 수 있다는 점도 큰 장점입니다.",
+                  "start": 167,
+                  "end": 207
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매번 다른 상황이 펼쳐져서 질리지 않고, 친구들과 멀티플레이를 하면 재미가 몇 배로 늘어납니다.",
+                  "start": 113,
+                  "end": 166
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242156826",
+          "text": "긴둔은 최고의 무기이면 이는 빠루가 증명한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23453,
+          "created_at": "2026-11-27T20:13:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "긴둔은 최고의 무기이면 이는 빠루가 증명한다",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241963407",
+          "text": "창작마당 모드의 오류가 좀 많음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94330,
+          "created_at": "2026-11-26T21:54:01+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "창작마당 모드의 오류가 좀 많음",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241935370",
+          "text": "너무너무 재미있어요 노트북으로도 무리없이 돌아가요 내 인생 손에 꼽을 갓게임...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61502,
+          "created_at": "2026-11-26T19:09:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노트북으로도 무리없이 돌아가요 내 인생 손에 꼽을 갓게임...",
+                  "start": 11,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

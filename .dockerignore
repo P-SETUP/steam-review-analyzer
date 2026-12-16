@@ -1,0 +1,10 @@
+# Docker 빌드에 보낼 파일. "전부 제외한 뒤 필요한 것만 허용" 방식이라
+# 새 폴더(데이터·비밀값 등)가 생겨도 실수로 이미지에 들어가지 않는다.
+*
+!requirements.txt
+!backend/
+
+# backend/ 안에서도 빼는 것
+backend/data/
+**/__pycache__/
+**/*.py[cod]

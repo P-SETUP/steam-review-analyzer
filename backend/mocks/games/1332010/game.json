@@ -1,0 +1,192 @@
+{
+  "app_id": 1332010,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "Stray",
+  "name_en": "Stray",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/71daca1910d664d31240b9623a495e0c0828807f/header.jpg?t=1785424330",
+  "genres": [
+    "어드벤처",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 32000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 / Intel Core i5-2300 | AMD FX-6350 / 8 GB RAM / NVIDIA GeForce GTX 650 Ti, 2 GB | AMD Radeon R7 360, 2 GB / 10 GB 사용 가능 공간",
+    "recommended": "Windows 10 / Intel Core i5-8400 | AMD Ryzen 5 2600 / 8 GB RAM / NVIDIA GeForce GTX 780, 3 GB | AMD Radeon R9 290X, 4 GB / 10 GB 사용 가능 공간"
+  },
+  "headline": "가족과 헤어진 길 잃은 고양이가 되어 로봇들이 사는 잊혀진 사이버시티를 탐험하고 탈출하는 3인칭 어드벤처 게임",
+  "description": "네온 불빛 아래 어둡고 부패한 도시 속에서 외로운 고양이가 되어, 작은 비행 드론 B-12와 친구가 되어 함께 탈출할 방법을 찾아요. 고양이의 눈으로 도시의 높고 낮은 곳곳을 돌아다니며 주변 환경이나 주민 로봇들과 상호작용하고, 위험한 생물들을 피해 고대의 수수께끼를 풀어나가요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 635,
+    "years_used": 3,
+    "oldest_review_at": "2023-12-16T03:02:28+09:00",
+    "newest_review_at": "2026-12-10T09:32:12+09:00",
+    "collected_at": "2026-12-15T02:47:01+09:00"
+  },
+  "reference_update": {
+    "date": "2023-12-06T01:52:46+09:00",
+    "title": "Stray is Now Available for m(eow)acOS!",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 2145,
+      "negative_count": 104,
+      "total_count": 2249,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 176559,
+      "negative_count": 5058,
+      "total_count": 181617,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 239,
+      "evaluated_count": 251,
+      "playtime_median_minutes": 407,
+      "summary": "귀여운 고양이의 세밀한 묘사와 사이버펑크 배경 아트워크에 대한 찬사가 압도적으로 많으며, 일부 징그러운 적 디자인을 아쉬워하는 의견은 소수예요.",
+      "representative_review": {
+        "review_id": "203240038",
+        "text": "사이버펑크 느낌나는 낭만 있는 맵 분위기, 꽤 감동적인 스토리에 반해버렸어요 😍\n길치라 살짝 어려움이 있었지만 맵 구석구석 재밌는 상호작용도 많고 \n풍경도 이뻐서 구경하는 맛도 있어 오히려 좋았던 거 있죠 ㅋㅋㅋㅋㅋ\n\n스토리는 NPC들이 요구하는 조건을 하나하나 해결해 갈 때마다 앞으로 나아가는 방식이 맘에 들었는데 \n마치 숨겨진 퍼즐 단추가 딱 맞아떨어지는 그 상쾌함! 뿌듯함도 느껴지고 재밌더라구요 ㅎㅅㅎ  \n\n무엇보다 고양이가 주인공이라는 점에서 또 한 번 놀라움을 금치 못했는데 😍\n귀여움의 극치인 얼굴부터, 매력적인 울음소리, 아예 호불호가 없는 치즈 털색까지\n아주 그냥 저의 시선을 사로잡아버렸지 머예요 😻  \n\n그래서 이제부터 전 애옹교단을 믿기로 했습니다 \n고양이에 대한 적대심은 저에 대한 반항으로 알고 적으로 간주하게씁니다 (?) \n고양이는 막 세상을 구해 넘 멋져..! 최고야 ദ്ദി⩌𖥦⩌)",
+        "evidence": [
+          {
+            "text": "풍경도 이뻐서 구경하는 맛도 있어 오히려 좋았던 거 있죠",
+            "start": 84,
+            "end": 115
+          },
+          {
+            "text": "귀여움의 극치인 얼굴부터, 매력적인 울음소리, 아예 호불호가 없는 치즈 털색까지",
+            "start": 277,
+            "end": 321
+          }
+        ],
+        "playtime_at_review_minutes": 1009,
+        "helpful_votes": 40
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 48,
+      "evaluated_count": 54,
+      "playtime_median_minutes": 407,
+      "summary": "고양이의 울음소리, BGM과 어우러진 몽환적이고 긴장감 있는 사이버펑크 분위기에 대한 호평이 많으며, 어둡고 공포스러운 구간이 부담스럽다는 의견은 소수예요.",
+      "representative_review": {
+        "review_id": "203240038",
+        "text": "사이버펑크 느낌나는 낭만 있는 맵 분위기, 꽤 감동적인 스토리에 반해버렸어요 😍\n길치라 살짝 어려움이 있었지만 맵 구석구석 재밌는 상호작용도 많고 \n풍경도 이뻐서 구경하는 맛도 있어 오히려 좋았던 거 있죠 ㅋㅋㅋㅋㅋ\n\n스토리는 NPC들이 요구하는 조건을 하나하나 해결해 갈 때마다 앞으로 나아가는 방식이 맘에 들었는데 \n마치 숨겨진 퍼즐 단추가 딱 맞아떨어지는 그 상쾌함! 뿌듯함도 느껴지고 재밌더라구요 ㅎㅅㅎ  \n\n무엇보다 고양이가 주인공이라는 점에서 또 한 번 놀라움을 금치 못했는데 😍\n귀여움의 극치인 얼굴부터, 매력적인 울음소리, 아예 호불호가 없는 치즈 털색까지\n아주 그냥 저의 시선을 사로잡아버렸지 머예요 😻  \n\n그래서 이제부터 전 애옹교단을 믿기로 했습니다 \n고양이에 대한 적대심은 저에 대한 반항으로 알고 적으로 간주하게씁니다 (?) \n고양이는 막 세상을 구해 넘 멋져..! 최고야 ദ്ദി⩌𖥦⩌)",
+        "evidence": [
+          {
+            "text": "귀여움의 극치인 얼굴부터, 매력적인 울음소리, 아예 호불호가 없는 치즈 털색까지",
+            "start": 277,
+            "end": 321
+          }
+        ],
+        "playtime_at_review_minutes": 1009,
+        "helpful_votes": 40
+      }
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 133,
+      "evaluated_count": 153,
+      "playtime_median_minutes": 438,
+      "summary": "독특한 디스토피아 세계관과 여운이 남는 감동적인 엔딩에 대한 호평이 압도적으로 많으며, 결말이나 전개가 다소 아쉽다는 의견은 소수예요.",
+      "representative_review": {
+        "review_id": "203240038",
+        "text": "사이버펑크 느낌나는 낭만 있는 맵 분위기, 꽤 감동적인 스토리에 반해버렸어요 😍\n길치라 살짝 어려움이 있었지만 맵 구석구석 재밌는 상호작용도 많고 \n풍경도 이뻐서 구경하는 맛도 있어 오히려 좋았던 거 있죠 ㅋㅋㅋㅋㅋ\n\n스토리는 NPC들이 요구하는 조건을 하나하나 해결해 갈 때마다 앞으로 나아가는 방식이 맘에 들었는데 \n마치 숨겨진 퍼즐 단추가 딱 맞아떨어지는 그 상쾌함! 뿌듯함도 느껴지고 재밌더라구요 ㅎㅅㅎ  \n\n무엇보다 고양이가 주인공이라는 점에서 또 한 번 놀라움을 금치 못했는데 😍\n귀여움의 극치인 얼굴부터, 매력적인 울음소리, 아예 호불호가 없는 치즈 털색까지\n아주 그냥 저의 시선을 사로잡아버렸지 머예요 😻  \n\n그래서 이제부터 전 애옹교단을 믿기로 했습니다 \n고양이에 대한 적대심은 저에 대한 반항으로 알고 적으로 간주하게씁니다 (?) \n고양이는 막 세상을 구해 넘 멋져..! 최고야 ദ്ദി⩌𖥦⩌)",
+        "evidence": [
+          {
+            "text": "사이버펑크 느낌나는 낭만 있는 맵 분위기, 꽤 감동적인 스토리에 반해버렸어요",
+            "start": 0,
+            "end": 42
+          }
+        ],
+        "playtime_at_review_minutes": 1009,
+        "helpful_votes": 40
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 25,
+      "evaluated_count": 38,
+      "playtime_median_minutes": 345,
+      "summary": "전반적인 그래픽 최적화가 준수하다는 의견도 있지만, 특정 구간 프레임 드랍과 맵 튕김·진행 불가 버그를 지적하는 목소리가 더 많아요.",
+      "representative_review": {
+        "review_id": "218362704",
+        "text": "귀여운 고양이가 되어 로봇과 함께 여행하는 게임\r\n스피드런 도전과제는 다른 기억들 무시하고 진행하면 1시간 30분 정도에 클리어 가능\r\n센티넬 바보되는 버그나 제자기 순간이동 버그 같은게 가끔 발생하긴 하는데 체크 포인트 돌아가거나 챕터 다시 선택하면 보통 고쳐짐",
+        "evidence": [
+          {
+            "text": "센티넬 바보되는 버그나 제자기 순간이동 버그 같은게 가끔 발생하긴 하는데 체크 포인트 돌아가거나 챕터 다시 선택하면 보통 고쳐짐",
+            "start": 76,
+            "end": 147
+          }
+        ],
+        "playtime_at_review_minutes": 860,
+        "helpful_votes": 8
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "negative_count": 42,
+      "evaluated_count": 70,
+      "playtime_median_minutes": 358,
+      "summary": "고양이의 움직임을 살린 조작감과 패드 플레이를 좋게 본 리뷰도 있지만, 낮은 시점과 화면 전환으로 인한 3D 멀미와 제한된 점프 방식이 아쉽다는 의견이 많아요.",
+      "representative_review": {
+        "review_id": "200109378",
+        "text": "고양이가 세상을 구한다! 귀여운 고양이와 로봇친구가 무시무시한 도시를 탈출하는 이야기! :3\n\n고양이의 시선으로 벽도 한번씩 발톱으로 스크래치 쫙쫙! 다리에 부비부비도 한번 해주고?? 야옹야옹 울면서 여기저기 뽈뽈뽈 돌아다니는데 너무 귀여워요 ㅎㅎ 때로는 징그러운 세균(?)들이 달려들고 무서운 로봇들이 공격해오지만 우리의 슈-퍼 똑똑한 냥이와 드론 친구 앞에서는 소용없따! 다 뿌셔뿌셔! 그리고 도시를 탐험하면서 만나는 로봇들이랑 관련된 스토리도 너무 좋아요...ㅠㅠ\n\n근데 패드로 플레이하는걸 권장해서 그런가 키보드로 조작할때 약간 버벅거리거나 가끔 안먹히는 경우가 있어서 쫌 짜증나긴 한데 고양이가 너무 귀여우니깐 이번만 용서해드림니다 ㅎㅎ 분량도 생각보다 얼마 안되니깐 가볍게 즐길 수 있어서 추천이에요!!",
+        "evidence": [
+          {
+            "text": "근데 패드로 플레이하는걸 권장해서 그런가 키보드로 조작할때 약간 버벅거리거나 가끔 안먹히는 경우가 있어서",
+            "start": 264,
+            "end": 322
+          }
+        ],
+        "playtime_at_review_minutes": 421,
+        "helpful_votes": 22
+      }
+    },
+    {
+      "aspect_id": "content",
+      "negative_count": 41,
+      "evaluated_count": 72,
+      "playtime_median_minutes": 415,
+      "summary": "짧지만 알찬 구성과 수집 요소가 좋다는 의견도 있지만, 가격 대비 플레이타임이 너무 짧고 엔딩 이후 즐길 거리가 부족하다는 아쉬움이 더 많아요.",
+      "representative_review": {
+        "review_id": "167836926",
+        "text": "게임이 단발로 끝나는게 너무 아쉬움. 엔딩 후에 도시 전체를 돌아볼 수 있는 컨텐츠가 필요하다.",
+        "evidence": [
+          {
+            "text": "게임이 단발로 끝나는게 너무 아쉬움.",
+            "start": 0,
+            "end": 20
+          },
+          {
+            "text": "엔딩 후에 도시 전체를 돌아볼 수 있는 컨텐츠가 필요하다.",
+            "start": 21,
+            "end": 53
+          }
+        ],
+        "playtime_at_review_minutes": 571,
+        "helpful_votes": 18
+      }
+    }
+  ]
+}

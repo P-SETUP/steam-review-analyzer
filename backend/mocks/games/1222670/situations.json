@@ -1,0 +1,1908 @@
+{
+  "app_id": 1222670,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240620101",
+          "text": "게이브가 노망이 들었는지 EA가 노망이 들었는지 영원히 남남으로 살것같은 애들이 다시 합친거 보고 DLC 연동 된다길래 설치해봤는데, EA가 재봄오빠 DLC 파튀 하면서 겁나게 낸 DLC들 중 오리진에서 산 DLC들 모두 연동되는거 보고 편-안...\n\n이제 오리진 안열어도 되는구나! 싶지만 강제로 열림 올ㅋ 그리고 다른 오리진 게임들은 연동 불가..\n\n문제는 연동하기 전에 오리진에서 이미 심즈 4를 받아놨으면 기존 파일들은 무더기로 수십기가 똥찌거기로 남는문제랑 DLC 있는데? 로 인식해서 스팀에서 DLC가 안받아지고 둘 다 삭제하고 한쪽에서만 모조리 재설치 하는건 쪼끔 또로라 같은 시스템인듯, 그리고 한번 연동하는 순간 오리진 플탐등 여러 기록이 삭제 되고 연동된 스팀쪽으로 들어감.\n\n그래도 라이브러리에 있는 모든 저장한건 남아있는게 어딘가 싶겠지만..\n\n그리고 빨리 신작은 3처럼 킹픈월드로 게임내놔라 이것들아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-11-20T17:08:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "싶지만 강제로 열림 올ㅋ",
+                  "start": 159,
+                  "end": 172
+                },
+                {
+                  "text": "문제는 연동하기 전에 오리진에서 이미 심즈 4를 받아놨으면 기존 파일들은 무더기로 수십기가 똥찌거기로 남는문제랑 DLC 있는데?",
+                  "start": 198,
+                  "end": 269
+                },
+                {
+                  "text": "로 인식해서 스팀에서 DLC가 안받아지고 둘 다 삭제하고 한쪽에서만 모조리 재설치 하는건 쪼끔 또로라 같은 시스템인듯,",
+                  "start": 270,
+                  "end": 336
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "EA가 재봄오빠 DLC 파튀 하면서 겁나게 낸 DLC들 중 오리진에서 산 DLC들 모두 연동되는거 보고 편-안...",
+                  "start": 75,
+                  "end": 139
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240565951",
+          "text": "로그인 이메일 안보내주는 나쁜게임 해보지도 못함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2026-11-19T21:00:48+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "로그인 이메일 안보내주는 나쁜게임 해보지도 못함.",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238535154",
+          "text": "제가 산 스팀 겜 중에 유일하게 꾸준히 오래 했네요 \r\n재밌습니다 \r\n심즈3부터 다 구매해서 했었는데 무료로 바뀐게 조금 화나지만 그래두 ,, 재밌으니까 ㅎ ㅎ \r\n심즈 넘 좋아해서 한국판 심즈 샀었는데 실망하고 다시 심즈로 돌아왔어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-10-25T21:10:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "심즈3부터 다 구매해서 했었는데 무료로 바뀐게 조금 화나지만 그래두 ,, 재밌으니까 ㅎ ㅎ",
+                  "start": 39,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237895089",
+          "text": "드디어 여기선 제 직장을 얻을 수 있었습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-10-17T10:32:40+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237824146",
+          "text": "심즈는 게임이 아니라 인생이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2026-10-16T12:32:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232329116",
+          "text": "싫은적은없습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-08-08T16:48:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229019391",
+          "text": "아마도 1년 전부터 계속 마지막 확장팩 얘기 나오고 겜 유기한 느낌이 너무 심하게 드는 게 최근에 다시 해볼까 해서 몇 년만에 했는데 내가 확장팩이 몇 개 없고 심지어 다 옛날 것임에도 불구하고 어제 해보니까 버그가 너무 많고 심지어 전체화면에서 게임이 멈춰서 작업관리자로 꺼도 안 꺼지고 결국 컴 재부팅까지 했는데 이 정도 버그면 그냥 겜 유기한 걸로 밖에 생각이 안 듦. 참고로 다른 겜은 이런 적 결코 한 번도 없었음. 확장팩만 낼 생각말고 게임 버그 잡고 안정화나 시킬 것이지 참 개실망이고 게임은 솔직히 재밌는데 유기한 느낌 들어서 가망 없다 판단. 심지어 버그도 며칠 전에 픽스했다고 하던데 그럼에도 불구하고 버그가 이딴 식이면..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-06-28T11:46:33+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그가 너무 많고 심지어 전체화면에서 게임이 멈춰서 작업관리자로 꺼도 안 꺼지고 결국 컴 재부팅까지 했는데",
+                  "start": 117,
+                  "end": 176
+                },
+                {
+                  "text": "이 정도 버그면 그냥 겜 유기한 걸로 밖에 생각이 안 듦.",
+                  "start": 177,
+                  "end": 209
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아마도 1년 전부터 계속 마지막 확장팩 얘기 나오고 겜 유기한 느낌이 너무 심하게 드는 게 최근에 다시 해볼까 해서",
+                  "start": 0,
+                  "end": 64
+                },
+                {
+                  "text": "확장팩만 낼 생각말고 게임 버그 잡고 안정화나 시킬 것이지 참 개실망이고 게임은 솔직히 재밌는데 유기한 느낌 들어서 가망 없다 판단.",
+                  "start": 238,
+                  "end": 312
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227737429",
+          "text": "집에 천장을 만들었더니 캐릭터를 잃어버렸어요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2026-06-12T04:24:36+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217755758",
+          "text": "ea에서 1300시간 플레이하다가 스팀으로 dlc 하나 사봤는데 연동 잘 되고용\n바닐라로 플레이해도 오류 많고 로그인 이벤트 때문에 열받지만 그래도 또 심즈하러 오게 됨 그지같은 게임임니다\n건축, 리모델링, 캐릭터 커마 하느라 정작 플레이 하지도 못하지만 그래도 재밌음\n아 그리고 최신팩 제외하고 세일 자주하니깐 정가에 사지 마세여",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-02-07T15:52:29+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "건축, 리모델링, 캐릭터 커마 하느라 정작 플레이 하지도 못하지만 그래도 재밌음",
+                  "start": 106,
+                  "end": 150
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "바닐라로 플레이해도 오류 많고 로그인 이벤트 때문에 열받지만 그래도 또 심즈하러 오게 됨 그지같은 게임임니다",
+                  "start": 45,
+                  "end": 105
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아 그리고 최신팩 제외하고 세일 자주하니깐 정가에 사지 마세여",
+                  "start": 151,
+                  "end": 185
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216107278",
+          "text": "많은 고민 없이 꾸미며 시간보내는 즐거운 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2026-01-17T05:24:59+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "많은 고민 없이 꾸미며 시간보내는 즐거운 게임",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216064919",
+          "text": "사랑나누기",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2026-01-16T15:48:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210896298",
+          "text": "아무 생각없이 하기 좋은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2025-11-27T00:14:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210731333",
+          "text": "dlc숫자 보면어질어질..좀 묶어서 할인해서 판매하라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2025-11-26T11:20:21+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "dlc숫자 보면어질어질..좀 묶어서 할인해서 판매하라",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196554576",
+          "text": "dlc가메인요리",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2025-06-07T02:39:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "dlc가메인요리",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194794917",
+          "text": "왜 매우 긍정적인지 모르겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2025-05-13T14:56:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "192362000",
+          "text": "DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요 DLC즈 플레이 하지 마세요 제발요 플레이하면 진짜 후회합니다 차라리 인조이를 플레이하세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-04-09T22:37:48+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191447183",
+          "text": "아니 인조이 하지말고 이거 해라 인조리 개못만들었음.......\n한국게임 기업들 꼬라지 보이는거 ㄹㅇ ??? \n머리가 이렇게 밖에 안돌아 가냐 ?? \nㅋㅋㅋㅋㅋㅋㅋ\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2025-03-29T16:10:55+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191213665",
+          "text": "EA앱 이전 origin 시절부터 토탈 1000시간 이상 플레이 했던 갓겜\n스팀엔 무료로 풀렸네여 세상에\n그런데 요란한 업데이트 안하면 안될까요?? 예전에 잘 돌아가던 cc템들 지금 싹다 오류 걸려서 못하고있는중 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2025-03-26T19:08:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "예전에 잘 돌아가던 cc템들 지금 싹다",
+                  "start": 83,
+                  "end": 104
+                },
+                {
+                  "text": "오류 걸려서 못하고있는중 ㅋㅋ",
+                  "start": 105,
+                  "end": 121
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그런데 요란한 업데이트 안하면 안될까요??",
+                  "start": 59,
+                  "end": 82
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "스팀엔 무료로 풀렸네여 세상에",
+                  "start": 42,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183950464",
+          "text": "도대채 무슨 게임이야 시발",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-12-28T13:37:29+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "182880430",
+          "text": "내 인생은 망치고 싶지 않지만 누군가의 인생을 망가뜨려보고 싶고 내 손아귀에서 놀아나는 사람들이 보고 싶다면 추천합니다.\n세상이 내 뜻대로 흘러가지 않음을 경험하고 싶은 사람도요. 왜 지멋대로 화내고 사귀고 헤어지고 결혼하고 친구맺냐고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 116,
+          "created_at": "2024-12-16T18:01:36+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내 인생은 망치고 싶지 않지만 누군가의 인생을 망가뜨려보고 싶고 내 손아귀에서 놀아나는 사람들이 보고 싶다면 추천합니다.",
+                  "start": 0,
+                  "end": 67
+                },
+                {
+                  "text": "세상이 내 뜻대로 흘러가지 않음을 경험하고 싶은 사람도요.",
+                  "start": 68,
+                  "end": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180976176",
+          "text": "DLC가 많아도 너무 많아...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2024-11-30T16:07:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "DLC가 많아도 너무 많아...",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180196214",
+          "text": "한국어 폰트가 구리군",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2024-11-28T11:31:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 폰트가 구리군",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "172848110",
+          "text": "내 인생 챙기기도 힘들어서 뭔가 못하겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2024-08-22T00:14:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "172298054",
+          "text": "다들 심태기 한번쯤은 왔잖아요...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2024-08-17T15:21:58+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "169486666",
+          "text": "세일 때 구입할 것 \n\n세일시 모두 구입시 89만원 정도, 세일도 없으면 돈이 아까운 지경\n\n악랄한 놈들... 적당히 쪼개서 팔아라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2024-07-10T17:48:04+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "세일 때 구입할 것 \n\n세일시 모두 구입시 89만원 정도, 세일도 없으면 돈이 아까운 지경",
+                  "start": 0,
+                  "end": 50
+                },
+                {
+                  "text": "적당히 쪼개서 팔아라",
+                  "start": 62,
+                  "end": 73
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163560713",
+          "text": "실행이 안되요\n게임이 시작되었다고만하고",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-04-25T23:09:33+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "실행이 안되요\n게임이 시작되었다고만하고",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159886340",
+          "text": "공짜라서 해봤는데 뭐부터 해야할지 막막하다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2024-03-05T14:31:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "공짜라서 해봤는데 뭐부터 해야할지 막막하다",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159183339",
+          "text": "여친 개많이 만들고 침대에서 으쌰으쌰 개꿀잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2024-02-25T05:46:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "여친 개많이 만들고 침대에서 으쌰으쌰 개꿀잼",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158686975",
+          "text": "실행도 안되는 좆망겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2024-02-19T11:51:51+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "실행도 안되는 좆망겜",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158349557",
+          "text": "ea app으로 15시간 돌렸습니다 심즈는 dlc없어도 아무 지장없긴 하지만 추가컨텐츠가 맛도리여서 사긴 사야합니다 그리고 재밌습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2024-02-15T13:03:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "심즈는 dlc없어도 아무 지장없긴 하지만 추가컨텐츠가 맛도리여서 사긴 사야합니다",
+                  "start": 20,
+                  "end": 64
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "심즈는 dlc없어도 아무 지장없긴 하지만 추가컨텐츠가 맛도리여서 사긴 사야합니다",
+                  "start": 20,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 21,
+      "years_used": 7,
+      "is_short": true,
+      "threshold_minutes": 95640,
+      "top_aspects": [
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240759002",
+          "text": "작년 초까지만 해도 건축 아이템등 모드 사용으로 예쁘게 했어야 했는데 요새는 모드 제작자들이랑 협업을? 해서 예쁜 DLC도 많아졌고 팩도 좀 더 재밌는 것들이 나와서 꽤 좋아졌다고 생각합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 152656,
+          "created_at": "2026-11-22T13:58:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "해서 예쁜 DLC도 많아졌고 팩도 좀 더 재밌는 것들이 나와서 꽤 좋아졌다고 생각합니다.",
+                  "start": 58,
+                  "end": 107
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "해서 예쁜 DLC도 많아졌고 팩도 좀 더 재밌는 것들이 나와서 꽤 좋아졌다고 생각합니다.",
+                  "start": 58,
+                  "end": 107
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231703074",
+          "text": "제 인생 게임이긴 합니다. 어릴적 인형놀이 좋아하셨던 분들이라면 재밌게 하실 듯합니다. 대충 2000시간 정도 해보니 느꼈던 바로는... 그냥 언제는 엄청나게 재밌다가 언제는 또 겁나게 하기 싫고 그래요. 그냥 꿀잼 노잼 꿀잼 노잼을 반복하다 보니 2000시간 다 되어가네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115791,
+          "created_at": "2026-07-31T08:10:34+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230487147",
+          "text": "시간 살살녹아.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 163679,
+          "created_at": "2026-07-15T06:34:58+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224272363",
+          "text": "애증의 게임... 좋은데 싫고, 싫은데 좋다\r\n뉴비 유입 고민 시, 별로 추천하지는 않음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 158912,
+          "created_at": "2026-04-28T20:01:02+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205456567",
+          "text": "dlc 쪼개 파는 거 너무 빡쳐서 2023 이후로는 신규팩 안사고 즐기는 중인데 충분히 재밌음\n건축 좋아해서 딱히 팩 필요없지만  모더들 없었으면 2000시간 못찍었을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 125613,
+          "created_at": "2025-09-29T16:19:06+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "dlc 쪼개 파는 거 너무 빡쳐서 2023 이후로는 신규팩 안사고 즐기는 중인데 충분히 재밌음",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198890002",
+          "text": "\"pc는 돈이된다\"\r\n\r\n마블도 못해낸 pc 범벅의 컨텐츠를 성공시킨 유일한 겜 \r\n근데 이제 문제는 그 성공을 개발사가 아닌 유저들의 재능기부, 열정페이 수준의 노력이 들어간 cc템과 각종 모드들로 인한 성공임; dlc 하나로 돈 빨아먹는 회사, 재능이 넘치는 유저들, 가끔씩 얻어걸리는 괜찮은 업데이트 정도로 돌아가는 게임.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118786,
+          "created_at": "2025-07-04T12:42:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "재능이 넘치는 유저들, 가끔씩 얻어걸리는 괜찮은 업데이트 정도로 돌아가는 게임.",
+                  "start": 139,
+                  "end": 183
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "열정페이 수준의 노력이 들어간 cc템과 각종 모드들로 인한 성공임; dlc 하나로 돈 빨아먹는 회사,",
+                  "start": 82,
+                  "end": 138
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187440126",
+          "text": "내 인생 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104950,
+          "created_at": "2025-02-08T15:06:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185696137",
+          "text": "왜 아직도 심즈4를 대체할 수 있는 게임이 없는걸까....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101740,
+          "created_at": "2025-01-16T16:45:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183994486",
+          "text": "오리진시절부터 해왔습니다. 모드깔고 하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95673,
+          "created_at": "2024-12-28T23:50:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "175225757",
+          "text": "내 집들 어디감???????",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98761,
+          "created_at": "2024-09-18T16:56:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "내 집들 어디감???????",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169590775",
+          "text": "플레이타임 버그난거임 아무튼 그런거임...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126926,
+          "created_at": "2024-07-11T21:55:30+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "149082165",
+          "text": "모드 발사대",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96851,
+          "created_at": "2023-10-29T06:59:33+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "143702801",
+          "text": "개병신 망겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 235373,
+          "created_at": "2023-08-09T17:01:00+09:00",
+          "helpful_votes": 34,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "141914735",
+          "text": "제 인생에서 2000시간동안 알차게 남의 인생 성공 시켜줬습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128422,
+          "created_at": "2023-07-13T01:07:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "133948735",
+          "text": "재밌게 잘 하고 있습니다.  새로 나오는 세대팩은 기대하고 있어요.    단점은.. 오류가... 잦다는 점? 지금도 스팀과 ea 가 같이 오류나서 계속 반복 설치중.....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111003,
+          "created_at": "2023-03-03T10:35:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오류가...",
+                  "start": 47,
+                  "end": 53
+                },
+                {
+                  "text": "잦다는 점?",
+                  "start": 54,
+                  "end": 60
+                },
+                {
+                  "text": "지금도 스팀과 ea 가 같이 오류나서 계속 반복 설치중.....",
+                  "start": 61,
+                  "end": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "131855861",
+          "text": "dlc에 몇십만원 쳐바르면 좀 게임같아짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96782,
+          "created_at": "2023-01-30T16:30:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "dlc에 몇십만원 쳐바르면 좀 게임같아짐",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "105963784",
+          "text": "나는 아직도 이게임을 이해하지 못했다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 149252,
+          "created_at": "2021-12-17T17:52:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "100875558",
+          "text": "예이! 개인적으로 이건 cc랑 모드 없으면 못함ㅋㅋ\n그외 게임팩들도 재밌긴함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 134326,
+          "created_at": "2021-10-11T11:54:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그외 게임팩들도 재밌긴함",
+                  "start": 29,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "99989670",
+          "text": "2444시간 전혀 아깝지않음 우울할 때 하니까 애들 크는 모습보면 행복해지고 막 그럼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 146651,
+          "created_at": "2021-09-26T21:34:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "2444시간 전혀 아깝지않음 우울할 때 하니까 애들 크는 모습보면 행복해지고 막 그럼",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "79077082",
+          "text": "솔직히 기본겜으로는 할 거 없긴한데........ 모드나 CC템으로 대신하면 시간 순삭",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 138258,
+          "created_at": "2020-11-11T09:40:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "솔직히 기본겜으로는 할 거 없긴한데........",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "모드나 CC템으로 대신하면 시간 순삭",
+                  "start": 28,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "78388525",
+          "text": "이거 야겜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 124625,
+          "created_at": "2020-10-30T19:18:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 2,
+      "years_used": 6,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": [
+        {
+          "review_id": "100472748",
+          "text": "사즈 재미없음. 옛날에 나온 심즈2가 갓겜임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 149,
+          "created_at": "2021-10-04T09:42:45+09:00",
+          "helpful_votes": 10,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "83453853",
+          "text": "사람마다 다르겠지만 1시간했더니 질림",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 124,
+          "created_at": "2020-12-29T15:03:59+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "rules",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243545153",
+          "text": "와우 게재미잇는데 이건 팩을 안사면 좀 지루 할 수 잇음 지금은 그냥 cc템만 다운로드 받아서쓰고잇는데 이것도 나름 재미잇느데 유튜버들이 하는 하이스쿨 라이프 이런거하면 진짜 재미잇을듯 ㅜ 그냥 아무것도 안 사도 좀 재미잇을 만한거 하나 만들어주면 좋을듯 ㅜㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3614,
+          "created_at": "2026-12-11T19:23:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "와우 게재미잇는데 이건 팩을 안사면 좀 지루 할 수 잇음 지금은 그냥 cc템만 다운로드 받아서쓰고잇는데",
+                  "start": 0,
+                  "end": 57
+                },
+                {
+                  "text": "ㅜ 그냥 아무것도 안 사도 좀 재미잇을 만한거 하나 만들어주면 좋을듯 ㅜㅜ",
+                  "start": 104,
+                  "end": 145
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243185747",
+          "text": "캐릭터 만드는거 좋아하면 무조건 추천 내 로망 이룰 수 있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20344,
+          "created_at": "2026-12-06T18:46:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터 만드는거 좋아하면 무조건 추천 내 로망 이룰 수 있음",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242117722",
+          "text": "1~2 개월 마다 기능 지원, 변경이나 버그 픽스 등의 사후 지원이 지속적으로 이루어지면서 살짝 엇나가는 것 말고는 만족스럽게 생각합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4433,
+          "created_at": "2026-11-27T14:35:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1~2 개월 마다 기능 지원, 변경이나 버그 픽스 등의 사후 지원이 지속적으로 이루어지면서 살짝 엇나가는 것 말고는 만족스럽게 생각합니다.",
+                  "start": 0,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241992915",
+          "text": "이것저것 행동대기열 늘리고 하면 개성도 없고 재미엇었는데. 아는 사람들 넣어놓고, 어떻게 되는지 구경하는게 재밌어요~~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 251,
+          "created_at": "2026-11-27T00:09:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아는 사람들 넣어놓고, 어떻게 되는지 구경하는게 재밌어요~~",
+                  "start": 33,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241373833",
+          "text": "환각보는게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16063,
+          "created_at": "2026-11-25T00:23:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241040927",
+          "text": "인생 시뮬레이션 좋아하면 꼭 해봐야 할 게임이에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1567,
+          "created_at": "2026-11-24T08:32:54+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241035310",
+          "text": "넘 재미있게 하고 있습니다~~!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7658,
+          "created_at": "2026-11-24T08:17:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240844306",
+          "text": "건축재미",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12772,
+          "created_at": "2026-11-23T18:46:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "건축재미",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240759002",
+          "text": "작년 초까지만 해도 건축 아이템등 모드 사용으로 예쁘게 했어야 했는데 요새는 모드 제작자들이랑 협업을? 해서 예쁜 DLC도 많아졌고 팩도 좀 더 재밌는 것들이 나와서 꽤 좋아졌다고 생각합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 152656,
+          "created_at": "2026-11-22T13:58:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "해서 예쁜 DLC도 많아졌고 팩도 좀 더 재밌는 것들이 나와서 꽤 좋아졌다고 생각합니다.",
+                  "start": 58,
+                  "end": 107
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "해서 예쁜 DLC도 많아졌고 팩도 좀 더 재밌는 것들이 나와서 꽤 좋아졌다고 생각합니다.",
+                  "start": 58,
+                  "end": 107
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240620101",
+          "text": "게이브가 노망이 들었는지 EA가 노망이 들었는지 영원히 남남으로 살것같은 애들이 다시 합친거 보고 DLC 연동 된다길래 설치해봤는데, EA가 재봄오빠 DLC 파튀 하면서 겁나게 낸 DLC들 중 오리진에서 산 DLC들 모두 연동되는거 보고 편-안...\n\n이제 오리진 안열어도 되는구나! 싶지만 강제로 열림 올ㅋ 그리고 다른 오리진 게임들은 연동 불가..\n\n문제는 연동하기 전에 오리진에서 이미 심즈 4를 받아놨으면 기존 파일들은 무더기로 수십기가 똥찌거기로 남는문제랑 DLC 있는데? 로 인식해서 스팀에서 DLC가 안받아지고 둘 다 삭제하고 한쪽에서만 모조리 재설치 하는건 쪼끔 또로라 같은 시스템인듯, 그리고 한번 연동하는 순간 오리진 플탐등 여러 기록이 삭제 되고 연동된 스팀쪽으로 들어감.\n\n그래도 라이브러리에 있는 모든 저장한건 남아있는게 어딘가 싶겠지만..\n\n그리고 빨리 신작은 3처럼 킹픈월드로 게임내놔라 이것들아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-11-20T17:08:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "싶지만 강제로 열림 올ㅋ",
+                  "start": 159,
+                  "end": 172
+                },
+                {
+                  "text": "문제는 연동하기 전에 오리진에서 이미 심즈 4를 받아놨으면 기존 파일들은 무더기로 수십기가 똥찌거기로 남는문제랑 DLC 있는데?",
+                  "start": 198,
+                  "end": 269
+                },
+                {
+                  "text": "로 인식해서 스팀에서 DLC가 안받아지고 둘 다 삭제하고 한쪽에서만 모조리 재설치 하는건 쪼끔 또로라 같은 시스템인듯,",
+                  "start": 270,
+                  "end": 336
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "EA가 재봄오빠 DLC 파튀 하면서 겁나게 낸 DLC들 중 오리진에서 산 DLC들 모두 연동되는거 보고 편-안...",
+                  "start": 75,
+                  "end": 139
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240565951",
+          "text": "로그인 이메일 안보내주는 나쁜게임 해보지도 못함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2026-11-19T21:00:48+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "로그인 이메일 안보내주는 나쁜게임 해보지도 못함.",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239770136",
+          "text": "그럭저럭 할만하네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40265,
+          "created_at": "2026-11-09T16:07:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239764045",
+          "text": "말모 최고임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11276,
+          "created_at": "2026-11-09T13:31:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239688920",
+          "text": "모드가 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4083,
+          "created_at": "2026-11-08T18:36:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모드가 갓겜",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239554970",
+          "text": "내 인생을 망치러 온 나의 구원자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50502,
+          "created_at": "2026-11-07T08:35:47+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239251702",
+          "text": "하나만 기억 하세요 리. 사 . 모. 드... 솔직히 그거 빼면 본편은 워낙 찢어 팔기 하기 때문에 별루고 심3 같은 오픈 월드도 아니라서 키우는 맛도 3만큼 못합니다. 3 엔진 업데이트좀 해주면 안돼냐.. 24만원이나 지르고 풀  DLC 샀는데 3가 명작이다.. 4는 그냥 리사모드 하나만 좋은거 같아.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25290,
+          "created_at": "2026-11-03T16:21:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "4는 그냥 리사모드 하나만 좋은거 같아.",
+                  "start": 148,
+                  "end": 170
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "솔직히 그거 빼면 본편은 워낙 찢어 팔기 하기 때문에 별루고 심3 같은 오픈 월드도 아니라서 키우는 맛도 3만큼 못합니다.",
+                  "start": 26,
+                  "end": 94
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "솔직히 그거 빼면 본편은 워낙 찢어 팔기 하기 때문에 별루고 심3 같은 오픈 월드도 아니라서 키우는 맛도 3만큼 못합니다.",
+                  "start": 26,
+                  "end": 94
+                },
+                {
+                  "text": "24만원이나 지르고 풀  DLC 샀는데 3가 명작이다..",
+                  "start": 116,
+                  "end": 147
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239112181",
+          "text": "버그가 좀 심한거 같아요 ㅠ \n제 아이디가 문제인지 모르겠지만 모드 다운 받아놓은거 적용 안된것도 많고 \nEA 나 maxis에서 지원 안 한다고는 하지만 많이들 사용 하시는 커멘더 센터 역시 사용 하는데 \nmc 커멘더 센터는 선택 창이 2가나 뜨고 어떠 한 노력을 해도 변화가 없더라고여 ...\n\nIt seems to have quite a few bugs T_T \nI don't know if it's my account's issue, but many mods I downloaded haven't been applied \nAlthough EA and Maxis don't support it, I also use the Commander Center, which many people use \nThe MC Commander Center shows two selection windows, and no matter what I do, nothing changes...\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37208,
+          "created_at": "2026-11-02T00:05:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그가 좀 심한거 같아요",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "ㅠ \n제 아이디가 문제인지 모르겠지만 모드 다운 받아놓은거 적용 안된것도 많고",
+                  "start": 14,
+                  "end": 57
+                },
+                {
+                  "text": "mc 커멘더 센터는 선택 창이 2가나 뜨고 어떠 한 노력을 해도 변화가 없더라고여 ...",
+                  "start": 115,
+                  "end": 164
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "239082045",
+          "text": "미술에 조소도 넣어달라ㅏㅏㅏㅏㅏㅏㅏㅏ!!!!!!!!!!!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3404,
+          "created_at": "2026-11-01T17:20:43+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239031401",
+          "text": "나한텐 여기가 현생이야..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65219,
+          "created_at": "2026-11-01T02:39:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238988909",
+          "text": "무한교배프로젝트!!! 재밋다!!!!!!!!히히히히ㅣ히히힣",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2404,
+          "created_at": "2026-10-31T17:23:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무한교배프로젝트!!!",
+                  "start": 0,
+                  "end": 11
+                },
+                {
+                  "text": "재밋다!!!!!!!!히히히히ㅣ히히힣",
+                  "start": 12,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238988291",
+          "text": "심~즈(티~원 톤으로)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1571,
+          "created_at": "2026-10-31T17:12:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238753675",
+          "text": "내 생활을 심에게 적용하니, 내 심이 우울증에 걸렸습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 699,
+          "created_at": "2026-10-29T00:33:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238684444",
+          "text": "분명히 캐쥬얼한 그래픽의 힐링겜인데\n어느순간 싸패플레이하고있음\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2305,
+          "created_at": "2026-10-28T00:33:38+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238535154",
+          "text": "제가 산 스팀 겜 중에 유일하게 꾸준히 오래 했네요 \r\n재밌습니다 \r\n심즈3부터 다 구매해서 했었는데 무료로 바뀐게 조금 화나지만 그래두 ,, 재밌으니까 ㅎ ㅎ \r\n심즈 넘 좋아해서 한국판 심즈 샀었는데 실망하고 다시 심즈로 돌아왔어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-10-25T21:10:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "심즈3부터 다 구매해서 했었는데 무료로 바뀐게 조금 화나지만 그래두 ,, 재밌으니까 ㅎ ㅎ",
+                  "start": 39,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237980258",
+          "text": "버그 투성이에 역겨운 정치적 올바름 게임이지만 대체제가 잘 없다는 것도 사실임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2881,
+          "created_at": "2026-10-18T10:19:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그 투성이에 역겨운 정치적 올바름 게임이지만 대체제가 잘 없다는 것도 사실임",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "버그 투성이에 역겨운 정치적 올바름 게임이지만 대체제가 잘 없다는 것도 사실임",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237895089",
+          "text": "드디어 여기선 제 직장을 얻을 수 있었습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-10-17T10:32:40+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237824146",
+          "text": "심즈는 게임이 아니라 인생이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2026-10-16T12:32:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237703142",
+          "text": "존나 어렵네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 237,
+          "created_at": "2026-10-14T23:35:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "존나 어렵네",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237205440",
+          "text": "이게임 돈주고 사니까 다음날 무료로 풀렸더라 그거보고 개웃겼다 시부레 ㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2471,
+          "created_at": "2026-10-08T22:46:03+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237041544",
+          "text": "떠나지 않앗으면 하는 제 친구들과 가족들을 모두 심즈 세상 안에 박제 해뒀어요\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 207,
+          "created_at": "2026-10-06T20:18:03+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

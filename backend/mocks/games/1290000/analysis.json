@@ -1,0 +1,692 @@
+{
+  "app_id": 1290000,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1447,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 699,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 699,
+      "max_minutes_exclusive": 2452,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2452,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 682,
+      "overall": {
+        "positive_count": 30,
+        "neutral_count": 3,
+        "negative_count": 38,
+        "evaluated_count": 71,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 3,
+          "negative_count": 21,
+          "evaluated_count": 36,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 18,
+          "info_count": 2
+        }
+      ],
+      "summary": "물줄기로 때를 씻어낼 때의 쾌감과 성취감을 좋아하지만, 3D 멀미와 장시간 조작으로 인한 손목 피로를 아쉬워하는 의견도 많아요.",
+      "tags": {
+        "positive": [
+          "#세척쾌감",
+          "#힐링플레이"
+        ],
+        "negative": [
+          "#3D멀미",
+          "#손목통증"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2346,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 2,
+        "negative_count": 5,
+        "evaluated_count": 39,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 19,
+          "info_count": 2
+        }
+      ],
+      "summary": "시간 제한 없이 단순하게 청소하며 성취감을 느끼는 점을 높게 평가하지만, 깐깐한 완료 기준과 단조로운 방식이 아쉽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#단순힐링",
+          "#청소성취감"
+        ],
+        "negative": [
+          "#깐깐한완료기준",
+          "#단조로운방식"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2346,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "누구나 쉽게 즐길 수 있다는 긍정적 의견과 진행할수록 억지가 심해진다는 부정적 의견이 함께 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2326,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 5,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "세제의 효용성이 떨어지고 상위 장비를 얻으면 물청소만 반복하게 된다는 밸런스 불만 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2906,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 3,
+        "negative_count": 13,
+        "evaluated_count": 32,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 3,
+          "negative_count": 6,
+          "evaluated_count": 20,
+          "info_count": 3
+        }
+      ],
+      "summary": "넉넉한 플레이 타임과 다양한 DLC 추가를 반기는 편이지만, 스테이지 분량이 길어 지루하거나 기본 콘텐츠가 부족하다는 의견도 함께 있어요.",
+      "tags": {
+        "positive": [
+          "#풍부한DLC",
+          "#넉넉한플레이타임"
+        ],
+        "negative": [
+          "#긴스테이지분량",
+          "#기본콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2243,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 10,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 6
+        }
+      ],
+      "summary": "장비 업그레이드 후 시원해지는 세척 쾌감을 좋아하지만, 초반의 답답한 성능과 후반 재화 사용처 부족 등을 아쉬워하는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#장비업그레이드"
+        ],
+        "negative": [
+          "#초반답답함",
+          "#후반재화잉여"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2356,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "콜라보 맵과 배경 볼거리가 멋지다는 의견과 맵이 지나치게 넓어 지루하다는 의견이 함께 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2577,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 12,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "의뢰인들과 소통하며 세계관의 비밀을 풀어가는 의외의 줄거리와 엔딩에 만족하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#의뢰인스토리",
+          "#감동엔딩"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 832,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "물줄기와 세척 후 드러나는 질감 표현이 깔끔하다는 긍정적 의견이 있으며, 의상 디자인을 아쉬워하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1125,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 2,
+        "negative_count": 0,
+        "evaluated_count": 18,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "시원한 물소리와 청소 완료 효과음이 주는 평화롭고 힐링되는 분위기가 좋다는 의견이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#시원한물소리",
+          "#완료효과음"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 529,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 38,
+        "evaluated_count": 40,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 24,
+          "evaluated_count": 24,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "멀티플레이 동기화 지연과 완료 판정 오류 등 각종 버그로 진행이 막힌다는 불만이 압도적으로 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#멀티동기화오류",
+          "#완료판정버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1184,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 1,
+        "negative_count": 27,
+        "evaluated_count": 35,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 1
+        }
+      ],
+      "summary": "구역별 청결도 표시와 타임랩스 기능은 호평받지만, 마지막 1%의 미완료 부위를 찾기가 너무 힘들다는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#타임랩스",
+          "#청결도표시"
+        ],
+        "negative": [
+          "#마지막1퍼센트찾기",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 859,
+      "overall": {
+        "positive_count": 30,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 44,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 21,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 13,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "친구와 대화하며 함께 청소하는 협동 플레이를 즐기는 리뷰가 많지만, 게스트의 장비·보수 제한과 공개 매칭 부재를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#친구협동수다"
+        ],
+        "negative": [
+          "#게스트보수장비제한",
+          "#친구전용멀티"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 599,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "오래된 멀티 버그를 고치지 않은 채 후속작을 출시한 운영이 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1800,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 5,
+        "negative_count": 22,
+        "evaluated_count": 35,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 14,
+          "info_count": 3
+        }
+      ],
+      "summary": "할인 시 가격 대비 만족도가 높다는 의견도 있지만, 본편 정가와 DLC 가격이 비싸고 도전과제에 유료 DLC가 포함된 점을 아쉬워하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#할인구매추천"
+        ],
+        "negative": [
+          "#비싼DLC가격",
+          "#도전과제DLC포함"
+        ]
+      }
+    }
+  ]
+}

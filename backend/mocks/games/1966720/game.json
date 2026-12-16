@@ -1,0 +1,130 @@
+{
+  "app_id": 1966720,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "Lethal Company",
+  "name_en": "Lethal Company",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg?t=1775380053",
+  "genres": [
+    "액션",
+    "어드벤처",
+    "인디",
+    "앞서 해보기"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 11000,
+    "currency": "KRW"
+  },
+  "korean_supported": false,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 / Intel Core i5-7400 CPU @ 3.00GHz ; Shader Model 5 / NVIDIA GForce GTX 1050 / 4 GB 사용 가능 공간",
+    "recommended": null
+  },
+  "headline": "버려진 산업 위성에서 괴물을 피해 고철을 모아 회사 할당량을 채우는 협동 공포 게임",
+  "description": "회사의 계약직 직원이 되어 버려진 산업화 위성들을 탐험하며 수익 할당량을 달성하기 위해 폐품을 수집해요. 번 돈으로 더 위험하고 보상이 큰 새로운 위성으로 이동하거나 우주선 장식과 장비를 구매할 수 있어요. 레이더와 터미널로 함선에서 팀원을 지원하거나 직접 함께 들어가 밤이 되어 위험해지기 전에 전리품을 회수해야 해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1941,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-24T15:39:10+09:00",
+    "newest_review_at": "2026-12-14T15:40:24+09:00",
+    "collected_at": "2026-12-14T21:32:05+09:00"
+  },
+  "reference_update": {
+    "date": "2026-04-05T17:27:11+09:00",
+    "title": "Version 80 - The Blooming Update",
+    "before_count": 269,
+    "after_count": 331,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 10441,
+      "negative_count": 482,
+      "total_count": 10923,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 496636,
+      "negative_count": 15763,
+      "total_count": 512399,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 111,
+      "evaluated_count": 119,
+      "playtime_median_minutes": 1731,
+      "summary": "친구들과 함께 음성으로 소통하며 협동할 때 공포와 웃음이 어우러져 최고의 재미를 준다는 압도적인 호평 속에, 공방의 고인물 격차나 외국인 배척을 아쉬워하는 의견이 소수 있어요.",
+      "representative_review": {
+        "review_id": "222999165",
+        "text": "모르는 사람들이랑 함께 하는 협동 게임이라 좋은 사람들을 만나면 아주아주 재미있는 공포게임으로 즐길 수 있습니다.ㅎㅎ 그리고 지금까지 대부분 다 착하고 좋은 분들을 만났습니다~~!! 게임 자체는 난이도가 많이 높습니다.. 물론 제가 실력이 떨어지기 때문에 어렵게 느끼는 점도 있습니다..하하.. \r\n생각보다 고이신 분들, 즉 잘하시는 분들이 굉장히 많아서 놀랐습니다. \r\n무적 몹들을 좀 없애고 난이도가 조금 더 쉬워졌으면 하는 바램이 있긴 합니다 ..ㅎㅎ",
+        "evidence": [
+          {
+            "text": "모르는 사람들이랑 함께 하는 협동 게임이라 좋은 사람들을 만나면 아주아주 재미있는 공포게임으로 즐길 수 있습니다.ㅎㅎ",
+            "start": 0,
+            "end": 65
+          },
+          {
+            "text": "그리고 지금까지 대부분 다 착하고 좋은 분들을 만났습니다~~!!",
+            "start": 66,
+            "end": 101
+          }
+        ],
+        "playtime_at_review_minutes": 4130,
+        "helpful_votes": 6
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 38,
+      "evaluated_count": 44,
+      "playtime_median_minutes": 1497,
+      "summary": "으스스한 분위기, 뛰어난 공간감, 코일헤드나 유령 소녀 등이 주는 극한의 공포와 스릴을 극찬하는 반응이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "240840147",
+        "text": "‘리썰류 게임’이라는 말이 생겨날 만큼, 이 장르는 《리썰 컴퍼니》를 빼놓고 이야기하기 어렵다. 낯선 장소를 탐색하고, 동료들과 함께 목표를 달성하려는 과정에서 공포와 웃음이 자연스럽게 뒤섞인다. 정해진 연출을 따라가는 것보다, 매번 달라지는 상황과 플레이어들의 선택이 만들어내는 순간들이 이 게임의 진짜 재미다.\n\n무엇보다 친구들과 주고받는 대화가 게임의 긴장감을 키운다. 누군가는 더 깊이 들어가자고 하고, 누군가는 돌아가자고 망설이는 사이 사소한 판단 하나가 아슬아슬한 탈출이나 우스꽝스러운 참사로 이어진다. 무섭다가도 어느 순간 웃음이 터지고, 그 이야기를 다음 판까지 꺼내게 된다.\n\n‘리썰류’라는 표현이 생겼다는 사실만으로도 이 게임이 뒤이어 나온 작품들에 얼마나 큰 영향을 주었는지 알 수 있다. 비슷한 게임들이 여럿 등장한 지금도, 원조가 가진 독특한 재미와 존재감은 여전하다. 협동 공포 게임을 좋아한다면 한 번쯤은 꼭 해볼 만한, 이 장르의 원조이자 대표작이다.",
+        "evidence": [
+          {
+            "text": "낯선 장소를 탐색하고, 동료들과 함께 목표를 달성하려는 과정에서 공포와 웃음이 자연스럽게 뒤섞인다.",
+            "start": 54,
+            "end": 109
+          }
+        ],
+        "playtime_at_review_minutes": 2924,
+        "helpful_votes": 2
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "ops",
+      "negative_count": 28,
+      "evaluated_count": 32,
+      "playtime_median_minutes": 6416,
+      "summary": "꾸준한 업데이트를 언급한 소수의 리뷰를 제외하면, 1인 개발자의 느린 업데이트 주기와 방치 수준에 대한 불만이 대부분을 차지해요.",
+      "representative_review": {
+        "review_id": "228679525",
+        "text": "공포 협동 폐지줍기 장르를 널리 알린 기념비적 게임\n\n그러나 불편하게 의도된 시스템, 3년째 얼리 엑세스, X 에서만 활발한 없데이트 개발자\n재밌는 게임은 맞으나 대체 게임이 넘치는 26년에 이 게임을 살 이유가 있냐고 묻는다면, 글쎄?",
+        "evidence": [
+          {
+            "text": "그러나 불편하게 의도된 시스템, 3년째 얼리 엑세스, X 에서만 활발한 없데이트 개발자",
+            "start": 30,
+            "end": 78
+          }
+        ],
+        "playtime_at_review_minutes": 10704,
+        "helpful_votes": 8
+      }
+    }
+  ]
+}

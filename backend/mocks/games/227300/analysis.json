@@ -1,0 +1,687 @@
+{
+  "app_id": 227300,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2263,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1043,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1043,
+      "max_minutes_exclusive": 4600,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 4600,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2945,
+      "overall": {
+        "positive_count": 74,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 99,
+        "info_count": 15
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 16,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 25,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 25,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 33,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 33,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 41,
+          "info_count": 8
+        }
+      ],
+      "summary": "실제 트럭을 모는 듯한 현실감 있는 주행과 레이싱 휠 조작을 높게 평가하지만, AI 차량의 무리한 끼어들기와 키보드 조작의 한계를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#현실적인주행",
+          "#레이싱휠손맛"
+        ],
+        "negative": [
+          "#AI운전수준",
+          "#키보드조작한계"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1957,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 19,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "자유롭게 주행하거나 회사를 경영하고 설정을 바꿀 수 있는 점을 좋아하지만, 과속이나 전조등 같은 교통 단속 기준이 지나치게 엄격하다는 불만도 있어요.",
+      "tags": {
+        "positive": [
+          "#자유로운주행",
+          "#운수회사경영"
+        ],
+        "negative": [
+          "#엄격한교통단속",
+          "#졸음운전게이지"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 274,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 5
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 4258,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 22,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 2
+        }
+      ],
+      "summary": "스팀 창작마당의 버스·승용차 모드와 다양한 DLC, 트럭 커스터마이징 덕분에 즐길 거리가 풍부하다는 평이 많아요.",
+      "tags": {
+        "positive": [
+          "#창작마당모드",
+          "#버스DLC"
+        ],
+        "negative": [
+          "#단조로운운송과정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1642,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 21,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 3
+        }
+      ],
+      "summary": "운송으로 돈을 모아 내 트럭을 사고 직원을 고용해 회사를 키우는 과정이 재미있다는 의견과, 사고 수리비가 과도하게 많이 나오고 돈 벌기가 힘들다는 불만이 함께 나타나요.",
+      "tags": {
+        "positive": [
+          "#회사성장재미",
+          "#내차마련"
+        ],
+        "negative": [
+          "#과도한수리비",
+          "#느린수익구조"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2824,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 2,
+        "negative_count": 8,
+        "evaluated_count": 23,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "유럽 여러 나라의 도로를 달리며 여행하듯 풍경을 구경하는 재미가 크지만, 기본 맵이 좁고 쪼개져 있어 DLC 구매가 필요하다는 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#유럽도로여행",
+          "#풍경구경"
+        ],
+        "negative": [
+          "#DLC의존도",
+          "#좁은기본맵"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 452,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3708,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 30,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "드라이브하며 감상하기 좋은 유럽의 풍경과 디테일한 트럭 묘사를 호평하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#아름다운풍경",
+          "#디테일한묘사"
+        ],
+        "negative": [
+          "#구형에셋"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1404,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 24,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "라디오나 좋아하는 노래를 틀어 놓고 트럭 엔진음을 들으며 잔잔하게 드라이브하는 힐링 분위기를 좋아하는 리뷰가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#라디오감성",
+          "#힐링드라이브"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2649,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 2,
+        "negative_count": 27,
+        "evaluated_count": 50,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 18,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 18,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양 컴퓨터에서도 잘 돌아가는 최적화를 칭찬하는 의견도 많지만, 메뉴 이동이나 모드 적용 시 잦은 튕김 현상과 렉을 겪는다는 불만이 더 두드러져요.",
+      "tags": {
+        "positive": [
+          "#저사양최적화"
+        ],
+        "negative": [
+          "#잦은튕김현상",
+          "#모드충돌"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 661,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 6,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "초반 조작키 설명이 부족하고 설정이 복잡하며, 내비게이션과 사진 촬영 기능이 불편하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 6946,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 5,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구들이나 다른 유저들과 함께 도로를 달리며 소통하는 멀티플레이가 재미있다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 2576,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "오랜 기간 꾸준히 업데이트를 이어 가는 점을 긍정적으로 보는 시선과, 업데이트할 때마다 구버전 지원이 줄고 튕김 오류가 생긴다는 불만이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 4876,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 21,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 5
+        }
+      ],
+      "summary": "할인 기간에 구매하면 가성비가 매우 뛰어나다는 평이 많지만, 정가나 수많은 맵 DLC를 모두 구매할 때의 가격 부담을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#DLC가격부담"
+        ]
+      }
+    }
+  ]
+}

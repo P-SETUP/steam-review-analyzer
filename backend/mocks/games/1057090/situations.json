@@ -1,0 +1,2279 @@
+{
+  "app_id": 1057090,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "art",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "236720160",
+          "text": "제가 이런 게임을 고작 3,000원에 누려도 될까요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118,
+          "created_at": "2026-10-03T03:49:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "제가 이런 게임을 고작 3,000원에 누려도 될까요?",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236402776",
+          "text": "내 개똥 노트북으로도 굴러가요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2026-09-28T23:32:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내 개똥 노트북으로도 굴러가요!",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236180729",
+          "text": "명작이라길래 시작했는데 아직 왜 명작인지는 잘 모르겠다\n스토리도 지금 내가 뭘 위해 뛰어다니는 건지 완전히 이해는 못했다\n근데 맵 돌아다니면서 벽 타고 점프하고 날아다니는 손맛은 확실히 좋고\n배경이랑 음악도 그냥 지나가기 아까울 정도로 예쁘다\n아직 명작이라는 말에는 물음표인데\n왜 사람들이 좋아하는지는 슬슬 알 것 같다\n일단 조금 더 해보겠습니다\n나중에 울고 있으면 그때 명작 인정하겠습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2026-09-26T05:15:14+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "근데 맵 돌아다니면서 벽 타고 점프하고 날아다니는 손맛은 확실히 좋고",
+                  "start": 68,
+                  "end": 106
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리도 지금 내가 뭘 위해 뛰어다니는 건지 완전히 이해는 못했다",
+                  "start": 31,
+                  "end": 67
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "배경이랑 음악도 그냥 지나가기 아까울 정도로 예쁘다",
+                  "start": 107,
+                  "end": 135
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "배경이랑 음악도 그냥 지나가기 아까울 정도로 예쁘다",
+                  "start": 107,
+                  "end": 135
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219936609",
+          "text": "별로 재미없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-03-06T10:17:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197415395",
+          "text": "내것만 그런가? 스템덱으로 실행하면 발열 개심함 30분하고 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-06-17T08:08:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스템덱으로 실행하면 발열 개심함",
+                  "start": 9,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187524095",
+          "text": "무슨 게임인가요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2025-02-09T13:40:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "179777264",
+          "text": "재미 joat 설명 joat 걍 유사 플래시겜 수준 아빠와나 하는게 더 나음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2024-11-25T17:18:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미 joat 설명 joat 걍 유사 플래시겜 수준 아빠와나 하는게 더 나음",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178954767",
+          "text": "특유의 분위기가 압권",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2024-11-14T03:06:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "특유의 분위기가 압권",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165811334",
+          "text": "기억은 안나는데 재밌었던것 같네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2024-05-22T04:20:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "163302657",
+          "text": "와우~~!\r\n\r\n정말 이 게임은 무조건 추천 입니다!\r\n\r\n정말 이렇게 아름다움 게임이 있었다니... !\r\n놀라워요!\r\n정말 아름다운 게임 입니다!\r\n정말 싫어하는 게임타입이여서 주저 했는데....! 하하하!\r\n\r\n게임 해 보길 정말 잘 했다고 생각 합니다!\r\n쉬움모드로 시작했지만,,...\r\n저 한테는 어렵네요!\r\n하지만 차근차근 꾸준히 해서 엔딩과 추가 스토리 들도 해 보려고 합니다!\r\n\r\n강력 추천 합니다! ^^\r\n드불어 이 게임을 보니 \"No Rest for the Wicked\" 구매해서 해 볼려고 합니다!\r\n------------------------------------------------------------------------------------\r\nWow~~!\r\n\r\nI really recommend this game!\r\n\r\nThere really was such a beautiful game...!\r\nAmazing!\r\nIt's such a beautiful game!\r\nI was hesitant because it was a type of game I really disliked...! ha ha ha!\r\n\r\nI think you did a great job playing the game!\r\nI started on easy mode, but...\r\nIt's difficult for me!\r\nBut I'm going to work on it steadily, step by step, and work on the ending and additional stories!\r\n\r\nHighly recommended! ^^\r\nNow that I've seen this game, I'm thinking of buying \"No Rest for the Wicked\" and giving it a try!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2024-04-21T19:26:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "쉬움모드로 시작했지만,,...",
+                  "start": 146,
+                  "end": 162
+                },
+                {
+                  "text": "저 한테는 어렵네요!",
+                  "start": 164,
+                  "end": 175
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "정말 이렇게 아름다움 게임이 있었다니... !",
+                  "start": 33,
+                  "end": 58
+                },
+                {
+                  "text": "정말 아름다운 게임 입니다!",
+                  "start": 67,
+                  "end": 82
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163276892",
+          "text": "아름다움과 귀여운 힐링게임으로 위장한 매콤한 액션게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 114,
+          "created_at": "2024-04-21T09:53:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아름다움과 귀여운 힐링게임으로 위장한 매콤한 액션게임",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아름다움과 귀여운 힐링게임으로 위장한 매콤한 액션게임",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163219530",
+          "text": "dlrj이거 왜 실행안됨 검정화면서 안넘어감",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2024-04-20T16:50:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "dlrj이거 왜 실행안됨",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "검정화면서 안넘어감",
+                  "start": 14,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160990672",
+          "text": "솔직히 할인을 해서 좋았다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2024-03-20T22:17:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "솔직히 할인을 해서 좋았다",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157729755",
+          "text": "정말 게임성과 그래픽 내용은 좋았지만 퍼즐이 너무 어렵다는 점과 맵이 너무 복잡하다는것 그리고 맵에 함정이 너무 많아 죽는 일이 대다수입니다;; 퍼즐을 좋아하시거나 타격감을 좋아하시는 분들은 추천하지만 노말도 거의 10시간정도 걸리는 게임이라는걸;;ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2024-02-07T03:25:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "퍼즐을 좋아하시거나 타격감을 좋아하시는 분들은 추천하지만 노말도 거의 10시간정도 걸리는 게임이라는걸;;ㅎㅎ",
+                  "start": 81,
+                  "end": 141
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정말 게임성과 그래픽 내용은 좋았지만 퍼즐이 너무 어렵다는 점과 맵이 너무 복잡하다는것 그리고 맵에 함정이 너무 많아 죽는 일이 대다수입니다;;",
+                  "start": 0,
+                  "end": 80
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "퍼즐을 좋아하시거나 타격감을 좋아하시는 분들은 추천하지만 노말도 거의 10시간정도 걸리는 게임이라는걸;;ㅎㅎ",
+                  "start": 81,
+                  "end": 141
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정말 게임성과 그래픽 내용은 좋았지만 퍼즐이 너무 어렵다는 점과 맵이 너무 복잡하다는것 그리고 맵에 함정이 너무 많아 죽는 일이 대다수입니다;;",
+                  "start": 0,
+                  "end": 80
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "정말 게임성과 그래픽 내용은 좋았지만 퍼즐이 너무 어렵다는 점과 맵이 너무 복잡하다는것 그리고 맵에 함정이 너무 많아 죽는 일이 대다수입니다;;",
+                  "start": 0,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154520107",
+          "text": "감히 제가 이 게임을 평가할수없네요. \n정가로 구매를해도 전혀 아깝지 않습니다\n무조건 추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2023-12-27T16:29:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "정가로 구매를해도 전혀 아깝지 않습니다",
+                  "start": 22,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "154153262",
+          "text": "보통 난이도로 게임 완료.\n하지만 비추천...\n게임 자체와 플레이 메커니즘은 훌륭하지만 지나치게 난이도가 높다.\n개인적으로 다크소울 보다 더 어려움.\n겉모습만 보고 힐링하려했던 사람들은 다른 겜을 찾길 바람. \n이 겜을 플레이하기위해서는 반드시 조이스틱으로 플레이해야 원할한 플레이가 가능.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2023-12-23T04:32:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이 겜을 플레이하기위해서는 반드시 조이스틱으로 플레이해야 원할한 플레이가 가능.",
+                  "start": 118,
+                  "end": 162
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 자체와 플레이 메커니즘은 훌륭하지만 지나치게 난이도가 높다.",
+                  "start": 26,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 자체와 플레이 메커니즘은 훌륭하지만 지나치게 난이도가 높다.",
+                  "start": 26,
+                  "end": 62
+                },
+                {
+                  "text": "개인적으로 다크소울 보다 더 어려움.",
+                  "start": 63,
+                  "end": 83
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "137672307",
+          "text": "난 여기저기 뛰어다니고 싶은데 메트로바니아 액션성이 너무 심해진 것 같음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2023-05-02T20:41:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "난 여기저기 뛰어다니고 싶은데 메트로바니아 액션성이 너무 심해진 것 같음",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "137044459",
+          "text": "존버 성공 히히~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2023-04-21T18:13:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "136616444",
+          "text": "재밌네요. HDR 사용하면서 하니까 색감이 엄청 예뻐요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5,
+          "created_at": "2023-04-13T17:51:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "HDR 사용하면서 하니까 색감이 엄청 예뻐요",
+                  "start": 6,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135293539",
+          "text": "안하면 후회함 1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2023-03-24T18:14:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135228208",
+          "text": "플랫포머 + 메트로배니아\n근데 이제 다크소울을 곁들인",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2023-03-23T21:32:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "플랫포머 + 메트로배니아\n근데 이제 다크소울을 곁들인",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "132775967",
+          "text": "아직 별로 안해봤지만... 너무 내 스타일.. 전작도 매우 호감이었는데 기대 이상이네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2023-02-13T23:30:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "132061548",
+          "text": "첫 번째 작품이랑 게임 매커니즘이 완전 바뀌었는데 그래도 그 특유의 매력이랑 재미만은 여전함 (Xbox 게임 패스로 해서 플탐은 짧음)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2023-02-02T22:20:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "첫 번째 작품이랑 게임 매커니즘이 완전 바뀌었는데 그래도 그 특유의 매력이랑 재미만은 여전함",
+                  "start": 0,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "131303471",
+          "text": "길치라 어렵소..그치만 게임성은 훌룡하오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2023-01-22T08:59:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "길치라 어렵소..그치만 게임성은 훌룡하오",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "129841959",
+          "text": "잠깐 해봤는데 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2023-01-01T18:30:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "127006457",
+          "text": "이 개임은 압도적인 경함이아니라 내가 경험에 압도됀다고 느꺼질 정도로 강렬한 몰입감과 아름다움 그리고 (지랄맞을)  어려움을 선사해준 게임이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2022-11-26T20:49:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이 개임은 압도적인 경함이아니라 내가 경험에 압도됀다고 느꺼질 정도로 강렬한 몰입감과 아름다움 그리고 (지랄맞을)  어려움을 선사해준 게임이다",
+                  "start": 0,
+                  "end": 79
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 개임은 압도적인 경함이아니라 내가 경험에 압도됀다고 느꺼질 정도로 강렬한 몰입감과 아름다움 그리고 (지랄맞을)  어려움을 선사해준 게임이다",
+                  "start": 0,
+                  "end": 79
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120454388",
+          "text": "쪼고만 것이,,,,, 날쌔서 ,, 재밌읍니다... 허허",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2022-08-12T02:49:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쪼고만 것이,,,,, 날쌔서 ,, 재밌읍니다... 허허",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "115044979",
+          "text": "화려한 이펙트, \n짱짱한 스토리,\n너무 재밌습니다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2022-05-07T01:13:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화려한 이펙트, \n짱짱한 스토리,",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화려한 이펙트, \n짱짱한 스토리,",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "113978488",
+          "text": "켜면 끄고 싶고\n끄면 켜고 싶다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2022-04-17T08:59:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "107901197",
+          "text": "최적화 겁나 안되네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2022-01-13T14:05:40+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 겁나 안되네",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": 4020,
+      "top_aspects": [
+        {
+          "aspect_id": "art",
+          "review_count": 13
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 7
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "229655726",
+          "text": "가이드가 없어서 좀 어렵긴 한데 그래도 순간이동 기능 있어서 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8129,
+          "created_at": "2026-07-05T15:51:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "가이드가 없어서 좀 어렵긴 한데 그래도 순간이동 기능 있어서 좋음",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227689008",
+          "text": "이 시리즈만이 줄 수 있는 감동이 있다\r\n언젠가 나올 3편을 기다리며...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6263,
+          "created_at": "2026-06-11T12:31:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "212976088",
+          "text": "내 인생 게임2222222222",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8246,
+          "created_at": "2025-12-10T20:46:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "208473744",
+          "text": "재미떠염\r\n오리가 귀여워염",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4567,
+          "created_at": "2025-11-05T22:22:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "재미떠염\r\n오리가 귀여워염",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207859729",
+          "text": "오리가 귀엽고 꼴립니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6881,
+          "created_at": "2025-10-29T18:44:05+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오리가 귀엽고 꼴립니다",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207518876",
+          "text": "순한 맛 매트로베니아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4990,
+          "created_at": "2025-10-25T14:10:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "순한 맛 매트로베니아",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204357852",
+          "text": "인생명작입니다\n\nGBA NDS로 악마성 시리즈 전부 다 100% 클리어했습니다\n2015년부터 온라인게임 한다고 스팀게임을 잘 안했는데 최근에 악마성 했던 기억이 나서\n메트로배니아 추천정보를 찾아보니까\n오리 시리즈와 할로우나이트가 최고의 명작이라고 꼭 하라는 사람들이 많았습니다\n\n오리 시리즈가 완결이고 그래픽이 더 이뻐보여서 시작\n메트로배니아는 방 왔다갔다하면서 레벨노가다 돈노가다하고\n상인한테 장비사거나 숨은 사기무기 끼고 몹들 양학하는 악마성 스타일 게임만 생각하고 있었는데\n1,2편 둘 다 차원이 다르게 재미있네요.\n\n액션성과 연출, 몰입되는 스토리, 맵 구역들마다 절묘하게 배치된 숨은 방이나 퍼즐, 능력나무의 다양한 능력을 이용해야하는 레벨 디자인도 좋았습니다. 특히나 쳐내기는 다른 게임에서는 못 경험한 요소인데 반격기 겸 이동기라서 신선했습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4851,
+          "created_at": "2025-09-15T06:28:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션성과 연출, 몰입되는 스토리, 맵 구역들마다 절묘하게 배치된 숨은 방이나 퍼즐,",
+                  "start": 293,
+                  "end": 339
+                },
+                {
+                  "text": "특히나 쳐내기는 다른 게임에서는 못 경험한 요소인데 반격기 겸 이동기라서 신선했습니다.",
+                  "start": 376,
+                  "end": 424
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션성과 연출, 몰입되는 스토리, 맵 구역들마다 절묘하게 배치된 숨은 방이나 퍼즐,",
+                  "start": 293,
+                  "end": 339
+                },
+                {
+                  "text": "능력나무의 다양한 능력을 이용해야하는 레벨 디자인도 좋았습니다.",
+                  "start": 340,
+                  "end": 375
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션성과 연출, 몰입되는 스토리, 맵 구역들마다 절묘하게 배치된 숨은 방이나 퍼즐,",
+                  "start": 293,
+                  "end": 339
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션성과 연출, 몰입되는 스토리, 맵 구역들마다 절묘하게 배치된 숨은 방이나 퍼즐,",
+                  "start": 293,
+                  "end": 339
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202205114",
+          "text": "미려한 배경그래픽과 아름다운 음악이 스토리텔링과 어우러져 굉장히 뭉클한 감동을 선사한다\n\n메트로베니아 장르로써 재미도 출중했고 탐험하는맛도 좋았음\n\n약간 단조로운 전투가 단점이라고 할수 있지만 전투자체도 나쁘진 않았음 그냥 다른부분이 너무 쩔었다는거\n\n9.5/10",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6974,
+          "created_at": "2025-08-16T05:24:12+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "약간 단조로운 전투가 단점이라고 할수 있지만 전투자체도 나쁘진 않았음",
+                  "start": 83,
+                  "end": 121
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "메트로베니아 장르로써 재미도 출중했고 탐험하는맛도 좋았음",
+                  "start": 50,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "미려한 배경그래픽과 아름다운 음악이 스토리텔링과 어우러져 굉장히 뭉클한 감동을 선사한다",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "미려한 배경그래픽과 아름다운 음악이 스토리텔링과 어우러져 굉장히 뭉클한 감동을 선사한다",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "미려한 배경그래픽과 아름다운 음악이 스토리텔링과 어우러져 굉장히 뭉클한 감동을 선사한다",
+                  "start": 0,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198766018",
+          "text": "꽤 재미있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4042,
+          "created_at": "2025-07-03T04:33:06+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197417773",
+          "text": "환상적이다. 다른 말은 필요없다.\n\n마치 한 편의 아름다운 동화를 본 느낌이다.\n\n호불호 안갈리고 모든 사람이 즐길 수 있을 것 같은 느낌이다.\n\n컴퓨터 가진 사람은 해라. 꼭 해라. 두 번 해라. 도전 100% 찍어라.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6431,
+          "created_at": "2025-06-17T08:57:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "195896697",
+          "text": "갓겜임\n쉬움 보통 어려움 싹 다 100퍼 달성하고도, 도전과제 전부 다 달성 해놓고도,\n세이브파일 싹 다 갈아 엎어서 다시 100 달성 하고도 질리지가 않는다\n지금도 가끔 생각나면 또 놀러오는데 그럴때마다 칼날소리까지 컷 하고 감 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9669,
+          "created_at": "2025-05-29T23:02:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193182471",
+          "text": "할지말지 고민되면 일단 해.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5058,
+          "created_at": "2025-04-20T21:28:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183349477",
+          "text": "너무 재밌구 액션도 전작보다 좋아서 좋아요 무엇보다 최종빌런이 인상이 엄청강해요. 브금도 굿",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5130,
+          "created_at": "2024-12-22T13:57:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "너무 재밌구 액션도 전작보다 좋아서 좋아요",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "무엇보다 최종빌런이 인상이 엄청강해요.",
+                  "start": 24,
+                  "end": 45
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "브금도 굿",
+                  "start": 46,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175965948",
+          "text": "2D플랫포머 정말많이했는데 이거만한거없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4583,
+          "created_at": "2024-09-29T02:38:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "175886345",
+          "text": "이만큼 쉬운 게임이 없다\n컨텐츠좀 늘려달라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4160,
+          "created_at": "2024-09-28T01:15:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이만큼 쉬운 게임이 없다",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "컨텐츠좀 늘려달라",
+                  "start": 14,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "171272408",
+          "text": "내가 했던 스팀게임 중 최고임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6223,
+          "created_at": "2024-08-02T15:59:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "170939749",
+          "text": "꽥꽥이 오리 아니고 귀여운 정령 오리입니다 빛 표현이 ㄹㅇ 개이쁨 판타지물 좋아하면 강추!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4099,
+          "created_at": "2024-07-28T16:31:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "꽥꽥이 오리 아니고 귀여운 정령 오리입니다",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "빛 표현이 ㄹㅇ 개이쁨 판타지물 좋아하면 강추!",
+                  "start": 24,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168317931",
+          "text": "최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7746,
+          "created_at": "2024-06-27T20:24:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160923178",
+          "text": "전작출시 이후 굉장히 긴시간을 걸쳐 나온 후속작입니다.\n기본적으로 전작을 먼저하시고 하시는게 스토리상으로도 조작감으로도 더 좋을것같습니다 (1편은 좀 단조롭거든요)\n\n스토리는 솔직히 흔하디흔한거같고.. 연출력과 그래픽 그리고 특히 노래가 엄청 삼위일체를 이룬게임입니다.\n네, 힐링게임이라구요 근데 막상 힐링이안될때가 있을겁니당\n\n그니깐 메이플하러가겠습니당 ovo",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4319,
+          "created_at": "2024-03-20T00:25:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리는 솔직히 흔하디흔한거같고..",
+                  "start": 93,
+                  "end": 112
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "연출력과 그래픽 그리고 특히 노래가 엄청 삼위일체를 이룬게임입니다.",
+                  "start": 113,
+                  "end": 150
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "연출력과 그래픽 그리고 특히 노래가 엄청 삼위일체를 이룬게임입니다.",
+                  "start": 113,
+                  "end": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157955945",
+          "text": "넘모 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5732,
+          "created_at": "2024-02-10T08:01:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157686572",
+          "text": "그래픽 지림\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5254,
+          "created_at": "2024-02-06T10:41:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽 지림",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156592599",
+          "text": "1편부터 할 것.\n컨트롤 웬만큼 요함.\n그래픽 예쁨.\n낭만있음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4475,
+          "created_at": "2024-01-23T10:34:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "컨트롤 웬만큼 요함.",
+                  "start": 10,
+                  "end": 21
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽 예쁨.",
+                  "start": 22,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135235830",
+          "text": "출시 당일 정가구매로 샀어도 그럴 가치가 있던 갓-겜!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4293,
+          "created_at": "2023-03-23T23:34:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "출시 당일 정가구매로 샀어도 그럴 가치가 있던 갓-겜!",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "128496162",
+          "text": "내 인생게임, 정말 몇번을 했는지 모른다.\n할로우 나이트와 메트로배니아 양대산맥이라는데, 나한테 할로우 나이트는 진짜 너무 어려워서...^^;\n그래픽도 예쁘고 스토리도 더 직관적인 오리 시리즈가 나한테 더 맞다.\n아무튼 둘 다 좋은 게임.\n충분히 돈 값어치를 하고도 남는 게임. 오리 시리즈는 진짜 명작중에 명작이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8400,
+          "created_at": "2022-12-14T02:17:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 예쁘고 스토리도 더 직관적인 오리 시리즈가 나한테 더 맞다.",
+                  "start": 80,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 예쁘고 스토리도 더 직관적인 오리 시리즈가 나한테 더 맞다.",
+                  "start": 80,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "충분히 돈 값어치를 하고도 남는 게임.",
+                  "start": 134,
+                  "end": 155
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "127027855",
+          "text": "웅장한 사운드의 분위기있는 퍼즐플랫폼 게임.\n\n개인적으로 Steam 전체에서 Ori 시리즈만큼 몽환적인 분위기를 연출한 게임이 또 있을까 싶다.\n\n판타지 스토리에 따라 게임을 진행하면서 새로운 스킬을 습득하면 움직임이 빨라지고 액션이 호쾌해진다.\n(Ori 2편(도깨비불)까지 나오면서 트레이드 마크로 굳혀진 스킬이 있는데, 1편에서 한글패치 파일로 스킬 이름이 익숙해졌지만 나중에 2편만 공식 한글지원이 되면서 그 스킬 이름이 어색하게 바뀌었다는 게 아쉽다..)\n\n[h3]몽환적 분위기가 압도적인 게임[/h3]\n[평가를 어떻게 쓸까하다가 1편에서 거의 달라질 게 없다 싶어서 1편의 평가를 복사해서 붙여넣었다]\n[hr]나한테는 부정적이었던 요소들[/hr]\n1. [spoiler]특정 구간마다 상황마다 스킬덱 구성을 바꿔야 하는 것[/spoiler]\n2. [spoiler]개발자가 지정해놓은 캐릭터와 달리기 경주를 해야 하는 것[/spoiler]\n([spoiler]하지 않아도 게임진행이 가능하지만 스킬포인트와 도전과제까지 묶여있다[/spoiler])",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6451,
+          "created_at": "2022-11-26T22:44:37+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "판타지 스토리에 따라 게임을 진행하면서 새로운 스킬을 습득하면 움직임이 빨라지고 액션이 호쾌해진다.",
+                  "start": 82,
+                  "end": 137
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1. [spoiler]특정 구간마다 상황마다 스킬덱 구성을 바꿔야 하는 것[/spoiler]",
+                  "start": 367,
+                  "end": 418
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2. [spoiler]개발자가 지정해놓은 캐릭터와 달리기 경주를 해야 하는 것[/spoiler]",
+                  "start": 419,
+                  "end": 472
+                },
+                {
+                  "text": "([spoiler]하지 않아도 게임진행이 가능하지만 스킬포인트와 도전과제까지 묶여있다[/spoiler])",
+                  "start": 473,
+                  "end": 531
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "웅장한 사운드의 분위기있는 퍼즐플랫폼 게임.",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "개인적으로 Steam 전체에서 Ori 시리즈만큼 몽환적인 분위기를 연출한 게임이 또 있을까 싶다.",
+                  "start": 26,
+                  "end": 80
+                },
+                {
+                  "text": "[h3]몽환적 분위기가 압도적인 게임[/h3]",
+                  "start": 260,
+                  "end": 285
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그 스킬 이름이 어색하게 바뀌었다는 게 아쉽다..)",
+                  "start": 230,
+                  "end": 258
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "125817023",
+          "text": "이런 게임쪽 좋아하시는 분들 추천합니다. 모든 일러, 브금, 난이도 합격!\n근데 몇군데는 사운드버그가 있다는 점이있긴 하다만 그것도 잠깐이면 되니 겜 지장은 없습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4115,
+          "created_at": "2022-11-20T21:58:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모든 일러, 브금, 난이도 합격!",
+                  "start": 23,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모든 일러, 브금, 난이도 합격!",
+                  "start": 23,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "모든 일러, 브금, 난이도 합격!",
+                  "start": 23,
+                  "end": 41
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 몇군데는 사운드버그가 있다는 점이있긴 하다만 그것도 잠깐이면 되니 겜 지장은 없습니다.",
+                  "start": 42,
+                  "end": 93
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "118028460",
+          "text": "오리와 눈먼숲 후속작  오리와 도깨비불\n\n정가 29,000원 게임\n\n오리 시리즈 할인떄 묶음으로 구매하였는데.. 눈먼숲 플레이후 약간 지쳐서 한참후에 플레이함.\n\n\n전작인 눈먼숲과 마찬가지로 게임의 난이도는 어려운편\n\n다만 작성자는 전작을 플레이해서 그런지 이번 도꺠비불 시리즈는 '모든면'에서 업그레이드된느낌을 받음\n\n시작은 그래픽, 인게임 브금부터해서 스토리와 감성적인느낌 등 \n\n솔직히 까놓고 말해서 이게임은 난이도 빼고는 나머지가 다 장점같음..\n\n\n다만 작성자처럼 전작플레이후 도깨비불 플레이하는것이 아니라, 도깨비불로 처음 오리시리즈를 접하시면\n\n그래도 초반에 뭔가 불친절한 게임이다~ 싶은 느낌은 받을거같네요.\n\n\n정말로 '기대감을 저버리지않은 성공적인 후속작' 이었다.\n\n\n정가및 할인 적극추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8436,
+          "created_at": "2022-07-02T09:12:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "솔직히 까놓고 말해서 이게임은 난이도 빼고는 나머지가 다 장점같음..",
+                  "start": 215,
+                  "end": 253
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다만 작성자는 전작을 플레이해서 그런지 이번 도꺠비불 시리즈는 '모든면'에서 업그레이드된느낌을 받음",
+                  "start": 122,
+                  "end": 177
+                },
+                {
+                  "text": "시작은 그래픽, 인게임 브금부터해서 스토리와 감성적인느낌 등",
+                  "start": 179,
+                  "end": 212
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다만 작성자는 전작을 플레이해서 그런지 이번 도꺠비불 시리즈는 '모든면'에서 업그레이드된느낌을 받음",
+                  "start": 122,
+                  "end": 177
+                },
+                {
+                  "text": "시작은 그래픽, 인게임 브금부터해서 스토리와 감성적인느낌 등",
+                  "start": 179,
+                  "end": 212
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다만 작성자는 전작을 플레이해서 그런지 이번 도꺠비불 시리즈는 '모든면'에서 업그레이드된느낌을 받음",
+                  "start": 122,
+                  "end": 177
+                },
+                {
+                  "text": "시작은 그래픽, 인게임 브금부터해서 스토리와 감성적인느낌 등",
+                  "start": 179,
+                  "end": 212
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그래도 초반에 뭔가 불친절한 게임이다~ 싶은 느낌은 받을거같네요.",
+                  "start": 312,
+                  "end": 348
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "정가및 할인 적극추천",
+                  "start": 385,
+                  "end": 396
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "116134854",
+          "text": "아름답고도 몽환적인 그래픽에 가려진 악마적인 난이도를 자랑하는 액션 횡스크롤 플래포머 게임, 오리와 도깨비불이다.\n\n오리와 눈먼 숲이라는 걸출한 전작이 있기때문에, 비교를 안할래야 안할수가 없을것 같다.\n일단 그래픽이 더욱 발전했다. 전작보다 더 발전할 수 없을것만 같았지만, 그걸 해내고야 말았다. 각 캐릭터의 모습과 행동은 더욱 세세하고 정교하게 그려지고 있고, 뒤에 펼쳐진 배경은 더욱 웅장하고 수려해진 것을 볼 수 있다.\n사운드 역시 전작과 마찬가지로 훌륭하다. 각 상황에 맞게 긴박한, 즐거운, 우울한, 무서운, 그외 다양한 느낌을 가진 브금이 적절하게 깔려있어 게임에 몰입하게 해준다.\n\n여러가지 시스템적인 요소도 추가되었다.\n우선, 우리의 주인공인 오리의 전투 방식이 다양해 졌는데, 기존에는 정령의 힘을 빌린 단편적인 방식의 공격을 했다면, 이번작에서는 다양한 무기를 이용하여 적들과 싸운다. 관련 조각 및 스킬을 통해 무기를 강화할 수도 있는데, 이에 따라 플레이 방식이 달라질 정도로 각 무기의 특색을 극대화할 수 있다.\n추가로 플래포밍 실력을 겨루는 정령 레이스, 전투 실력을 확인하는 투기장등도 존재하지만, 누가 뭐래도 전작과의 가장 큰 차이점은 보스전이 있다는 것이다. 전작의 경우엔 보스전이라고 할만 한 것이 존재하지 않았고, 긴급 탈출 액션이 그 자리를 대체하는 느낌이었다. 각 스테이지의 흐름에 맞는 보스가 등장하므로, 왜 이 보스와 싸워야하는지에 대한 이유와 그 명분이 충분하게 주어진다.\n그 외에도 전작의 불폄한을 개선한 요소들(우물로의 순간이동, 적절한 세이브 포인트, 그리고 살짝 내려간 난이도)과 부족했던 서브 퀘스트적인 요소들도 추가하여 즐길거리가 더욱 풍성해 졌다.\n\n하지만 종합적으로 생각해봤을 때, 전작보다는 뒤쳐지는 작품이라고 생각한다.\n액션 플래포머 게임으로서의 자신의 위치를 공고히 한 전작과는 다르게, 후속작인 도깨비불은 위에서 나열한 여러 요소들로 인해, 다소 메트로바니아적인 게임이 돼버리고 말았는데, 아쉽게도 이것이 패착으로 보인다. 왜냐면 할로우나이트라는, 메트로바니아 장르의 걸작 중의 걸작과 비교하게 만들기 때문이다. 메트로바니아의 핵심 요소인 맵 탐색의 즐거움에서도, 보스전과 여러 투기장에서의 전투의 액션감에서도, 도깨비불은 할로우 나이트에 비해 많이 부족하다고 느껴진다.\n그렇다고 기존의 오리만의 장점은 유지됐느냐? 그것도 아니라고 본다. 플래포머 게임의 핵심 요소라면 점프 스킬 기믹의 다양함과 그 활용도일 텐데, 전작에 비해 여러모로 비중이 줄어서 점프 액션의 쾌감 역시 만족할만큼 제공해주지 않는다. 오리라는 게임의 하이라이트라고 할 수 있는 긴급 탈출씬 역시 이번작에서는 너무나도 아쉬웠다. 긴소 나무 탈출씬에서의 점프와 배쉬 컨트롤의 재미, 속도감, 긴박한 브금이 곁들여진 화려한 연출, 그리고 클리어 한 뒤의 해방감... 이번작에서는 느낄 수 없었다.\n그리고 확실히 경험이 부족하다고 느껴지는게, 액션게임으로서의 시점 처리가 다소 아쉽다고 느껴진다. 특히 보스전에서의 시점 처리가 부족해 보였다. 내 캐릭터는 분명 왼쪽에 있는데 카메라를 왜 그렇게 잡는건지...\n스토리적인 측면에서도 아쉬움을 토로하는 여러 평가가 있긴 하지만, 개인적으로는 나쁘지 않았다고 생각한다.\n\n사실 문 스튜디오를 입장에서 자기 변호를 해보자면, 비슷한 장르와 구성으로 새로운 게임을 만들어 봐야, 전작인 눈먼 숲과 비교될 것이 뻔하기에 새로운 시도를 할 수 밖에 없었을 것이다. 그리고 기존 작품에서 추가할 만한 요소라고 해봐야 위에 말한 요소들일 것이고. 하지만 이유야 어쩃든, 결과적으로는 기존 오리의 장점도, 메트로 바니아적인 장점도 다소 어설프게 융합된 작품이 나와버리고 나왔다.\n\n개별적인 하나의 게임으로 봤을 때는 정말 훌륭하다고 생각한다. 하지만 오리의 두번째 작품으로 보기에는 너무나도 다르고, 아쉬운 요소가 많은 게임인것 같다.\n하지만, 그럼에도 비추천을 할 수는 없을 것 같다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4033,
+          "created_at": "2022-05-28T20:50:01+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "도깨비불은 할로우 나이트에 비해 많이 부족하다고 느껴진다.",
+                  "start": 1109,
+                  "end": 1141
+                },
+                {
+                  "text": "전작에 비해 여러모로 비중이 줄어서 점프 액션의 쾌감 역시 만족할만큼 제공해주지 않는다.",
+                  "start": 1223,
+                  "end": 1272
+                },
+                {
+                  "text": "그리고 확실히 경험이 부족하다고 느껴지는게, 액션게임으로서의 시점 처리가 다소 아쉽다고 느껴진다.",
+                  "start": 1417,
+                  "end": 1471
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "적절한 세이브 포인트, 그리고 살짝 내려간 난이도)과 부족했던 서브 퀘스트적인 요소들도 추가하여 즐길거리가 더욱 풍성해 졌다.",
+                  "start": 773,
+                  "end": 843
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아름답고도 몽환적인 그래픽에 가려진 악마적인 난이도를 자랑하는 액션 횡스크롤 플래포머 게임, 오리와 도깨비불이다.",
+                  "start": 0,
+                  "end": 63
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "적절한 세이브 포인트, 그리고 살짝 내려간 난이도)과 부족했던 서브 퀘스트적인 요소들도 추가하여 즐길거리가 더욱 풍성해 졌다.",
+                  "start": 773,
+                  "end": 843
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "메트로바니아의 핵심 요소인 맵 탐색의 즐거움에서도, 보스전과 여러 투기장에서의 전투의 액션감에서도,",
+                  "start": 1053,
+                  "end": 1108
+                },
+                {
+                  "text": "도깨비불은 할로우 나이트에 비해 많이 부족하다고 느껴진다.",
+                  "start": 1109,
+                  "end": 1141
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리적인 측면에서도 아쉬움을 토로하는 여러 평가가 있긴 하지만, 개인적으로는 나쁘지 않았다고 생각한다.",
+                  "start": 1535,
+                  "end": 1593
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "일단 그래픽이 더욱 발전했다.",
+                  "start": 114,
+                  "end": 130
+                },
+                {
+                  "text": "전작보다 더 발전할 수 없을것만 같았지만, 그걸 해내고야 말았다.",
+                  "start": 131,
+                  "end": 167
+                },
+                {
+                  "text": "각 캐릭터의 모습과 행동은 더욱 세세하고 정교하게 그려지고 있고, 뒤에 펼쳐진 배경은 더욱 웅장하고 수려해진 것을 볼 수 있다.",
+                  "start": 168,
+                  "end": 239
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사운드 역시 전작과 마찬가지로 훌륭하다.",
+                  "start": 240,
+                  "end": 262
+                },
+                {
+                  "text": "각 상황에 맞게 긴박한, 즐거운, 우울한, 무서운, 그외 다양한 느낌을 가진 브금이 적절하게 깔려있어 게임에 몰입하게 해준다.",
+                  "start": 263,
+                  "end": 333
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그 외에도 전작의 불폄한을 개선한 요소들(우물로의 순간이동,",
+                  "start": 739,
+                  "end": 772
+                },
+                {
+                  "text": "적절한 세이브 포인트, 그리고 살짝 내려간 난이도)과 부족했던 서브 퀘스트적인 요소들도 추가하여 즐길거리가 더욱 풍성해 졌다.",
+                  "start": 773,
+                  "end": 843
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "113626704",
+          "text": "브금이 좋고 배경이 너무 이뻐요. 재밌어요 해보세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5916,
+          "created_at": "2022-04-10T18:39:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "브금이 좋고 배경이 너무 이뻐요.",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "브금이 좋고 배경이 너무 이뻐요.",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112334003",
+          "text": "쉽지 않은 난이도와 힌트에 불친절함\n그래서 더 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8017,
+          "created_at": "2022-03-17T15:02:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉽지 않은 난이도와 힌트에 불친절함",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "그래서 더 재밌어요",
+                  "start": 20,
+                  "end": 30
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉽지 않은 난이도와 힌트에 불친절함",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "그래서 더 재밌어요",
+                  "start": 20,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 6,
+      "years_used": 7,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "art",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "197415395",
+          "text": "내것만 그런가? 스템덱으로 실행하면 발열 개심함 30분하고 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-06-17T08:08:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스템덱으로 실행하면 발열 개심함",
+                  "start": 9,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135293539",
+          "text": "안하면 후회함 1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2023-03-24T18:14:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "1편 하거나 유튭에서 스토리 보고하는거 추천 그래픽 전투 적당한 난이도 모든걸 챙김 개 갓겜G.O.A.T",
+                  "start": 8,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "131303471",
+          "text": "길치라 어렵소..그치만 게임성은 훌룡하오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2023-01-22T08:59:32+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "길치라 어렵소..그치만 게임성은 훌룡하오",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "89994225",
+          "text": "갓겜이라고들 하나 내 취향은 아니었던 걸로...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2021-04-09T18:48:26+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "85736088",
+          "text": "내가 똥컴이어서 미안해\n내가 미안해ㅠㅠ\n너무 렉 걸리길래 바로 환불했어ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2021-02-01T13:15:06+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 렉 걸리길래 바로 환불했어ㅠㅠ",
+                  "start": 22,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "64851012",
+          "text": "오리와 도깨비불은 전작 오리와 가시 존-나 많은 숲과 마찬가지로 게임은 영상, 음악, 이야기, 몰입과 재미 등이 하나로 합쳐진 종합 예술이라는 것을 알려주는 하나의 예술 작품입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2020-03-11T16:57:27+09:00",
+          "helpful_votes": 155,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오리와 도깨비불은 전작 오리와 가시 존-나 많은 숲과 마찬가지로 게임은 영상,",
+                  "start": 0,
+                  "end": 43
+                },
+                {
+                  "text": "음악, 이야기, 몰입과 재미 등이 하나로 합쳐진 종합 예술이라는 것을 알려주는 하나의 예술 작품입니다.",
+                  "start": 44,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오리와 도깨비불은 전작 오리와 가시 존-나 많은 숲과 마찬가지로 게임은 영상,",
+                  "start": 0,
+                  "end": 43
+                },
+                {
+                  "text": "음악, 이야기, 몰입과 재미 등이 하나로 합쳐진 종합 예술이라는 것을 알려주는 하나의 예술 작품입니다.",
+                  "start": 44,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "오리와 도깨비불은 전작 오리와 가시 존-나 많은 숲과 마찬가지로 게임은 영상,",
+                  "start": 0,
+                  "end": 43
+                },
+                {
+                  "text": "음악, 이야기, 몰입과 재미 등이 하나로 합쳐진 종합 예술이라는 것을 알려주는 하나의 예술 작품입니다.",
+                  "start": 44,
+                  "end": 101
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

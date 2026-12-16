@@ -1,0 +1,199 @@
+{
+  "app_id": 1290000,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "PowerWash Simulator",
+  "name_en": "PowerWash Simulator",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg?t=1795772985",
+  "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 29800,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Intel i5-760 (4*2800), AMD Phenom II / 4 GB RAM / GeForce GTX 760, AMD R7-260X / 6 GB 사용 가능 공간",
+    "recommended": null
+  },
+  "headline": "고압 세척기로 도시 곳곳의 오염을 씻어내며 나만의 청소 사업을 키우는 시뮬레이션 게임",
+  "description": "먼지투성이 머킹엄 도시의 테라스, 차량, 공원 등에 쌓인 얼룩과 이끼를 고압 물줄기로 깨끗하게 세척하는 게임이에요. 세척기와 노즐, 세정기 같은 장비를 전략적으로 활용해 오염을 제거하고 새로운 도구를 잠금 해제해요. 커리어 모드 외에도 자유 플레이와 시간·물 도전 모드, 친구와 함께하는 온라인 협동 모드를 즐길 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 815,
+    "years_used": 3,
+    "oldest_review_at": "2023-12-19T21:56:12+09:00",
+    "newest_review_at": "2026-12-15T04:10:59+09:00",
+    "collected_at": "2026-12-15T14:00:21+09:00"
+  },
+  "reference_update": {
+    "date": "2024-02-27T23:25:14+09:00",
+    "title": "PowerWash Simulator Warhammer 40,000 Special Pack Out Now",
+    "before_count": 22,
+    "after_count": 578,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 2210,
+      "negative_count": 137,
+      "total_count": 2347,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 56986,
+      "negative_count": 2141,
+      "total_count": 59127,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "rules",
+      "positive_count": 32,
+      "evaluated_count": 39,
+      "playtime_median_minutes": 2346,
+      "summary": "시간 제한 없이 단순하게 청소하며 성취감을 느끼는 점을 높게 평가하지만, 깐깐한 완료 기준과 단조로운 방식이 아쉽다는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "168077325",
+        "text": "이별을 경험하고 시간이 가지않습니다.\r\n이게임을 하면 아무생각없이 눈앞에 주어진 과제에 충실할수 있어\r\n시간을 녹일수 있습니다.\r\n다만 오른손에 통증이 조금 생기긴하는데\r\n이만큼 아무생각없이 할수 있는 게임은 드문것 같습니다. 어느새 청소를 다하고 깔끔해진 모습을 보면\r\n내마음도 어느정도 정리가 된것처럼 착각이 느껴집니다.",
+        "evidence": [
+          {
+            "text": "이게임을 하면 아무생각없이 눈앞에 주어진 과제에 충실할수 있어",
+            "start": 22,
+            "end": 56
+          },
+          {
+            "text": "어느새 청소를 다하고 깔끔해진 모습을 보면",
+            "start": 127,
+            "end": 150
+          }
+        ],
+        "playtime_at_review_minutes": 470,
+        "helpful_votes": 8
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 30,
+      "evaluated_count": 44,
+      "playtime_median_minutes": 859,
+      "summary": "친구와 대화하며 함께 청소하는 협동 플레이를 즐기는 리뷰가 많지만, 게스트의 장비·보수 제한과 공개 매칭 부재를 아쉬워하는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "206086870",
+        "text": "남쟈틴구랑 둘이서 했는데 시간 순삭댓어요 한 1시간 했나? 싶었는데 두시간이 지나감",
+        "evidence": [
+          {
+            "text": "남쟈틴구랑 둘이서 했는데 시간 순삭댓어요 한 1시간 했나?",
+            "start": 0,
+            "end": 32
+          },
+          {
+            "text": "싶었는데 두시간이 지나감",
+            "start": 33,
+            "end": 46
+          }
+        ],
+        "playtime_at_review_minutes": 119,
+        "helpful_votes": 2
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 16,
+      "evaluated_count": 32,
+      "playtime_median_minutes": 2906,
+      "summary": "넉넉한 플레이 타임과 다양한 DLC 추가를 반기는 편이지만, 스테이지 분량이 길어 지루하거나 기본 콘텐츠가 부족하다는 의견도 함께 있어요.",
+      "representative_review": {
+        "review_id": "172384653",
+        "text": "저 처럼 2만원에도 아까워하며 효율따지는 분들한태 추천함\r\n\r\n손목이 많이 아프지만 재밌고 새로운 컨텐츠가 추가되고 생겨서 돈 아까울 일 없을듯?\r\n재미없어져도 할거없을 때 찍먹하고 나가도 되니까 ㄱㅊ함",
+        "evidence": [
+          {
+            "text": "손목이 많이 아프지만 재밌고 새로운 컨텐츠가 추가되고 생겨서 돈 아까울 일 없을듯?",
+            "start": 35,
+            "end": 81
+          }
+        ],
+        "playtime_at_review_minutes": 234,
+        "helpful_votes": 6
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 38,
+      "evaluated_count": 40,
+      "playtime_median_minutes": 529,
+      "summary": "멀티플레이 동기화 지연과 완료 판정 오류 등 각종 버그로 진행이 막힌다는 불만이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "205377730",
+        "text": "몇몇 버그 있으나 게임 진행에 문제없고(껐다켜야해서 가~끔 귀찮을 뿐) 재밌습니다",
+        "evidence": [
+          {
+            "text": "몇몇 버그 있으나 게임 진행에 문제없고(껐다켜야해서 가~끔 귀찮을 뿐) 재밌습니다",
+            "start": 0,
+            "end": 45
+          }
+        ],
+        "playtime_at_review_minutes": 246974,
+        "helpful_votes": 4
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "negative_count": 27,
+      "evaluated_count": 35,
+      "playtime_median_minutes": 1184,
+      "summary": "구역별 청결도 표시와 타임랩스 기능은 호평받지만, 마지막 1%의 미완료 부위를 찾기가 너무 힘들다는 불만이 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "193139746",
+        "text": "약간 뜨개질하는 느낌이 드는 게임\n멍때리면서 더러운 부분을 씻어나가다 보면 어느새 현장이 깨끗해진다. 그걸 보고 뿌듯함과 쾌감을 느끼는 고런 게임이다.\n가끔 99퍼센트 닦았다고 뜰때,\n못닦은 1퍼센트 찾기가 힘들었다.\n보통 창틀사이 먼지, 매우 작은 구조물 사이에 껴있는 먼지가 그 1퍼센트의 주인공. 하여튼 굉장히 꼼꼼함을 요구한다..조금의 먼지도 허용하지않음",
+        "evidence": [
+          {
+            "text": "가끔 99퍼센트 닦았다고 뜰때,",
+            "start": 85,
+            "end": 102
+          },
+          {
+            "text": "못닦은 1퍼센트 찾기가 힘들었다.",
+            "start": 103,
+            "end": 121
+          }
+        ],
+        "playtime_at_review_minutes": 2951,
+        "helpful_votes": 2
+      }
+    },
+    {
+      "aspect_id": "price",
+      "negative_count": 22,
+      "evaluated_count": 35,
+      "playtime_median_minutes": 1800,
+      "summary": "할인 시 가격 대비 만족도가 높다는 의견도 있지만, 본편 정가와 DLC 가격이 비싸고 도전과제에 유료 DLC가 포함된 점을 아쉬워하는 의견이 더 많아요.",
+      "representative_review": {
+        "review_id": "200508104",
+        "text": "청소게임 좋아하시면 추천 일단 어디 청소가 덜되었는지표시가 잘되고 물쏘는 소리가 너무 쾌적해서 힐링됨 단 원가로 사긴 아쉬운 겜이니 할인구매 추천",
+        "evidence": [
+          {
+            "text": "단 원가로 사긴 아쉬운 겜이니 할인구매 추천",
+            "start": 57,
+            "end": 81
+          }
+        ],
+        "playtime_at_review_minutes": 204,
+        "helpful_votes": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "app_id": 1973530,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 17508,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 9188,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 9188,
+      "max_minutes_exclusive": 30547,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 30547,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 14422,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 3,
+        "negative_count": 7,
+        "evaluated_count": 20,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "찰진 타격감과 차별화된 합 전투 방식에 호평이 많지만, 자동 전투 위주의 반복 플레이와 불합리한 전투 기믹을 아쉬워하는 의견도 공존해요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#합전투"
+        ],
+        "negative": [
+          "#자동전투반복",
+          "#전투기믹"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 16695,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 7,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "독특한 게임 진행 방식과 기믹이 스토리 몰입을 돕는다는 긍정적인 평가가 있는 반면, 시스템이 복잡하고 덱 방향성이 자주 바뀐다는 지적도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 10167,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 7,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 8
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "진입장벽이 낮고 적응하기 쉽다는 의견이 일부 있는 반면, 리카르도나 동백 등 특정 보스와 스토리 구간이 지나치게 어렵다는 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 42673,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 15,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "정신력 최대치에서도 발생하는 5% 실패 확률과 짙은 운빨 요소, 그리고 신규 콘텐츠와 기존 인격의 밸런스 문제에 대한 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#운빨요소",
+          "#인격밸런스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 26036,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 2,
+        "negative_count": 18,
+        "evaluated_count": 29,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "거울던전과 각 챕터의 분량을 즐기는 이용자도 있지만, 스토리를 모두 감상한 뒤에는 할 만한 종결 콘텐츠가 부족하고 도상구축 등 신규 콘텐츠의 완성도가 아쉽다는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#거울던전"
+        ],
+        "negative": [
+          "#콘텐츠부족",
+          "#도상구축완성도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 19677,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 12,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "거울던전 파밍과 주간 숙제만으로도 모든 인격과 E.G.O를 모을 수 있는 점을 좋게 보지만, 그 과정에서 요구되는 반복 노가다와 시간 소모가 심하다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#거울던전파밍",
+          "#올컬렉가능"
+        ],
+        "negative": [
+          "#반복노가다"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 13843,
+      "overall": {
+        "positive_count": 132,
+        "neutral_count": 6,
+        "negative_count": 5,
+        "evaluated_count": 143,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 50,
+          "neutral_count": 4,
+          "negative_count": 1,
+          "evaluated_count": 55,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 45,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 49,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 37,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 39,
+          "info_count": 2
+        }
+      ],
+      "summary": "디스토피아 세계관의 탄탄한 서사와 12명 수감자 캐릭터의 개성, 4장 이후의 몰입감 넘치는 전개에 대한 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#디스토피아세계관",
+          "#캐릭터서사"
+        ],
+        "negative": [
+          "#표절논란"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 12150,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 17,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "매력적인 인격 일러스트와 캐릭터 디자인, 그리고 전투와 스토리의 화려한 연출에 대한 호평이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#인격일러스트",
+          "#전투연출"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 16697,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 12,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "보스전 BGM과 보컬곡, 그리고 캐릭터에 녹아든 한국어 성우진의 열연과 찰진 효과음이 높은 만족도를 주고 있어요.",
+      "tags": {
+        "positive": [
+          "#보스전BGM",
+          "#한국어성우연기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 16413,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양 PC나 노트북에서도 원활하게 구동된다는 긍정적 반응도 있지만, 잦은 버그와 진행 불가 오류, 모바일 환경의 화면 지직거림과 튕김 현상에 대한 불만이 많아요.",
+      "tags": {
+        "positive": [
+          "#저사양구동"
+        ],
+        "negative": [
+          "#잦은버그",
+          "#모바일최적화"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 8917,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 16,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "직관성이 떨어지는 속성과 시스템 UI, 불친절한 튜토리얼로 인한 높은 진입장벽과 전투 중 저장 기능 부재를 지적하는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불친절한튜토리얼",
+          "#난잡한UI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 42002,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "공략과 팬 창작물을 나누는 유저 커뮤니티에 감사하는 리뷰가 있는 한편, 일부 팬덤과 커뮤니티 분위기에 피로감을 느끼는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 40604,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 124,
+        "evaluated_count": 128,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 18,
+          "evaluated_count": 18,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 30,
+          "evaluated_count": 31,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 76,
+          "evaluated_count": 79,
+          "info_count": 0
+        }
+      ],
+      "summary": "디렉터의 소통 방식과 라이브 방송 태도, 업데이트 지연과 개발 방향성을 둘러싼 운영 문제에 대해 비판적인 의견이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#대표소통"
+        ],
+        "negative": [
+          "#디렉터운영태도",
+          "#업데이트지연"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 21096,
+      "overall": {
+        "positive_count": 30,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 40,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 1
+        }
+      ],
+      "summary": "시간을 투자해 정가 시스템과 시즌 패스를 활용하면 무소과금으로도 충분히 즐길 수 있다는 호평이 많지만, 뽑기 확률과 픽뚫에 아쉬움을 표하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#정가시스템",
+          "#무소과금친화"
+        ],
+        "negative": [
+          "#뽑기확률"
+        ]
+      }
+    }
+  ]
+}

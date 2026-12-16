@@ -1,0 +1,121 @@
+{
+  "app_id": 2050650,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "BIOHAZARD RE:4",
+  "name_en": "Resident Evil 4",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header_koreana.jpg?t=1772502922",
+  "genres": [
+    "액션",
+    "어드벤처"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 49800,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10(64bit 필수) / AMD Ryzen 3 1200 / Intel Core i5-7500 / 8 GB RAM / AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+    "recommended": "Windows 10(64bit 필수)/Windows 11(64bit 필수) / AMD Ryzen 5 3600 / Intel Core i7 8700 / 16 GB RAM / AMD Radeon RX 5700 / NVIDIA GeForce GTX 1070"
+  },
+  "headline": "대통령 영애를 구출하기 위해 광기에 지배된 마을에 잠입하는 서바이벌 호러 액션 어드벤처 게임",
+  "description": "라쿤 사건으로부터 6년 후, 대통령 직속 요원 레온 S. 케네디가 되어 유괴된 대통령 영애를 구출하는 임무를 수행해요. 직감적인 조작과 재구성된 스토리를 바탕으로 광기에 휩싸인 마을에서 생과 사가 교차하는 극한의 사투를 벌여요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 908,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-15T15:07:46+09:00",
+    "newest_review_at": "2026-12-13T23:38:15+09:00",
+    "collected_at": "2026-12-15T02:28:20+09:00"
+  },
+  "reference_update": {
+    "date": "2023-09-21T13:45:54+09:00",
+    "title": "\"Separate Ways\" launch",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 5074,
+      "negative_count": 107,
+      "total_count": 5181,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 285312,
+      "negative_count": 7637,
+      "total_count": 292949,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 67,
+      "evaluated_count": 68,
+      "playtime_median_minutes": 1650,
+      "summary": "뛰어난 그래픽 퀄리티와 주연 캐릭터들의 수려한 외모, 연출이 압도적인 호평을 받아요.",
+      "representative_review": {
+        "review_id": "218772160",
+        "text": "스파이더맨 리마스터나 2 살 돈있으면 바이오하자드RE4 산다 골드에디션으로 구매해라. 세퍼레이트웨이즈 분명히 사게됨. 세퍼레이트웨이즈하면 스파이더맨보다 섹시한 여자가 줄 타고 날라다님 개섹시. 갓갓겜임.",
+        "evidence": [
+          {
+            "text": "세퍼레이트웨이즈하면 스파이더맨보다 섹시한 여자가 줄 타고 날라다님 개섹시.",
+            "start": 66,
+            "end": 107
+          }
+        ],
+        "playtime_at_review_minutes": 4518,
+        "helpful_votes": 14
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 36,
+      "evaluated_count": 39,
+      "playtime_median_minutes": 1331,
+      "summary": "사운드와 기괴한 적들이 주는 긴장감이 액션과 훌륭한 조화를 이룬다는 평가가 많지만, 기존 시리즈에 비해 공포감이 덜하다는 반응도 있어요.",
+      "representative_review": {
+        "review_id": "224258248",
+        "text": "[h1]4는 神의 작품이다.[/h1]\n\n공포와 재미 액션 모든 걸 다 챙긴 게임.\nre2에 젊은 청년 레온이 re4에서 든든 한 어른으로 돌아왔을 때 솔직히 좀 감동이였다.\n\n\n\n\n\n\n",
+        "evidence": [
+          {
+            "text": "공포와 재미 액션 모든 걸 다 챙긴 게임.",
+            "start": 22,
+            "end": 45
+          }
+        ],
+        "playtime_at_review_minutes": 4282,
+        "helpful_votes": 4
+      }
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 56,
+      "evaluated_count": 63,
+      "playtime_median_minutes": 1606,
+      "summary": "매력적으로 재해석된 캐릭터들과 몰입감 높은 스토리 연출을 극찬하는 리뷰가 주를 이루지만, 일부 개연성 부족을 아쉬워하는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "216838148",
+        "text": "명작 리메이크는 이렇게 하는거다 [5/5]\r\n\r\n평범한 스토리를 같잖게 만드는 게임 플레이의 압도적인 재미. 그리고 매력적인 캐릭터들. \r\n모든 부분에서 캡콤의 장인 정신이 느껴진다.",
+        "evidence": [
+          {
+            "text": "그리고 매력적인 캐릭터들.",
+            "start": 61,
+            "end": 75
+          }
+        ],
+        "playtime_at_review_minutes": 7171,
+        "helpful_votes": 5
+      }
+    }
+  ],
+  "cautions": []
+}

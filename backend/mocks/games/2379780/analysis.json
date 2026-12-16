@@ -1,0 +1,685 @@
+{
+  "app_id": 2379780,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1052,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 556,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 556,
+      "max_minutes_exclusive": 2013,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2013,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 649,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "마우스와 게임패드를 아우르는 직관적이고 찰진 조작감을 좋게 본 리뷰가 있는 반면, 타격감이 부족하다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1143,
+      "overall": {
+        "positive_count": 77,
+        "neutral_count": 2,
+        "negative_count": 7,
+        "evaluated_count": 86,
+        "info_count": 17
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 27,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 32,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 22,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 24,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 28,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 30,
+          "info_count": 10
+        }
+      ],
+      "summary": "포커 룰을 기반으로 조커 시너지와 덱 빌딩을 조합해 점수를 터뜨리는 직관적이고 참신한 규칙이 큰 호평을 받고 있어요.",
+      "tags": {
+        "positive": [
+          "#조커시너지",
+          "#포커기반룰"
+        ],
+        "negative": [
+          "#단순반복",
+          "#고득점고착화"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2842,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 14,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 6
+        }
+      ],
+      "summary": "포커를 몰라도 배우기 쉬우면서 파고들수록 머리를 써야 하는 적절한 난이도 설계가 좋지만, 후반부 페널티나 반복 플레이가 부담스럽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#쉬운입문",
+          "#난이도조절"
+        ],
+        "negative": [
+          "#후반페널티"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 1818,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 4,
+        "negative_count": 45,
+        "evaluated_count": 59,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 17,
+          "evaluated_count": 22,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 19,
+          "evaluated_count": 26,
+          "info_count": 1
+        }
+      ],
+      "summary": "카드 뽑기 운과 전략적 운영이 어우러진 맛도 있지만, 특정 덱과 족보로의 쏠림이나 원하는 조커가 나오지 않는 지나친 운 요소에 불만을 표하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#운과실력조화"
+        ],
+        "negative": [
+          "#카드운빨",
+          "#덱밸런스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2240,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 22,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 2
+        }
+      ],
+      "summary": "다채로운 조커와 카드 해금, 챌린지 모드로 파고들 거리가 풍부하다는 평가가 많지만, 목표 달성 후에는 반복적이라 콘텐츠가 부족하다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#다양한조커",
+          "#챌린지모드"
+        ],
+        "negative": [
+          "#반복플레이",
+          "#콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1363,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 13,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "한 판의 템포가 빠르고 점수가 폭발적으로 성장하는 쾌감이 뛰어나지만, 단계별 해금 과정이나 스테이지 진행이 번거롭다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#빠른게임템포",
+          "#점수뻥튀기"
+        ],
+        "negative": [
+          "#해금과정"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 5485,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 437,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 14,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "개성 있는 픽셀 아트와 카드가 터지는 시각 이펙트가 주는 쾌감이 좋다는 평가가 많지만, 카드 디자인이 무섭거나 눈이 피곤하다는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#픽셀아트",
+          "#시각이펙트"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1944,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 10,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "중독성 있는 몽환적 배경음악과 점수 계산 시 들리는 찰진 효과음이 몰입감을 높여준다는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#효과음쾌감",
+          "#몽환적BGM"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 548,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 7,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 2
+        }
+      ],
+      "summary": "요구 사양이 낮아 노트북이나 스팀덱에서도 가볍고 쾌적하게 구동된다는 의견이 있는 한편, 메모리 누수나 튕김 현상을 겪었다는 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 610,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 2,
+        "negative_count": 35,
+        "evaluated_count": 45,
+        "info_count": 13
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 20,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 11,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 14,
+          "info_count": 2
+        }
+      ],
+      "summary": "족보 안내와 깔끔한 UI 덕분에 포커 초보자도 쉽게 익힐 수 있지만, 어색한 한국어 번역과 실제 효과와 다른 오역 때문에 불편을 겪는 리뷰가 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#족보안내",
+          "#깔끔한UI"
+        ],
+        "negative": [
+          "#한국어오역",
+          "#불친절한설명"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 924,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 930,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 20,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 1
+        }
+      ],
+      "summary": "정가로 구매해도 아깝지 않을 만큼 저렴한 가격 대비 긴 플레이 타임과 높은 완성도를 갖춘 가성비 좋은 게임이라는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#긴플레이타임"
+        ],
+        "negative": [
+          "#짧은플레이감상"
+        ]
+      }
+    }
+  ]
+}

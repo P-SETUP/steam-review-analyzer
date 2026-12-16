@@ -1,0 +1,689 @@
+{
+  "app_id": 322330,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 3853,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1783,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1783,
+      "max_minutes_exclusive": 8065,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 8065,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 5584,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 7,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "익숙해지면 보스를 공략하는 맛이 있다는 의견이 있는 반면, 패드 조작이 어렵고 멀티플레이 기준의 까다로운 몹 패턴이 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 980,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 17,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 10,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "자유로운 생존 방식과 캐릭터별 능력, 계절에 맞춰 자원을 조달하고 대비하는 재미가 좋지만, 밤의 정신력 감소나 음식 부패, 가방과 갑옷을 동시에 낄 수 없는 제약 등은 아쉽다는 의견이 있어요.",
+      "tags": {
+        "positive": [
+          "#캐릭터능력",
+          "#계절대비"
+        ],
+        "negative": [
+          "#정신력관리",
+          "#음식부패"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2759,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 2,
+        "negative_count": 24,
+        "evaluated_count": 42,
+        "info_count": 87
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 13,
+          "evaluated_count": 19,
+          "info_count": 31
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 30
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 14,
+          "info_count": 26
+        }
+      ],
+      "summary": "높은 진입장벽과 불친절함 때문에 초보자가 입문하기 힘들고 공략이 필요하다는 평가가 많지만, 죽으면서 배우고 기록을 갱신하는 하드코어한 난이도를 즐기는 리뷰어도 있어요.",
+      "tags": {
+        "positive": [
+          "#난이도조절",
+          "#하드코어생존"
+        ],
+        "negative": [
+          "#높은진입장벽",
+          "#계절보스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 11978,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "캐릭터 고유 능력이 개선되고 웬디 등 특정 캐릭터가 편하다는 의견과, 멀티플레이 기준 몹 패턴이나 캐릭터 간 성능 격차·운 요소가 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 10464,
+      "overall": {
+        "positive_count": 47,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 51,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 26,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 28,
+          "info_count": 1
+        }
+      ],
+      "summary": "계절 변화와 보스 공략, 동굴 등 파고들 요소가 방대하고 모드 생태계까지 풍부해 오래 즐길 수 있다는 호평이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#방대한콘텐츠",
+          "#모드생태계"
+        ],
+        "negative": [
+          "#도전과제부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 5770,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 7,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "상위 장비를 준비하며 단계적으로 나아가는 흐름이 재미있다는 의견이 있는 반면, 초반에 막막하고 죽었을 때의 부담과 자원 소모가 크다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 4679,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 7337,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "개성 넘치는 캐릭터들의 매력과 어두운 그림자 진영 설정, 생존자 간 상호대사 등 특유의 세계관이 흥미롭다는 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2925,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 24,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "귀여운 캐릭터 디자인과 독특한 2D 그림체, 어두운 동화풍 분위기가 매력적이라는 호평이 많지만, 특유의 화풍이 눈이 아프거나 취향에 맞지 않는다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#동화풍그림체",
+          "#귀여운캐릭터"
+        ],
+        "negative": [
+          "#화풍호불호"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 9700,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 10,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "음산하고 쓸쓸한 배경음악과 사각사각거리는 효과음, 캐릭터별 디테일한 대사가 분위기를 잘 살려준다는 긍정적인 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#음산한분위기",
+          "#디테일한효과음"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 730,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "서버 튕김과 무한 로딩, 로그인 및 접속 오류, 모드 충돌 등 불안정한 실행과 네트워크 환경을 지적하는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#서버튕김",
+          "#모드충돌"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2762,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 2,
+        "negative_count": 77,
+        "evaluated_count": 84,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 32,
+          "evaluated_count": 35,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 25,
+          "evaluated_count": 28,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 20,
+          "evaluated_count": 21,
+          "info_count": 4
+        }
+      ],
+      "summary": "튜토리얼과 가이드가 부족해 공략 없이는 무엇을 해야 할지 알기 어렵고 공식 한국어 지원과 자동 저장이 아쉽다는 불친절함에 대한 불만이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#롤백기능"
+        ],
+        "negative": [
+          "#튜토리얼부재",
+          "#공략필수"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 3644,
+      "overall": {
+        "positive_count": 73,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 86,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 29,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 27,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 31,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 26,
+          "info_count": 3
+        }
+      ],
+      "summary": "친구들과 역할을 나누어 함께 생존할 때 재미가 배가 된다는 긍정적인 반응이 많지만, 공방의 트롤 문제나 함께할 친구가 없으면 외롭고 진행이 힘들다는 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#친구와협동",
+          "#역할분담"
+        ],
+        "negative": [
+          "#공방트롤",
+          "#솔플의한계"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 33199,
+      "overall": {
+        "positive_count": 20,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 21,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 17,
+          "info_count": 1
+        }
+      ],
+      "summary": "오랜 기간 신규 콘텐츠와 캐릭터, 스킨 등을 무료로 꾸준히 업데이트해 주는 개발사의 정성에 호평이 이어져요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트",
+          "#무료콘텐츠추가"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 7015,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 14,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 2
+        }
+      ],
+      "summary": "방대한 콘텐츠 대비 가격이 저렴하고 구매 시 친구에게 선물할 수 있는 추가 복사본을 함께 제공해 가성비가 뛰어나다는 긍정적인 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#1+1선물증정"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

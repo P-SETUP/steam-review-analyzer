@@ -1,0 +1,101 @@
+{
+  "app_id": 391540,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "Undertale",
+  "name_en": "Undertale",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
+  "genres": [
+    "인디",
+    "RPG"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 10500,
+    "currency": "KRW"
+  },
+  "korean_supported": false,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "2 GB RAM / 128MB / 200 MB 사용 가능 공간",
+    "recommended": "2GHz+ / 3 GB RAM / 512MB / 200 MB 사용 가능 공간"
+  },
+  "headline": "괴물들의 지하 세계로 떨어진 인간이 탈출구를 찾아 나서는 인디 RPG",
+  "description": "지하 세계에 갇힌 인간을 조종해 지상으로 돌아갈 길을 찾는 게임이에요. 적을 쓰러뜨리지 않고 협상해 위기를 넘길 수 있으며, 타이밍에 맞춰 공격하거나 탑다운 슈터처럼 적의 탄막을 피하며 전투해요. 유머와 개성 넘치는 캐릭터들의 이야기를 따라가며 모든 보스와 친구가 될 수도 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 772,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-16T21:17:58+09:00",
+    "newest_review_at": "2026-12-15T01:23:01+09:00",
+    "collected_at": "2026-12-15T02:23:43+09:00"
+  },
+  "reference_update": {
+    "date": null,
+    "title": null,
+    "before_count": null,
+    "after_count": null,
+    "display": false,
+    "hidden_reason": "no_major_update"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 10591,
+      "negative_count": 358,
+      "total_count": 10949,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 338411,
+      "negative_count": 12221,
+      "total_count": 350632,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "sound",
+      "positive_count": 30,
+      "evaluated_count": 31,
+      "playtime_median_minutes": 788,
+      "summary": "각 캐릭터의 개성을 살린 OST와 몰입감을 높이는 BGM이 매우 뛰어나다는 호평이 압도적이에요.",
+      "representative_review": {
+        "review_id": "220957008",
+        "text": "음악과 연출이 게임 분위기에 영향을 엄청 미친다는 걸 이 게임을 해보고 알았습니다",
+        "evidence": [
+          {
+            "text": "음악과 연출이 게임 분위기에 영향을 엄청 미친다는 걸 이 게임을 해보고 알았습니다",
+            "start": 0,
+            "end": 45
+          }
+        ],
+        "playtime_at_review_minutes": 687,
+        "helpful_votes": 9
+      }
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 86,
+      "evaluated_count": 96,
+      "playtime_median_minutes": 879,
+      "summary": "유머와 감동, 개성 있는 캐릭터와 메타 연출이 어우러진 탄탄한 서사를 극찬하는 리뷰가 압도적이지만, 일부는 전개가 지루하거나 기대에 못 미친다고 느껴요.",
+      "representative_review": {
+        "review_id": "236381911",
+        "text": "얘네가 그냥 이 세상 안에서 행복하게 살길 바라는 마음 때문에 아직도 엔딩 두 개밖에 못 봤음",
+        "evidence": [
+          {
+            "text": "얘네가 그냥 이 세상 안에서 행복하게 살길 바라는 마음 때문에 아직도 엔딩 두 개밖에 못 봤음",
+            "start": 0,
+            "end": 52
+          }
+        ],
+        "playtime_at_review_minutes": 1998,
+        "helpful_votes": 26
+      }
+    }
+  ],
+  "cautions": []
+}

@@ -1,0 +1,1448 @@
+{
+  "app_id": 2344520,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "ui",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241020918",
+          "text": "빠지지말자..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2026-11-24T07:41:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236960775",
+          "text": "정붙이면 게임 재밌게 할 듯\n근데 도전과제랑 세계관 대놓고 악마라 정이 안감",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-10-05T20:23:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정붙이면 게임 재밌게 할 듯\n근데 도전과제랑 세계관 대놓고 악마라 정이 안감",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235532773",
+          "text": "협동 하나 하자고 위키 찾아봐야 하는 좆같은 게임,\n눌러지는 버튼이 없고, 요청시간 초과만 뜸, 무료로 줘도 안한다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2026-09-18T22:25:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "눌러지는 버튼이 없고, 요청시간 초과만 뜸, 무료로 줘도 안한다",
+                  "start": 29,
+                  "end": 64
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "협동 하나 하자고 위키 찾아봐야 하는 좆같은 게임,",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235398491",
+          "text": "이딴게 디아블로?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-09-16T23:17:21+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235281691",
+          "text": "나왜평가되지\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2026-09-15T03:26:16+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235008224",
+          "text": "애증..\n손에서 놓으면 생각나고, 다시 손에 쥐면 잠이 쏟아지는 정말 괴랄한 게임.\n이 장르에 라이트하면서도 이만한 게임 없다는 건 진리\n그래도 결국 배틀넷에 이어 스팀에서 까지 구매 하고야 말았다.\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2026-09-11T22:08:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230040166",
+          "text": "혹시나 해서 사봤는데 시야각부터 타격감까지 그냥 못해먹을 정도네 \n\n그냥 디아2랑 3나 하러 갈게요\n\n도저히 못참아서 환불함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-07-10T01:03:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "혹시나 해서 사봤는데 시야각부터 타격감까지 그냥 못해먹을 정도네",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "혹시나 해서 사봤는데 시야각부터 타격감까지 그냥 못해먹을 정도네",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227482442",
+          "text": "2시간안에질려서다행이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2026-06-08T21:14:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222741919",
+          "text": "재미있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-04-07T23:16:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222667793",
+          "text": "바알 언제 나와?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-04-06T22:51:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214632697",
+          "text": "증오의 군주 사면 증오의 그릇을 추가로 주는 1+1 개념이지 기존에 증오의 그릇 구매했던 사람이 중복구매 하는게 아닌데   왜 이렇게 뿔이 났을까?\n\n블프에 사서 며칠만에 통수 맞은 사람이면 백번 이해 하겠는데 예전에 사서 진작 증오그릇  즐겼던 사람은  화낼 이유가 없다고 본다. 원래 RPG는 선발대로 손해 보면서 컨텐츠 일찍 즐기거나 손해 보는게 싫으면 후발대 출발하는 장르임\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2025-12-30T20:32:53+09:00",
+          "helpful_votes": 14,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "증오의 군주 사면 증오의 그릇을 추가로 주는 1+1 개념이지 기존에 증오의 그릇 구매했던 사람이 중복구매 하는게 아닌데   왜 이렇게 뿔이 났을까?",
+                  "start": 0,
+                  "end": 82
+                },
+                {
+                  "text": "블프에 사서 며칠만에 통수 맞은 사람이면 백번 이해 하겠는데 예전에 사서 진작 증오그릇  즐겼던 사람은  화낼 이유가 없다고 본다.",
+                  "start": 84,
+                  "end": 157
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214143330",
+          "text": "와 ㅅㅂ 무슨 설정에서 언어 설정을 빼고 넣어 놨냐. 진짜 개꼰대 마인드로 니들이 불편해라 이거냐. 그리고 왜 게임 중단하면 메모리 반환 안하냐. 사용자가 어떻게 느끼는지는 ㅈㄸ 관심 없는거냐.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2025-12-25T20:34:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 왜 게임 중단하면 메모리 반환 안하냐.",
+                  "start": 56,
+                  "end": 81
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "와 ㅅㅂ 무슨 설정에서 언어 설정을 빼고 넣어 놨냐.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213114260",
+          "text": "스팀은 사전 다운로드도 지원 안해주네?\n\n제발 사지 마세요. 차별 좆댐.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 76,
+          "created_at": "2025-12-12T21:38:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스팀은 사전 다운로드도 지원 안해주네?",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "차별 좆댐.",
+                  "start": 34,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "211118736",
+          "text": "먼지 쌓인 스팀덱때문에 샀는데 할지 안할지는 잘 모르겠음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-11-27T19:05:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206018727",
+          "text": "가을할인이라서 구매했는데 대체 왜 ㅅㅂ드루이드는 없고 오크련만 있는거임? 디아블로 첨 하는 거라 기대했는데 드루이드 보고 좆같아짐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2025-10-06T16:20:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "가을할인이라서 구매했는데 대체 왜 ㅅㅂ드루이드는 없고 오크련만 있는거임?",
+                  "start": 0,
+                  "end": 40
+                },
+                {
+                  "text": "디아블로 첨 하는 거라 기대했는데 드루이드 보고 좆같아짐",
+                  "start": 41,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205401297",
+          "text": "*실행이 안되는 갓겜 ㅋㅋㅋ\n\n배틀넷에 사놨으나 영 손이 안갔는데, 스팀에 출시된 기념으로 켜봄. \n\n하지만 최소 윈도우10은 쓰라는 알림창과 함께 실행도 안됨 ㅠㅜ\n\n윈10 최신버전인데 왜!!!!!!",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2025-09-28T23:12:19+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "*실행이 안되는 갓겜 ㅋㅋㅋ",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "하지만 최소 윈도우10은 쓰라는 알림창과 함께 실행도 안됨 ㅠㅜ",
+                  "start": 57,
+                  "end": 92
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205371260",
+          "text": "야............ 나진짜이딴게임못하겠다 이딴걸 게임이랍시고 즐기는 유저층이 그렇게 많단말이냐 이자식들이 나가서 햇빛쬐고 사람만나고 안녕하세요 말한마디라도 걸고 식물도 부드럽게 만져보고 해라 ㅁㅊ넘들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2025-09-28T13:25:08+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205324391",
+          "text": "아직 40분째이고 디아블로 첫 플레이인데 악평 듣던거보단 재밌네? 일단 더 플레이 해봄",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2025-09-28T00:07:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205243874",
+          "text": "디아블로4 최고의 컨텐츠는 환불",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2025-09-27T00:19:24+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201570330",
+          "text": "말이 필요 없음...   블리자드  회사  명성   디아블로",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2025-08-06T22:46:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199836922",
+          "text": "존나 튕김 최적화를 발로 했나 싶음ㅋㅋ\ni9 14900k\nrtx 4060인데 왜 튕구는거냐?\n존나 어이없네\n뭐만하면 프리징 걸리고 뭐만하면 바로 튕구고 그래서 인터넷에서 온갖 민간요법들 찾아 부두술 해봐도 바뀌는건 없다\n디아3 존나 재밌게 해서 사봤는데 ㅠㅠ 힘드구만",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2025-07-15T15:18:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "존나 튕김 최적화를 발로 했나 싶음ㅋㅋ",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "존나 어이없네\n뭐만하면 프리징 걸리고 뭐만하면 바로 튕구고 그래서 인터넷에서 온갖 민간요법들 찾아 부두술 해봐도 바뀌는건 없다",
+                  "start": 52,
+                  "end": 122
+                },
+                {
+                  "text": "i9 14900k\nrtx 4060인데 왜 튕구는거냐?",
+                  "start": 22,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196369570",
+          "text": "해당 게임을 구매할경우 여러가지 고려해봐야댐\n본인이 시간적 여유가 많아서 시간을 갈아넣는게 가능하거나\n시간적여유가 있어서 유연하게 시간 조절하면서 즐길수있는사람인지 \n시간짬내서 하는사람인지 명확하게 구분해야댐\n해당게임은 싱글플레이를 지원하지않고\n시즌제로 운영하는 멀티플레이 게임인데\n우선 시간짬내서 스토리 천천히본다? \n높은확률로 아다리 잘못맞으면 스토리도 다 못보고\n 시즌날라가서 다시키워야하는 경우가옴\n후반부스토리까지 가서 시즌초기화되서 다시키울려고하면 그 좆같음은 형용할수가없음\n디아같은 폐지겜은 특히 더 심하고\n기존캐릭은 이제 비 시즌 서버로 옮겨지기는하나 그럴경우 시즌서버에만 존재하는 컨텐츠를 이용을못함\n즉 반쪽짜리 게임을 하게되는것과 마찬가지임\n\n디아2 레저렉션을 아직도 붙잡는 이유중에 싱글이 가능해서라는 사유가 적지않은 이유가 이런거임\n내가 언제 복귀해서 하던 레더컨텐츠나 아이템을 내가 원하면 사용가능하니깐\n근데 여기는아님\n\n뭐 다른사람들 말로는 금방금방한다는데 그건 한번에 3시간이상 1달가량을 소비해야 가능함\n디아의 핵앤 슬레쉬이런것도 어느정도 파밍과 내실을 다져야만 가능해지는 영역이며 \n템 한개 얻지를 못해서 어중간한빌드로 똥꼬쇼하다가 시즌날라가는것도 고려해바야됨\n내가 장담하는데 본인이 가정이있거나 현생을 좀 빡빡하게 사는사람이 잠시 기분전환으로 할만한 겜은\n뒤쟈도 아니라는거임\n시간투자가 좀 애매하다싶은 사람은 고민좀 해보는게 맞음\n\n나같은 경우에는 도저히 시즌내에 모든스토리 서브퀘를 돌파하고 내실+아이템을 맞출자신이없어서 그냥 내려놓기로함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2025-06-04T18:53:38+09:00",
+          "helpful_votes": 16,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "후반부스토리까지 가서 시즌초기화되서 다시키울려고하면 그 좆같음은 형용할수가없음",
+                  "start": 227,
+                  "end": 270
+                },
+                {
+                  "text": "시즌날라가서 다시키워야하는 경우가옴",
+                  "start": 207,
+                  "end": 226
+                },
+                {
+                  "text": "나같은 경우에는 도저히 시즌내에 모든스토리 서브퀘를 돌파하고 내실+아이템을 맞출자신이없어서 그냥 내려놓기로함",
+                  "start": 707,
+                  "end": 767
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195763749",
+          "text": "갈수록 심하다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-05-27T22:45:03+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190338211",
+          "text": "내가해봣엇나",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2025-03-16T16:55:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187279118",
+          "text": "디자인이나 분위기는 정말 1,2에 이어서 좋다고 느끼긴 했지만,\n과연 오픈월드나 온라인 상시가 이 시리즈에 있어서 필요한 조건이었을까 의문이 듭니다.\n솔직한 심정으로, 그냥 기존의 방식이 더 장르에 어울렸던거 아닌가 싶습니다. \n필드에 다른사람이 무작위로 돌아다니는 환경 자체만으로, 위에서 언급한 장점인 디자인이나 분위기를 전부 다 망쳐버려요. 게임에 어울린다고 생각되지 않습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2025-02-06T16:46:12+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "과연 오픈월드나 온라인 상시가 이 시리즈에 있어서 필요한 조건이었을까 의문이 듭니다.",
+                  "start": 36,
+                  "end": 83
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "디자인이나 분위기는 정말 1,2에 이어서 좋다고 느끼긴 했지만,",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "디자인이나 분위기는 정말 1,2에 이어서 좋다고 느끼긴 했지만,",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "필드에 다른사람이 무작위로 돌아다니는 환경 자체만으로, 위에서 언급한 장점인 디자인이나 분위기를 전부 다 망쳐버려요.",
+                  "start": 128,
+                  "end": 193
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186534260",
+          "text": "진짜 ESC만 누르면서 게임 했네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2025-01-27T23:11:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186501255",
+          "text": "무료기간인데 먼 25렙까지만이여\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2025-01-27T10:06:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무료기간인데 먼 25렙까지만이여",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186387063",
+          "text": "4일 무료플레이라고 해서 플레이를 해보았다.\n첫 장부터 졸았다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2025-01-26T01:55:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176764777",
+          "text": "진짜 ㅄ 같은 게임이네.. 아니.. 메뉴에 언어설정도 없냐 시발롬들아.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-10-11T01:06:00+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "메뉴에 언어설정도 없냐 시발롬들아.",
+                  "start": 20,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163886672",
+          "text": "설치 후 5분만에 잠이 밀려오네요... \n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2024-04-30T13:50:46+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 14,
+      "years_used": 3,
+      "is_short": true,
+      "threshold_minutes": 71460,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "235150250",
+          "text": "시리즈의 부활을 알리고 시리즈의 종말을 알리고.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88882,
+          "created_at": "2026-09-13T11:08:09+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232042161",
+          "text": "시즌13 -> 시즌14 데미지 1/100 너프됨. 아이템 드랍도 호라드림 확률도 더럽게 낮음. 그냥 낮은게 아니라 필요 옵션이 아예 안나옴",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 97063,
+          "created_at": "2026-08-04T22:25:31+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시즌13 -> 시즌14 데미지 1/100 너프됨.",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아이템 드랍도 호라드림 확률도 더럽게 낮음.",
+                  "start": 28,
+                  "end": 52
+                },
+                {
+                  "text": "그냥 낮은게 아니라 필요 옵션이 아예 안나옴",
+                  "start": 53,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223953458",
+          "text": "핵앤슬래시의 조상님",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 146825,
+          "created_at": "2026-04-24T12:19:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221193524",
+          "text": "매 시즌마다 제대로 만든적이없는게임 버그에 벨런스 개나주고",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 71514,
+          "created_at": "2026-03-21T04:59:10+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매 시즌마다 제대로 만든적이없는게임 버그에 벨런스 개나주고",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매 시즌마다 제대로 만든적이없는게임 버그에 벨런스 개나주고",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215950757",
+          "text": "손 가락이 넘 아파아요\r\n관절염 걸리겠읍니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85381,
+          "created_at": "2026-01-14T20:31:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206131436",
+          "text": "게임하다보면 꿀잠을 잘수있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 116304,
+          "created_at": "2025-10-08T02:34:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200423039",
+          "text": "시즌별로 진짜 호불호가 확실함\n\n세일할때 구매하고 할거없을때 간식처럼 빼먹으면 할만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85032,
+          "created_at": "2025-07-23T16:55:32+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "시즌별로 진짜 호불호가 확실함",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "세일할때 구매하고 할거없을때 간식처럼 빼먹으면 할만함",
+                  "start": 18,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200138143",
+          "text": "시즌16\n\n개발자들 일안함. 포기한게 맞는거 같음. 패치 1도 안함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 88700,
+          "created_at": "2025-07-19T17:01:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시즌16\n\n개발자들 일안함.",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "포기한게 맞는거 같음.",
+                  "start": 16,
+                  "end": 28
+                },
+                {
+                  "text": "패치 1도 안함.",
+                  "start": 29,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194961120",
+          "text": "최적화 최악 빌드 항상 똑같은 도대체 멀 만지는건지 모르겠음 복사가 차고 넘침",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74556,
+          "created_at": "2025-05-16T03:31:57+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 최악 빌드 항상 똑같은 도대체 멀 만지는건지 모르겠음",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 최악 빌드 항상 똑같은 도대체 멀 만지는건지 모르겠음",
+                  "start": 0,
+                  "end": 33
+                },
+                {
+                  "text": "복사가 차고 넘침",
+                  "start": 34,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185896315",
+          "text": "옛날부터 하던 게임이고 일단 재미 있잖아요.\r\n물론 버그가 요즘들어 좀 있지만...차차 좋아지겠죠.\r\n저같은 경우 늘 솔플만 하기에 혼자서도 충분히 즐길수 있는 내용들이 많아졌으면 좋겠읍니다.\r\n디아2 마지만 보스 잡을때의 그 쫄깃함을 다시금 느껴보고 싶네요.\r\n무궁한 발전 있으시기를...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80569,
+          "created_at": "2025-01-19T07:44:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "저같은 경우 늘 솔플만 하기에 혼자서도 충분히 즐길수 있는 내용들이 많아졌으면 좋겠읍니다.",
+                  "start": 57,
+                  "end": 107
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "물론 버그가 요즘들어 좀 있지만...차차 좋아지겠죠.",
+                  "start": 26,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176599491",
+          "text": "배틀넷에서 구매후 베타부터 전시즌 즐기다가 패드 인풋땜시 스팀에서도 구매해 즐기고 있음 시즌4이후로는 돈 아깝다는 생각 안듬/개 짜증 디아블로 없는 유일한 넘버링 때려치워라 ! 여기다가 쓴돈이 얼만데 아직도 코인 만천넘게 있다 이거 쓰고 나면 끝이다 짜식들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77428,
+          "created_at": "2024-10-08T10:24:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시즌4이후로는 돈 아깝다는 생각 안듬/개 짜증 디아블로 없는 유일한 넘버링 때려치워라 !",
+                  "start": 49,
+                  "end": 98
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시즌4이후로는 돈 아깝다는 생각 안듬/개 짜증 디아블로 없는 유일한 넘버링 때려치워라 !",
+                  "start": 49,
+                  "end": 98
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "174112103",
+          "text": "꾸준한 버그 약간의재미",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83803,
+          "created_at": "2024-09-03T13:51:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "꾸준한 버그 약간의재미",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160643117",
+          "text": "매시즌 나또한 같은 실수를 반복한다\n진짜.. 다신 안한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93440,
+          "created_at": "2024-03-16T15:14:59+09:00",
+          "helpful_votes": 75,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156830625",
+          "text": "시즌14 업뎃하고 베틀넷계정 연동 강제 하더니 그간 아이템캐릭이 다사라짐. 이거 어떻게 해야하냐????",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 84918,
+          "created_at": "2024-01-26T10:54:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시즌14 업뎃하고 베틀넷계정 연동 강제 하더니 그간 아이템캐릭이 다사라짐.",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 16,
+      "years_used": 4,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "235281691",
+          "text": "나왜평가되지\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2026-09-15T03:26:16+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227482442",
+          "text": "2시간안에질려서다행이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2026-06-08T21:14:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222919422",
+          "text": "왜 할때마다 졸리냐 ㅅㅂ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 129,
+          "created_at": "2026-04-10T12:20:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199836922",
+          "text": "존나 튕김 최적화를 발로 했나 싶음ㅋㅋ\ni9 14900k\nrtx 4060인데 왜 튕구는거냐?\n존나 어이없네\n뭐만하면 프리징 걸리고 뭐만하면 바로 튕구고 그래서 인터넷에서 온갖 민간요법들 찾아 부두술 해봐도 바뀌는건 없다\n디아3 존나 재밌게 해서 사봤는데 ㅠㅠ 힘드구만",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2025-07-15T15:18:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "존나 튕김 최적화를 발로 했나 싶음ㅋㅋ",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "존나 어이없네\n뭐만하면 프리징 걸리고 뭐만하면 바로 튕구고 그래서 인터넷에서 온갖 민간요법들 찾아 부두술 해봐도 바뀌는건 없다",
+                  "start": 52,
+                  "end": 122
+                },
+                {
+                  "text": "i9 14900k\nrtx 4060인데 왜 튕구는거냐?",
+                  "start": 22,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "170489666",
+          "text": "쌀때 살만함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63,
+          "created_at": "2024-07-23T01:21:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쌀때 살만함",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169122655",
+          "text": "dlc 트레일러보고 기겁했다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2024-07-06T16:05:59+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168956516",
+          "text": "확팩때문에 구매했어요..원패 노가다겜 안 좋아하는데;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2024-07-04T18:06:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "166914405",
+          "text": "한글 자막 막아버리면 뭐 어쩌라고 시~팔련들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2024-06-08T14:57:26+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한글 자막 막아버리면 뭐 어쩌라고 시~팔련들아",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "165853984",
+          "text": "쓰레기같은겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2024-05-22T22:55:28+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160989619",
+          "text": "출시했을 때랑 비해서 완전히 할만한 게임으로 바뀜\n초기에는 처음 액트 구간 시작부터 느릿느릿~ 이게 게임인가 수면제인가 고민 할 수준이었다면 지금은 초반부터 은근히 빠른 스피드로 스토리를 밀고 나름의 오픈 월드라서 그런지 메인퀘 따라가다가 서브퀘를 하거나 맵에 생성되는 랜덤 이벤트 참여 등등 하다 보면 시간이 금방 지나가네요.\n리뷰 중 간혹 렉이나 문제가 있다는 글이 있는데 일단 기본 스토리 미는 과정 중 렉은 딱히 없었습니다.(확장팩은 아직도 멀었음 이제 2막)\n\n10점 만점 기준 7점~8점까지 줄 수 있을 정도로 많이 바뀌었으니 디아4 한 번 해볼까? 생각하시는 분들은 한 번 찍먹해보셔도 좋을 거 같아요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 788,
+          "created_at": "2024-03-20T21:58:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "서브퀘를 하거나 맵에 생성되는 랜덤 이벤트 참여 등등 하다",
+                  "start": 134,
+                  "end": 166
+                },
+                {
+                  "text": "보면 시간이 금방 지나가네요.",
+                  "start": 167,
+                  "end": 183
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이게 게임인가 수면제인가 고민 할 수준이었다면 지금은 초반부터 은근히 빠른 스피드로 스토리를 밀고 나름의 오픈 월드라서 그런지 메인퀘 따라가다가",
+                  "start": 53,
+                  "end": 133
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "리뷰 중 간혹 렉이나 문제가 있다는 글이 있는데 일단 기본 스토리 미는 과정 중 렉은 딱히 없었습니다.(확장팩은 아직도 멀었음",
+                  "start": 184,
+                  "end": 254
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "158615910",
+          "text": "이제 그만 놓아주어야 겠다. 2편 레저렉션으로 디아블로는 이제 안녕이다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 212,
+          "created_at": "2024-02-18T20:05:25+09:00",
+          "helpful_votes": 20,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154272636",
+          "text": "고트임 ㅋㅋㅋ 빨리 ㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱㄱ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1333,
+          "created_at": "2023-12-24T15:20:28+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "153202232",
+          "text": "여러 시즌을 거친 후 재미있어졌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55019,
+          "created_at": "2023-12-09T20:54:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "152420364",
+          "text": "게임 하려고 아이디 만드는 과정에서 인간인지 인증하려고 퀴즈 15개씩이나 내고 다풀면 틀렸다 그러고\n\n무한반복...\n\n1시간동안 인증만 하다가 약올라서 환불..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2023-11-28T23:37:25+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 하려고 아이디 만드는 과정에서 인간인지 인증하려고 퀴즈 15개씩이나 내고 다풀면 틀렸다",
+                  "start": 0,
+                  "end": 51
+                },
+                {
+                  "text": "그러고\n\n무한반복...",
+                  "start": 52,
+                  "end": 64
+                },
+                {
+                  "text": "1시간동안 인증만 하다가 약올라서 환불..",
+                  "start": 66,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148584851",
+          "text": "시작 로고에서 멈춰서 진행이 안 된다.\n구글에 검색, 지웠다 깔기를 두어 번. 2시간을 썼다.\n\n그냥 시작하자마자 Alt Enter 창모드 박으면 켜진다는걸 알아냈다.\n하지만 이미 나는 화가 잔뜩났다. 켜자마자 오만 정이 다 떨어져서 털고 도망간다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2023-10-21T15:31:10+09:00",
+          "helpful_votes": 9,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시작 로고에서 멈춰서 진행이 안 된다.",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그냥 시작하자마자 Alt Enter 창모드 박으면 켜진다는걸 알아냈다.",
+                  "start": 54,
+                  "end": 93
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148553201",
+          "text": "배틀넷 얼티밋과 스팀 일반의 하모니!\n결국 스팀의 노예인 나는 어쩔 수 없구나...\n미운 놈 떡하나 더 주는 심정으로 추천!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5636,
+          "created_at": "2023-10-21T02:29:46+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

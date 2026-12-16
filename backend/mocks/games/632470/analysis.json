@@ -1,0 +1,685 @@
+{
+  "app_id": 632470,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1423,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1092,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1092,
+      "max_minutes_exclusive": 1886,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1886,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1394,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 21,
+        "evaluated_count": 25,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 8,
+          "info_count": 2
+        }
+      ],
+      "summary": "전투 없이 마우스로 편하게 즐기는 점을 반기는 리뷰도 있지만, 이동 속도가 느리고 상호작용이 답답하며 조작감이 불편하다는 의견이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#전투없음"
+        ],
+        "negative": [
+          "#느린이동",
+          "#답답한상호작용"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1545,
+      "overall": {
+        "positive_count": 72,
+        "neutral_count": 5,
+        "negative_count": 27,
+        "evaluated_count": 104,
+        "info_count": 32
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 11,
+          "evaluated_count": 30,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 28,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 38,
+          "info_count": 13
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 26,
+          "neutral_count": 3,
+          "negative_count": 7,
+          "evaluated_count": 36,
+          "info_count": 10
+        }
+      ],
+      "summary": "내면의 인격과 스킬에 따라 달라지는 대화와 선택지, 주사위 굴림 시스템을 호평하는 리뷰가 많지만, 주요 줄거리와 결말이 정해져 있어 자유도가 아쉽다는 지적도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#다양한선택지",
+          "#내면대화"
+        ],
+        "negative": [
+          "#정해진결말",
+          "#부족한자유도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 3408,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 4
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 1198,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": "높은 성공 확률의 주사위 판정이 연달아 실패하거나 필수 진행 구간이 확률에 좌우되어 불합리하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1200,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 27,
+        "evaluated_count": 42,
+        "info_count": 29
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 19,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 12,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 13
+        }
+      ],
+      "summary": "소설처럼 방대한 텍스트와 파고들 거리가 많아 즐겁다는 반응도 있으나, 지문이 지나치게 길고 많아 읽는 피로감이 크다는 아쉬움이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#파고들거리",
+          "#방대한볼륨"
+        ],
+        "negative": [
+          "#과도한텍스트",
+          "#읽기피로"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2332,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 9,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 2
+        }
+      ],
+      "summary": "탐험하며 얻는 경험치와 장비로 캐릭터를 키우는 점이 흥미롭다는 의견도 있지만, 선행 조건이나 스킬 부족으로 진행이 막히고 템포가 느리다는 반응이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1091,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "구석구석 탐방하고 날짜에 따라 열리는 맵 디자인이 좋다는 의견과, 맵이 좁고 이동이 불편해 활용도가 떨어진다는 의견이 함께 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1505,
+      "overall": {
+        "positive_count": 178,
+        "neutral_count": 17,
+        "negative_count": 74,
+        "evaluated_count": 269,
+        "info_count": 75
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 35,
+          "neutral_count": 6,
+          "negative_count": 34,
+          "evaluated_count": 75,
+          "info_count": 23
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 75,
+          "neutral_count": 7,
+          "negative_count": 23,
+          "evaluated_count": 105,
+          "info_count": 25
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 68,
+          "neutral_count": 4,
+          "negative_count": 17,
+          "evaluated_count": 89,
+          "info_count": 27
+        }
+      ],
+      "summary": "유려한 필력과 철학적인 주제, 매력적인 세계관과 캐릭터에 깊이 몰입했다는 호평이 압도적이지만, 현학적인 문체와 정치적 내용, 허무한 결말에 피로감을 느낀 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#뛰어난필력",
+          "#매력적인캐릭터"
+        ],
+        "negative": [
+          "#현학적문체",
+          "#허무한결말"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1581,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 33,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "거칠게 채색된 유화풍의 독창적인 아트워크와 배경 디자인이 훌륭하다는 호평이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#유화풍그래픽",
+          "#독창적아트워크"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1762,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 32,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 16,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 1
+        }
+      ],
+      "summary": "레바숄의 황량한 감성을 살리는 배경음악과 전 대사를 아우르는 풀 더빙 연기가 몰입감을 높여준다는 호평이 매우 많아요.",
+      "tags": {
+        "positive": [
+          "#풀더빙",
+          "#감성적OST"
+        ],
+        "negative": [
+          "#우중충한분위기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1122,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 15,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "낮은 사양이나 스팀덱에서도 돌아가지만, 잦은 튕김과 화면 고정·진행 불가 등 각종 버그, 문 이동 시 로딩이 잦다는 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#각종버그",
+          "#잦은로딩"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1506,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 23,
+        "evaluated_count": 32,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 10,
+          "info_count": 2
+        }
+      ],
+      "summary": "한글화 번역팀의 노고와 한영 전환 기능을 고맙게 여기는 의견도 있지만, 제한적인 빠른 이동과 불친절한 안내, 난해한 번역체와 저장 불편을 지적하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#한글화",
+          "#한영전환"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#제한적빠른이동"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 2191,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 7,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "핵심 개발진 해고와 회사 갈등으로 후속작을 기대하기 어렵게 된 개발사 운영을 비판하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1131,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 1,
+        "negative_count": 3,
+        "evaluated_count": 16,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "대폭 할인할 때 매우 저렴한 가격으로 즐길 수 있어 가성비가 뛰어나다는 긍정적인 평가가 많아요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#원가부담"
+        ]
+      }
+    }
+  ]
+}

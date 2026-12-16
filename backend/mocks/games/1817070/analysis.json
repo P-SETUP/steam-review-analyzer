@@ -1,0 +1,685 @@
+{
+  "app_id": 1817070,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1310,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 875,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 875,
+      "max_minutes_exclusive": 1741,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1741,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1378,
+      "overall": {
+        "positive_count": 153,
+        "neutral_count": 12,
+        "negative_count": 18,
+        "evaluated_count": 183,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 49,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 59,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 37,
+          "neutral_count": 6,
+          "negative_count": 6,
+          "evaluated_count": 49,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 67,
+          "neutral_count": 4,
+          "negative_count": 4,
+          "evaluated_count": 75,
+          "info_count": 3
+        }
+      ],
+      "summary": "도시를 가로지르는 웹 스윙의 쾌감과 화려한 액션을 높이 평가하는 리뷰가 많지만, 후반부로 갈수록 단조로워지는 전투 패턴을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#웹스윙",
+          "#액션타격감"
+        ],
+        "negative": [
+          "#반복전투",
+          "#패드조작"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 3000,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "몰입감 있는 게임 시스템이 좋다는 의견과 함께 잠입 미션이나 원치 않는 시점의 범죄 발생이 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2431,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 16,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 12,
+          "info_count": 4
+        }
+      ],
+      "summary": "누구나 쉽게 즐길 수 있는 적절한 난이도와 실시간 변경 기능을 긍정적으로 보는 한편, DLC 구간의 지나치게 높아진 적 체력과 난이도를 아쉬워하는 의견도 비슷하게 있어요.",
+      "tags": {
+        "positive": [
+          "#적절한난이도",
+          "#낮은진입장벽"
+        ],
+        "negative": [
+          "#DLC난이도상승",
+          "#높은잡몹체력"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 4378,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "모든 장비를 골고루 쓰게 된다는 의견과 일부 웹슈터만 주로 사용하게 된다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1594,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 9,
+        "negative_count": 83,
+        "evaluated_count": 115,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 21,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 2,
+          "negative_count": 32,
+          "evaluated_count": 41,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 7,
+          "negative_count": 37,
+          "evaluated_count": 53,
+          "info_count": 2
+        }
+      ],
+      "summary": "다양한 슈트 수집과 풍부한 볼륨을 즐기는 리뷰도 있지만, 반복적인 서브 퀘스트와 퍼즐, 강제되는 MJ·마일스 잠입 미션에 피로감을 느끼는 반응이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#슈트수집",
+          "#풍부한볼륨"
+        ],
+        "negative": [
+          "#반복퀘스트",
+          "#MJ잠입미션"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1909,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 10,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "자연스럽게 달성되는 도전과제와 슈트 수집을 좋게 본 의견도 있지만, 이른 만렙 도달 후 성장 한계나 새게임+ 강제 등 유비식 오픈월드 진행 방식이 아쉽다는 반응이 더 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#이른만렙",
+          "#유비식진행"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1471,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 26,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "디테일하게 구현된 뉴욕 도심을 자유롭게 누비는 재미를 호평하는 반응이 많지만, 수집 요소 위주의 전형적인 유비식 오픈월드 구성을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#뉴욕구현도",
+          "#오픈월드탐험"
+        ],
+        "negative": [
+          "#유비식오픈월드"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1528,
+      "overall": {
+        "positive_count": 77,
+        "neutral_count": 9,
+        "negative_count": 19,
+        "evaluated_count": 105,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 3,
+          "negative_count": 8,
+          "evaluated_count": 25,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 27,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 35,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 36,
+          "neutral_count": 4,
+          "negative_count": 5,
+          "evaluated_count": 45,
+          "info_count": 1
+        }
+      ],
+      "summary": "영화 같은 연출과 원작의 매력을 살린 스파이더맨 서사에 호평이 많지만, 일부 캐릭터의 답답한 행보나 평면적인 전개를 아쉬워하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#영화같은연출",
+          "#원작캐릭터구현"
+        ],
+        "negative": [
+          "#캐릭터비호감",
+          "#진부한전개"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1593,
+      "overall": {
+        "positive_count": 51,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 54,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 23,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 25,
+          "info_count": 0
+        }
+      ],
+      "summary": "수려하게 구현된 뉴욕 배경과 영화처럼 몰입감 높은 컷신 그래픽에 대한 호평이 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#뉴욕배경그래픽",
+          "#컷신연출"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2678,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "웅장한 배경음악과 성우 연기가 히어로 분위기를 잘 살려준다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1323,
+      "overall": {
+        "positive_count": 24,
+        "neutral_count": 1,
+        "negative_count": 17,
+        "evaluated_count": 42,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 17,
+          "info_count": 3
+        }
+      ],
+      "summary": "저사양에서도 쾌적하게 돌아가는 뛰어난 최적화를 칭찬하는 의견이 많지만, 세이브 데이터 초기화나 프레임 드랍, 튕김 현상 등의 버그를 겪었다는 불만도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#쾌적한최적화",
+          "#빠른로딩"
+        ],
+        "negative": [
+          "#세이브초기화",
+          "#튕김버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1580,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 9,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "퍼즐과 로고 스킵 지원 및 한국어 더빙을 반기는 의견과 컷신 스킵 불가나 불친절한 길 안내가 불편하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1466,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 5,
+        "negative_count": 7,
+        "evaluated_count": 44,
+        "info_count": 11
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 15,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 17,
+          "info_count": 6
+        }
+      ],
+      "summary": "뛰어난 퀄리티와 볼륨 덕분에 제값을 다 하며 특히 할인 시 가성비가 훌륭하다는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#할인가성비",
+          "#돈값하는볼륨"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

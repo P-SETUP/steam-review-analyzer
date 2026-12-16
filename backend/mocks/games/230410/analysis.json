@@ -1,0 +1,718 @@
+{
+  "app_id": 230410,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 23608,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 7086,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 7086,
+      "max_minutes_exclusive": 56529,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 56529,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 29051,
+      "overall": {
+        "positive_count": 46,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 55,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 15,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 20,
+          "info_count": 0
+        }
+      ],
+      "summary": "빠른 파쿠르 기동성과 시원하게 적을 쓸어버리는 타격감을 호평하는 의견이 많지만, 붕 뜨는 조작감이나 과도한 속도감을 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#파쿠르기동성",
+          "#시원한액션"
+        ],
+        "negative": [
+          "#과도한속도감",
+          "#조작이질감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 21996,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 27,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "수백 가지 모드를 조합해 자신만의 무기와 캐릭터 빌드를 연구하는 재미를 높게 평가하는 한편, 방대하고 복잡한 시스템에 입문이 어렵다는 지적도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#모딩빌드연구",
+          "#커스터마이징자유도"
+        ],
+        "negative": [
+          "#복잡한시스템",
+          "#초반입문장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2830,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 7,
+        "info_count": 13
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 5
+        }
+      ],
+      "summary": "적절한 난이도 분포를 좋게 본 리뷰가 있는 반면, 초반 구간의 높은 장벽과 강한 적에 대한 스트레스를 토로하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 56577,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 10,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "특정 주류 세팅 외에도 다양한 워프레임과 무기로 미션을 깰 수 있다는 점을 긍정적으로 보지만, 천장 없는 확률 파밍과 딜캡 구조를 비판하는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#다양한빌드활용"
+        ],
+        "negative": [
+          "#확률파밍구조",
+          "#딜캡밸런스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 44159,
+      "overall": {
+        "positive_count": 60,
+        "neutral_count": 6,
+        "negative_count": 27,
+        "evaluated_count": 93,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 18,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 20,
+          "neutral_count": 3,
+          "negative_count": 10,
+          "evaluated_count": 33,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 27,
+          "neutral_count": 3,
+          "negative_count": 12,
+          "evaluated_count": 42,
+          "info_count": 2
+        }
+      ],
+      "summary": "오랜 서비스 기간 동안 누적된 방대한 볼륨과 다양한 무기·모드를 반기는 리뷰가 많으나, 반복적인 숙제와 얕은 깊이를 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#다양한무기캐릭터"
+        ],
+        "negative": [
+          "#반복적인숙제",
+          "#얕은콘텐츠깊이"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 24534,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 10,
+        "negative_count": 53,
+        "evaluated_count": 88,
+        "info_count": 23
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 24,
+          "evaluated_count": 27,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 5,
+          "negative_count": 14,
+          "evaluated_count": 33,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 4,
+          "negative_count": 15,
+          "evaluated_count": 28,
+          "info_count": 7
+        }
+      ],
+      "summary": "시간을 들여 장비를 모으고 성장하는 성취감을 좋아하는 유저도 있지만, 과도한 파밍 노가다와 긴 아이템 제작 대기 시간에 피로감을 호소하는 의견이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#수집성취감",
+          "#비시즌제성장"
+        ],
+        "negative": [
+          "#과도한노가다",
+          "#긴제작시간"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 76891,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 4,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "외계 행성의 볼거리를 긍정적으로 본 리뷰도 있지만, 복잡한 길찾기와 맵 돌려쓰기를 아쉬워하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 22549,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 34,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 10,
+          "info_count": 1
+        }
+      ],
+      "summary": "독특한 우주 세계관과 강렬한 시네마틱 서사 연출을 호평하는 리뷰가 많지만, 고유명사가 많고 설명이 불친절해 이해하기 어렵다는 불만도 있어요.",
+      "tags": {
+        "positive": [
+          "#시네마틱서사",
+          "#독특한세계관"
+        ],
+        "negative": [
+          "#불친절한전개",
+          "#난해한고유명사"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 18066,
+      "overall": {
+        "positive_count": 29,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 38,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "개성 넘치는 워프레임·무기 디자인과 훌륭한 그래픽·이펙트를 칭찬하는 의견이 주를 이루며, 일부 기괴한 외형이나 과하게 현란한 화면에 호불호가 갈려요.",
+      "tags": {
+        "positive": [
+          "#개성있는디자인",
+          "#화려한그래픽"
+        ],
+        "negative": [
+          "#외형호불호",
+          "#현란한이펙트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 55979,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 19100,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 3,
+        "negative_count": 13,
+        "evaluated_count": 28,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양에서도 원활하게 돌아가는 뛰어난 최적화를 호평하는 리뷰와 진행 불가 버그 및 해외 호스트 네트워크 지연을 지적하는 리뷰가 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#뛰어난최적화",
+          "#저사양구동"
+        ],
+        "negative": [
+          "#진행불가버그",
+          "#네트워크핑지연"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 11077,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 55,
+        "evaluated_count": 58,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 26,
+          "evaluated_count": 27,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 17,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 12,
+          "evaluated_count": 14,
+          "info_count": 3
+        }
+      ],
+      "summary": "최근 편의성 개편을 긍정적으로 본 소수의 의견이 있으나, 불친절한 가이드와 비직관적인 인터페이스 및 불편한 인게임 거래 방식을 지적하는 리뷰가 압도적으로 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불친절한가이드",
+          "#불편한거래시스템"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 15005,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 2,
+        "negative_count": 11,
+        "evaluated_count": 31,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 11,
+          "info_count": 3
+        }
+      ],
+      "summary": "뉴비를 잘 도와주는 친절한 고인물 문화와 협동 플레이를 좋게 보는 리뷰가 많지만, 국내 유저 부족과 외국 서버 매칭·잠수 유저 문제를 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#친절한고인물",
+          "#협동플레이"
+        ],
+        "negative": [
+          "#국내유저부족",
+          "#매칭지연잠수"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 65862,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 0,
+        "negative_count": 16,
+        "evaluated_count": 37,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 21,
+          "info_count": 0
+        }
+      ],
+      "summary": "10년 넘게 이어지는 꾸준한 콘텐츠 업데이트와 유저 소통을 긍정적으로 평가하는 의견이 많으나, 계정 제재 운영과 너프 패치 방식에 불만을 드러내는 리뷰도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한업데이트",
+          "#유저친화패치"
+        ],
+        "negative": [
+          "#계정제재운영",
+          "#일방적너프패치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 27419,
+      "overall": {
+        "positive_count": 43,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 52,
+        "info_count": 15
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 21,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 23,
+          "info_count": 10
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 17,
+          "info_count": 4
+        }
+      ],
+      "summary": "무과금으로도 대부분의 장비와 콘텐츠를 즐길 수 있고 유료 재화 거래가 가능한 혜자 구조를 호평하는 리뷰가 대다수이며, 장비 슬롯 구매나 제작 시간 단축 과금을 아쉬워하는 의견이 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#무과금플레이",
+          "#유료재화거래"
+        ],
+        "negative": [
+          "#장비슬롯과금",
+          "#제작시간단축"
+        ]
+      }
+    }
+  ]
+}

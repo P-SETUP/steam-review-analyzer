@@ -1,0 +1,147 @@
+{
+  "app_id": 3764200,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "BIOHAZARD requiem",
+  "name_en": "Resident Evil Requiem",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_koreana.jpg?t=1779840172",
+  "genres": [
+    "액션",
+    "어드벤처"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 79800,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 11 (64bit required) / Intel corei5-8500 / AMD Ryzen 5 3500 / 16 GB RAM / GeForce GTX 1660 6GB / Radeon RX 5500 XT 8GB",
+    "recommended": "Windows 11 (64bit required) / Intel Core i7-8700 / AMD Ryzen 5 5500 / 16 GB RAM / GeForce RTX 2060 Super 8GB / Radeon RX 6600 8GB"
+  },
+  "headline": "FBI 분석관 그레이스와 DSO 요원 레온의 시점에서 라쿤 시티 사건의 진실에 맞서는 서바이벌 호러 액션 어드벤처 게임",
+  "description": "폐허가 된 호텔과 재앙의 도시 라쿤 시티를 배경으로 연쇄 변사체 사건을 조사하는 게임이에요. 추리와 분석에 능한 그레이스와 초인적인 신체 능력을 지닌 레온을 번갈아 플레이하며 전투와 탐색, 퍼즐, 자원 관리를 수행해요. 1인칭과 3인칭 시점을 자유롭게 오가며 각기 다른 스타일의 공포와 액션을 체험할 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 2741,
+    "years_used": 1,
+    "oldest_review_at": "2026-02-27T15:10:18+09:00",
+    "newest_review_at": "2026-12-13T13:31:49+09:00",
+    "collected_at": "2026-12-14T03:04:27+09:00"
+  },
+  "reference_update": {
+    "date": null,
+    "title": null,
+    "before_count": null,
+    "after_count": null,
+    "display": false,
+    "hidden_reason": "no_major_update"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 3127,
+      "negative_count": 100,
+      "total_count": 3227,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 200974,
+      "negative_count": 7951,
+      "total_count": 208925,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 84,
+      "evaluated_count": 91,
+      "playtime_median_minutes": 866,
+      "summary": "패스 트레이싱을 활용한 사실적인 그래픽과 기괴한 몬스터 디자인, 캐릭터 외형에 대한 만족도가 매우 높아요.",
+      "representative_review": {
+        "review_id": "219330561",
+        "text": "캡콤 이놈들 아주 이를 갈고 만들었구나 \n★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투 \n\n공포적인 요소와 액션적인 요소가 적절하게 조화되어 있어서 무섭기만 한 게임이 아니라 재미까지 확실히 잡은 작품이라고 생각함.. \n\n존내 무서운 분위기인 맵 덕분에 게임하는 내내 지루할 틈이 없었고 깜놀 부분이 나올때마다 비명 지르면서 했음\n나는 이 게임을 계기로 바이오하자드 시리즈가 왜 명작 소리 듣는지 알겠더라 \n\n앞으로 남은 분량이 너무나도 기대되고 주말 내내 이거 할 생각에 존나 설렌다.. 개추",
+        "evidence": [
+          {
+            "text": "★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투",
+            "start": 23,
+            "end": 66
+          }
+        ],
+        "playtime_at_review_minutes": 107,
+        "helpful_votes": 44
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "positive_count": 118,
+      "evaluated_count": 128,
+      "playtime_median_minutes": 959,
+      "summary": "1인칭 시점과 어우러진 음향 효과와 그레이스 파트의 압도적인 공포 분위기를 극찬하는 반응이 대다수이며, 공포감이 기대보다 약하거나 일부 배경음악이 아쉽다는 소수 의견도 있어요.",
+      "representative_review": {
+        "review_id": "219330561",
+        "text": "캡콤 이놈들 아주 이를 갈고 만들었구나 \n★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투 \n\n공포적인 요소와 액션적인 요소가 적절하게 조화되어 있어서 무섭기만 한 게임이 아니라 재미까지 확실히 잡은 작품이라고 생각함.. \n\n존내 무서운 분위기인 맵 덕분에 게임하는 내내 지루할 틈이 없었고 깜놀 부분이 나올때마다 비명 지르면서 했음\n나는 이 게임을 계기로 바이오하자드 시리즈가 왜 명작 소리 듣는지 알겠더라 \n\n앞으로 남은 분량이 너무나도 기대되고 주말 내내 이거 할 생각에 존나 설렌다.. 개추",
+        "evidence": [
+          {
+            "text": "★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투",
+            "start": 23,
+            "end": 66
+          },
+          {
+            "text": "존내 무서운 분위기인 맵 덕분에 게임하는 내내 지루할 틈이 없었고 깜놀 부분이 나올때마다 비명 지르면서 했음",
+            "start": 142,
+            "end": 202
+          }
+        ],
+        "playtime_at_review_minutes": 107,
+        "helpful_votes": 44
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "positive_count": 113,
+      "evaluated_count": 142,
+      "playtime_median_minutes": 958,
+      "summary": "레온 파트의 시원한 총기·도끼 액션과 패링·처형 연출을 호평하는 의견이 많지만, 그레이스의 느린 이동 속도와 일부 보스전·체술 활용에는 아쉬움을 표해요.",
+      "representative_review": {
+        "review_id": "219330561",
+        "text": "캡콤 이놈들 아주 이를 갈고 만들었구나 \n★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투 \n\n공포적인 요소와 액션적인 요소가 적절하게 조화되어 있어서 무섭기만 한 게임이 아니라 재미까지 확실히 잡은 작품이라고 생각함.. \n\n존내 무서운 분위기인 맵 덕분에 게임하는 내내 지루할 틈이 없었고 깜놀 부분이 나올때마다 비명 지르면서 했음\n나는 이 게임을 계기로 바이오하자드 시리즈가 왜 명작 소리 듣는지 알겠더라 \n\n앞으로 남은 분량이 너무나도 기대되고 주말 내내 이거 할 생각에 존나 설렌다.. 개추",
+        "evidence": [
+          {
+            "text": "★★★★★\n\n훌륭한 그래픽, 존내게 무서운 맵 분위기, 가슴이 불타오르는 전투",
+            "start": 23,
+            "end": 66
+          }
+        ],
+        "playtime_at_review_minutes": 107,
+        "helpful_votes": 44
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "content",
+      "negative_count": 44,
+      "evaluated_count": 84,
+      "playtime_median_minutes": 995,
+      "summary": "두 주인공의 상반된 플레이와 알찬 초회차 구성에 만족하는 평가와, 짧은 플레이타임과 다회차·부가 모드의 부재를 아쉬워하는 의견이 팽팽하게 나뉘어요.",
+      "representative_review": {
+        "review_id": "219337602",
+        "text": "엔딩 후 수정\n\n+ 그간 쌓아 온 공포 파트 및 액션 파트 노하우의 집대성, 기존보다 더욱 발전함\n+ 스텔스 플레이를 싫어하는 유저들을 위한 그레이스 파트의 적절한 밸런스, 스텔스는 선택적\n+ 고여버린 시리즈를 리프레쉬하기 위한 캡콤의 지속적인 정식 넘버링 작품에 대한 새로운 시도\n\n- 주요 옵션의 부재 및 저질 텍스쳐\n- 전작들 대비 너프 된 다회차 플레이, 다회차 하기 좋은 게임 구조도 아님\n- 일본 몇몇 개발사 특유의 잘 나가다 말도 안 되는 뇌절\n- 바하 시리즈 하면 생각나는 흔한 스토리 및 연출",
+        "evidence": [
+          {
+            "text": "- 전작들 대비 너프 된 다회차 플레이, 다회차 하기 좋은 게임 구조도 아님",
+            "start": 180,
+            "end": 222
+          }
+        ],
+        "playtime_at_review_minutes": 865,
+        "helpful_votes": 10
+      }
+    }
+  ]
+}

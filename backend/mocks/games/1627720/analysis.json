@@ -1,85 +1,410 @@
 {
   "app_id": 1627720,
   "analysis_status": "ready",
-  "last_published_at": "2026-12-03T10:30:00+09:00",
+  "last_published_at": "2026-12-13T11:00:00+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2128,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 2882,
-      "review_count": 290
+      "max_minutes_exclusive": 1571,
+      "review_count": 200
     },
     {
       "bin_id": "b2",
-      "min_minutes": 2882,
-      "max_minutes_exclusive": 5702,
-      "review_count": 84
+      "min_minutes": 1571,
+      "max_minutes_exclusive": 2948,
+      "review_count": 200
     },
     {
       "bin_id": "b3",
-      "min_minutes": 5702,
-      "max_minutes_exclusive": 8521,
-      "review_count": 19
-    },
-    {
-      "bin_id": "b4",
-      "min_minutes": 8521,
+      "min_minutes": 2948,
       "max_minutes_exclusive": null,
-      "review_count": 15
+      "review_count": 200
     }
   ],
   "aspects": [
     {
       "aspect_id": "control_combat",
+      "playtime_median_minutes": 2136,
       "overall": {
-        "positive_count": 45,
-        "neutral_count": 3,
-        "negative_count": 65,
-        "evaluated_count": 113,
+        "positive_count": 100,
+        "neutral_count": 17,
+        "negative_count": 62,
+        "evaluated_count": 179,
+        "info_count": 14
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 22,
+          "neutral_count": 1,
+          "negative_count": 30,
+          "evaluated_count": 53,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 39,
+          "neutral_count": 9,
+          "negative_count": 20,
+          "evaluated_count": 68,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 39,
+          "neutral_count": 7,
+          "negative_count": 12,
+          "evaluated_count": 58,
+          "info_count": 5
+        }
+      ],
+      "summary": "퍼펙트 가드의 손맛과 타격감, 보스전의 긴장감을 좋아하는 평가가 더 많지만, 엇박자 공격 패턴과 굼뜨고 답답한 조작감을 아쉬워하는 목소리도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#퍼펙트가드",
+          "#보스전"
+        ],
+        "negative": [
+          "#엇박패턴",
+          "#굼뜬움직임"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2306,
+      "overall": {
+        "positive_count": 24,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 38,
         "info_count": 1
       },
       "bins": [
         {
           "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 16,
+          "info_count": 0
+        }
+      ],
+      "summary": "날과 자루를 나누는 무기 조합과 리전 암으로 다양한 빌드를 짜는 재미를 좋아하는 반면, 무기 내구도 관리가 번거롭거나 조합의 매력이 약하다는 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#무기조합",
+          "#리전암"
+        ],
+        "negative": [
+          "#내구도관리"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2126,
+      "overall": {
+        "positive_count": 72,
+        "neutral_count": 2,
+        "negative_count": 21,
+        "evaluated_count": 95,
+        "info_count": 61
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 16,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 26,
+          "info_count": 22
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 33,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 43,
+          "info_count": 21
+        },
+        {
+          "bin_id": "b3",
           "positive_count": 23,
-          "neutral_count": 3,
-          "negative_count": 53,
-          "evaluated_count": 79,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 26,
+          "info_count": 18
+        }
+      ],
+      "summary": "난이도 조절과 조력자 덕분에 소울라이크 입문자도 도전할 만하다는 평가가 많지만, 거센 잡몹과 엘리트 몹, DLC 구간이 지나치게 어렵다는 불만도 있어요.",
+      "tags": {
+        "positive": [
+          "#난이도조절",
+          "#소울입문"
+        ],
+        "negative": [
+          "#엘리트몹",
+          "#DLC난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3529,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 9,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 3
+        }
+      ],
+      "summary": "무기 사이의 성능 차이가 커서 결국 일부 무기와 조합만 쓰게 된다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2631,
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 2,
+        "negative_count": 12,
+        "evaluated_count": 50,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
           "info_count": 1
         },
         {
           "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 22,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
           "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 21,
+          "info_count": 1
+        }
+      ],
+      "summary": "풍성한 DLC와 다양한 무기, 다회차 요소를 좋게 보는 평가가 많고, 적은 몬스터 종류와 반복 등장, 다소 짧은 분량은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#DLC",
+          "#다회차"
+        ],
+        "negative": [
+          "#몹재탕",
+          "#짧은분량"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1910,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 13,
+        "evaluated_count": 17,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 11,
-          "evaluated_count": 29,
+          "negative_count": 7,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "탐험해서 얻는 보상이 부실하고 P기관 성장이 막아 둔 기능을 푸는 것처럼 느껴진다는 아쉬움이 더 크며, 레벨링이 무난하다고 보는 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#무난한레벨링"
+        ],
+        "negative": [
+          "#필드보상",
+          "#P기관"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1997,
+      "overall": {
+        "positive_count": 42,
+        "neutral_count": 14,
+        "negative_count": 44,
+        "evaluated_count": 100,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 2,
+          "negative_count": 20,
+          "evaluated_count": 36,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 9,
+          "negative_count": 15,
+          "evaluated_count": 38,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 3,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 2,
-          "info_count": 0
+          "positive_count": 14,
+          "neutral_count": 3,
+          "negative_count": 9,
+          "evaluated_count": 26,
+          "info_count": 1
         }
-      ]
+      ],
+      "summary": "선형 구조와 숏컷 덕분에 길 찾기가 편하다는 평가와, 낙사 구간과 함정·기습 배치가 불쾌하고 탐험하는 맛이 적다는 평가가 팽팽해요.",
+      "tags": {
+        "positive": [
+          "#선형구조",
+          "#숏컷"
+        ],
+        "negative": [
+          "#낙사구간",
+          "#함정기습"
+        ]
+      }
     },
     {
-      "aspect_id": "rules",
+      "aspect_id": "story",
+      "playtime_median_minutes": 2716,
       "overall": {
-        "positive_count": 13,
-        "neutral_count": 0,
-        "negative_count": 13,
-        "evaluated_count": 26,
+        "positive_count": 146,
+        "neutral_count": 2,
+        "negative_count": 11,
+        "evaluated_count": 159,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 28,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 55,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 61,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 67,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 70,
+          "info_count": 1
+        }
+      ],
+      "summary": "피노키오를 재해석한 잔혹 동화와 이해하기 쉬운 전개, 매력적인 인물들이 몰입감을 준다는 평가가 뚜렷하게 많아요.",
+      "tags": {
+        "positive": [
+          "#피노키오재해석",
+          "#직관적서사"
+        ],
+        "negative": [
+          "#전달방식"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2347,
+      "overall": {
+        "positive_count": 54,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 69,
         "info_count": 1
       },
       "bins": [
@@ -87,440 +412,93 @@
           "bin_id": "b1",
           "positive_count": 8,
           "neutral_count": 0,
-          "negative_count": 10,
-          "evaluated_count": 18,
+          "negative_count": 9,
+          "evaluated_count": 17,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 3,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 5,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 2,
-          "info_count": 1
-        }
-      ]
-    },
-    {
-      "aspect_id": "difficulty",
-      "overall": {
-        "positive_count": 67,
-        "neutral_count": 3,
-        "negative_count": 45,
-        "evaluated_count": 115,
-        "info_count": 6
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 47,
-          "neutral_count": 3,
-          "negative_count": 38,
-          "evaluated_count": 88,
-          "info_count": 5
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 16,
-          "neutral_count": 0,
-          "negative_count": 5,
-          "evaluated_count": 21,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 3,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 3,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "balance",
-      "overall": {
-        "positive_count": 1,
-        "neutral_count": 0,
-        "negative_count": 3,
-        "evaluated_count": 4,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "content",
-      "overall": {
-        "positive_count": 17,
-        "neutral_count": 0,
-        "negative_count": 10,
-        "evaluated_count": 27,
-        "info_count": 2
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 6,
-          "neutral_count": 0,
-          "negative_count": 7,
-          "evaluated_count": 13,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 9,
-          "neutral_count": 0,
-          "negative_count": 3,
-          "evaluated_count": 12,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 1,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "progression",
-      "overall": {
-        "positive_count": 0,
-        "neutral_count": 0,
-        "negative_count": 18,
-        "evaluated_count": 18,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 12,
-          "evaluated_count": 12,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 5,
-          "evaluated_count": 5,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "world",
-      "overall": {
-        "positive_count": 18,
-        "neutral_count": 7,
-        "negative_count": 46,
-        "evaluated_count": 71,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 12,
-          "neutral_count": 5,
-          "negative_count": 38,
-          "evaluated_count": 55,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 6,
-          "neutral_count": 2,
-          "negative_count": 6,
-          "evaluated_count": 14,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "story",
-      "overall": {
-        "positive_count": 55,
-        "neutral_count": 3,
-        "negative_count": 4,
-        "evaluated_count": 62,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 28,
-          "neutral_count": 2,
-          "negative_count": 2,
-          "evaluated_count": 32,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 19,
+          "positive_count": 21,
           "neutral_count": 1,
-          "negative_count": 1,
-          "evaluated_count": 21,
+          "negative_count": 4,
+          "evaluated_count": 26,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 3,
+          "positive_count": 25,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 4,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 5,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 5,
-          "info_count": 0
+          "evaluated_count": 26,
+          "info_count": 1
         }
-      ]
-    },
-    {
-      "aspect_id": "art",
-      "overall": {
-        "positive_count": 16,
-        "neutral_count": 0,
-        "negative_count": 2,
-        "evaluated_count": 18,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 13,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 14,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 2,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 1,
-          "info_count": 0
-        }
-      ]
+      ],
+      "summary": "벨에포크풍 비주얼과 연출, 잘생긴 주인공을 좋아하는 평가가 많지만, 일부 보스와 무기의 외형은 개성이 부족하거나 취향에 맞지 않는다고 해요.",
+      "tags": {
+        "positive": [
+          "#비주얼연출",
+          "#주인공외모"
+        ],
+        "negative": [
+          "#보스디자인",
+          "#무기외형"
+        ]
+      }
     },
     {
       "aspect_id": "sound",
+      "playtime_median_minutes": 2305,
       "overall": {
-        "positive_count": 24,
+        "positive_count": 61,
         "neutral_count": 1,
-        "negative_count": 3,
-        "evaluated_count": 28,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 11,
-          "neutral_count": 1,
-          "negative_count": 1,
-          "evaluated_count": 13,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 9,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 10,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 3,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 4,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 1,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "tech",
-      "overall": {
-        "positive_count": 9,
-        "neutral_count": 0,
-        "negative_count": 18,
-        "evaluated_count": 27,
+        "negative_count": 2,
+        "evaluated_count": 64,
         "info_count": 2
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 7,
-          "neutral_count": 0,
-          "negative_count": 12,
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 1,
           "evaluated_count": 19,
           "info_count": 1
         },
         {
           "bin_id": "b2",
-          "positive_count": 2,
+          "positive_count": 23,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 6,
+          "negative_count": 1,
+          "evaluated_count": 24,
           "info_count": 1
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 2,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
+          "positive_count": 21,
           "neutral_count": 0,
           "negative_count": 0,
-          "evaluated_count": 0,
+          "evaluated_count": 21,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "귀에 남는 OST와 어두운 스팀펑크 분위기가 몰입을 높여 준다는 평가가 뚜렷하게 많아요.",
+      "tags": {
+        "positive": [
+          "#OST",
+          "#스팀펑크분위기"
+        ],
+        "negative": []
+      }
     },
     {
-      "aspect_id": "ui",
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2287,
       "overall": {
-        "positive_count": 5,
-        "neutral_count": 0,
-        "negative_count": 13,
-        "evaluated_count": 18,
-        "info_count": 0
+        "positive_count": 23,
+        "neutral_count": 2,
+        "negative_count": 16,
+        "evaluated_count": 41,
+        "info_count": 6
       },
       "bins": [
         {
@@ -529,42 +507,93 @@
           "neutral_count": 0,
           "negative_count": 10,
           "evaluated_count": 13,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 2,
+          "negative_count": 3,
+          "evaluated_count": 18,
+          "info_count": 2
+        }
+      ],
+      "summary": "프레임이 안정적이고 최적화가 훌륭하다는 평가가 더 많지만, 일부 환경, 특히 RTX 50 시리즈에서 프레임 드랍과 스터터링을 겪었다는 불만도 있어요.",
+      "tags": {
+        "positive": [
+          "#안정적프레임"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#스터터링"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2558,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 33,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 3,
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 15,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 10,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
+          "evaluated_count": 11,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "퀘스트 위치 표시 같은 친절한 편의 기능을 좋아하는 평가가 더 많고, 첫 컷씬을 넘길 수 없는 점과 지도·수동 저장이 없는 점은 아쉬워해요.",
+      "tags": {
+        "positive": [
+          "#퀘스트표시",
+          "#친절한편의성"
+        ],
+        "negative": [
+          "#컷씬스킵",
+          "#수동저장"
+        ]
+      }
     },
     {
       "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
       "overall": {
         "positive_count": 0,
         "neutral_count": 0,
         "negative_count": 0,
         "evaluated_count": 0,
-        "info_count": 0
+        "info_count": 1
       },
       "bins": [
         {
@@ -581,7 +610,7 @@
           "neutral_count": 0,
           "negative_count": 0,
           "evaluated_count": 0,
-          "info_count": 0
+          "info_count": 1
         },
         {
           "bin_id": "b3",
@@ -590,104 +619,95 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
       "aspect_id": "ops",
+      "playtime_median_minutes": 1603,
       "overall": {
-        "positive_count": 2,
+        "positive_count": 3,
         "neutral_count": 0,
         "negative_count": 5,
-        "evaluated_count": 7,
+        "evaluated_count": 8,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
+          "positive_count": 0,
           "neutral_count": 0,
           "negative_count": 4,
-          "evaluated_count": 6,
+          "evaluated_count": 4,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 1,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
           "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "evaluated_count": 2,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "오래된 버그와 조작 문제가 고쳐지지 않는다는 의견이 있고, 꾸준한 패치로 나아졌다고 좋게 본 리뷰도 있어요.",
+      "tags": null
     },
     {
       "aspect_id": "price",
+      "playtime_median_minutes": 2654,
       "overall": {
-        "positive_count": 0,
-        "neutral_count": 0,
-        "negative_count": 15,
-        "evaluated_count": 15,
-        "info_count": 2
+        "positive_count": 3,
+        "neutral_count": 3,
+        "negative_count": 4,
+        "evaluated_count": 10,
+        "info_count": 8
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 14,
-          "evaluated_count": 14,
-          "info_count": 1
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 3
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
+          "positive_count": 1,
+          "neutral_count": 2,
           "negative_count": 1,
-          "evaluated_count": 1,
+          "evaluated_count": 4,
           "info_count": 1
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 4
         }
-      ]
+      ],
+      "summary": "정가를 주고 살 만하다는 의견과 가격이 부담돼 할인할 때 사는 편이 낫다는 의견이 함께 있어요.",
+      "tags": {
+        "positive": [
+          "#정가가치"
+        ],
+        "negative": [
+          "#정가부담"
+        ]
+      }
     }
   ]
 }

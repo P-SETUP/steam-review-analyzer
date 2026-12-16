@@ -1,0 +1,3378 @@
+{
+  "app_id": 2246340,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 17
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "237570729",
+          "text": "컴퓨터 사면 다시 할게요....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2026-10-13T04:47:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237518055",
+          "text": "레전드 노잼게임 TOP4 입니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2026-10-12T11:49:43+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236891825",
+          "text": "좆버그게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-10-05T00:36:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좆버그게임",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235403676",
+          "text": "세일 하길래 샀는데 그냥 환불하고 월드 할란다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2026-09-17T00:41:04+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233956067",
+          "text": "출시 후 구매 2시간도 안함. 최적화 해주겠지 싶다가 안된거 확인. 근데 가격을 낮춰버리네? 환불 해줘야함 모든 사람들 한테",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-08-29T12:30:46+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화 해주겠지 싶다가 안된거 확인.",
+                  "start": 17,
+                  "end": 37
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 가격을 낮춰버리네?",
+                  "start": 38,
+                  "end": 51
+                },
+                {
+                  "text": "환불 해줘야함",
+                  "start": 52,
+                  "end": 59
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233675412",
+          "text": "월드랑 라이즈는 미친듯이 했는데 왜 이렇게 손이 안 갈까?\n\n집중모드 덕분에 공격 방향 바꿀 수 있어서 편해진 것 같은데 집중 모드 조작이 불편해\n랜스 찌르기 하면서 꾸물꾸물 움직일 수 있어서 능동적으로 움직일 수 있을 것 같은데 오랫동안 쓰던 모션이 바뀐 거라 불편해\n퀘스트와 스토리 사이의 벽을 허물어서 스토리의 몰입도를 올린 것 같은데 별로 흥미로운 스토리는 아니라서 그냥 퀘스트만 하고 싶어\n\n난 몬헌을 좋아한 게 아니라 밀렵이 좋았던 걸까??",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-08-26T00:44:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "집중모드 덕분에 공격 방향 바꿀 수 있어서 편해진 것 같은데 집중 모드 조작이 불편해",
+                  "start": 34,
+                  "end": 81
+                },
+                {
+                  "text": "랜스 찌르기 하면서 꾸물꾸물 움직일 수 있어서 능동적으로 움직일 수 있을 것 같은데 오랫동안 쓰던 모션이 바뀐 거라 불편해",
+                  "start": 82,
+                  "end": 150
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "퀘스트와 스토리 사이의 벽을 허물어서 스토리의 몰입도를 올린 것 같은데 별로 흥미로운 스토리는 아니라서 그냥 퀘스트만 하고 싶어",
+                  "start": 151,
+                  "end": 222
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232961112",
+          "text": "최적화 문제로 말이 많았지만 지금은 스팀덱으로도 돌아갈 정도로 최적화 잘 됐고 몬헌2부터 해온 유저로서 전투 부분만큼은 역대급으로 재밌었음. \n전투 외 부분은 호불호가 갈릴 수 있겠지만 개인적인 생각은 쳐낼건 쳐내고 전투에 집중한 느낌이 강했음. 그렇다고 아예 전투부분에만 치중한 건 아니고... 진짜 사냥하러 왔다 생각하고 천천히 맵 둘러보면서 하는 것도 나름 재밌음.\n\n참고로 나는 플스로 사고 pc로도 샀음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-08-16T20:17:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최적화 문제로 말이 많았지만 지금은 스팀덱으로도 돌아갈 정도로 최적화 잘 됐고 몬헌2부터 해온 유저로서 전투 부분만큼은 역대급으로 재밌었음.",
+                  "start": 0,
+                  "end": 78
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "생각하고 천천히 맵 둘러보면서 하는 것도 나름 재밌음.",
+                  "start": 177,
+                  "end": 207
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최적화 문제로 말이 많았지만 지금은 스팀덱으로도 돌아갈 정도로 최적화 잘 됐고 몬헌2부터 해온 유저로서 전투 부분만큼은 역대급으로 재밌었음.",
+                  "start": 0,
+                  "end": 78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231342480",
+          "text": "1시간 30분동안 한거 - 튜토리얼, 거미 한마리 잡기 \n나머지 시간 : npc들 존나게 따라다니고 재미도없는 농담따먹기 하는거 보기",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2026-07-26T17:19:33+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나머지 시간 : npc들 존나게 따라다니고 재미도없는 농담따먹기 하는거 보기",
+                  "start": 32,
+                  "end": 74
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229013308",
+          "text": "과거 플스2때부터 팬이었던 제가 이렇게 재미를 못 느낄 줄은 몰랐습니다..뭔가 이상하게 그 맛이 안남..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-06-28T09:55:27+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228406057",
+          "text": "다시는 몬헌 시리즈를 사지않으리",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2026-06-20T21:41:02+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227803113",
+          "text": "옵션타협해서 어떻게든 즐겨볼려고 했는데 타협이 안됨ㅋㅋㅋㅋㅋㅋㅋㅋ텍스처 해상도 아무리 올려도 변화없고 그렇다고 고해상도 텍스처팩 깔면 그냥 게임진행이 안될정도로 버벅거림 얘넨 그냥 최적화 손 놓은듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-06-13T02:07:07+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "옵션타협해서 어떻게든 즐겨볼려고 했는데 타협이 안됨ㅋㅋㅋㅋㅋㅋㅋㅋ텍스처 해상도 아무리 올려도 변화없고 그렇다고 고해상도 텍스처팩 깔면 그냥 게임진행이 안될정도로 버벅거림 얘넨 그냥 최적화 손 놓은듯",
+                  "start": 0,
+                  "end": 110
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227389945",
+          "text": "몬스터헌터를 켰더니 컴퓨터가 몬스터소리를 내요 ...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2026-06-07T18:16:37+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223078386",
+          "text": "왜 인지 모르겠는데 GPU는 잘쓰고 CPU 사용률이 0~10% 를 왔다갔다함. \n분명 몬헌은 코어수가 많은 CPU를 잘 활용한다고 했었던거 같은데 아닌듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-04-12T13:45:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왜 인지 모르겠는데 GPU는 잘쓰고 CPU 사용률이 0~10% 를 왔다갔다함.",
+                  "start": 0,
+                  "end": 43
+                },
+                {
+                  "text": "분명 몬헌은 코어수가 많은 CPU를 잘 활용한다고 했었던거 같은데 아닌듯",
+                  "start": 45,
+                  "end": 85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222987340",
+          "text": "ㅅㅅㅂㅂㅂㅂㅂ최적화좀 ㅗㅗㅗㅗ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-04-11T11:15:05+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅅㅅㅂㅂㅂㅂㅂ최적화좀 ㅗㅗㅗㅗ",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222983730",
+          "text": "71분 플레이하면서 7번 넘게 튕기는 게 말이 되나\n그마저는 상당 분량은 게임 다시 켜는 과정에서 날아간 시간\n\n치즈 늘어지는 거 깎을 시간에 일단 게임이 제대로 켜지도록 좀 만들어라\n시작 화면도 제대로 못 보고 튕긴 것도 수두룩 하다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-04-11T09:53:18+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "71분 플레이하면서 7번 넘게 튕기는 게 말이 되나",
+                  "start": 0,
+                  "end": 28
+                },
+                {
+                  "text": "시작 화면도 제대로 못 보고 튕긴 것도 수두룩 하다",
+                  "start": 103,
+                  "end": 131
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222458137",
+          "text": "패드 버튼 맵핑 왜 이런거냐.. 다른 액션 게임 하다가 할려니까 너무 불편해서 못해먹겠다. 맵핑을 자유롭게 바꿀 수 있는 옵션도 없고.. 하고 싶어도 조작 좆같아서 못해먹겠음. 무슨 통상 공격키로 쓰는 X에다가 다른걸 쳐 맵핑 해놨네.. 근본 없이 이게 뭐하자는 맵핑인지.. 이거 좋다고 하는 사람들 존경합니다. 이거 적응 하면 다른 액션게임은 어떻게 하누? 할 때 마다 헷갈릴 듯.. 이 겜만 할 것도 아닌데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-04-04T11:38:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다른 액션 게임 하다가 할려니까 너무 불편해서 못해먹겠다.",
+                  "start": 18,
+                  "end": 50
+                },
+                {
+                  "text": "맵핑을 자유롭게 바꿀 수 있는 옵션도 없고.. 하고 싶어도 조작 좆같아서 못해먹겠음.",
+                  "start": 51,
+                  "end": 98
+                },
+                {
+                  "text": "근본 없이 이게 뭐하자는 맵핑인지..",
+                  "start": 133,
+                  "end": 153
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218669558",
+          "text": "그 전에는 최적화 때문에 게임 못했는데 지금은 잘 됨\n내 사양\ngtx 1660s\n16gb 램\n5600x",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-02-19T11:53:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그 전에는 최적화 때문에 게임 못했는데 지금은 잘 됨",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "내 사양\ngtx 1660s\n16gb 램",
+                  "start": 30,
+                  "end": 51
+                },
+                {
+                  "text": "5600x",
+                  "start": 52,
+                  "end": 57
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218586097",
+          "text": "계속 크래시 터져서 할 수 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-02-18T08:48:47+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "계속 크래시 터져서 할 수 없음",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216747419",
+          "text": "2026.1.25 기준 아직 최적화 개판임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-01-25T15:16:27+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2026.1.25 기준 아직 최적화 개판임",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214092414",
+          "text": "갓겜 하고싶습니다 슬액이 하고싶습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2025-12-25T00:44:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213570350",
+          "text": "게임 들어갔는데 응답 없음이라고 뜨는데 혹시 몰라서 NVIDIA아 최신 드라이버 제설치  해봤는데 응답 없음이라고 뜨는데 나는 모드도 안깔았는데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-12-18T23:46:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 들어갔는데 응답 없음이라고 뜨는데 혹시 몰라서 NVIDIA아 최신 드라이버 제설치  해봤는데 응답 없음이라고 뜨는데 나는 모드도 안깔았는데",
+                  "start": 0,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207445740",
+          "text": "이런 게임에 이렇게 재밌는 모드가 있을 줄 누가 알았겠어요? 원래는 여성 캐릭터 옷이 너무 무거워서 안 될 것 같았는데, 이 멋진 모드 덕분에 훨씬 더 보기 좋아졌어요. 게다가 빵도 애니메이션으로 구현되고 쫄깃쫄깃하니 맛있어요. 이 모드 설치 방법 튜토리얼도 있으니 한번 확인해 보세요!\r\nhttps://www.youtube.com/watch?v=-d_nBpMFbSk\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-10-24T17:06:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198270047",
+          "text": "아직 정신을 못차렸나본데 당신들 주기 안줄이면 망한다니까\n\n\n추가 수정\n\n그냥 재미가 없음...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2025-06-27T22:11:58+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직 정신을 못차렸나본데 당신들 주기 안줄이면 망한다니까",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191385609",
+          "text": "아니 이게 맞냐. 진짜 진짜 캐릭터 커마하던중 3번이나 팅기고 계속 블루스크린뜨고 계속 크래시 리포트 작성해대고!!!\n나는 내가 커마한 캐릭터가지고 열심히 게임하고싶은데 왜 하지못하게 하는거야 아무리 그래도 이건 아니지. 재밌으면 뭐하냐고 하지를 못하는데!! 차라리 캐릭터라도 못생기게 커마를 시켜놓든가 왜 그루는거냐아....",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2025-03-28T23:55:56+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 진짜 캐릭터 커마하던중 3번이나 팅기고 계속 블루스크린뜨고 계속 크래시 리포트 작성해대고!!!",
+                  "start": 10,
+                  "end": 65
+                },
+                {
+                  "text": "나는 내가 커마한 캐릭터가지고 열심히 게임하고싶은데 왜 하지못하게 하는거야 아무리 그래도 이건 아니지.",
+                  "start": 66,
+                  "end": 123
+                },
+                {
+                  "text": "재밌으면 뭐하냐고 하지를 못하는데!!",
+                  "start": 124,
+                  "end": 144
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190061946",
+          "text": "재밌으면 뭐함? 시발 할수가 없는데",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2025-03-13T11:30:43+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시발 할수가 없는데",
+                  "start": 9,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189460601",
+          "text": "드도2때부터 일본은 최적화를 왜 이렇게 못하냐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2025-03-06T04:27:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "드도2때부터 일본은 최적화를 왜 이렇게 못하냐?",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189243262",
+          "text": "그냥 풀스로 하셈~",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-03-03T15:19:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189015310",
+          "text": "무한 크래시가 나서 게임을 못하는데 무슨 평가가 필요하냐?\n2025년에 이런 기본적인 사항조차 QA 검수 제대로 못해놓고 출시하는게 제 정신이야?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2025-03-01T11:40:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무한 크래시가 나서 게임을 못하는데 무슨 평가가 필요하냐?",
+                  "start": 0,
+                  "end": 32
+                },
+                {
+                  "text": "2025년에 이런 기본적인 사항조차 QA 검수 제대로 못해놓고 출시하는게 제 정신이야?",
+                  "start": 33,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188951455",
+          "text": "환불했습니다...그래픽이 너무 개썩었습니다. 엔비디아가 배짱장사 하는 이유 알겠습니다. 꼬으면 5080사라고 ㅋㅋㅋ\n아니 내가 요즘도 도트게임 고전게임 많이하고 팔콤빼면 그래픽으로 게임 하기싫어지는 일은 없었는데\n진짜 팔콤은 해상도라도 쨍쩅하지 이거는 게임하려면 해상도 존나낮추고도 옵션도 존나 낮춰야되는데 그렇게 설정하면 눈이 썩어나갑니다. 진짜 팔콤게임보다 구려저요 시1발 너무하잖아.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2025-02-28T22:58:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "환불했습니다...그래픽이 너무 개썩었습니다.",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "진짜 팔콤게임보다 구려저요 시1발 너무하잖아.",
+                  "start": 192,
+                  "end": 217
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 팔콤은 해상도라도 쨍쩅하지 이거는 게임하려면 해상도 존나낮추고도 옵션도 존나 낮춰야되는데 그렇게 설정하면 눈이 썩어나갑니다.",
+                  "start": 119,
+                  "end": 191
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188938727",
+          "text": "RTX3080으로 높음은 어렵고 중간으로 돌려야 하는데 그마저도 60FPS 사수가 어렵네요.\n최적화가 더 필요합니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2025-02-28T20:33:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "RTX3080으로 높음은 어렵고 중간으로 돌려야 하는데 그마저도 60FPS 사수가 어렵네요.",
+                  "start": 0,
+                  "end": 51
+                },
+                {
+                  "text": "최적화가 더 필요합니다.",
+                  "start": 52,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": 55020,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 10
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243169050",
+          "text": "스팀 입문게임. 전작에 비해 못하다는 얘기가 많았지만 전작을 안했기에 1200시간 너무 재밌게 했어요. 무기는 절반인 7개 정도 다뤄봤고 999찍고 도전 과제 다 끝내고 리뷰 씁니다. 몬헌은 G급부터가 진짜라던데 어센던스 너무 기대하고 있어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72734,
+          "created_at": "2026-12-06T12:24:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241559735",
+          "text": "어센던스 나와!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73412,
+          "created_at": "2026-11-25T10:13:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241288988",
+          "text": "이러니 저러니 해도 개인적으로 제일 재밌게 한 몬헌입니다. Dlc 제외 본편 중에서는 제일 완성도 있고 컨텐츠도 많다고 생각해요. 혹시 평가 때문에 플레이를 고민하시는 분들 있으시면 가격도 싸졌으니 해보시는 걸 추천 드려요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74539,
+          "created_at": "2026-11-24T21:13:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "Dlc 제외 본편 중에서는 제일 완성도 있고 컨텐츠도 많다고 생각해요.",
+                  "start": 33,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혹시 평가 때문에 플레이를 고민하시는 분들 있으시면 가격도 싸졌으니 해보시는 걸 추천 드려요.",
+                  "start": 73,
+                  "end": 125
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236244048",
+          "text": "집중모드는 좋았으나 고룡도 없고 기존 몬스터도 몇 없고 구작에서 만든 시스템 안가져오고 퇴화됨\n마이세트 숏컷 설정도 시스템 설정으로 온오프를 하게만들던가 마지막 업데이트때 가져오나 싶었는데 결국 안가져오고\n우리가 보고싶은건 몬스터 생태계지 환경생물 생태계가 아니다,...\n그리고 DLC..... 골드 에디션 에 구매한건 빼고 계산해줘야지 미리 구매한사람 호구만들고있어",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70818,
+          "created_at": "2026-09-27T00:05:43+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "집중모드는 좋았으나 고룡도 없고 기존 몬스터도 몇 없고 구작에서 만든 시스템 안가져오고 퇴화됨",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "집중모드는 좋았으나 고룡도 없고 기존 몬스터도 몇 없고 구작에서 만든 시스템 안가져오고 퇴화됨",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "집중모드는 좋았으나 고룡도 없고 기존 몬스터도 몇 없고 구작에서 만든 시스템 안가져오고 퇴화됨",
+                  "start": 0,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "우리가 보고싶은건 몬스터 생태계지 환경생물 생태계가 아니다,...",
+                  "start": 115,
+                  "end": 151
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "마이세트 숏컷 설정도 시스템 설정으로 온오프를 하게만들던가 마지막 업데이트때 가져오나 싶었는데 결국 안가져오고",
+                  "start": 53,
+                  "end": 114
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 DLC.....",
+                  "start": 152,
+                  "end": 164
+                },
+                {
+                  "text": "골드 에디션 에 구매한건 빼고 계산해줘야지 미리 구매한사람 호구만들고있어",
+                  "start": 165,
+                  "end": 205
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236240383",
+          "text": "사람들이 나보고 미친 똥비둘기라는데 나는 왜 그러는지 진짜 모르겟음,,,,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 175291,
+          "created_at": "2026-09-26T23:18:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235165205",
+          "text": "그래도 난 이겜 추천한다.\n\n이겜의 단점은.. \n해머가 너무 똥무기라는 것이다!!!!!\n\n난 해머유저인데....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87299,
+          "created_at": "2026-09-13T16:17:38+09:00",
+          "helpful_votes": 20,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이겜의 단점은..",
+                  "start": 16,
+                  "end": 25
+                },
+                {
+                  "text": "해머가 너무 똥무기라는 것이다!!!!!",
+                  "start": 27,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235149759",
+          "text": "장점: 재밌음 최적화 잘됬음\r\n단점: 재밌음 시간을 너무 뺏김",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61074,
+          "created_at": "2026-09-13T10:58:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점: 재밌음 최적화 잘됬음",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234298837",
+          "text": "너무 엉망입니다..월드부터 했지만 이렇게 최적화 안된 겜은 처음이네.,..어휴",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55692,
+          "created_at": "2026-09-02T20:54:28+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 엉망입니다..월드부터 했지만 이렇게 최적화 안된 겜은 처음이네.,..어휴",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233504945",
+          "text": "그래서 이제 모함..\n\n모드와 여러 최적화 세팅 해서 90프레임으로 할수 있었습니다. 스토리는 40프레임으로 다 깼었는데.. ㅂㄷㅂㄷ\n서클에 가입해서 디코로 대화하며 많은 좋은 분들이랑 즐겁게 게임할수 있었습니다.\n다만 엔드컨텐츠가 부족해요. 랭킹 시스템과 아티아 무기 파밍이 있긴 하지만 잡던 몬스터 계속 잡는거라 질려요.\n질렸어도 의리로 억지로 하다가 결국 접었어요.\n몬헌만큼 취향에 맞는 협동게임이 없는데 늘 끝맛이 많이 아쉽네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63655,
+          "created_at": "2026-08-23T20:49:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 엔드컨텐츠가 부족해요.",
+                  "start": 120,
+                  "end": 135
+                },
+                {
+                  "text": "랭킹 시스템과 아티아 무기 파밍이 있긴 하지만 잡던 몬스터 계속 잡는거라 질려요.",
+                  "start": 136,
+                  "end": 181
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리는 40프레임으로 다 깼었는데..",
+                  "start": 48,
+                  "end": 69
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "ㅂㄷㅂㄷ\n서클에 가입해서 디코로 대화하며 많은 좋은 분들이랑 즐겁게 게임할수 있었습니다.",
+                  "start": 70,
+                  "end": 119
+                },
+                {
+                  "text": "몬헌만큼 취향에 맞는 협동게임이 없는데 늘 끝맛이 많이 아쉽네요.",
+                  "start": 208,
+                  "end": 244
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232714175",
+          "text": "초반에는 튕김도 많았지만 많이 개선 되었네요 꾸준하게 잘 즐기고 있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63506,
+          "created_at": "2026-08-13T17:32:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "초반에는 튕김도 많았지만 많이 개선 되었네요",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230118866",
+          "text": "아직 뉴비라 모르는게 많은데 그래도 재밌는것 같아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59997,
+          "created_at": "2026-07-10T21:39:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227001344",
+          "text": "타격감, 다양한 무기. cpu 최소사양이라 30프레임 설정, 오리로 90프레임 맞춰 플레이 중.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66616,
+          "created_at": "2026-06-02T17:56:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "타격감, 다양한 무기.",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "cpu 최소사양이라 30프레임",
+                  "start": 13,
+                  "end": 29
+                },
+                {
+                  "text": "설정, 오리로 90프레임",
+                  "start": 30,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222858606",
+          "text": "1000시간 플레이 하면서 즐거웠다.\n이래저래 말은 많았지만, DLC 나오면 그때 보자~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60196,
+          "created_at": "2026-04-09T15:38:38+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221933345",
+          "text": "PS랑 스팀판을 같이사서 매주 주간퀘하고 이벤트, 몹 추가되는 거 같이 돌리고 1년 잘 보냈음\r\n초기에 비하면 지금은 최적화도 괜찮고 할 것도 많고...\r\n1년 내내 무기 바꿔가며 재밌게 했는데 피통이 너무 커져서 이제는 마랭이 좀 걱정이 됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55079,
+          "created_at": "2026-03-29T01:27:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1년 내내 무기 바꿔가며 재밌게 했는데 피통이 너무 커져서 이제는 마랭이 좀 걱정이 됨",
+                  "start": 87,
+                  "end": 135
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "PS랑 스팀판을 같이사서 매주 주간퀘하고 이벤트, 몹 추가되는 거 같이 돌리고 1년 잘 보냈음",
+                  "start": 0,
+                  "end": 52
+                },
+                {
+                  "text": "초기에 비하면 지금은 최적화도 괜찮고 할 것도 많고...",
+                  "start": 54,
+                  "end": 85
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "초기에 비하면 지금은 최적화도 괜찮고 할 것도 많고...",
+                  "start": 54,
+                  "end": 85
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221481131",
+          "text": "900시간이 지나니까 가게가 정상영업 하기 시작했어요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56573,
+          "created_at": "2026-03-23T21:06:12+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221047632",
+          "text": "나 몬헌 시작한지 얼마 안된 몬린이인데, 이제 갓겜되었으니 사서 하셈.\n\n대신 해머라는 무기는 쓰지마셈.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61910,
+          "created_at": "2026-03-19T22:06:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219758158",
+          "text": "대깨몬 유저는 접은적이없음\n서클원 50명중에 나포함 한두명 들어올때도 유튜브 들으면서 하던게임이고 지금 서클집회소 최대12명 최소4명은 유지하고있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98391,
+          "created_at": "2026-03-04T10:54:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "서클원 50명중에 나포함",
+                  "start": 15,
+                  "end": 28
+                },
+                {
+                  "text": "한두명 들어올때도 유튜브 들으면서 하던게임이고 지금 서클집회소 최대12명 최소4명은 유지하고있음",
+                  "start": 29,
+                  "end": 82
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219691539",
+          "text": "이제 할만함\n\n크래쉬는 아직 가끔있음\n\n빨리 돌아와 너없으면 게임망해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63577,
+          "created_at": "2026-03-03T16:01:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "이제 할만함",
+                  "start": 0,
+                  "end": 6
+                },
+                {
+                  "text": "크래쉬는 아직 가끔있음",
+                  "start": 8,
+                  "end": 20
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "219679704",
+          "text": "12월 안에 어센 나오면 추천으로 바꿔드릴게요 제발",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98562,
+          "created_at": "2026-03-03T11:17:18+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219339653",
+          "text": "말도 많고 탈도 많았지만 그래도 참 좋아하는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55338,
+          "created_at": "2026-02-27T20:54:20+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218947603",
+          "text": "니들은 하지마라 이런거.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60385,
+          "created_at": "2026-02-22T20:54:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218865529",
+          "text": "아 왜 매번 업뎃만 하면 d3d 에러가 뜨는 겁니까. 나온 지 1년이 다 되었는데 아직도 이러는 건 뭐 어쩌자는 건지 모르겠네요. 업뎃 할 때 마다 조마조마하게 만들어서 게임 진짜 못 하겠네요. 웬만하면 리뷰 안 하는데 이건 도저히 못 참겠어서 부정적 평가 찍습니다. 누구한테 추천도 못 하겠어요. 에러 뜨면 욕 먹을 것 같아서.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86590,
+          "created_at": "2026-02-21T23:09:06+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아 왜 매번 업뎃만 하면 d3d 에러가 뜨는 겁니까.",
+                  "start": 0,
+                  "end": 29
+                },
+                {
+                  "text": "업뎃 할 때 마다 조마조마하게 만들어서 게임 진짜 못 하겠네요.",
+                  "start": 73,
+                  "end": 108
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "나온 지 1년이 다 되었는데 아직도 이러는 건 뭐 어쩌자는 건지 모르겠네요.",
+                  "start": 30,
+                  "end": 72
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218785088",
+          "text": "최적화 때문에 망설이던 사람들 이제 해도 됩니다\n\n2026.0218 패치 후 최상 옵션으로 프레임생성  없이도 프레임 잘나옵니다 \n\n할인 할 때 구매 하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58786,
+          "created_at": "2026-02-21T01:21:16+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최적화 때문에 망설이던 사람들 이제 해도 됩니다",
+                  "start": 0,
+                  "end": 26
+                },
+                {
+                  "text": "2026.0218 패치 후 최상 옵션으로 프레임생성  없이도 프레임",
+                  "start": 28,
+                  "end": 65
+                },
+                {
+                  "text": "잘나옵니다",
+                  "start": 66,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217032973",
+          "text": "베타부터 나름 즐겁게 즐기고 있습니다만 고해상도 텍스처팩 퀄리티 너프는 이해하기 힘드네요 \n재검토된 텍스처팩과 기존 텍스처팩을 취향껏 다운 받아서 선택 후 쓸 수 있게하는것이 \n캡콤 쯤 되는 회사에서 아주 어려운 일은 아닐것 같은데 와일즈는 여러모로 참 많이 아쉽습니다\n그외 옵션 타협 선택지가 늘어난 점은 박수칠만한 점이긴하나 퀄리티 고점을 남겨놓는게 \n그렇게 어려운 일인가 싶긴하네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98900,
+          "created_at": "2026-01-29T01:51:14+09:00",
+          "helpful_votes": 19,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "베타부터 나름 즐겁게 즐기고 있습니다만 고해상도 텍스처팩 퀄리티 너프는 이해하기 힘드네요",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그외 옵션 타협 선택지가 늘어난 점은 박수칠만한 점이긴하나 퀄리티 고점을 남겨놓는게",
+                  "start": 151,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재검토된 텍스처팩과 기존 텍스처팩을 취향껏 다운 받아서 선택 후 쓸 수 있게하는것이",
+                  "start": 51,
+                  "end": 97
+                },
+                {
+                  "text": "캡콤 쯤 되는 회사에서 아주 어려운 일은 아닐것 같은데 와일즈는 여러모로 참 많이 아쉽습니다",
+                  "start": 99,
+                  "end": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213630780",
+          "text": "초창기 시리즈부터 좋아하던 게임입니다. 마음 비우고 하면 재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61910,
+          "created_at": "2025-12-19T19:09:40+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213485682",
+          "text": "남들 다 욕하는 오메가 영식마저도 200킬 하면서 나름 재밌게 즐겼는데 오랜 시간 기다렸던 고그마가 이딴 똥몹으로 나오다니 더 이상은 겜 켤 일이 없을거 같네요 뭐 천시간 즐겼으니 잘 놀다 가긴 합니다만 비추는 못참겠다 비추나 먹어랏",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69149,
+          "created_at": "2025-12-17T17:02:46+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오랜 시간 기다렸던 고그마가 이딴 똥몹으로 나오다니 더 이상은 겜 켤 일이 없을거 같네요",
+                  "start": 40,
+                  "end": 89
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213422079",
+          "text": "오래전부터 열심히 해왔는데. 이번작은 고그마 까지 참고해봤지만. 결국 계속 실망만 주는느낌임. 평원 1-2맵 제외 대부분 전투맵도 싸우기 안좋고, 캐릭 움직임도 잡다한 액션많고. 몬스터는 잡으면서 그나마 재밌다 느낀몹 알슈랑 셀레기가 전부인듯.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 61985,
+          "created_at": "2025-12-16T23:13:17+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "평원 1-2맵 제외 대부분 전투맵도 싸우기 안좋고, 캐릭 움직임도 잡다한 액션많고.",
+                  "start": 53,
+                  "end": 99
+                },
+                {
+                  "text": "몬스터는 잡으면서 그나마 재밌다",
+                  "start": 100,
+                  "end": 117
+                },
+                {
+                  "text": "느낀몹 알슈랑 셀레기가 전부인듯.",
+                  "start": 118,
+                  "end": 136
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "평원 1-2맵 제외 대부분 전투맵도 싸우기 안좋고, 캐릭 움직임도 잡다한 액션많고.",
+                  "start": 53,
+                  "end": 99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202082007",
+          "text": "ㅅㅂ 이 똥겜을 1300시간 했다는게 믿기지가않네\n캠프 갔다고 튕기고 수레탔다고 튕기고 야이 ㅅㅂ 진짜 이게 겜이냐 토쿠다야 핫픽스 해준다며 니는 핫픽스가 하루 넘게 걸리냐?\n콜드픽스아니냐 이건? 이 ㅄ겜 어떻게하면 좋냐 진짜 하루에 5번 튕기고 업뎃할때마다 렉은 쳐걸리고 최적화해준다며 최적화 어따팔아먹었냐? 개빡치네 진짜 야이 토쿠다 시발련아 또 튕겼네 진짜 뒤지고싶냐\n병신겜 겜 접음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 84123,
+          "created_at": "2025-08-14T10:50:02+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캠프 갔다고 튕기고 수레탔다고 튕기고 야이 ㅅㅂ 진짜 이게 겜이냐 토쿠다야 핫픽스 해준다며 니는 핫픽스가 하루 넘게 걸리냐?",
+                  "start": 28,
+                  "end": 97
+                },
+                {
+                  "text": "이 ㅄ겜 어떻게하면 좋냐 진짜 하루에 5번 튕기고 업뎃할때마다 렉은 쳐걸리고 최적화해준다며 최적화 어따팔아먹었냐?",
+                  "start": 110,
+                  "end": 173
+                },
+                {
+                  "text": "시발련아 또 튕겼네 진짜 뒤지고싶냐",
+                  "start": 189,
+                  "end": 208
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캠프 갔다고 튕기고 수레탔다고 튕기고 야이 ㅅㅂ 진짜 이게 겜이냐 토쿠다야 핫픽스 해준다며 니는 핫픽스가 하루 넘게 걸리냐?",
+                  "start": 28,
+                  "end": 97
+                },
+                {
+                  "text": "콜드픽스아니냐 이건?",
+                  "start": 98,
+                  "end": 109
+                },
+                {
+                  "text": "이 ㅄ겜 어떻게하면 좋냐 진짜 하루에 5번 튕기고 업뎃할때마다 렉은 쳐걸리고 최적화해준다며 최적화 어따팔아먹었냐?",
+                  "start": 110,
+                  "end": 173
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196625145",
+          "text": "할만하게 되는데 많은 시간이 걸렸습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57108,
+          "created_at": "2025-06-07T23:03:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189504568",
+          "text": "지금도 나는 한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 86085,
+          "created_at": "2025-03-06T20:34:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 21
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "236891825",
+          "text": "좆버그게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-10-05T00:36:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좆버그게임",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234456932",
+          "text": "2025년 최악의 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 162,
+          "created_at": "2026-09-05T00:43:23+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227803113",
+          "text": "옵션타협해서 어떻게든 즐겨볼려고 했는데 타협이 안됨ㅋㅋㅋㅋㅋㅋㅋㅋ텍스처 해상도 아무리 올려도 변화없고 그렇다고 고해상도 텍스처팩 깔면 그냥 게임진행이 안될정도로 버벅거림 얘넨 그냥 최적화 손 놓은듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-06-13T02:07:07+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "옵션타협해서 어떻게든 즐겨볼려고 했는데 타협이 안됨ㅋㅋㅋㅋㅋㅋㅋㅋ텍스처 해상도 아무리 올려도 변화없고 그렇다고 고해상도 텍스처팩 깔면 그냥 게임진행이 안될정도로 버벅거림 얘넨 그냥 최적화 손 놓은듯",
+                  "start": 0,
+                  "end": 110
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222987340",
+          "text": "ㅅㅅㅂㅂㅂㅂㅂ최적화좀 ㅗㅗㅗㅗ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2026-04-11T11:15:05+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅅㅅㅂㅂㅂㅂㅂ최적화좀 ㅗㅗㅗㅗ",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218936976",
+          "text": "사서 재밌게 했다. 사람들의 말과는 다르게 최적화도 그닥 나쁘지 않았고 게임도 이상 없이 했다.\n\n그리고 다음 날\n\n게임이 실행이 안됐다.\n\n그냥 안됐다.\n\n어떻게 해도 안됐다.\n\n그래서 환불 했다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 199,
+          "created_at": "2026-02-22T17:51:39+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그리고 다음 날\n\n게임이 실행이 안됐다.",
+                  "start": 55,
+                  "end": 77
+                },
+                {
+                  "text": "그냥 안됐다.",
+                  "start": 79,
+                  "end": 86
+                },
+                {
+                  "text": "어떻게 해도 안됐다.",
+                  "start": 88,
+                  "end": 99
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218849063",
+          "text": "왜 튕기는지 모르겠음.. 그래픽카드 다운그레이드도 해보고 할거 다 했는데...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 133,
+          "created_at": "2026-02-21T18:38:32+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "왜 튕기는지 모르겠음..",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218586097",
+          "text": "계속 크래시 터져서 할 수 없음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2026-02-18T08:48:47+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "계속 크래시 터져서 할 수 없음",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198973534",
+          "text": "환불하기 잘했다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-07-05T09:27:21+09:00",
+          "helpful_votes": 6,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198270047",
+          "text": "아직 정신을 못차렸나본데 당신들 주기 안줄이면 망한다니까\n\n\n추가 수정\n\n그냥 재미가 없음...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2025-06-27T22:11:58+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직 정신을 못차렸나본데 당신들 주기 안줄이면 망한다니까",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198076041",
+          "text": "환불한 내가 승자~",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2025-06-25T09:29:54+09:00",
+          "helpful_votes": 7,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197219602",
+          "text": "오메가 패턴좀 고쳐라 시발 공팟가면 힐 줘도 죽고 안주면 5분컷나고 탱커하면 힐 안주고 힐러하면 탱 없고 그리고 그놈의 다리는 쥰나 움직이는데 어케 맞추라고 네르스큐라 타임어택은 니들이 해보고 조절해야지 저걸로 공팟 다 터지고 솔플하면 시간 부족해서 못잡고 시간 좀 늘려라 35분은 다른 애들은 50분인데 35분에 9성 패턴 겹치는데 어케 잡냐 시발련들아.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6442,
+          "created_at": "2025-06-14T23:24:13+09:00",
+          "helpful_votes": 7,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "오메가 패턴좀 고쳐라 시발 공팟가면 힐 줘도 죽고 안주면 5분컷나고 탱커하면 힐 안주고 힐러하면 탱 없고 그리고 그놈의 다리는 쥰나 움직이는데",
+                  "start": 0,
+                  "end": 79
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어케 맞추라고 네르스큐라 타임어택은 니들이 해보고 조절해야지 저걸로 공팟 다 터지고 솔플하면 시간 부족해서",
+                  "start": 80,
+                  "end": 139
+                },
+                {
+                  "text": "못잡고 시간 좀 늘려라 35분은 다른 애들은 50분인데 35분에 9성 패턴 겹치는데 어케 잡냐 시발련들아.",
+                  "start": 140,
+                  "end": 199
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191780141",
+          "text": "최초 인스톨 후부터 계속 크레쉬 레포트가 뜨며서 화면이 중단됨.... PC를 껐다가 켜면 조금 진행되다가 다시 크레쉬 레포트 발생...그냥 계속....   이런 게임은 정말 처음이다.. -> 트러블 슈트 공지를 보고 거의 다 시도했는데 디렉스 엑스 재설치 후 아주 잘됨....",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 659,
+          "created_at": "2025-04-02T14:52:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "-> 트러블 슈트 공지를 보고 거의 다 시도했는데 디렉스 엑스 재설치 후 아주 잘됨....",
+                  "start": 104,
+                  "end": 154
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "-> 트러블 슈트 공지를 보고 거의 다 시도했는데 디렉스 엑스 재설치 후 아주 잘됨....",
+                  "start": 104,
+                  "end": 154
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "191131692",
+          "text": "아니 4070TI i9에서 프레임 드랍 나면 어쩌자는 거여\n벤치마크는 왜 돌림?\n\n그냥 짜게 식어 흥미를 못느끼겠네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2025-03-25T16:01:26+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 4070TI i9에서 프레임",
+                  "start": 0,
+                  "end": 18
+                },
+                {
+                  "text": "드랍 나면 어쩌자는 거여\n벤치마크는 왜 돌림?",
+                  "start": 19,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190963308",
+          "text": "처음하는사람들은 게임 어려울꺼에요 전 이게임이랑 안맞아서 환분했어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2025-03-23T16:24:48+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "처음하는사람들은 게임 어려울꺼에요",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190069704",
+          "text": "4090유저입니다ㅎ... 무슨 수를 써도 크래시는 불특정하게 꼭 나는 군요....\n이게 스트레스가 장난이 아니고 중요한 타이밍에 크래시 나면 진짜 허무합니다ㅎㅎ;;\n덜 완성된 제품을 미리 내놓고 패치로 만들어 가는게 요즘 게임업계 대세라 들었는데 막상 당해보니 좀 그렇네요\n환불했지만 게임 자체는 맛만 봤지만 재미가 있구요..완전한 패치가 되면 다시 구입할 지 생각해보겠습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-03-13T14:50:19+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "무슨 수를 써도 크래시는 불특정하게 꼭 나는 군요....",
+                  "start": 14,
+                  "end": 45
+                },
+                {
+                  "text": "이게 스트레스가 장난이 아니고 중요한 타이밍에 크래시 나면 진짜 허무합니다ㅎㅎ;;",
+                  "start": 46,
+                  "end": 91
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189945216",
+          "text": "추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 67,
+          "created_at": "2025-03-11T22:42:01+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189786210",
+          "text": "크래시 때문에 1시간 날리고 게임 실행도 못해보고 환불했어요...ㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2025-03-09T22:47:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "크래시 때문에 1시간 날리고 게임 실행도 못해보고 환불했어요...ㅠ",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189377612",
+          "text": "크래시 리포트",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 68,
+          "created_at": "2025-03-05T04:18:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "크래시 리포트",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189300307",
+          "text": "크래시 리포트 떠서 겜을 못함.. 이런 최적화 처음이네...크래시 리포트 어떻게좀 해주세요... 해결법공지도 해결이 안되네...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1209,
+          "created_at": "2025-03-04T07:12:25+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "크래시 리포트 떠서 겜을 못함..",
+                  "start": 0,
+                  "end": 18
+                },
+                {
+                  "text": "이런 최적화 처음이네...크래시 리포트 어떻게좀 해주세요...",
+                  "start": 19,
+                  "end": 53
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해결법공지도 해결이 안되네...",
+                  "start": 54,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189269802",
+          "text": "CPU도 GPU도 온도가 50~60도선인데 게임잘하다가 왜자꾸 크래쉬나는지 모르겠음..\nVRAM도 한계치까지 설정안하고 프레임도 잘나오는데 \n그냥 전조증상없이 게임이 꺼짐 \n\n크래쉬나서 꺼짐 >  다시킴 >  10~15분간 쉐이더체크함 > 다시게임함 > 크래쉬남 > 다시킴 > 쉐이더 체크함 \n이걸 수번반복하니깐 인내심에 한계가와서 환불하고\n당장 컴퓨터는 안살거니 PS5 버전으로 사기로함 \n나만 겪는거면 내컴문제겠거니 하는데 나같은 증상가진사람이 많은거봐서는 좀 심각한것같음.\n\n게임은재밌습니다.\n참아쉽네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2025-03-03T23:41:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "CPU도 GPU도 온도가 50~60도선인데 게임잘하다가 왜자꾸 크래쉬나는지 모르겠음..",
+                  "start": 0,
+                  "end": 48
+                },
+                {
+                  "text": "그냥 전조증상없이 게임이 꺼짐",
+                  "start": 79,
+                  "end": 95
+                },
+                {
+                  "text": "이걸 수번반복하니깐 인내심에 한계가와서 환불하고",
+                  "start": 164,
+                  "end": 190
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189260133",
+          "text": "그냥 로아하러갈게 미안",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2025-03-03T21:10:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189241141",
+          "text": "시스템은 월드랑 별 차이도안나는데 최적화는 좆박은게 용서못함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2025-03-03T14:30:14+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "시스템은 월드랑 별 차이도안나는데 최적화는 좆박은게 용서못함",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189230741",
+          "text": "볼륨 작은 뺑뺑이 게임 \n\n컨텐츠 할것도 별로 없음 \n\n현재 기준 노잼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3802,
+          "created_at": "2025-03-03T11:07:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "볼륨 작은 뺑뺑이 게임 \n\n컨텐츠 할것도 별로 없음",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189175418",
+          "text": "좀 더 최적화가 진행되면 돌아오겠습니다 ㅠㅜ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2025-03-02T22:51:05+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "좀 더 최적화가 진행되면 돌아오겠습니다 ㅠㅜ",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189163803",
+          "text": "성능문제 해결되면 다시 구매할게요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2025-03-02T20:41:17+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "성능문제 해결되면 다시 구매할게요",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189140597",
+          "text": "최적화를 발로함\n크래시를 사랑함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 476,
+          "created_at": "2025-03-02T15:37:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화를 발로함",
+                  "start": 0,
+                  "end": 8
+                },
+                {
+                  "text": "크래시를 사랑함",
+                  "start": 9,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189125818",
+          "text": "어지저찌 3060ti로 돌리는데 진짜 이거 해보고싶어서 모드도 처음깔아서 프레임생성인가 뭐시기인가도 해보고 그랬네요..\n근데 최적화 진짜 그지같은데 게임은 개재밋음 하.....\n그래도 나는 최적화 좀더 신경써주면 좋겟다는 바람으로 비추누름\n나중에 최적화 잘되면 개추로 바꿈 \n혹시 프레임 부드럽게 돌아가는거 바라시면 3060ti로는 무리입니다...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1115,
+          "created_at": "2025-03-02T11:42:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 최적화 진짜 그지같은데 게임은 개재밋음 하.....",
+                  "start": 67,
+                  "end": 98
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "혹시 프레임",
+                  "start": 154,
+                  "end": 160
+                },
+                {
+                  "text": "부드럽게 돌아가는거 바라시면 3060ti로는 무리입니다...",
+                  "start": 161,
+                  "end": 194
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189051481",
+          "text": "게임 자체를 못하네 ㅋㅋㅋㅋ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2025-03-01T20:20:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 자체를 못하네 ㅋㅋㅋㅋ",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189034409",
+          "text": "발적화 시발아\n내 컴이 사양 구린 건 맞음ㅇㅇ\n근데 호그와트 레거시 할 때도 이 정도는 아니었음\n이새끼는 뭘 돌아가지를 못 하냐\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2025-03-01T16:19:27+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "발적화 시발아\n내 컴이 사양 구린 건 맞음ㅇㅇ",
+                  "start": 0,
+                  "end": 25
+                },
+                {
+                  "text": "근데 호그와트 레거시 할 때도 이 정도는 아니었음",
+                  "start": 26,
+                  "end": 53
+                },
+                {
+                  "text": "이새끼는 뭘 돌아가지를 못 하냐",
+                  "start": 54,
+                  "end": 71
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188942015",
+          "text": "rtx3000대 인겜fsr 프레임생성이 3배설정이었던게 2배로 바뀐거 같은데 오리쓰는거보다 지연속도 ㄱㅊ은듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 2295,
+          "created_at": "2025-02-28T21:14:28+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "rtx3000대 인겜fsr 프레임생성이 3배설정이었던게 2배로 바뀐거 같은데 오리쓰는거보다 지연속도 ㄱㅊ은듯",
+                  "start": 0,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 6
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243717696",
+          "text": "몬헌사랑단으로써 조와요 수능 끝나서 하는데 재밋어오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8909,
+          "created_at": "2026-12-13T21:15:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243608838",
+          "text": "아직도 최적화가 아쉽고, 아직도 뉴비편의성이 아쉽다. 관심밖이었는데 친형이  스위치2로 작해서 덩달아시작했다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 734,
+          "created_at": "2026-12-12T12:54:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직도 최적화가 아쉽고, 아직도 뉴비편의성이 아쉽다.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아직도 최적화가 아쉽고, 아직도 뉴비편의성이 아쉽다.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243538749",
+          "text": "강제기상, 포경수술한듯 기어가는 기상모션 등등\n게임을 게임으로 대하지않은 예술병의 말로",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22923,
+          "created_at": "2026-12-11T16:43:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "강제기상, 포경수술한듯",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "text": "기어가는 기상모션 등등\n게임을 게임으로 대하지않은 예술병의 말로",
+                  "start": 13,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243411766",
+          "text": "이 새끼들은 온갖 잡다한 쓰잘데 없는 기능은 이상한 곳에 쑤셔박아 놓는데\n정작 큰 피로도로 스킵유발하는 장식주 카테고리화는 손보질 않는다\n플스라고 타이핑 검색할 방법이 없는것도 아닐텐데\n수차례 업데이트를 하면서 추가 하지 않는건 끼워 넣을 기술력이 없는건지 생각이 없는건지 가늠이 되질 않음\n\n월드 입문으로 아이스본까지 1700시간을 했지만 어정쩡한 밸런스에, 난이도 쉽다니까 전체 밸런스 조정할 생각은 없고 역전왕이나 몇 개 옛다 던져주니 예전만큼 사냥을 계속할 의미를 찾기도 힘들다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18484,
+          "created_at": "2026-12-09T23:59:18+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "월드 입문으로 아이스본까지 1700시간을 했지만 어정쩡한 밸런스에, 난이도 쉽다니까 전체 밸런스 조정할 생각은 없고 역전왕이나 몇 개 옛다",
+                  "start": 164,
+                  "end": 241
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "정작 큰 피로도로 스킵유발하는 장식주 카테고리화는 손보질 않는다",
+                  "start": 41,
+                  "end": 76
+                },
+                {
+                  "text": "플스라고 타이핑 검색할 방법이 없는것도 아닐텐데",
+                  "start": 77,
+                  "end": 103
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "수차례 업데이트를 하면서 추가 하지 않는건 끼워 넣을 기술력이 없는건지 생각이 없는건지 가늠이 되질 않음",
+                  "start": 104,
+                  "end": 162
+                },
+                {
+                  "text": "월드 입문으로 아이스본까지 1700시간을 했지만 어정쩡한 밸런스에, 난이도 쉽다니까 전체 밸런스 조정할 생각은 없고 역전왕이나 몇 개 옛다",
+                  "start": 164,
+                  "end": 241
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243197766",
+          "text": "최적화딱해서 2027년에 나왓으면 goat엿겟다\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9644,
+          "created_at": "2026-12-06T22:26:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화딱해서 2027년에 나왓으면 goat엿겟다",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243116561",
+          "text": "존나 재밌음.\n5만원에 100시간 즐겼으면 됐지 900시간 할 컨텐츠 안냈다고 역정내는 미친 몬악귀들 때문에 평가가 낮은데,\n진짜 존나 재밌는 게임이니까 꼭 해보길 추천함.\n\n물론 평가 낮은데에는 끔찍한 최적화 떄문이긴 한데, 이건 나도 쉴드 못침. \n그래도 매우 괜찮아졌음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15883,
+          "created_at": "2026-12-05T21:19:01+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래도 매우 괜찮아졌음.",
+                  "start": 141,
+                  "end": 154
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "5만원에 100시간 즐겼으면 됐지 900시간 할 컨텐츠 안냈다고 역정내는 미친 몬악귀들 때문에 평가가 낮은데,",
+                  "start": 8,
+                  "end": 69
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243108089",
+          "text": "재미지당 근데 컴이 성능이 안좋아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2621,
+          "created_at": "2026-12-05T18:29:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243022813",
+          "text": "언제나 그렇듯 최소 G급 전까지는 돈주고 고통받는 시리즈임 아직 구매안했으면 참으시고 최소 G급나오고 합본팩으로 입문추천",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6115,
+          "created_at": "2026-12-04T12:24:56+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아직 구매안했으면 참으시고 최소 G급나오고 합본팩으로 입문추천",
+                  "start": 33,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242984133",
+          "text": "4K로 잘 돌아감 굿",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3775,
+          "created_at": "2026-12-03T23:46:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "4K로 잘 돌아감 굿",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242902072",
+          "text": "멋들어짐과 그에 반비례하는 요상함이 공존하는 게임.\n타격판정이 묘한거야 늘 먹던 몬헌의 맛인데 문제는 몬스터들의 패턴과 판정이 역가드로 들어가는게 너무많아짐.\n안그래도 물욕센서였던 장식주와 희소재료에 더해 이번작에선 아티어장비라는 요소가 추가되었는데 재료3개로 돌리는 맘타무기라 노가다로 유저를어떻게든 붙잡으려는 악의가 보임.\n장식주도 무기랑 방어구를 '굳이'나눠서  세팅도 제한적이고 이상하게 바뀐게 도저히 이해가 불가능함.\n이번작은 몬스터의 종류도 좀 적은 느낌이며 특히 파판콜라보 몬스터는 개인적으로 최악인것같음.\n구작부터 라이즈까지 즐긴 골수팬유저라면 불만이 좀 있을 순 있으며 몬헌을 입문하고자하는 사람이라면 차라리 이 작품말고 월드를 해보세요. 그쪽이 훨씬 나을수도있습니다.\n[※아직 50시간밖에 안하긴했는데 제 초반 인상은 이랬으니 저도 좀 더 해보고 의견이 달라질수도있습니다. 일단 평가는 중간이없어서 아니요로 하긴 했습니다만 개인적으로 초반인상은 아니요가 맞는거같아요]",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 3325,
+          "created_at": "2026-12-02T17:31:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "타격판정이 묘한거야 늘 먹던 몬헌의 맛인데 문제는 몬스터들의 패턴과 판정이 역가드로 들어가는게 너무많아짐.",
+                  "start": 29,
+                  "end": 88
+                },
+                {
+                  "text": "이번작은 몬스터의 종류도 좀 적은 느낌이며 특히 파판콜라보 몬스터는 개인적으로 최악인것같음.",
+                  "start": 239,
+                  "end": 290
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "장식주도 무기랑 방어구를 '굳이'나눠서  세팅도 제한적이고 이상하게 바뀐게 도저히 이해가 불가능함.",
+                  "start": 183,
+                  "end": 238
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이번작은 몬스터의 종류도 좀 적은 느낌이며 특히 파판콜라보 몬스터는 개인적으로 최악인것같음.",
+                  "start": 239,
+                  "end": 290
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "안그래도 물욕센서였던 장식주와 희소재료에 더해 이번작에선 아티어장비라는 요소가 추가되었는데",
+                  "start": 89,
+                  "end": 139
+                },
+                {
+                  "text": "재료3개로 돌리는 맘타무기라 노가다로 유저를어떻게든 붙잡으려는 악의가 보임.",
+                  "start": 140,
+                  "end": 182
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242763701",
+          "text": "월드때 정신좀 차리나 싶더니 정신못차리고 개쳐망한 개발력과 처참한 라이브 서비스로 실망시키는 게임\n\n잘한다 잘한다 박수쳐주니까 본편도 제대로 못만들고 확장팩으로 게임완성하지 미쳤지 그냥? 죽어라 그냥",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42565,
+          "created_at": "2026-11-30T23:52:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "박수쳐주니까 본편도 제대로 못만들고 확장팩으로 게임완성하지 미쳤지 그냥?",
+                  "start": 64,
+                  "end": 104
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "월드때 정신좀 차리나 싶더니 정신못차리고 개쳐망한 개발력과 처참한 라이브 서비스로 실망시키는 게임\n\n잘한다 잘한다",
+                  "start": 0,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242736387",
+          "text": "갓겜이에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7943,
+          "created_at": "2026-11-30T19:47:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242602308",
+          "text": "고구마를 100개는 먹은듯한 답담함, 뜻대로 움직이지 않는 몸, 나만 없는 운 하지만 압도적 성취감",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3466,
+          "created_at": "2026-11-29T23:03:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고구마를 100개는 먹은듯한 답담함, 뜻대로 움직이지 않는 몸, 나만 없는 운 하지만 압도적 성취감",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고구마를 100개는 먹은듯한 답담함, 뜻대로 움직이지 않는 몸, 나만 없는 운 하지만 압도적 성취감",
+                  "start": 0,
+                  "end": 55
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242579928",
+          "text": "지한선 아커만 이곳에 강림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6296,
+          "created_at": "2026-11-29T20:35:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242436902",
+          "text": "과거 몬헌 월드 플레이 했을때 추억으로 해봤는데 재밌고 몬스터들이 좀 특징이 더 많아지고 다양해진거 같아요. 대신에 좀 못생겨진 느낌도 들긴해요. 그래도 아주 만족하고 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 576,
+          "created_at": "2026-11-29T00:42:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "과거 몬헌 월드 플레이 했을때 추억으로 해봤는데 재밌고 몬스터들이 좀 특징이 더 많아지고 다양해진거 같아요.",
+                  "start": 0,
+                  "end": 60
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "대신에 좀 못생겨진 느낌도 들긴해요.",
+                  "start": 61,
+                  "end": 81
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242413750",
+          "text": "\"몬스터 상쇄 와일즈\"",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12217,
+          "created_at": "2026-11-28T22:29:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242385689",
+          "text": "아본 차액으로 600판 정도 하고 황금 물차액 징징거리고 흑룡 깨기 전 까지 노가다 하던 중 와일즈 세일하길래 사고 창고에 한 6개월 넘게 박아뒀다가 어제 깔았는데 흠.,,.,., 몰입이나 뭔가 매끄러운 전투나 연계가 아본만큼 안 됨. 쓸데없이 지리멸렬한 스토리도 좀...더 싼 가격에 아본하시는 게 나을듯,,,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128,
+          "created_at": "2026-11-28T19:18:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "어제 깔았는데 흠.,,.,., 몰입이나 뭔가 매끄러운 전투나 연계가 아본만큼 안 됨.",
+                  "start": 84,
+                  "end": 131
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "쓸데없이 지리멸렬한 스토리도 좀...더 싼 가격에 아본하시는 게 나을듯,,,",
+                  "start": 132,
+                  "end": 174
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242329225",
+          "text": "스토리 밀 때는 새로운 몬스터도 만나고, 수렵하는 재미도 있어서 즐겁게 플레이했지만 그 이후부턴 뭔가 손이 안가는 게임이었어요. 알슈베르도나 고어마가라, 라기아크루스는 좋은 그래픽으로 봐서 멋있었지만, 계속 비행하는 고그마지오스라던가, 오메가라던가 좀 마음에 안드는 부분들이 있어서 별로였어요. 0식은 아직도 못잡고 있는데, 이건 DLC 나와서 마스터랭크나오면 그때 잡아야겠어요.(0식 못 잡는건 제 잘못이긴 합니다.) 그럼에도 레일건을 연상시키는 레 다우, 독특한 골격을 가진 누 이그드라, 사슬 같은 부위를 갖고 있는 알슈베르도 등의 몬스터들은 재미있었습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 6366,
+          "created_at": "2026-11-28T15:05:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "계속 비행하는 고그마지오스라던가, 오메가라던가 좀 마음에 안드는 부분들이 있어서 별로였어요.",
+                  "start": 113,
+                  "end": 164
+                },
+                {
+                  "text": "그럼에도 레일건을 연상시키는 레 다우, 독특한 골격을 가진 누 이그드라, 사슬 같은 부위를 갖고 있는 알슈베르도 등의 몬스터들은 재미있었습니다.",
+                  "start": 235,
+                  "end": 315
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "알슈베르도나 고어마가라, 라기아크루스는 좋은 그래픽으로 봐서 멋있었지만,",
+                  "start": 72,
+                  "end": 112
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242278449",
+          "text": "건랜스가 드디어 떡상했더니 게임이 죽어버린 상황. 컨텐츠 하나하나로 보면 괜찮은 것들, 잘한 것들이 많지만 단점이 너무 커서 모호해져버림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6660,
+          "created_at": "2026-11-28T08:05:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "건랜스가 드디어 떡상했더니 게임이 죽어버린 상황.",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242154892",
+          "text": "몬헌 좋아하면 할만한듯 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 766,
+          "created_at": "2026-11-27T19:58:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241902276",
+          "text": "함마는 날아오른다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18941,
+          "created_at": "2026-11-26T14:56:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241598696",
+          "text": "난 분명 고대공룡 때려잡으려고 왔는데 왠 미친사람이 자연경관과 100종이 넘는 메뚜기를 싸드셔 보세요~ 해서 내 컴이 ㅈㄴ게 웅웅웅 거리는 게임 요즘은 나아졌다는데 다시 켜서 거극아티어 파밍할 생각에 벌써 아찔해짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8600,
+          "created_at": "2026-11-25T13:57:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해서 내 컴이 ㅈㄴ게 웅웅웅 거리는 게임 요즘은 나아졌다는데 다시 켜서 거극아티어 파밍할 생각에 벌써 아찔해짐",
+                  "start": 58,
+                  "end": 119
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해서 내 컴이 ㅈㄴ게 웅웅웅 거리는 게임 요즘은 나아졌다는데 다시 켜서 거극아티어 파밍할 생각에 벌써 아찔해짐",
+                  "start": 58,
+                  "end": 119
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241298535",
+          "text": "테스트 기간 때, 신나게 달려온 헌터들에게\n\"너 같은 하꼬 사양으로는 게임을 할 수 없다\"며\n게임 발적화와 접속 광탈을 시작으로 포문을 연 몬헌 와일즈\n\n그 시기에 컴 상향을 고민하다 포기하려는 유저가 속출하자\n\"아니야! 우리가 미안해\"하고 개발사가 어느정도 최적화 패치를 해줘서\n어찌저찌 와일즈에 렛미인(?)하게 되었습니다. \n\nHDD말고 SSD 공간을 써야되는 점이 좀 아쉽지만\n못하다가 할 수 있게 되선지\n나룸 괜찮은거 같은 느낌(?)이 있습니다.\n\n아무튼 게임 출시 당시에는 최적화가 덜 되서\n조시아 화염쇼 할 때 프레임 드랍 나서 컴퓨터 터질까 봐 심장이 철렁 했다면\n지금은 어느정도 추가 업데이트로 볼륨이랑 최적화 개선이 많이 된 편이라\n\n가끔 핑 튀면 멀티가 팅기는 오류가 가끔 나는것만 빼면\n즐거운 수렵라이프를 즐길 수 있어 좋네요.\n\n지금은 어센 뭐시기를 기다리며 고그마 쪄먹기를 시도중입니다. 함께하자 고그마 파티",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10286,
+          "created_at": "2026-11-24T21:37:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "지금은 어느정도 추가 업데이트로 볼륨이랑 최적화 개선이 많이 된 편이라",
+                  "start": 323,
+                  "end": 362
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "지금은 어느정도 추가 업데이트로 볼륨이랑 최적화 개선이 많이 된 편이라",
+                  "start": 323,
+                  "end": 362
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241288988",
+          "text": "이러니 저러니 해도 개인적으로 제일 재밌게 한 몬헌입니다. Dlc 제외 본편 중에서는 제일 완성도 있고 컨텐츠도 많다고 생각해요. 혹시 평가 때문에 플레이를 고민하시는 분들 있으시면 가격도 싸졌으니 해보시는 걸 추천 드려요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 74539,
+          "created_at": "2026-11-24T21:13:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "Dlc 제외 본편 중에서는 제일 완성도 있고 컨텐츠도 많다고 생각해요.",
+                  "start": 33,
+                  "end": 72
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혹시 평가 때문에 플레이를 고민하시는 분들 있으시면 가격도 싸졌으니 해보시는 걸 추천 드려요.",
+                  "start": 73,
+                  "end": 125
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241177719",
+          "text": "게임 자체는 재밌었는데 아티어 노가다는 좀 재미 없습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 4200,
+          "created_at": "2026-11-24T15:56:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 자체는 재밌었는데 아티어 노가다는 좀 재미 없습니다",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240919795",
+          "text": "내게는 알슈베르도 고그마지오스 오메가 씨블라네테스밖에 없습니다.\r\n그 외에는 아무것도 필요하지 않습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8330,
+          "created_at": "2026-11-24T04:30:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240794945",
+          "text": "업데이트 전엔 컨텐츠 부족\r\n업데이트 후엔 할만한 게임됐음\r\n최적화도 나름 잘 잡혔음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8442,
+          "created_at": "2026-11-23T01:00:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "업데이트 전엔 컨텐츠 부족\r\n업데이트 후엔 할만한 게임됐음",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최적화도 나름 잘 잡혔음",
+                  "start": 34,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240780709",
+          "text": "내 인생 게임 이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6330,
+          "created_at": "2026-11-22T21:29:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240772372",
+          "text": "[h1]남자라면 당장 구매하고\n수렵의 피비린내를 맛 봐라.\n게이 아니면 대검 써라.[/h1]",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3669,
+          "created_at": "2026-11-22T18:59:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240759988",
+          "text": "월드에 비해 그래픽이 오히려 아쉬운데 다양한 몬스터들 잡는 재미는 역시 몬헌밖에 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2525,
+          "created_at": "2026-11-22T14:23:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "월드에 비해 그래픽이 오히려 아쉬운데 다양한 몬스터들 잡는 재미는 역시 몬헌밖에 없음",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "월드에 비해 그래픽이 오히려 아쉬운데 다양한 몬스터들 잡는 재미는 역시 몬헌밖에 없음",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

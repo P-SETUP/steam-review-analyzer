@@ -1,0 +1,270 @@
+{
+  "app_id": 4530370,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 6,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243620473",
+          "text": "FM24에 비해서 UI가 눈이 아플정도로 색감이 않좋습니다. 또한 선수 검색하는데도 너무 불편하고 이적하는데도 너무 복잡합니다. 일단 늘 FM시리즈가 그러했듯 보수작업하거나 한참있다가 할인할때나 사십시요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 90,
+          "created_at": "2026-12-12T17:12:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "FM24에 비해서 UI가 눈이 아플정도로 색감이 않좋습니다.",
+                  "start": 0,
+                  "end": 33
+                },
+                {
+                  "text": "또한 선수 검색하는데도 너무 불편하고 이적하는데도 너무 복잡합니다.",
+                  "start": 34,
+                  "end": 71
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "보수작업하거나 한참있다가 할인할때나 사십시요.",
+                  "start": 89,
+                  "end": 114
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242838051",
+          "text": "FM시리즈 1만 시간 이상 한 사람으로써 ui 진짜 맘에 안듬 아무리 생각해도 왜 이따구로 만든지 모르겠음 , 그래도 ui 제외하고는 많이 발전한게 보임 근데 fm은 ui가 절반은 먹고 들어간다고 이녀석들아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2026-12-01T20:27:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "FM시리즈 1만 시간 이상 한 사람으로써 ui 진짜 맘에 안듬 아무리 생각해도 왜 이따구로 만든지 모르겠음",
+                  "start": 0,
+                  "end": 59
+                },
+                {
+                  "text": "근데 fm은 ui가 절반은 먹고 들어간다고 이녀석들아",
+                  "start": 86,
+                  "end": 115
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242580017",
+          "text": "에디터 포함해서 매 시즌 8만원 돈에 사는데 엠블럼, 라이센스, 유니폼 뭐 하나 제대로 되어있는 게 없으면서 이걸 몇 시간 들여서 다 패치해서 해보려고 하면 엿같이 날려주는 크덤은 대체 고칠 생각이 있는 건지 없는 건지... 세일할 때 다시 사야겠다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-11-29T20:36:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "에디터 포함해서 매 시즌 8만원 돈에 사는데 엠블럼, 라이센스,",
+                  "start": 0,
+                  "end": 35
+                },
+                {
+                  "text": "유니폼 뭐 하나 제대로 되어있는 게 없으면서 이걸 몇 시간 들여서 다 패치해서",
+                  "start": 36,
+                  "end": 79
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해보려고 하면 엿같이 날려주는 크덤은 대체 고칠 생각이 있는 건지 없는 건지...",
+                  "start": 80,
+                  "end": 125
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해보려고 하면 엿같이 날려주는 크덤은 대체 고칠 생각이 있는 건지 없는 건지...",
+                  "start": 80,
+                  "end": 125
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "에디터 포함해서 매 시즌 8만원 돈에 사는데 엠블럼, 라이센스,",
+                  "start": 0,
+                  "end": 35
+                },
+                {
+                  "text": "세일할 때 다시 사야겠다.",
+                  "start": 126,
+                  "end": 140
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241723643",
+          "text": "눈까리가 너무 아픔 \r\n거북 목 제조기 \r\n진짜로 글씨 읽다가 눈에서 눈물 날 꺼 같아서 환불 요청함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-11-25T23:31:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "눈까리가 너무 아픔 \r\n거북 목 제조기",
+                  "start": 0,
+                  "end": 21
+                },
+                {
+                  "text": "진짜로 글씨 읽다가 눈에서 눈물 날 꺼 같아서 환불 요청함",
+                  "start": 24,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240675985",
+          "text": "2008 리마스터 내주세요!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-11-21T11:25:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239984407",
+          "text": "26 이후로 재미붙이기가 더 힘들어진거같다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-11-12T11:28:25+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 2,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": 19440,
+      "top_aspects": [],
+      "reviews": [
+        {
+          "review_id": "243181859",
+          "text": "실망스러웠던 26의 단점을 어느정도 고친 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 19474,
+          "created_at": "2026-12-06T17:20:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242171905",
+          "text": "씨발 내 시간",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21416,
+          "created_at": "2026-11-27T21:54:44+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    }
+  ]
+}

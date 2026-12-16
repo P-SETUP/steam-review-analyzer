@@ -1,0 +1,105 @@
+{
+  "app_id": 427520,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "name_ko": "Factorio",
+  "name_en": "Factorio",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/ab9a2df0a77caebde20dc45adc021de8cdcf7cc5/header.jpg?t=1792752343",
+  "genres": [
+    "캐주얼",
+    "인디",
+    "시뮬레이션",
+    "전략"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 40000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 11, 10 / Quad core 3Ghz+ / 8 GB RAM / DirectX 11 capable GPU with 1GB VRAM - GeForce GTX 750 Ti, Radeon R7 360 or Intel UHD Graphics 730 / 5 GB 사용 가능 공간",
+    "recommended": "Windows 11, 10 / Quad core 4Ghz+ from 2020 or newer / 16 GB RAM / DirectX 11 capable GPU with 4 GB VRAM - GeForce GTX 1050 Ti, Radeon RX 570, Intel Arc / 10 GB 사용 가능 공간"
+  },
+  "headline": "자원을 채취하고 기술을 연구해 자동화 공장을 건설하며 외계 생물로부터 기지를 지키는 전략 시뮬레이션 게임",
+  "description": "무한한 2D 행성에서 나무와 광석을 채굴하며 자동화 생산 라인을 구축하고 산업 강국으로 성장시키는 게임이에요. 태양광 발전소, 석유 정제, 건설·물류 로봇 등 기반 시설을 확장하며 공해를 먹고 몰려오는 현지 생물들의 공격을 방어해요. 협동 멀티플레이와 모드 지원, 지도 편집기를 통해 다채로운 방식으로 즐길 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 837,
+    "years_used": 3,
+    "oldest_review_at": "2023-12-16T23:58:56+09:00",
+    "newest_review_at": "2026-12-10T22:23:38+09:00",
+    "collected_at": "2026-12-13T22:55:10+09:00"
+  },
+  "reference_update": {
+    "date": "2021-01-29T19:00:38+09:00",
+    "title": "Factorio 1.1 - Now stable",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 4139,
+      "negative_count": 68,
+      "total_count": 4207,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 236410,
+      "negative_count": 6738,
+      "total_count": 243148,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "content",
+      "positive_count": 34,
+      "evaluated_count": 35,
+      "playtime_median_minutes": 18717,
+      "summary": "방대한 기본 볼륨에 더해 스페이스 에이지 DLC와 대형 모드 지원까지 갖춰 수백 시간 이상 끝없이 즐길 수 있다는 반응이 주를 이뤄요.",
+      "representative_review": {
+        "review_id": "239018415",
+        "text": "혼자 플레이 했으면 절대 눈길도 안주고 사지도 않았을 게임.\n\n개인적으로 시뮬레이션 게임은 플레이하면 쉬려고 하는 게임이 아니라 게임 내에서도 일하는 기분이 들어서 별로 안 좋아하는데 공학도 출신 한 친구의 강력 추천으로 어쩔 수 없이 입문했다가 단기간 내 엔딩을 본 게임이에요\n\n시작 전에 방장이 맵에서 자원량을 비롯해 이것저것 설정할 수 있는데 자원 부족하면 보나마나 자원 확보하려 플탐 더 길어지는 것을 우려한 제가 무조건 자원 최대치로 하라고 시켰어요\n확실히 자원 600% 최대치로 설정하고 하니 자원 걱정은 없이 편안하게 플레이했어요\n그리고 저는 겜 켜놓고 본업 일하다 잠깐 쉴 때 와서 친구들 하는 거 구경하면서 종종 도와주고 했네요 \n\n저는 뭐든 효율적으로 빨리빨리 하는 것을 좋아해서 게임 시작 전 공략을 보고 단기 트리를 가는 것을 선호하지만 이 게임을 같이 하자고 꼬드기며 추천한 친구는 스스로 분석하고 터득하고 알아내 가는 재미를 추구해서 각자 성향이 다르지만 본인이 추구하는 스타일로 플레이하면 될 것 같아요\n\n초반에 플레이할 때 일하는 기분이 싫었던 저는 공장 자동화 산업과 설비를 친구들한테 맡기고 저는 국방? 을 튼튼히 하기 위해 주변 적을 퇴치하고 땅을 넓히고 포탑 도배로 방비를 굳히면서 친구가 설비 도와달라 하면 가서 도와주고 또 다른 B 친구는 전기망과 도로망 연결 구축하면서 전력량을 늘리는 일을 하고 이렇게 분업해서 하다 보니 효율적이고 재미도 나름 있었네요 \n\n각 행성의 특색 및 고유 자원 연구 및 공략도 재미가 쏠쏠했구요\n공장 산업화로 인한 공해 속에서 나무들이 메말라 죽어가고 푸른 바다가 녹색으로 오염되어 가는 게 몹시 마음이 안 좋았는데 후에 나무를 심고 재배하는 기술을 배우고 나서부터는 저는 나무 심는 재미와 공해가 감소해서 오염되었던 녹색 바다가 다시 푸르게 돌아오는 모습을 보고 재미를 느꼈어요 그래서 저는 한동안 나무만 심었어요 :)\n\n세이브 기능도 방장 뿐만 아니라 참여자들 개개인에게도 부여하는 기능도 좋았어요 \n\n팩토리오 게임은 출시하고 여태껏 단 한 번도 할인을 하지 않는 데다 입문 난이도도 어렵고 시간을 순삭 하는 것으로 악명이 높지만 친구들과 재밌게 즐겼어요. 인원 제한도 없는 것으로 알고 있어서 다수의 친구들과도 즐길 수 있어요. 다만 찐 최종 콘텐츠인 부서진 행성까지 가려면 우주선 내 각종 설비 전설 품질 도배작에 엄청 개조 확장하고 레일건 같은 무기 연구도 엄청 해야 하는데 저의 시간이 부족해서 거긴 포기하고 태양계 끝까지 도달하는 걸로 엔딩 마무리했어요.",
+        "evidence": [
+          {
+            "text": "각 행성의 특색 및 고유 자원 연구 및 공략도 재미가 쏠쏠했구요",
+            "start": 728,
+            "end": 763
+          }
+        ],
+        "playtime_at_review_minutes": 7655,
+        "helpful_votes": 14
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 36,
+      "evaluated_count": 40,
+      "playtime_median_minutes": 6273,
+      "summary": "논리적인 회로와 생산 라인을 직접 구상하고 효율을 최적화하며 무한히 확장해 나가는 자동화 설계의 재미를 높이 평가하는 리뷰가 많아요.",
+      "representative_review": {
+        "review_id": "227590009",
+        "text": "보통 사람은 성장에 대한 욕구가 있고 목표를 달성하면 성취감을 느낀다.\n그래서 수많은 게이머들이 노력한대로 보상이 주어지는 원초적인 쾌감을 얻기 위해 RPG를 즐기곤 한다.\n\n얼핏 보면 RPG와 이 게임이 무슨 관계인가 싶지만, 이 게임은 캐릭터, 공장은 물론 플레이어도 함께 성장한다.\n밤새 만든 공정을 부수는 바이터에 대응하기 위해 고심하고, 전력이 부족해 갑자기 멈춰버린 공장들에 당황하며, 당신의 세계는 점차 성장한다.\n\n현질도, 꼼수도 없다. 당신이 게임 내내 한 고민과 그 노력은 온전히 공장에 반영된다.\n보이지 않던 것들이 점점 눈에 띄고, 해야 할 것들은 쌓여간다.\n이 게임에서 당신이 이뤄가는 모든 것들은 당신만의 세계를 점차 변화시킨다.\n\n무엇이든 가능한, 무한한 세상에서 당신이 하고싶은 모든 것을 하다가\n어느 순간 M을 눌러 당신에 의해, 당신을 위해 유기적으로 숨쉬는 거대한 세상을 보면서\n우리에게 주어진 가장 본능적인 행복을 느껴보길 바란다.",
+        "evidence": [
+          {
+            "text": "무엇이든 가능한, 무한한 세상에서 당신이 하고싶은 모든 것을 하다가",
+            "start": 368,
+            "end": 405
+          }
+        ],
+        "playtime_at_review_minutes": 168294,
+        "helpful_votes": 15
+      }
+    }
+  ],
+  "cautions": []
+}

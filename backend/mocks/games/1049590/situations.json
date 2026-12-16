@@ -1,0 +1,2091 @@
+{
+  "app_id": 1049590,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "ops",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243343391",
+          "text": "전엔 재밌었는데 다시 하니까 뭔가 재미가 팍 식네...\n왜 그런지 모르겠음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2026-12-09T01:29:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243101403",
+          "text": "이리견들은 사회악임\n정상적인 새끼를 못봤음\n사회 쓰레기 만드는 님블뉴런을 반사회적집단으로 간주하고 피를 토하는 심정으로 규탄한다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2026-12-05T15:56:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이리견들은 사회악임",
+                  "start": 0,
+                  "end": 10
+                },
+                {
+                  "text": "정상적인 새끼를 못봤음",
+                  "start": 11,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238546295",
+          "text": "괴렘아 이터리 재미있다며 \n\n\n날 속인거니?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2026-10-25T23:52:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235447490",
+          "text": "[h1]하하! 이리와라![/h1]",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2026-09-17T15:33:49+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234838170",
+          "text": "이게 대체 뭔게임 인지모르겠음 고양이인지 뭔지 그 밈 맨날 봐서 재밌을까 하고 설치해봤는데, 최적화가 별로인거같음, 튜토리얼때 돌맹이 줍다가 겜 멈춤, 이것저것 온갖 게임의 요소를 다 짬뽕 시켜놨음 배그,롤 등등등 어버버 템 줍고다니다가 습격당해서 썰림 , 3명 모으기 힘든겜 맞네요 많이 파시고 번창하세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-09-09T22:00:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이것저것 온갖 게임의 요소를 다 짬뽕 시켜놨음 배그,롤 등등등 어버버 템 줍고다니다가",
+                  "start": 85,
+                  "end": 132
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화가 별로인거같음, 튜토리얼때 돌맹이 줍다가 겜 멈춤,",
+                  "start": 52,
+                  "end": 84
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234063068",
+          "text": "뭐하는게임인지 모르곘음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2026-08-30T18:28:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233752761",
+          "text": "완벽한 리그오브레전드 하위호환 게임 입니다. 단지 잘난 점이 있다면 캐릭터들이 예쁘고 잘생겼다 정도? 근데 그것 때문에 발목이 잡히는것 같기도 함. 왜냐하면 앞으로도 잘생기고 예쁜 뻔 한 캐릭터들만 나올 예정일텐데 갈 수록 \"개성이 떨어지는 게임\" 태그가 붙는 것을 예약 걸어 놓은 셈.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2026-08-27T00:52:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "단지 잘난 점이 있다면 캐릭터들이 예쁘고 잘생겼다 정도?",
+                  "start": 25,
+                  "end": 56
+                },
+                {
+                  "text": "근데 그것 때문에 발목이 잡히는것 같기도 함.",
+                  "start": 57,
+                  "end": 82
+                },
+                {
+                  "text": "왜냐하면 앞으로도 잘생기고 예쁜 뻔 한 캐릭터들만 나올 예정일텐데 갈 수록 \"개성이 떨어지는 게임\" 태그가 붙는 것을 예약 걸어 놓은 셈.",
+                  "start": 83,
+                  "end": 160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233599515",
+          "text": "튜토리얼 1 무기없는 버그 터져서 진행 안됨\n\n하는 수 없이 스킵하고 튜토리얼 2 진행하려했더니 무한로딩\n\n제작사에서 하지 말라네요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-08-25T00:25:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼 1 무기없는 버그 터져서 진행 안됨",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "하는 수 없이 스킵하고 튜토리얼 2 진행하려했더니 무한로딩",
+                  "start": 26,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233588935",
+          "text": "튜토리얼 시작하면 때리지도 못하는 허수아비 세워두고 때리라하고 못깨서 스킵하고 두번째 템만들고 파밍하는 튜토맵이라도 열어서 볼라고 하면 무한로딩걸려서 진행도 안됨\n\n1도 모르는 유입은 튜토 없이 겜 바로 하란건데 이러면 할배들한테 줘 터지고 겜 접으라는거 밖에 안되지않음??\n\n뭔 시발 이터널리턴 너도 시작해야\n유입은 하지 말라는 좆병신겜인데\n\n수정///\n시즌 바뀔때마다 튜토 고장난다고 하는 글을 봤음.\n\n\n시즌 12가 2026.08.06일에 시작했으니\n\n3주간 튜토리얼 버그를 방치한건데\n어케 이럴수가있음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2026-08-24T21:41:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼 시작하면 때리지도 못하는 허수아비 세워두고 때리라하고 못깨서 스킵하고 두번째 템만들고 파밍하는 튜토맵이라도 열어서",
+                  "start": 0,
+                  "end": 68
+                },
+                {
+                  "text": "볼라고 하면 무한로딩걸려서 진행도 안됨",
+                  "start": 69,
+                  "end": 90
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "3주간 튜토리얼 버그를 방치한건데",
+                  "start": 256,
+                  "end": 274
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233460205",
+          "text": "아니 기본 튜토리얼에서 마우스 우클릭으로 공격하라면서\n이동만되고 공격이 안되는데 이거 버그냐 뭐냐 대체;; 계속 그러네\n왜 안되는거여\n그리고 심화 튜토리얼은 로딩창에서 왜 안넘어가지니?\n겜하라는거야 말라는거야\n걍 바로 끄고 삭제\nㅅㄱ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-08-23T06:52:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이동만되고 공격이 안되는데 이거 버그냐 뭐냐 대체;;",
+                  "start": 30,
+                  "end": 59
+                },
+                {
+                  "text": "계속 그러네\n왜 안되는거여\n그리고 심화 튜토리얼은 로딩창에서 왜 안넘어가지니?",
+                  "start": 60,
+                  "end": 103
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231640371",
+          "text": "해줭ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ\nㅇ러렁ㄴ언ㅇㄴㅇ\n\n누가그린거여\n저거\n\n나용\n\n와오\n\nBL vs BLG\n골라봐\n\nBL\n\n오이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-07-30T13:27:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "230976370",
+          "text": " 초보자인 제 관점으로 봤을 땐 절라게 어렵습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2026-07-21T22:06:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "초보자인 제 관점으로 봤을 땐 절라게 어렵습니다",
+                  "start": 1,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "230689249",
+          "text": "뉴비 친화적인 사람 아직까지 못봄...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 98,
+          "created_at": "2026-07-18T00:48:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뉴비 친화적인 사람 아직까지 못봄...",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225916896",
+          "text": "똥겜임. 순수체급으로 재미가 없다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2026-05-19T22:08:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225809838",
+          "text": "당해도 싸다.\n\nk-woman쓰다가 불 났으면 게임 시작전에 음성 교체 여부는 물어볼 생각을 해야 하는거 아닌가...\n\n한국 여자 목소리 듣기 싫어서 급하게 다 스킵하고 일본 성우로 교체하니까 튜토리얼을 어떻게 다시 하는지도 모르겠음.\n\n게임 매칭 이전에 기본이 안된 유저 편의성 반성하시길",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2026-05-18T09:53:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "k-woman쓰다가 불 났으면 게임 시작전에 음성 교체 여부는 물어볼 생각을 해야 하는거 아닌가...",
+                  "start": 9,
+                  "end": 65
+                },
+                {
+                  "text": "한국 여자 목소리 듣기 싫어서 급하게 다 스킵하고 일본 성우로 교체하니까 튜토리얼을 어떻게 다시 하는지도 모르겠음.",
+                  "start": 67,
+                  "end": 131
+                },
+                {
+                  "text": "게임 매칭 이전에 기본이 안된 유저 편의성 반성하시길",
+                  "start": 133,
+                  "end": 162
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225717260",
+          "text": "이리남은 믿고 거르세요..... real.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2026-05-17T10:24:00+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225023060",
+          "text": "아무리 유저한테 휘둘리는 게임이래도 제대로 알아보지도 않고 몇시간만에 성우를 잘라?\n같은 나라 인간으로서 정말 부끄럽습니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2026-05-08T19:01:02+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아무리 유저한테 휘둘리는 게임이래도 제대로 알아보지도 않고 몇시간만에 성우를 잘라?",
+                  "start": 0,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224994406",
+          "text": "이리는 유저나 운영진이나 지능이 딸림\n문제되는 광고 영상보면 알겠지만 서양식 말장난으로 boaring(멧돼지)을 boring으로 해석한 커뮤 날조글을 퍼나름 \n근데 님블뉴런은 그러한 팩트체크 안하고 민심 안좋다고 그 성우를 자름\n진짜 재미(?) 없어서 찔린건가? 걍 해외에서 이겜 망해도 님블뉴런은 할 말 없을듯\n\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-05-08T07:19:57+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이리는 유저나 운영진이나 지능이 딸림",
+                  "start": 0,
+                  "end": 20
+                },
+                {
+                  "text": "문제되는 광고 영상보면 알겠지만 서양식 말장난으로 boaring(멧돼지)을 boring으로 해석한 커뮤 날조글을 퍼나름",
+                  "start": 21,
+                  "end": 87
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 님블뉴런은 그러한 팩트체크 안하고 민심 안좋다고 그 성우를 자름",
+                  "start": 89,
+                  "end": 127
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224993175",
+          "text": "너무 지루해 🤏",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-05-08T06:57:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222008045",
+          "text": "뉴비가 입문하기 어려운겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2026-03-29T20:44:50+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "뉴비가 입문하기 어려운겜",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220922654",
+          "text": "이게임왜하냐?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-03-18T05:31:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220550718",
+          "text": "너무 너무 하고 싶은데\n아빠 겜 생각나서 못하겠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2026-03-13T17:31:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219784825",
+          "text": "개노잼 그냥 롤 파쿠리겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2026-03-04T19:55:14+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218675114",
+          "text": "오늘은 너다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-02-19T13:59:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218552598",
+          "text": "좆븅신같은 게임임 걍 왜 하는지 모르겠음;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 68,
+          "created_at": "2026-02-18T02:32:49+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218114549",
+          "text": "이거 십덕겜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2026-02-12T09:50:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217792141",
+          "text": "어떻게 하는지는 잘 모르겠습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2026-02-08T02:12:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215741643",
+          "text": "지인들이랑 하면 꿀잼 혼자하면 트럭에 치임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-01-11T22:14:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "지인들이랑 하면 꿀잼 혼자하면 트럭에 치임",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215633572",
+          "text": "음 그냥 취향이 아님 롤이 더 재밌습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 116,
+          "created_at": "2026-01-10T18:44:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214078403",
+          "text": "아니 ㅅㅂ 튜토리얼 이후로 계속 로딩 화면에서 튕기잖아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2025-12-24T21:24:22+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 ㅅㅂ 튜토리얼 이후로 계속 로딩 화면에서 튕기잖아",
+                  "start": 0,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": 239160,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243169346",
+          "text": "별로임 c가 너무너무너무너무너무 많음 아냐 c가 뭐임  f도 봤다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 258056,
+          "created_at": "2026-12-06T12:30:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242404835",
+          "text": "님블뉴런 기획팀에 입사하면 하루는 놀고 나머지는 출근해서 탕비실에 간식 먹으면서 수다떨고 놀다가 \n패치할 때가 되면 롤과 히오스등등 다른게임에 있는거 조금 가져와서 기획했다고 하는 게임 \n이미 게임성은 뒷전이고 캐릭터 상품화 2차 창작만보는 게임 \n이젠 캐릭터 만들기도 귀찮아서 캐릭터를 그대로 가져오는 게임 \n정식출시하고 망조가 들었다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 306197,
+          "created_at": "2026-11-28T21:31:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패치할 때가 되면 롤과 히오스등등 다른게임에 있는거 조금 가져와서 기획했다고 하는 게임",
+                  "start": 55,
+                  "end": 103
+                },
+                {
+                  "text": "이미 게임성은 뒷전이고 캐릭터 상품화 2차 창작만보는 게임",
+                  "start": 105,
+                  "end": 137
+                },
+                {
+                  "text": "이젠 캐릭터 만들기도 귀찮아서 캐릭터를 그대로 가져오는 게임",
+                  "start": 139,
+                  "end": 172
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242182551",
+          "text": "이겜 캐릭은 딴겜에서 배껴서 내고 밸패는 수치딸깍 시즌 업데이트는 기싸움 캬~ 갓겜임 님들도 ㄱㄱ 안하면 인절손임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 413400,
+          "created_at": "2026-11-27T23:00:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이겜 캐릭은 딴겜에서 배껴서 내고 밸패는 수치딸깍 시즌 업데이트는 기싸움 캬~ 갓겜임",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "241657281",
+          "text": "진짜 적당히 하셔야지 배틀로얄 탑뷰 없어서 대체제 없어서 개성이 있어서 그것도 적당히지 그냥 캐릭은 아예 훔쳐오고 개발진은 지들 만든 게임도 안해보나 원래도 벨런스 감당 못하면서 새 시스템 대격변 자꾸 이러고 있고 캐릭 개성 장점 다 날리고 육각형 비스무리하게 만들어놔서 육각형 크기 싸움 만들고 정출한지 3년 넘었는데 이럴거면 그냥 평생 얼엑하면서 얼엑 핑계나 대면서 씹덕 스킨으로 씹덕들 돈이나 쪽쪽 빨아먹고 개발 중지나 하지 왜 정출하고 자기들 게임 개성이랑 시스템도 자기들이 모르고 계속 개성 죽이고 좋아 보이는 거 다 배껴오고 여기저기 막 붙히고… 예… 아닙니다 네…",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 476744,
+          "created_at": "2026-11-25T19:43:17+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "새 시스템 대격변 자꾸 이러고 있고 캐릭 개성 장점 다 날리고 육각형 비스무리하게 만들어놔서 육각형 크기 싸움 만들고 정출한지 3년 넘었는데",
+                  "start": 100,
+                  "end": 178
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그것도 적당히지 그냥 캐릭은 아예 훔쳐오고 개발진은 지들 만든 게임도 안해보나 원래도 벨런스 감당 못하면서",
+                  "start": 40,
+                  "end": 99
+                },
+                {
+                  "text": "새 시스템 대격변 자꾸 이러고 있고 캐릭 개성 장점 다 날리고 육각형 비스무리하게 만들어놔서 육각형 크기 싸움 만들고 정출한지 3년 넘었는데",
+                  "start": 100,
+                  "end": 178
+                },
+                {
+                  "text": "이럴거면 그냥 평생 얼엑하면서 얼엑 핑계나 대면서 씹덕 스킨으로 씹덕들 돈이나 쪽쪽 빨아먹고 개발 중지나 하지 왜 정출하고 자기들 게임 개성이랑 시스템도 자기들이 모르고 계속 개성 죽이고 좋아 보이는 거 다 배껴오고 여기저기 막 붙히고… 예…",
+                  "start": 179,
+                  "end": 314
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "240492967",
+          "text": "게임성은 괜찮은데 이리3은 무능한듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 303795,
+          "created_at": "2026-11-18T18:48:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "240398236",
+          "text": "뉴비친화랍시고 실력 요소 싸그리 없애는 게 너무 기특하고 존경스러움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 241871,
+          "created_at": "2026-11-17T11:34:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뉴비친화랍시고 실력 요소 싸그리 없애는 게 너무 기특하고 존경스러움",
+                  "start": 0,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "238967947",
+          "text": "님들 이런게임하지마셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 878255,
+          "created_at": "2026-10-31T10:44:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238322225",
+          "text": "매 시즌마다 패치는 맘에 안드는데 스킨은 맘에들고 처음에 같이하자던 사람들은 다 접고 나 홀로 남는 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 240021,
+          "created_at": "2026-10-23T03:28:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매 시즌마다 패치는 맘에 안드는데 스킨은 맘에들고 처음에 같이하자던 사람들은 다 접고 나 홀로 남는 게임",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매 시즌마다 패치는 맘에 안드는데 스킨은 맘에들고 처음에 같이하자던 사람들은 다 접고 나 홀로 남는 게임",
+                  "start": 0,
+                  "end": 58
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237020994",
+          "text": "만약 게임성만을 보고 할거라면 하지마 일주일안에 모든 인간군상을 볼수 있을것",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 327086,
+          "created_at": "2026-10-06T12:31:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "만약 게임성만을 보고 할거라면 하지마 일주일안에 모든 인간군상을 볼수 있을것",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236954990",
+          "text": "최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 270897,
+          "created_at": "2026-10-05T18:23:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236021674",
+          "text": "진짜 조금만 더 해볼까",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 299564,
+          "created_at": "2026-09-24T18:21:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234285332",
+          "text": "당장 이리해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 407316,
+          "created_at": "2026-09-02T14:53:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233278495",
+          "text": "아직 뉴비인데 재밌네요~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 359750,
+          "created_at": "2026-08-21T01:31:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233265380",
+          "text": "게임 방금 막 다운해서 시작했는데 생각보다 할게 별로 없네요..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 596068,
+          "created_at": "2026-08-20T22:11:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 방금 막 다운해서 시작했는데 생각보다 할게 별로 없네요..",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232674461",
+          "text": "캐릭터도 이쁘고 게임성도 좋은데\n운영사가 병신이라 지들이 만든 게임성 지들이 망쳐서\n이러다 무너지는거 아니야 하다가 부랴부랴 응급처치하는\n아슬아슬하게 운영중인 게임이에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 282340,
+          "created_at": "2026-08-13T03:28:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터도 이쁘고 게임성도 좋은데",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "운영사가 병신이라 지들이 만든 게임성 지들이 망쳐서\n이러다",
+                  "start": 18,
+                  "end": 50
+                },
+                {
+                  "text": "아슬아슬하게 운영중인 게임이에요",
+                  "start": 77,
+                  "end": 94
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231572739",
+          "text": "뉴비인데 게임이 재미있고 스킨이 예쁘네요.\r\n찍먹 한 번 하고 가세요.\r\n츄라이 츄라이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 291284,
+          "created_at": "2026-07-29T16:49:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "뉴비인데 게임이 재미있고 스킨이 예쁘네요.",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231516424",
+          "text": "꺼져 씨발 좆 병신 같은 새끼들아.\n신스킨 신캐릭 팔이한다고 좋아할 줄 알았냐?\n\n게임성 좆 병신 창 내놓고 니애미랑 애비랑 손 잡고 즐겨라 이터널 리턴 ㅇㅇ\n\n꺼지쇼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 295648,
+          "created_at": "2026-07-28T23:14:38+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "신스킨 신캐릭 팔이한다고 좋아할 줄 알았냐?",
+                  "start": 20,
+                  "end": 44
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231508567",
+          "text": "아 컨텐츠가 없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 448376,
+          "created_at": "2026-07-28T20:58:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아 컨텐츠가 없다",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231449529",
+          "text": "12000시간 이나 했습니다 그 만큼 재밌음 개꿀잼 ㄱㄱ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 770825,
+          "created_at": "2026-07-28T01:13:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225091819",
+          "text": "고생이 많다 님블아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 246996,
+          "created_at": "2026-05-09T15:52:18+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225029573",
+          "text": "비앙카가 너무 좋아 비앙카랑 일겜하고 비앙카 루트 짜고 비앙카랑 랭크후 코발트 해야지 !\n비앙카가 너무 좋아 비앙카랑 일겜하고 비앙카 루트 짜고 비앙카랑 랭크후 코발트 해야지 !\n비앙카가 너무 좋아 비앙카랑 일겜하고 비앙카 루트 짜고 비앙카랑 랭크후 코발트 해야지 !\n비앙카가 너무 좋아 비앙카랑 일겜하고 비앙카 루트 짜고 비앙카랑 랭크후 코발트 해야지 !\n비앙카가 너무 좋아 비앙카랑 일겜하고 비앙카 루트 짜고 비앙카랑 랭크후 코발트 해야지 !",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 467518,
+          "created_at": "2026-05-08T21:21:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225003785",
+          "text": "정말 재미있는 게임입니다 강추~!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 463124,
+          "created_at": "2026-05-08T10:39:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224969868",
+          "text": "메순간\n이터널리턴\n플레이",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 300960,
+          "created_at": "2026-05-08T00:46:01+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224969237",
+          "text": "이날을 위해 남겨놧다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 247447,
+          "created_at": "2026-05-08T00:36:10+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223467617",
+          "text": "국가미래먹거리.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 256926,
+          "created_at": "2026-04-18T03:17:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223192968",
+          "text": "짱개 두둔해주는 개 병신 짱개 게임 트롤은 안쳐잡고 짱깨 욕은 개같이 쳐잡아서 영정시키는 개 병신 ㅈ같은게임 롤이랑 다를게 뭔데 병신새끼들",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 313019,
+          "created_at": "2026-04-14T02:49:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "짱개 두둔해주는 개 병신 짱개 게임 트롤은 안쳐잡고 짱깨 욕은 개같이 쳐잡아서 영정시키는 개 병신 ㅈ같은게임 롤이랑 다를게 뭔데 병신새끼들",
+                  "start": 0,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221645254",
+          "text": "후... 니들은 이런겜 하지마라....",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 344412,
+          "created_at": "2026-03-25T17:31:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218460304",
+          "text": "이제 튜토리얼 끝낸듯?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 308875,
+          "created_at": "2026-02-16T22:06:24+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216444954",
+          "text": "사실상 매판이 드라마고 겜 끝날 때까지 어떻게될지 모른다 \"이게 왜져 씨발\"<<<정상 \"이게 왜이김 씨발?ㅋㅋ\"<<<정상",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 255512,
+          "created_at": "2026-01-21T10:41:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사실상 매판이 드라마고 겜 끝날 때까지 어떻게될지 모른다",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213740586",
+          "text": "상위 매칭개선 똑바로 안할거면 그냥 게임 삭제하셈",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 472457,
+          "created_at": "2025-12-21T01:16:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "상위 매칭개선 똑바로 안할거면 그냥 게임 삭제하셈",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    },
+    {
+      "situation_id": "after_update",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ops",
+          "review_count": 12
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243750975",
+          "text": "이연발!🔫🔫 어이쿠.😅 어딜 감히.😝 마탄🔫이 널🫵 쫓는다! 화력🔥집중! 이~~~하🐎 쇼🎪타임! 더 강하게!💪 춤추자고!🕺 속사!🔫 갉아🥵먹어 주마!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14593,
+          "created_at": "2026-12-14T05:24:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243729256",
+          "text": "님블뉴련은 어떻게 스킨을 출시해야 유저가 지갑을 여는지 완벽하게 알고있는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31518,
+          "created_at": "2026-12-14T00:05:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "님블뉴련은 어떻게 스킨을 출시해야 유저가 지갑을 여는지 완벽하게 알고있는 게임",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243727184",
+          "text": "재밋기는함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9471,
+          "created_at": "2026-12-13T23:37:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243714149",
+          "text": "코발트 3페쯤 진입하면 겜 갑자기 멈추는데 크래시 신고도 안뜨고 뭔가요. 비슷한 문제 생기시는분??",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28966,
+          "created_at": "2026-12-13T20:13:20+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "코발트 3페쯤 진입하면 겜 갑자기 멈추는데 크래시 신고도 안뜨고 뭔가요.",
+                  "start": 0,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243632568",
+          "text": "3튜렁 이 새기만 빼면 게임성 자체는 훌륭함 aos장르에 배틀로얄을 섞어 참신하다고 생각함 스킨팀도 좋은 퀄리티로 잘 뽑아내고 다만 문제가 있다면 운영자들이 유저들의 소통을 개무시하는 듯한 행태를 보임 옆동네 게임 캐릭터 빼박으로 배껴오기나 하고 문제가 많음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89479,
+          "created_at": "2026-12-12T20:57:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "aos장르에 배틀로얄을 섞어 참신하다고 생각함",
+                  "start": 25,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스킨팀도 좋은 퀄리티로 잘 뽑아내고 다만 문제가 있다면 운영자들이 유저들의 소통을 개무시하는 듯한 행태를 보임",
+                  "start": 51,
+                  "end": 112
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스킨팀도 좋은 퀄리티로 잘 뽑아내고 다만 문제가 있다면 운영자들이 유저들의 소통을 개무시하는 듯한 행태를 보임",
+                  "start": 51,
+                  "end": 112
+                },
+                {
+                  "text": "옆동네 게임 캐릭터 빼박으로 배껴오기나 하고 문제가 많음",
+                  "start": 113,
+                  "end": 144
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243612843",
+          "text": "운영이 어렵나?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63791,
+          "created_at": "2026-12-12T14:20:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "운영이 어렵나?",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243563107",
+          "text": "스킨이 참 어흐한 겜\r\n그거 말곤 딱히;;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 57595,
+          "created_at": "2026-12-12T00:13:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스킨이 참 어흐한 겜\r\n그거 말곤 딱히;;;",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243545064",
+          "text": "가끔 하면 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51330,
+          "created_at": "2026-12-11T19:22:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243520999",
+          "text": "갖다 버리면 되돌아오는 저주인형같은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68460,
+          "created_at": "2026-12-11T09:35:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243506970",
+          "text": "하지마 하지말라면 하지마 이리3은 최악의 디랙터야 \r\n손가락이 아물다가 다시 썩어 문들어졌어 \r\n이리3은 하는게 뭘까 아니 하고싶은게 뭘까\r\n알고싶다 진짜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 66342,
+          "created_at": "2026-12-11T05:25:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지마 하지말라면 하지마 이리3은 최악의 디랙터야",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "이리3은 하는게 뭘까 아니 하고싶은게 뭘까",
+                  "start": 54,
+                  "end": 77
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243479673",
+          "text": "디렉터좀 쳐 짤라라",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25179,
+          "created_at": "2026-12-10T22:36:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "디렉터좀 쳐 짤라라",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243476792",
+          "text": "디렉터가 겜안분",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 47521,
+          "created_at": "2026-12-10T21:48:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "디렉터가 겜안분",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243470641",
+          "text": "광고만 열심히 하면 참 좋은데",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 24168,
+          "created_at": "2026-12-10T19:43:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "광고만 열심히 하면 참 좋은데",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243461948",
+          "text": "뼈대는 잘만들어 놓고 표절만해대니 게임이 짜치게 보임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 40666,
+          "created_at": "2026-12-10T16:09:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뼈대는 잘만들어 놓고 표절만해대니 게임이 짜치게 보임",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243454896",
+          "text": "패치를 너무 못함 게임 벨런스가 하나도 안 맞음 이터리를 한다고 말하면 사회적으로 매장당할 수 있음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 50501,
+          "created_at": "2026-12-10T13:11:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임 벨런스가 하나도 안 맞음 이터리를 한다고 말하면 사회적으로 매장당할 수 있음",
+                  "start": 10,
+                  "end": 55
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패치를 너무 못함",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243405585",
+          "text": "메순간\r\n이터널리턴\r\n플레이하시오",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 641,
+          "created_at": "2026-12-09T22:17:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243326651",
+          "text": "알렉스 너무 어려워요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 605,
+          "created_at": "2026-12-08T21:35:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "알렉스 너무 어려워요",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243317355",
+          "text": "돈은 벌고 싶은데 개발은 하기 싫은 사람들의 이야기\r\n흑흑.. 일하지않고 돈을 벌고 싶어",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 32890,
+          "created_at": "2026-12-08T17:35:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "돈은 벌고 싶은데 개발은 하기 싫은 사람들의 이야기",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243265583",
+          "text": "이리3이 나가고 사람같은 사람이 온다면 더 좋은 게임이 될 듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21687,
+          "created_at": "2026-12-07T22:26:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이리3이 나가고 사람같은 사람이 온다면 더 좋은 게임이 될 듯",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243265207",
+          "text": "처음 해보는건데 너무재미있네여 \r\n롤이랑 비슷한데 그냥 재미있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 516,
+          "created_at": "2026-12-07T22:18:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243262185",
+          "text": "부캐들 좀 쳐 잡아라  미스릴에서 승률이70퍼가 말이되냐",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 29607,
+          "created_at": "2026-12-07T21:11:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "부캐들 좀 쳐 잡아라  미스릴에서 승률이70퍼가 말이되냐",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243240768",
+          "text": "유니크한 장르는 맞는데 이게 게임이냐\r\n딜 인플레 와서 스킬 한대 맞으면 뒤로 빠져서 휴식하고, 이렇게 대치 1분하다가 싸움 5초 만에 끝나는 게 게임이냐고\r\nTTK(킬까지 걸리는 시간)이 긴 캐릭터들 사장 되고 스킬만 다른 극딜 캐릭터만 살아남는 현 상황이 정말 게임이냐고\r\n딜이 너무 세서 풀피가 아니면 못 버티니까 한대 맞으면 뒤로 가서 피채우면서 대치하다가 C(어나더) 만나서 샌드위치 당하거나 킬 뺐기는 게 게임이냐고\r\n다른 게임 캐릭터 아이디어 없이 진짜 그대로 들고 와서 애니메이션만 입히는 게 개발하는 게임이냐고\r\n시즌이 지나도 변화도 없는 게 게임이냐고, 퀘스트 같은 것을 진짜 변화라고 생각한 거임?\r\n치감 서폿 구조 개선한다면서 6시즌 동안 아무 패치도 없는 게 게임이냐고\r\n험체 혼자서 보호막 / 슬로우 / 방향성을 가진 무적 / 방깍 / 피흡 / 고정피회복 / 사거리 긴 이동기 / 1초마다 이동기를 가진게 게임이냐고\r\n고점이 너무 높아서 자기 자신이 캐릭터의 단점인 캐릭터가 있는 게 게임이냐고\r\n\r\n게임을 만들어라\r\n다른 게임 캐릭터나 시스템 들고 올 거면 하다못해 개발의 철학이라도 가져와라\r\n- 메이사에 무슨 철학이 있냐? 이즈리얼 그대로에 시력만 잃은 컨셉 입힌 거잖아\r\n- 퀘스트에 무슨 철학이 있냐? 롤에 퀘스트는 왜 들여온 지 알기는 하고 가져온 거냐?\r\n제발 우선순위를 변화가 아니라 개선부터 가져가라\r\n신캐 좀 내려 놓고 스킨은 잘 만드니까 스킨 팀은 건들지 말고 개발력 부족하면 인게임 개선부터 해라\r\n유니티 6 말고 잘한 게 없어",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 67132,
+          "created_at": "2026-12-07T10:57:05+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "딜 인플레 와서 스킬 한대 맞으면 뒤로 빠져서 휴식하고, 이렇게 대치 1분하다가 싸움 5초 만에 끝나는 게 게임이냐고",
+                  "start": 22,
+                  "end": 87
+                },
+                {
+                  "text": "딜이 너무 세서 풀피가 아니면 못 버티니까 한대 맞으면 뒤로 가서 피채우면서",
+                  "start": 155,
+                  "end": 197
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "대치하다가 C(어나더) 만나서 샌드위치 당하거나 킬 뺐기는 게 게임이냐고",
+                  "start": 198,
+                  "end": 238
+                },
+                {
+                  "text": "롤에 퀘스트는 왜 들여온 지 알기는 하고 가져온 거냐?",
+                  "start": 636,
+                  "end": 666
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "TTK(킬까지 걸리는 시간)이 긴 캐릭터들 사장 되고 스킬만 다른 극딜 캐릭터만 살아남는 현 상황이 정말 게임이냐고",
+                  "start": 89,
+                  "end": 153
+                },
+                {
+                  "text": "험체 혼자서 보호막 / 슬로우 / 방향성을 가진 무적 / 방깍 / 피흡 / 고정피회복 / 사거리 긴 이동기 / 1초마다 이동기를 가진게 게임이냐고",
+                  "start": 389,
+                  "end": 470
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "신캐 좀 내려 놓고 스킨은 잘 만드니까 스킨 팀은 건들지 말고 개발력 부족하면 인게임 개선부터 해라",
+                  "start": 696,
+                  "end": 751
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "치감 서폿 구조 개선한다면서 6시즌 동안 아무 패치도 없는 게 게임이냐고",
+                  "start": 347,
+                  "end": 387
+                },
+                {
+                  "text": "제발 우선순위를 변화가 아니라 개선부터 가져가라",
+                  "start": 668,
+                  "end": 694
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243173125",
+          "text": "그냥 3천따리 동접자가 맞다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 94068,
+          "created_at": "2026-12-06T13:52:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그냥 3천따리 동접자가 맞다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "243033057",
+          "text": "하면 1700시간 후회할지도..물론 난 아직함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 101765,
+          "created_at": "2026-12-04T17:23:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "243013896",
+          "text": "밴 도입 필요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 27890,
+          "created_at": "2026-12-04T08:44:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "밴 도입 필요",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242922460",
+          "text": "이상하게 한번씩 생각남 뭔가 없으면 허전해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1415,
+          "created_at": "2026-12-03T00:43:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242919007",
+          "text": "일단 야동을 잡아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23517,
+          "created_at": "2026-12-02T23:47:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242917773",
+          "text": "너무 어려워",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29960,
+          "created_at": "2026-12-02T23:25:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어려워",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242868892",
+          "text": "해상도 설정 버그 안고쳐주는 개 병1신겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 28247,
+          "created_at": "2026-12-02T04:36:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해상도 설정 버그 안고쳐주는 개 병1신겜",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "242733275",
+          "text": "블레어의 개 쩌는 bbumba를 잘 보고있습니다. 블레어의 옆면과 화려한 zㅓㅅ치키 정말 좋습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2755,
+          "created_at": "2026-11-30T19:12:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "after_update"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "블레어의 개 쩌는 bbumba를 잘 보고있습니다.",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "블레어의 옆면과 화려한 zㅓㅅ치키 정말 좋습니다",
+                  "start": 28,
+                  "end": 54
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

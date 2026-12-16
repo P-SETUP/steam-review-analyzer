@@ -1,0 +1,48 @@
+{
+  "app_id": 1814170,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 1,
+      "years_used": 3,
+      "is_short": true,
+      "threshold_minutes": 15240,
+      "top_aspects": [],
+      "reviews": [
+        {
+          "review_id": "159036741",
+          "text": "너무 재밌다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15266,
+          "created_at": "2024-02-23T16:30:10+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    }
+  ]
+}

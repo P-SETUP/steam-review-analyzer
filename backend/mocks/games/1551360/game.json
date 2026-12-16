@@ -1,0 +1,192 @@
+{
+  "app_id": 1551360,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "Forza Horizon 5",
+  "name_en": "Forza Horizon 5",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
+  "genres": [
+    "액션",
+    "어드벤처",
+    "레이싱",
+    "시뮬레이션",
+    "스포츠"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 59900,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 version 18362.0 or higher / Intel i5-4460 or AMD Ryzen 3 1200 / 8 GB RAM / NVidia GTX 970, AMD RX 470, OR Intel Arc A380 / 110 GB 사용 가능 공간",
+    "recommended": "Windows 10 version 18362.0 or higher / Intel i5-8400 or AMD Ryzen 5 1500X / 16 GB RAM / NVidia GTX 1070, AMD RX 590, OR Intel Arc A750 / 110 GB 사용 가능 공간"
+  },
+  "headline": "광활한 멕시코의 대자연을 배경으로 수백 대의 차량을 타고 자유롭게 질주하는 오픈월드 레이싱 게임",
+  "description": "사막, 밀림, 화산 등 다채로운 지형과 매주 달라지는 멕시코의 역동적인 계절 및 날씨 속에서 드라이빙 액션을 즐겨요. 다양한 레이스와 Horizon 스토리 미션에 도전하고, 브레이크 캘리퍼 도색이나 컨버터블 지붕 개폐 등 세세한 옵션으로 나만의 차량을 꾸밀 수 있어요. 또한 이벤트랩 툴셋으로 사용자 지정 레이스를 만들고, 로비나 불러오는 화면 없이 다른 플레이어와 팀을 이루어 Horizon 아케이드에 참여해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 731,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-15T19:55:09+09:00",
+    "newest_review_at": "2026-12-13T19:34:15+09:00",
+    "collected_at": "2026-12-15T02:08:23+09:00"
+  },
+  "reference_update": {
+    "date": "2023-01-27T07:52:05+09:00",
+    "title": "Japanese Automotive Culture in Forza Horizon 5",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 4794,
+      "negative_count": 646,
+      "total_count": 5440,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 255655,
+      "negative_count": 30864,
+      "total_count": 286519,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "art",
+      "positive_count": 61,
+      "evaluated_count": 66,
+      "playtime_median_minutes": 1950,
+      "summary": "실사 같은 그래픽과 정교한 차량 모델링, 멕시코 풍경 및 모래폭풍 연출을 극찬하는 의견이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "183304986",
+        "text": "멕시코를 배경으로 하며 사막과 정글, 화산, 해변 등 전작 보다 다양한 지형과 생태계를 제공\n모든 면에서 전작을 능가하는 완성도 높은 작품\n\n+ 현실적인 비주얼 그래픽과 멕시코의 다양한 날씨\n+ 계절의 변화가 환경과 레이스 조건에 큰 영향을 미쳐 새로운 도전을 제공\n+ 세부적인 커마가 가능한 500대 이상의 자동차\n+ 레이스 스턴트 탐험 등 다양한 컨텐츠와 활동",
+        "evidence": [
+          {
+            "text": "+ 현실적인 비주얼 그래픽과 멕시코의 다양한 날씨",
+            "start": 79,
+            "end": 106
+          }
+        ],
+        "playtime_at_review_minutes": 864,
+        "helpful_votes": 37
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "positive_count": 53,
+      "evaluated_count": 65,
+      "playtime_median_minutes": 1416,
+      "summary": "레이싱 휠이나 게임패드를 활용한 시원한 주행감과 현실적이면서도 입문하기 쉬운 조작감을 호평하는 의견이 많지만, 핸들링이나 키보드 조작의 정밀함에 아쉬움을 표하는 반응도 있어요.",
+      "representative_review": {
+        "review_id": "185456904",
+        "text": "그냥 도로를 달리기만해도 웃음이 실실 나옵니다\n그런 게임이거든요\n그런데 제 컴퓨터가 아파해요.\n옵션은 포기할 수 없거든요\n그래서 안하고 있어요\n\n",
+        "evidence": [
+          {
+            "text": "그냥 도로를 달리기만해도 웃음이 실실 나옵니다",
+            "start": 0,
+            "end": 25
+          }
+        ],
+        "playtime_at_review_minutes": 841,
+        "helpful_votes": 8
+      }
+    },
+    {
+      "aspect_id": "price",
+      "positive_count": 23,
+      "evaluated_count": 32,
+      "playtime_median_minutes": 1683,
+      "summary": "할인 시 구매하거나 프리미엄 에디션을 선택하면 뛰어난 가성비로 돈값을 톡톡히 한다는 긍정적 평가가 다수이며, 정가 구매 부담과 유료 패스 유도를 지적하는 의견도 일부 있어요.",
+      "representative_review": {
+        "review_id": "202646139",
+        "text": "재밌어요. 레이싱게임 카트라이더 말고는 안해본 사람인데요 꽤나 만족합니다.\n차량도 퍼주고 돈도 룰렛으로 퍼주고 여러분들이 해야하는건 방대한 콘텐츠 즐기는것 뿐입니다\n근데 만약 산다면 앵간하면 스텐다드 말고 세일할때 5만원주고 프리미엄 에디션 사세요. 돈값 제대로합니다\n프리미엄으로 스타트 하는 유저와 스텐다드 유저와의 빈부격차는 말로 할 수 없어요\n스텐다드나 이도저도 아닌 디럭스 사놓고 '뭐야 왜 뭐 안퍼줘' 하지 마시고 프리미엄으로 사세요 \n포르자 호라이즌 6 계획이 있으나 적어도 올해 내로는 안나옵니다. 개발진 오피셜로 올해 5업뎃 꾸준히 지원할거라 하니 \n적어도 올해는 걱정안하고 사서 하셔도 무방합니다",
+        "evidence": [
+          {
+            "text": "돈값 제대로합니다",
+            "start": 140,
+            "end": 149
+          }
+        ],
+        "playtime_at_review_minutes": 6750,
+        "helpful_votes": 7
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 90,
+      "evaluated_count": 110,
+      "playtime_median_minutes": 1198,
+      "summary": "낮은 사양에서도 준수한 프레임을 뽑아주는 뛰어난 최적화를 칭찬하는 의견이 있으나, 잦은 튕김 현상과 마이크로소프트 계정 로그인 및 실행 오류를 겪었다는 불만이 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "185456904",
+        "text": "그냥 도로를 달리기만해도 웃음이 실실 나옵니다\n그런 게임이거든요\n그런데 제 컴퓨터가 아파해요.\n옵션은 포기할 수 없거든요\n그래서 안하고 있어요\n\n",
+        "evidence": [
+          {
+            "text": "그런 게임이거든요\n그런데 제 컴퓨터가 아파해요.",
+            "start": 26,
+            "end": 52
+          },
+          {
+            "text": "옵션은 포기할 수 없거든요\n그래서 안하고 있어요",
+            "start": 53,
+            "end": 79
+          }
+        ],
+        "playtime_at_review_minutes": 841,
+        "helpful_votes": 8
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "negative_count": 22,
+      "evaluated_count": 31,
+      "playtime_median_minutes": 2079,
+      "summary": "한국어 풀더빙과 초보자를 돕는 되돌리기 기능을 긍정적으로 보는 시각도 있지만, 컷신 스킵 불가와 불친절한 퀘스트 안내, 오역을 지적하는 의견이 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "200217881",
+        "text": "한달동안 알차게 도전과제 100% 완료하면서 즐겼다\r\n올해 꽤 많은 레이싱게임을 해봤는데 포르자 시리즈가 게임성도 그렇고\r\n도전과제 깨는맛도 단연코 1등이라고 생각함. \r\n\r\n배경은 포르자4때처럼 계절변화가 완벽하지 않아서 아쉽지만\r\n멕시코만의 매력도 꽤 괜찮았다고 생각한다 \r\n\r\n그리고 포르자4 플레이때는 간혹 핵인지 치터인지 여튼 이상한 사람들\r\n한번씩 만나면 게임하기 싫어졌는데 5는 한번도 만나본적이 없다 \r\n클린하게 게임하기 아주 좋은 환경이다\r\n\r\nDLC도 가격값 이상은 한다고 생각되니 왠만하면 얼티메이트로\r\n구매하시는걸 추천드립니다 \r\n\r\n단점은 딱 하나. 도전과제 번역오류가 많아서 햇갈리게 만드는것 \r\n그거 하나만 빼면 단점을 찾지 못했다\r\n\r\n다음작품인 포르자 모터스포츠가 그다지 평이 좋진 않은것 같아서 \r\n시간날때 찬사작업이나 하면서 다음 차기작을 기다려야 할듯.. ㅜ ㅜ \r\n",
+        "evidence": [
+          {
+            "text": "도전과제 번역오류가 많아서 햇갈리게 만드는것",
+            "start": 321,
+            "end": 345
+          }
+        ],
+        "playtime_at_review_minutes": 7255,
+        "helpful_votes": 4
+      }
+    },
+    {
+      "aspect_id": "world",
+      "negative_count": 30,
+      "evaluated_count": 58,
+      "playtime_median_minutes": 2598,
+      "summary": "광활한 오픈월드에서 멕시코의 자연 경관을 자유롭게 달리는 매력을 좋아하는 리뷰와 황무지 위주의 밋밋한 배경 및 도시·사계절 변화 부족을 단점으로 꼽는 리뷰가 팽팽하게 맞서요.",
+      "representative_review": {
+        "review_id": "228022457",
+        "text": "기껏 썌끈한 차 뽑아 놓고 개씹썅똥구릉내풀풀나는 모래자갈 시골밭이나 달리고 있어야하네",
+        "evidence": [
+          {
+            "text": "기껏 썌끈한 차 뽑아 놓고 개씹썅똥구릉내풀풀나는 모래자갈 시골밭이나 달리고 있어야하네",
+            "start": 0,
+            "end": 47
+          }
+        ],
+        "playtime_at_review_minutes": 621,
+        "helpful_votes": 4
+      }
+    }
+  ]
+}

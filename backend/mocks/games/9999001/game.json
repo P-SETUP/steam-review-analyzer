@@ -23,18 +23,46 @@
     "recommended": null
   },
   "headline": "[테스트] 상세 분석 전, 전체 집계만 있는 상태",
-  "description": "analysis_status = overall_only 화면 확인용 가짜 게임이에요. 장점·주의는 있지만 입문·불만·플레이타임 분석·리뷰 목록은 비어 있어요.",
+  "description": "analysis_status = overall_only 화면 확인용 가짜 게임이에요. 장점·주의는 있지만 분석·상황별 리뷰·리뷰 목록은 비어 있어요.",
+  "stats_sample": {
+    "review_count": 120,
+    "population_count": 120,
+    "years_used": 1,
+    "oldest_review_at": "2026-01-10T12:00:00+09:00",
+    "newest_review_at": "2026-12-01T20:00:00+09:00",
+    "collected_at": "2026-12-05T08:40:00+09:00"
+  },
+  "reference_update": null,
+  "steam_score": {
+    "korean": {
+      "positive_count": 300,
+      "negative_count": 120,
+      "total_count": 420,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 5200,
+      "negative_count": 1900,
+      "total_count": 7100,
+      "label": "Mostly Positive"
+    }
+  },
   "strengths": [
     {
       "aspect_id": "art",
       "positive_count": 40,
       "evaluated_count": 50,
+      "playtime_median_minutes": 900,
       "summary": "[테스트] 그래픽 평가가 좋아요.",
       "representative_review": {
         "review_id": "9999001001",
         "text": "[테스트 리뷰] 그래픽이 예뻐요.",
         "evidence": [
-          "그래픽이 예뻐요"
+          {
+            "text": "그래픽이 예뻐요",
+            "start": 9,
+            "end": 17
+          }
         ],
         "playtime_at_review_minutes": 600,
         "helpful_votes": 3
@@ -46,25 +74,21 @@
       "aspect_id": "tech",
       "negative_count": 30,
       "evaluated_count": 45,
+      "playtime_median_minutes": 1500,
       "summary": "[테스트] 최적화 불만이 있어요.",
       "representative_review": {
         "review_id": "9999001002",
         "text": "[테스트 리뷰] 프레임이 자주 떨어져요.",
         "evidence": [
-          "프레임이 자주 떨어져요"
+          {
+            "text": "프레임이 자주 떨어져요",
+            "start": 9,
+            "end": 21
+          }
         ],
         "playtime_at_review_minutes": 600,
         "helpful_votes": 3
       }
     }
-  ],
-  "helpful_reviews": {
-    "recommended": {
-      "review_id": "9999001003",
-      "text": "[테스트 리뷰] 추천해요.",
-      "helpful_votes": 10,
-      "playtime_at_review_minutes": 1200
-    },
-    "not_recommended": null
-  }
+  ]
 }

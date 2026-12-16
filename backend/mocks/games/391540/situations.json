@@ -1,0 +1,1648 @@
+{
+  "app_id": 391540,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "sound",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241386659",
+          "text": "아주 좋아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-11-25T00:50:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238720147",
+          "text": "안 하면 인생 손해임 이거 ㄹㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-10-28T10:45:04+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "238439235",
+          "text": "너무 재미었요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2026-10-24T17:37:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237075849",
+          "text": "25년전에 만났으면 정말재밌게했을텐데\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2026-10-07T04:28:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236549335",
+          "text": "설마가만히서서맞아줄거라생각햊어? 제.발.접.어.벌.레.련.아.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2026-09-30T23:33:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235624744",
+          "text": "최악의 질병 알츠하이머 걸릴것 같아요!@",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-09-20T02:06:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233623746",
+          "text": "토비폭스 그는 신이야",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2026-08-25T06:40:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233498000",
+          "text": "어 스토리가 기억안나.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-08-23T18:48:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233187507",
+          "text": "좆갓겜인데 할인하면 다시 할게; 미안해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-08-19T20:07:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231954616",
+          "text": "명작은 명작!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2026-08-03T17:08:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231721304",
+          "text": "ㅈ같은 사지마셈\n]'",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-07-31T15:01:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231596936",
+          "text": "게임이 기엽습니댜 ㅎㅎ 노래들도 좋아요~\n중간중간 나오는 불빛에서 저장할 수 있어요. 몰라서 킬 때마다 처음부터 했어요,, ㅜㅜㅜ 게임이 자주 꺼지니까 저장 제때 잘 하시기를...!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-07-30T00:32:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임이 기엽습니댜 ㅎㅎ",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "노래들도 좋아요~",
+                  "start": 13,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 자주 꺼지니까 저장 제때 잘 하시기를...!",
+                  "start": 73,
+                  "end": 101
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "중간중간 나오는 불빛에서 저장할 수 있어요.",
+                  "start": 23,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231043245",
+          "text": "진짜 레전드 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2026-07-22T20:34:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229070329",
+          "text": "이게임을하고나서짜장면을던져버렸습니다먹고있던.내짜짱면은아깝지않아요내탕수육은아까워요조금은.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2026-06-29T00:39:44+09:00",
+          "helpful_votes": 13,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228723766",
+          "text": "아주 끔찍한 시간을 보낼래, 꼬마야? 9/10",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-06-25T00:46:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227801948",
+          "text": "게이머 다운 행동을 비판하지만, 가장 게이머 답게 행동하지 않으면 온전히 플레이할 수 없는 게임.\n서사와 bgm은 좋으나 좋은 게임은 아니다.\n직접 플레이 하는 것보다 다른 사람 플레이로 보는 걸 추천함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-06-13T01:49:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게이머 다운 행동을 비판하지만, 가장 게이머 답게 행동하지 않으면 온전히 플레이할 수 없는 게임.",
+                  "start": 0,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "서사와 bgm은 좋으나 좋은 게임은 아니다.",
+                  "start": 55,
+                  "end": 79
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "서사와 bgm은 좋으나 좋은 게임은 아니다.",
+                  "start": 55,
+                  "end": 79
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225110497",
+          "text": "스토리는 매우 좋다고 생각함. 밈이 너무 연령층이 낮아져서 문제긴한데, 그거 빼고 정말 좋은 내용의 게임임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2026-05-09T22:01:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리는 매우 좋다고 생각함.",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223635539",
+          "text": "하도 숨겨진 무언가가 있을거같아서 매번 다양한 방법을 시도하게 해보고, 안되나 싶다가도 또 이런걸 구현해뒀나 하는 부분이 많은 게임. 마치 분량이 매우 방대한데 대충대충 흘려읽을 수도 없는 책을 보는 기분",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-04-20T00:54:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "하도 숨겨진 무언가가 있을거같아서 매번 다양한 방법을 시도하게 해보고, 안되나 싶다가도 또 이런걸 구현해뒀나 하는 부분이 많은 게임.",
+                  "start": 0,
+                  "end": 74
+                },
+                {
+                  "text": "마치 분량이 매우 방대한데 대충대충 흘려읽을 수도 없는 책을 보는 기분",
+                  "start": 75,
+                  "end": 114
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220639409",
+          "text": "너무 어려워서 사놓고 유튜브로 스토리 봤어요\n개슬프누",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2026-03-14T19:22:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무 어려워서 사놓고 유튜브로 스토리 봤어요",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "너무 어려워서 사놓고 유튜브로 스토리 봤어요",
+                  "start": 0,
+                  "end": 24
+                },
+                {
+                  "text": "개슬프누",
+                  "start": 25,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220548693",
+          "text": "솔직히 말해서, 전 이 게임이 출시된 지 10년이 지난 지금까지도 좋습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-03-13T16:39:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219161038",
+          "text": "다시보니 명작인 게임이네요 비하해서 죄송합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-02-25T09:37:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218421342",
+          "text": "우리가 가지고 있는 의지란 무엇을 향한 것인가.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-02-16T07:28:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218126310",
+          "text": "언더테일 아시는구나! 혹시 모르시는분들에 대해 설명해드립니다 샌즈랑  언더테일의 세 가지 엔딩루트중 몰살엔딩의 최종보스로 진.짜.겁.나.어.렵.습.니.다 공격은 전부다 회피하고 만피가 92인데 샌즈의 공격은 1초당 60이 다는데다가 독뎀까지 추가로 붙어있습니다.. 하지만 이러면 절대로 게임을 깰 수가 없으니 제작진이 치명적인 약점을 만들었죠. 샌즈의 치명적인 약점이 바로 지친다는 것입니다. 패턴들을 다 견디고나면 지쳐서 자신의 턴을 유지한채로 잠에듭니다. 하지만 잠이들었을때 창을옮겨서 공격을 시도하고 샌즈는 1차공격은 피하지만 그 후에 바로날아오는 2차 공격을 맞고 죽습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-02-12T14:15:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216769463",
+          "text": "한국어 ㅈㅈ[발 만들어줏[ㄹ여",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2026-01-25T22:17:49+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 ㅈㅈ[발 만들어줏[ㄹ여",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216473626",
+          "text": "나랑 안맞는 류라서 그런거긴 하지만 저 처럼 좀 지루하게 플레이 타임 긴거 싫어하시는 분들은 하지마시고 유튜브만 보세요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-01-21T22:54:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215360448",
+          "text": "토리엘 상처주기 싫어서 그냥 집에서 평생 같이 살려고 거기서 겜삭함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 114,
+          "created_at": "2026-01-07T09:18:50+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214644527",
+          "text": "처음이지만 몰살하겠습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2025-12-30T23:23:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214061055",
+          "text": "명작은 언제 해도 명작",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2025-12-24T15:10:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214059148",
+          "text": "언더테일 아시는구나! 혹시 모르시는분들에 대해[1] 설명해드립니다 샌즈랑 언더테일의 세가지 엔딩루트중 몰살엔딩의 최종보스로 진.짜.겁.나.어.렵.습.니.다 공격은 전부다 회피하고 만피가 92인데 샌즈의 공격은 1초당 60이 다는데다가[2] 독뎀[3]까지 추가로 붙어있습니다.. 하지만 이러면 절대로 게임을 깰 수 가없으니 제작진이 치명적인 약점을 만들었죠. 샌즈의 치명적인 약점이 바로 지친다는것입니다. 패턴들을 다 견디고나면 지쳐서 자신의 턴을 유지한채로 잠에듭니다. 하지만 잠이들었을때 창을옮겨서 공격을 시도하고 샌즈는 1차공격은 피하지만 그 후에 바로날아오는 2차 공격을 맞고 죽습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2025-12-24T14:27:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200223372",
+          "text": "이 겜 안한 뇌로 다시 돌아가고 싶습니다 ㅜㅜ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2025-07-20T20:11:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": 6960,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240867673",
+          "text": "최고의 인생게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10841,
+          "created_at": "2026-11-24T02:43:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223083497",
+          "text": "몰살엔딩 본 기념 평가 남겨요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9034,
+          "created_at": "2026-04-12T15:34:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222407937",
+          "text": "인생을 알게 할 수 있게하는 게임 다신 찾아볼 수 없을것같은명작",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14073,
+          "created_at": "2026-04-03T23:04:39+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218602605",
+          "text": "디테일 하나하나 세심했던 게임\n엔딩을 다 수집하고도 다시 게임을 반복하면서 숨겨진 요소들을 찾는 재미가 있었음\n그리고 그런 요소들을 찾을 때마다 더 게임에 애정이 생김",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8413,
+          "created_at": "2026-02-18T14:52:34+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "엔딩을 다 수집하고도 다시 게임을 반복하면서 숨겨진 요소들을 찾는 재미가 있었음",
+                  "start": 17,
+                  "end": 61
+                },
+                {
+                  "text": "그리고 그런 요소들을 찾을 때마다 더 게임에 애정이 생김",
+                  "start": 62,
+                  "end": 93
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "204753772",
+          "text": "당신이 와! 샌즈 밈만 아는 사람이라면, 스토리를 모른다면, 꼭 한번쯤은 스포없이 해보길 바람",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7323,
+          "created_at": "2025-09-20T14:16:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "샌즈 밈만 아는 사람이라면, 스토리를 모른다면, 꼭 한번쯤은 스포없이 해보길 바람",
+                  "start": 7,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "202780920",
+          "text": "\"그 모든 일이 있었음에도, 여전히 당신이다.\"",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9777,
+          "created_at": "2025-08-24T20:49:02+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202091107",
+          "text": "내가 왜 125시간을 했는지모르지만 그만큼 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7529,
+          "created_at": "2025-08-14T14:45:14+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201817505",
+          "text": "시대가 바뀌어도 회자되는 최고의 명작",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8043,
+          "created_at": "2025-08-10T13:11:21+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "200193820",
+          "text": "그냥 게임이 아니었군요 삶이었습니다 삶",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12351,
+          "created_at": "2025-07-20T09:00:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196706710",
+          "text": "언제나 감동이 늦겨져요 너무 잘만들었고 후속작 델타룬도 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11235,
+          "created_at": "2025-06-08T20:29:54+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "언제나 감동이 늦겨져요 너무 잘만들었고 후속작 델타룬도 재밌어요",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196440590",
+          "text": "게임이 맛있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7371,
+          "created_at": "2025-06-05T16:58:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196391271",
+          "text": "또 하고싶어져서 다시 깜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7853,
+          "created_at": "2025-06-05T01:36:22+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190984379",
+          "text": "개 명작이다 와",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7412,
+          "created_at": "2025-03-23T21:52:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183278475",
+          "text": "말이 필요없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8343,
+          "created_at": "2024-12-21T21:16:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181502209",
+          "text": "와 샌즈 아시는구나 겁.나.어.렵.습.니.다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10249,
+          "created_at": "2024-12-02T22:06:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180795106",
+          "text": "샌즈에만 140시간을 쳐 박았는데 클리어 하지 못했어요! 정말 재밌어요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8462,
+          "created_at": "2024-11-30T00:11:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "173451038",
+          "text": "정말 재밌습니다. 어렸을 때의 기억으로 다시해봤는데요,개성있는 캐릭터와,재밌는 퍼즐들들,감동적인 스토리까지!\n토비 폭스님, 정말 감사합니다. 코로나 시기를 거쳐 어떤 친구를 통해 언더테일 접하게 되었는데요, 그 이후로 저는 언더테일\n찐팬이이 되었어요!  굿즈도 사고,언더테일 노래도 듣고, 언더테일에 푹 빠져서 못나오는 중이예요! 저의 첫 취미가 언더테일이예요!\n정말 감사합니다. 말로 표현 할 수 없을 만큼 감사합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7645,
+          "created_at": "2024-08-27T00:22:55+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "어렸을 때의 기억으로 다시해봤는데요,개성있는 캐릭터와,재밌는 퍼즐들들,감동적인 스토리까지!",
+                  "start": 10,
+                  "end": 60
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "어렸을 때의 기억으로 다시해봤는데요,개성있는 캐릭터와,재밌는 퍼즐들들,감동적인 스토리까지!",
+                  "start": 10,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "171761410",
+          "text": "재밌습니다\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8918,
+          "created_at": "2024-08-10T02:33:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167402018",
+          "text": "이 게임은 정말 지금의 내가 있게 해줬다고 할 정도로\n정말 내가 어릴 때 처음 접한 게임 이였다.\n\n어떤 게임이든지 호불호가 갈리겠지만,\n\n나에게 있어선\n이 게임은 정말이지 재밌다.\n이 게임은 정말이지 흥미롭다.\n이 게임은 정말이지 특별했다.\n\n나에게 있어서 이 게임은 정확히 뭘까?\n그래도 하나 확실한건 지금까지 좋아하는 걸 보니\n내 인생 최애 게임인건 확실하다.\n\n하지만\n무엇보다도 스포일러를 당하지 말아야 한다.\nthank you toby fox.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7485,
+          "created_at": "2024-06-15T17:43:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167118057",
+          "text": "이스터에그 엄청 많고 즐길거 엄청 많아서 추천\n\n1. 한패 안된다는 놈 너는 어떻게 우리 초등학생 사촌동생도 하는 걸 못하냐.\n2. 어렵다는 놈 너는 그냥 겜 컨트롤이 딸림 연습하셈.\n3. 스포 당했다는 놈 너는 인정 나도 첨에는 짜증났음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11781,
+          "created_at": "2024-06-11T07:47:23+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2. 어렵다는 놈 너는 그냥 겜 컨트롤이 딸림 연습하셈.",
+                  "start": 71,
+                  "end": 102
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이스터에그 엄청 많고 즐길거 엄청 많아서 추천",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "1. 한패 안된다는 놈 너는 어떻게 우리 초등학생 사촌동생도 하는 걸 못하냐.",
+                  "start": 27,
+                  "end": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "162652848",
+          "text": "님들아 이거 게임 아님 진짜 무조건 플레이해보셈 해보면 이걸 게임이라고 할 수가없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14992,
+          "created_at": "2024-04-11T18:37:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160373427",
+          "text": "사랑하는 내 친구들",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7288,
+          "created_at": "2024-03-12T15:59:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사랑하는 내 친구들",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156221710",
+          "text": "브금이 진짜 압도적인 게임... 캐릭터들도 꽤 매력적이지만 브금이 진짜 한몫했다고 봅니다!! 전투 방식이나 각종 이스터 에그들도 마음에 들어서 자주 하게 되는 거 같아요! 재밌습니다~~ 구매하고 후회 XXX",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7461,
+          "created_at": "2024-01-18T18:30:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "전투 방식이나 각종 이스터 에그들도 마음에 들어서 자주 하게 되는 거 같아요!",
+                  "start": 52,
+                  "end": 95
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "전투 방식이나 각종 이스터 에그들도 마음에 들어서 자주 하게 되는 거 같아요!",
+                  "start": 52,
+                  "end": 95
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터들도 꽤 매력적이지만 브금이 진짜 한몫했다고 봅니다!!",
+                  "start": 18,
+                  "end": 51
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "브금이 진짜 압도적인 게임...",
+                  "start": 0,
+                  "end": 17
+                },
+                {
+                  "text": "캐릭터들도 꽤 매력적이지만 브금이 진짜 한몫했다고 봅니다!!",
+                  "start": 18,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146286778",
+          "text": "감사합니다\n델타룬 기다릴게요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30877,
+          "created_at": "2023-09-15T00:50:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "140951733",
+          "text": "매우매우매우매우매우매우매우매우매우매우 창이적이고 재미있는 게임입니다(?)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18635,
+          "created_at": "2023-06-30T14:34:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "140550666",
+          "text": "몰살을 두번 연속으로 깼는데 차라 말이 달라져서 깜짝 놀람 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11399,
+          "created_at": "2023-06-23T21:17:57+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "몰살을 두번 연속으로 깼는데 차라 말이 달라져서 깜짝 놀람 ㅋㅋ",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "132961954",
+          "text": "그냥 인생작 꼭하셈.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11210,
+          "created_at": "2023-02-16T20:33:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "132525615",
+          "text": "이 게임은 계속 반복해도 재밌음...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7513,
+          "created_at": "2023-02-11T00:46:30+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "132170510",
+          "text": "진짜 갓겜임 ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7585,
+          "created_at": "2023-02-04T15:43:52+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "132064149",
+          "text": "토비는 신인가?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9044,
+          "created_at": "2023-02-02T23:07:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 23,
+      "years_used": 11,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "ui",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "233187507",
+          "text": "좆갓겜인데 할인하면 다시 할게; 미안해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2026-08-19T20:07:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231721304",
+          "text": "ㅈ같은 사지마셈\n]'",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-07-31T15:01:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219161038",
+          "text": "다시보니 명작인 게임이네요 비하해서 죄송합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-02-25T09:37:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218126310",
+          "text": "언더테일 아시는구나! 혹시 모르시는분들에 대해 설명해드립니다 샌즈랑  언더테일의 세 가지 엔딩루트중 몰살엔딩의 최종보스로 진.짜.겁.나.어.렵.습.니.다 공격은 전부다 회피하고 만피가 92인데 샌즈의 공격은 1초당 60이 다는데다가 독뎀까지 추가로 붙어있습니다.. 하지만 이러면 절대로 게임을 깰 수가 없으니 제작진이 치명적인 약점을 만들었죠. 샌즈의 치명적인 약점이 바로 지친다는 것입니다. 패턴들을 다 견디고나면 지쳐서 자신의 턴을 유지한채로 잠에듭니다. 하지만 잠이들었을때 창을옮겨서 공격을 시도하고 샌즈는 1차공격은 피하지만 그 후에 바로날아오는 2차 공격을 맞고 죽습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-02-12T14:15:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216769463",
+          "text": "한국어 ㅈㅈ[발 만들어줏[ㄹ여",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2026-01-25T22:17:49+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 ㅈㅈ[발 만들어줏[ㄹ여",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195401089",
+          "text": "멀티엔딩부터 스토리 구성까지 그저 완벽한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2025-05-22T20:01:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "멀티엔딩부터 스토리 구성까지 그저 완벽한 게임",
+                  "start": 0,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193533071",
+          "text": "150원만   \n다시 사고 싶어요 ㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 15,
+          "created_at": "2025-04-25T15:33:51+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191215496",
+          "text": "갓겜이긴한데 한국어 번역 지원을 안해주고 별도로 다운로드 하셔야해요 그게 좀 번거로울수 있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2025-03-26T19:51:35+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "갓겜이긴한데 한국어 번역 지원을 안해주고 별도로 다운로드 하셔야해요",
+                  "start": 0,
+                  "end": 37
+                },
+                {
+                  "text": "그게 좀 번거로울수 있음",
+                  "start": 38,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187311979",
+          "text": "제가 샀는데 짱깨 해커가 환불했습니다. 이 또한 컨트롤 안되면 하지 말란 뜻일까요?\n그래도 재미있었습니다. 언더테일을 하려는데 플레이 대신 구매가 떠 있기 전까지는..\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2025-02-07T01:56:05+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "173406145",
+          "text": "죽거나 죽이지 않으면 당신이 죽는 현실적인 세계를 뒷받침해주는 친구들.\n\n지하세계로 떨어져 아주 험한 여정을 하며\n깨닫는 새로운 뜻과, 어디에서도 느낀적 없는 새로운 아픔들.\n\n다시 의지가 충만해지고 앞으로 한걸음씩 내딛어야하는 언더테일의 세계.\n\n이 모든 일이 있었지만.. 여전히 당신이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 340,
+          "created_at": "2024-08-26T14:02:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "죽거나 죽이지 않으면 당신이 죽는 현실적인 세계를 뒷받침해주는 친구들.",
+                  "start": 0,
+                  "end": 39
+                },
+                {
+                  "text": "깨닫는 새로운 뜻과, 어디에서도 느낀적 없는 새로운 아픔들.",
+                  "start": 64,
+                  "end": 97
+                },
+                {
+                  "text": "다시 의지가 충만해지고 앞으로 한걸음씩 내딛어야하는 언더테일의 세계.",
+                  "start": 99,
+                  "end": 137
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "134952295",
+          "text": "환불했어여",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2023-03-19T18:17:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "114653052",
+          "text": "한국어만 되면 진짜 갓겜인데 내가 영어를 못해서 조금 몰입도가 떨어짐.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2022-04-29T16:57:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어만 되면 진짜 갓겜인데 내가 영어를 못해서 조금 몰입도가 떨어짐.",
+                  "start": 0,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "110758237",
+          "text": "좋았습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 170,
+          "created_at": "2022-02-22T18:26:50+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "47801803",
+          "text": "진짜 개어려움",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18,
+          "created_at": "2018-12-25T19:17:45+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "진짜 개어려움",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "45278532",
+          "text": "한국어 지원좀",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2018-10-15T17:47:23+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한국어 지원좀",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "39057466",
+          "text": "인디언인가 뭐시기에서 1차빡침후 퀴즈에서 2차빢침 강종 환불 ㅇㅈ? ㅇㅇㅈ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 151,
+          "created_at": "2018-01-05T03:18:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "인디언인가 뭐시기에서 1차빡침후 퀴즈에서 2차빢침 강종 환불 ㅇㅈ? ㅇㅇㅈ",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "36217413",
+          "text": "뭘 어떻게 해야하는지 모르겠습니다 가만히 있으라길래 정말 가만히 있으니까 아무일도 일어나지 않았습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2017-11-02T22:43:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭘 어떻게 해야하는지 모르겠습니다",
+                  "start": 0,
+                  "end": 18
+                },
+                {
+                  "text": "가만히 있으라길래 정말 가만히 있으니까 아무일도 일어나지 않았습니다",
+                  "start": 19,
+                  "end": 56
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "29182775",
+          "text": "이게 그 언폭도들을 양성시킨 그 게임입니까",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2017-01-11T22:37:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "22266959",
+          "text": "포켓몬같이 적이 랜덤으로 튀어나오는거랑 총알 피하는걸 제일 싫어하는데 이게 딱 그런 게임. \n스토리도 쩐다드만 별로 좋지도 않았고 다 맘에 안들었음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2016-04-06T20:03:22+09:00",
+          "helpful_votes": 16,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "포켓몬같이 적이 랜덤으로 튀어나오는거랑 총알 피하는걸 제일 싫어하는데 이게 딱 그런 게임.",
+                  "start": 0,
+                  "end": 50
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "스토리도 쩐다드만 별로 좋지도 않았고 다 맘에 안들었음",
+                  "start": 52,
+                  "end": 82
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "22066541",
+          "text": "안사면 무조건후회 이글을 봤다면 무조건 사도록하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2016-03-27T01:17:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "22054610",
+          "text": "당신의 으지가 가득차따",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126,
+          "created_at": "2016-03-26T10:59:37+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "21832606",
+          "text": "한참 명작이라고 여기저기 소문이 퍼질때 기대 만땅으로 다운 받았다가 하루도 안지나서 환불한 게임. 모두가 극찬하는 게임이지만 나한테는 너무나도 지루한 게임이었기 때문에 세일기간에 구매를 했음에도 1초의 망설임 없이 환불 요청을 해버렸다.\n\n게임 스토리를 그닥 중요하게 생각하지 않아서 스킵하기 좋아하고 무언가 느긋하고 귀찮은 것들을 못참는 내 성격과는 맞지 않는 게임이라 초반부터 아예 재미가 바닥을 쳐버리는 바람에 쿨하게 꺼버리고 환불했지만, 대단하다고 소문이 났듯이 후에 엔딩과 숨겨진 요소들 따위를 다 찾아볼만큼의 흥미로움은 충분히 있었다.\n\n하지만 개인적으로는 굳이 내 스스로가 플레이 해서 결과를 얻어내지 않아도 될만큼 아무래도 괜찮은 게임이었고 내게 엄청나게 재미있었거나 인생게임까지는 아니었지만 대다수의 사람들이 플레이를 했을때 얻어가는게 단순히 재미뿐만이 아니라 감탄을 자아낼만한 요소들이 충분히 많다는 점에서 이 게임을 '사람들이 명작이라던데 한 번 해봐!' 라고 말해줄 수는 있을 것 같다.\n\n물론 나처럼 두근두근한 마음으로 플레이를 했다가 입맛에 맞지 않아서 실망하는 사람들도 충분히 있을 수 있기 때문에 강력 추천이라고는 말 못하겠다. 나한테 누가 인생게임이라고 분명히 실망 안할거라고 얘기를 했었다면 나는 전보다 더 실망하면서 껐을 것 같아서. 그렇지만 그건 또 그거대로 나쁜건 아니라고 생각한다. 언데테일이 멋진 게임이라는 사실은 변함이 없다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 28,
+          "created_at": "2016-03-14T20:19:56+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "대단하다고 소문이 났듯이 후에 엔딩과 숨겨진 요소들 따위를 다 찾아볼만큼의 흥미로움은 충분히 있었다.",
+                  "start": 249,
+                  "end": 305
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "21073691",
+          "text": "내 취향 아님",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2016-02-09T20:35:03+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

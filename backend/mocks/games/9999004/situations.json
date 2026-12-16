@@ -1,0 +1,1095 @@
+{
+  "app_id": 9999004,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-06T12:30:00+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 1,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 7
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "999900400056",
+          "text": "유저 분위기가 험악해요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-11-28T11:15:56+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유저 분위기가 험악해요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400012",
+          "text": "UI가 깔끔하고 편해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2026-11-26T02:59:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "UI가 깔끔하고 편해요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400038",
+          "text": "손맛이 좋고 타격감이 확실해요. 제 생각은 그래요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-11-23T07:59:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "손맛이 좋고 타격감이 확실해요",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400017",
+          "text": "어떤 직업을 해도 할 만해요. 서버 접속이 자주 끊겨요. 초반부터 벽이 너무 높아요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2026-11-20T16:12:37+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "초반부터 벽이 너무 높아요",
+                  "start": 32,
+                  "end": 46
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "어떤 직업을 해도 할 만해요",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "서버 접속이 자주 끊겨요",
+                  "start": 17,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400058",
+          "text": "인생 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2026-11-14T18:56:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400023",
+          "text": "친구랑 같이 하면 정말 재밌어요. ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-11-14T03:41:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 같이 하면 정말 재밌어요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400016",
+          "text": "시스템이 깊어서 연구할 맛이 나요. 회피 판정이 이상해요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-11-06T04:17:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "회피 판정이 이상해요",
+                  "start": 20,
+                  "end": 31
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시스템이 깊어서 연구할 맛이 나요",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400036",
+          "text": "길 찾기가 너무 헷갈려요. 성우 연기가 훌륭해요. 추천해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2026-10-31T07:48:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "길 찾기가 너무 헷갈려요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "성우 연기가 훌륭해요",
+                  "start": 15,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400027",
+          "text": "그래픽 옵션을 중간으로 낮추면 쾌적해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-10-13T01:20:12+09:00",
+          "helpful_votes": 91,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "그래픽 옵션을 중간으로 낮추면 쾌적해요",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400040",
+          "text": "튕김이 너무 잦아요. ㅎㅎ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-09-28T22:07:05+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튕김이 너무 잦아요",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400037",
+          "text": "매칭이 빨라요. 중반부터 진행이 늘어져요. 참고하세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2026-09-27T08:46:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "중반부터 진행이 늘어져요",
+                  "start": 9,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매칭이 빨라요",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400049",
+          "text": "중반부터 진행이 늘어져요. 어려운 구간도 있고 쉬운 구간도 있어요. 손맛이 좋고 타격감이 확실해요. 사운드는 무난해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-09-21T16:49:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "손맛이 좋고 타격감이 확실해요",
+                  "start": 38,
+                  "end": 54
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "어려운 구간도 있고 쉬운 구간도 있어요",
+                  "start": 15,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "중반부터 진행이 늘어져요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "사운드는 무난해요",
+                  "start": 56,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400010",
+          "text": "업데이트가 너무 느려요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2026-09-20T08:29:36+09:00",
+          "helpful_votes": 16,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트가 너무 느려요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400026",
+          "text": "ㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-09-18T22:52:21+09:00",
+          "helpful_votes": 11,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400020",
+          "text": "멀티는 평범해요. 월드가 살아 있는 느낌이에요. ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-09-14T06:02:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "월드가 살아 있는 느낌이에요",
+                  "start": 10,
+                  "end": 25
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "멀티는 평범해요",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400054",
+          "text": "추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2026-09-08T08:55:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400002",
+          "text": "인생 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2026-08-29T17:26:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400022",
+          "text": "초반부터 벽이 너무 높아요. 조작이 손에 잘 붙어요. 가성비가 좋아요. 참고하세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-08-24T08:39:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "조작이 손에 잘 붙어요",
+                  "start": 16,
+                  "end": 28
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "초반부터 벽이 너무 높아요",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가성비가 좋아요",
+                  "start": 30,
+                  "end": 38
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400008",
+          "text": "유저 분위기가 험악해요. 버그 없이 쾌적해요. 제 생각은 그래요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2026-08-13T14:35:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "버그 없이 쾌적해요",
+                  "start": 14,
+                  "end": 24
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "유저 분위기가 험악해요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400047",
+          "text": "특정 무기만 너무 세요. 시스템이 깊어서 연구할 맛이 나요. 그래픽이 정말 예뻐요. ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2026-08-11T18:24:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "시스템이 깊어서 연구할 맛이 나요",
+                  "start": 14,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "특정 무기만 너무 세요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽이 정말 예뻐요",
+                  "start": 34,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400025",
+          "text": "콘텐츠가 다양해서 질리지 않아요. 참고하세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2026-08-09T13:35:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "콘텐츠가 다양해서 질리지 않아요",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400013",
+          "text": "배경음악이 정말 좋아요. 진행 속도가 시원시원해요. 참고하세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-07-29T22:47:07+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진행 속도가 시원시원해요",
+                  "start": 14,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "배경음악이 정말 좋아요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400001",
+          "text": "매칭이 빨라요. 추천해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-07-06T05:39:57+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매칭이 빨라요",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400021",
+          "text": "인생 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2026-07-05T09:41:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400019",
+          "text": "풍경이 감탄 나와요. 튜토리얼이 친절해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2026-06-26T16:26:45+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "풍경이 감탄 나와요",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "튜토리얼이 친절해요",
+                  "start": 12,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400043",
+          "text": "진행 속도가 시원시원해요. 풍경이 감탄 나와요. 콘텐츠 양은 보통이에요. 추천해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88,
+          "created_at": "2026-06-23T05:26:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "콘텐츠 양은 보통이에요",
+                  "start": 27,
+                  "end": 39
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진행 속도가 시원시원해요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "풍경이 감탄 나와요",
+                  "start": 15,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400033",
+          "text": "어렵지만 깼을 때 쾌감이 커요. 최적화가 잘 돼 있어요. 제 생각은 그래요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-06-15T12:34:08+09:00",
+          "helpful_votes": 165,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "어렵지만 깼을 때 쾌감이 커요",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최적화가 잘 돼 있어요",
+                  "start": 18,
+                  "end": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400042",
+          "text": "사이드 퀘스트도 알차요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-06-12T23:56:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "사이드 퀘스트도 알차요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400031",
+          "text": "갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-06-09T05:07:57+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400028",
+          "text": "매칭이 빨라요. 가성비가 좋아요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 116,
+          "created_at": "2026-06-02T00:47:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매칭이 빨라요",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가성비가 좋아요",
+                  "start": 9,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 6,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": 5879,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "999900400538",
+          "text": "인생 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 18243,
+          "created_at": "2026-10-21T16:45:25+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400512",
+          "text": "보스 패턴 읽는 재미가 있어요. 매칭이 너무 오래 걸려요. 추천해요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5897,
+          "created_at": "2026-09-26T20:56:13+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "보스 패턴 읽는 재미가 있어요",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "매칭이 너무 오래 걸려요",
+                  "start": 18,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400540",
+          "text": "갓겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23480,
+          "created_at": "2026-09-10T17:52:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400491",
+          "text": "반복 콘텐츠뿐이에요. 노가다가 너무 심해요. 난이도가 너무 불친절해요. ㅎㅎ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5884,
+          "created_at": "2026-09-04T06:41:09+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "난이도가 너무 불친절해요",
+                  "start": 25,
+                  "end": 38
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "반복 콘텐츠뿐이에요",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "노가다가 너무 심해요",
+                  "start": 12,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "999900400453",
+          "text": "갓겜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 5880,
+          "created_at": "2026-08-27T01:48:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "999900400539",
+          "text": "추천합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17934,
+          "created_at": "2026-07-17T08:51:37+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    }
+  ]
+}

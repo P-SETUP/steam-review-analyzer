@@ -1,0 +1,90 @@
+{
+  "app_id": 728880,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "Overcooked! 2",
+  "name_en": "Overcooked! 2",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1789548883",
+  "genres": [
+    "액션",
+    "캐주얼",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 26000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "WIN7-64 bit / Intel i3-2100 / AMD A8-5600k / 4 GB RAM / GeForce GTX 630 / Radeon HD 6570 / 3 GB 사용 가능 공간",
+    "recommended": "Win7 -64 bit / Intel i5-650 / AMD A10-5800K / Nvidia GeForce GTX 650 / Radeon HD 7510"
+  },
+  "headline": "양파 왕국을 구하기 위해 최대 4명의 셰프가 협력하는 혼란스러운 요리 액션 게임",
+  "description": "워킹 브레드의 위협에 맞서 양파 왕국으로 돌아가 세상을 구하는 협동 요리 게임이에요. 로컬 또는 온라인 멀티플레이로 셰프 팀을 이루어 초밥 레스토랑, 마법 학교, 광산 등 다채로운 주방에서 요리를 완성해요. 텔레포트와 움직이는 플랫폼을 넘나들며 재료를 던져 시간을 버는 역동적인 플레이를 즐길 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 964,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-17T17:58:38+09:00",
+    "newest_review_at": "2026-12-13T00:18:55+09:00",
+    "collected_at": "2026-12-15T02:26:46+09:00"
+  },
+  "reference_update": {
+    "date": "2020-10-01T22:00:14+09:00",
+    "title": "Overcooked! 2 – FREE Moon Harvest Update Out Now!",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 4659,
+      "negative_count": 248,
+      "total_count": 4907,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 77600,
+      "negative_count": 8260,
+      "total_count": 85860,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 179,
+      "evaluated_count": 195,
+      "playtime_median_minutes": 590,
+      "summary": "친구 또는 연인과 함께 브리핑하며 협력하는 협동 멀티플레이가 매우 재미있다는 압도적인 호평 속에, 함께할 사람이 없으면 즐기기 어렵거나 의견 충돌이 생긴다는 지적도 일부 있어요.",
+      "representative_review": {
+        "review_id": "189229458",
+        "text": "오버쿡드 1편에서 양파세계에 출몰한 적들을 물리치고, 다시 한 번 양파세계를 구하는 내용의 게임.\n\n기본적으로 혼자서도 플레이 할 수 있긴 하지만... 그러면 매우매우 힘들기 때문에 코옵 플레이가 무조건 강제되는 게임이다. \n\n본인은 친구와 같이 게임을 했는데, 서로 대화하면서 시간가는 줄 모르고 했던 게임. 서로 팀웍도 잘 맞고 어떻게 클리어할지 빌드도 잘 세워서 클리어 및 도전과제 100%도 생각보다 빨리 끝낼 수 있었다. \n서로 잘 맞는 친구와 플레이하기 정말 좋은 게임으로 같이 할 수 있는 게임을 찾는다면 추천하는 바이다.",
+        "evidence": [
+          {
+            "text": "본인은 친구와 같이 게임을 했는데, 서로 대화하면서 시간가는 줄 모르고 했던 게임.",
+            "start": 127,
+            "end": 173
+          },
+          {
+            "text": "서로 잘 맞는 친구와 플레이하기 정말 좋은 게임으로 같이 할 수 있는 게임을 찾는다면 추천하는 바이다.",
+            "start": 242,
+            "end": 299
+          }
+        ],
+        "playtime_at_review_minutes": 2214,
+        "helpful_votes": 14
+      }
+    }
+  ],
+  "cautions": []
+}

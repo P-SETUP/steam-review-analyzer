@@ -1,0 +1,726 @@
+{
+  "app_id": 4115450,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2054,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1128,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1128,
+      "max_minutes_exclusive": 2725,
+      "review_count": 199
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2725,
+      "max_minutes_exclusive": null,
+      "review_count": 201
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2226,
+      "overall": {
+        "positive_count": 263,
+        "neutral_count": 10,
+        "negative_count": 62,
+        "evaluated_count": 335,
+        "info_count": 24
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 63,
+          "neutral_count": 5,
+          "negative_count": 38,
+          "evaluated_count": 106,
+          "info_count": 12
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 87,
+          "neutral_count": 0,
+          "negative_count": 15,
+          "evaluated_count": 102,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 113,
+          "neutral_count": 5,
+          "negative_count": 9,
+          "evaluated_count": 127,
+          "info_count": 6
+        }
+      ],
+      "summary": "화려한 무협 액션과 다양한 무기를 활용한 공방·패링의 재미를 높이 평가하는 의견이 많지만, 가벼운 타격감과 다대일 보스전을 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#무협액션",
+          "#패링공방"
+        ],
+        "negative": [
+          "#타격감",
+          "#다대일보스전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2794,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 31,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 17,
+          "info_count": 2
+        }
+      ],
+      "summary": "사망 패널티가 없고 잡몹이 리스폰되지 않아 탐험 피로도가 적으며 자유로운 무기·장신구 조합이 가능하다는 점이 호평받지만, 긴장감 저하나 조건부 퀘스트 실패 시스템을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#비리젠시스템",
+          "#사망패널티없음"
+        ],
+        "negative": [
+          "#퀘스트실패조건",
+          "#리스폰부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 2538,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 0,
+        "negative_count": 21,
+        "evaluated_count": 49,
+        "info_count": 51
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 14,
+          "info_count": 13
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 15,
+          "info_count": 15
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 20,
+          "info_count": 23
+        }
+      ],
+      "summary": "난이도 선택이 가능하고 패링·회피 판정이 후해 소울류 초보자도 즐길 수 있다는 긍정적 평가와, 후반부 주인공이 지나치게 강해져 보스전 긴장감이 떨어진다는 아쉬움이 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#난이도조절",
+          "#적당한난이도"
+        ],
+        "negative": [
+          "#후반밸런스붕괴",
+          "#초반진입장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2855,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 11,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 2
+        }
+      ],
+      "summary": "다양한 무기를 두루 활용할 수 있다는 의견도 일부 있으나, 특정 사기 무기와 후반 빌드로 인해 밸런스가 무너지거나 일부 무기의 성능이 떨어진다는 지적이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#무기성능편차",
+          "#후반빌드쏠림"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2809,
+      "overall": {
+        "positive_count": 66,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 79,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 21,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 36,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 43,
+          "info_count": 5
+        }
+      ],
+      "summary": "약 50여 종의 고유 모션 무기와 개성 있는 보스전, 긴 플레이타임 등 방대한 볼륨을 만족스러워하는 리뷰가 많지만, 후반부 극장 파트나 반복되는 잡몹 구성을 아쉬워하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#다채로운무기"
+        ],
+        "negative": [
+          "#후반극장파트",
+          "#반복잡몹"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2766,
+      "overall": {
+        "positive_count": 23,
+        "neutral_count": 3,
+        "negative_count": 19,
+        "evaluated_count": 45,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 16,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 2,
+          "negative_count": 11,
+          "evaluated_count": 25,
+          "info_count": 4
+        }
+      ],
+      "summary": "강화 초기화 비용 부담이 적어 여러 무기를 자유롭게 시험해 볼 수 있다는 점이 좋은 반응을 얻는 반면, 주요 무기 해금이 후반부에 몰려 있고 진행에 따라 놓치는 퀘스트가 생기는 점이 아쉽다는 평도 있어요.",
+      "tags": {
+        "positive": [
+          "#강화초기화",
+          "#성장체감"
+        ],
+        "negative": [
+          "#후반무기해금",
+          "#놓치는퀘스트"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2933,
+      "overall": {
+        "positive_count": 35,
+        "neutral_count": 4,
+        "negative_count": 56,
+        "evaluated_count": 95,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 12,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 19,
+          "evaluated_count": 31,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 19,
+          "neutral_count": 2,
+          "negative_count": 31,
+          "evaluated_count": 52,
+          "info_count": 0
+        }
+      ],
+      "summary": "숨겨진 루트와 보스를 찾는 탐험의 재미를 좋게 보는 시각도 있지만, 복잡하게 꼬인 동선과 불편한 길찾기 때문에 스트레스를 호소하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#숨겨진요소",
+          "#탐험의재미"
+        ],
+        "negative": [
+          "#불편한길찾기",
+          "#복잡한동선"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2533,
+      "overall": {
+        "positive_count": 54,
+        "neutral_count": 18,
+        "negative_count": 55,
+        "evaluated_count": 127,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 4,
+          "negative_count": 13,
+          "evaluated_count": 29,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 7,
+          "negative_count": 19,
+          "evaluated_count": 42,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 26,
+          "neutral_count": 7,
+          "negative_count": 23,
+          "evaluated_count": 56,
+          "info_count": 3
+        }
+      ],
+      "summary": "무협 특유의 낭만과 후반부 연출에 몰입했다는 반응과, 생소한 무협 용어와 파편화된 스토리텔링 때문에 내용을 이해하기 어렵다는 평가가 팽팽하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#무협낭만",
+          "#후반부연출"
+        ],
+        "negative": [
+          "#파편화된전개",
+          "#난해한용어"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2431,
+      "overall": {
+        "positive_count": 64,
+        "neutral_count": 3,
+        "negative_count": 23,
+        "evaluated_count": 90,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 2,
+          "negative_count": 11,
+          "evaluated_count": 31,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 28,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 35,
+          "info_count": 1
+        }
+      ],
+      "summary": "중국 무협풍 배경과 무기별 처형 모션, 시네마틱 연출을 호평하는 의견이 많지만, 일부 컷신 품질 편차와 캐릭터 디자인·그래픽의 이질감을 지적하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#무협풍배경",
+          "#처형모션"
+        ],
+        "negative": [
+          "#컷신품질편차",
+          "#그래픽이질감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 2325,
+      "overall": {
+        "positive_count": 31,
+        "neutral_count": 2,
+        "negative_count": 9,
+        "evaluated_count": 42,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 13,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 15,
+          "info_count": 3
+        }
+      ],
+      "summary": "전통 악기와 록·일렉을 결합한 OST와 설정 조절 후의 패링·타격 효과음이 몰입감을 높여준다는 평가가 주를 이루며, 일부 구간의 연극 음성이나 초기 타격음을 아쉽게 보는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#퓨전OST",
+          "#패링효과음"
+        ],
+        "negative": [
+          "#초기타격음",
+          "#연극음성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2247,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 6,
+        "negative_count": 63,
+        "evaluated_count": 85,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 19,
+          "evaluated_count": 26,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 21,
+          "evaluated_count": 29,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 2,
+          "negative_count": 23,
+          "evaluated_count": 30,
+          "info_count": 1
+        }
+      ],
+      "summary": "패스트레이싱 환경에서도 준수한 최적화를 보여준다는 일부 호평과 달리, 프레임 드랍·스터터링과 지형 끼임·그래픽 버그를 겪었다는 부정적 의견이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화양호"
+        ],
+        "negative": [
+          "#지형끼임버그",
+          "#프레임드랍"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2559,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 2,
+        "negative_count": 47,
+        "evaluated_count": 61,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 19,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 19,
+          "evaluated_count": 27,
+          "info_count": 1
+        }
+      ],
+      "summary": "보스전 페이즈 저장과 화톳불 통합 기능 등 편의 시스템을 칭찬하는 리뷰도 있으나, 높낮이 구분이 어려운 지도와 컷신 스킵 불가, 전투 시 낮은 가독성을 비판하는 의견이 크게 우세해요.",
+      "tags": {
+        "positive": [
+          "#페이즈저장",
+          "#화톳불편의성"
+        ],
+        "negative": [
+          "#불편한지도",
+          "#컷신스킵불가"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 3706,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "출시 이후 빠른 패치로 타격음과 최적화를 개선해 나가는 개발사의 피드백 반영을 긍정적으로 본 리뷰와, 일부 버그가 여전히 수정되지 않았다고 지적한 리뷰가 함께 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 3129,
+      "overall": {
+        "positive_count": 29,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 33,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 18,
+          "info_count": 1
+        }
+      ],
+      "summary": "방대한 분량과 액션 퀄리티를 고려할 때 69,800원 정가가 충분히 돈값을 한다는 평가가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#정가만족",
+          "#높은볼륨대비가성비"
+        ],
+        "negative": [
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

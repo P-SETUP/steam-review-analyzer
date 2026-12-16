@@ -1,0 +1,718 @@
+{
+  "app_id": 1145350,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 2610,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 1657,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 1657,
+      "max_minutes_exclusive": 4158,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 4158,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2524,
+      "overall": {
+        "positive_count": 62,
+        "neutral_count": 6,
+        "negative_count": 29,
+        "evaluated_count": 97,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 23,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 37,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 3,
+          "negative_count": 11,
+          "evaluated_count": 31,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 29,
+          "info_count": 4
+        }
+      ],
+      "summary": "화려한 액션과 타격감, 모으기와 마법이 더해진 다채로운 전투를 호평하는 의견이 많지만, 전작보다 느려진 전투 템포와 탄막·불합리한 보스 패턴을 아쉬워하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#타격감",
+          "#다채로운공격"
+        ],
+        "negative": [
+          "#느려진전투템포",
+          "#불합리한보스패턴"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 3107,
+      "overall": {
+        "positive_count": 50,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 55,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 14,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 20,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 21,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 21,
+          "info_count": 1
+        }
+      ],
+      "summary": "오메가 스킬과 아르카나, 신들의 은혜를 조합해 다양한 빌드를 구성하는 전략적 재미를 높게 평가하는 리뷰가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#빌드다양성",
+          "#신들의은혜조합"
+        ],
+        "negative": [
+          "#은혜효과아쉬움",
+          "#리롤불가"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 3435,
+      "overall": {
+        "positive_count": 18,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 26,
+        "info_count": 32
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 16
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 12,
+          "info_count": 12
+        }
+      ],
+      "summary": "적당히 도전적인 난이도 설계와 신 모드 덕분에 초심자부터 숙련자까지 즐길 수 있다는 긍정적 평가가 많지만, 진입장벽이 높고 일부 보스와 지상 구간이 과하게 어렵다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#적절한난이도곡선",
+          "#신모드"
+        ],
+        "negative": [
+          "#높은진입장벽",
+          "#지상난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 3471,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 4,
+        "negative_count": 22,
+        "evaluated_count": 35,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 2,
+          "negative_count": 7,
+          "evaluated_count": 11,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 16,
+          "info_count": 1
+        }
+      ],
+      "summary": "무기별 성능 격차와 특정 빌드 고착화, 원하는 은혜가 잘 뜨지 않는 랜덤성 때문에 밸런스가 아쉽다는 의견이 많으며, 모든 무기로 클리어 가능하다는 긍정적 시선은 일부에 그쳐요.",
+      "tags": {
+        "positive": [
+          "#무기별개성",
+          "#기념품보정"
+        ],
+        "negative": [
+          "#무기성능격차",
+          "#빌드고착화"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3121,
+      "overall": {
+        "positive_count": 97,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 106,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 21,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 24,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 38,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 42,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 38,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 2
+        }
+      ],
+      "summary": "지상과 지하를 아우르는 전작 두 배 수준의 방대한 볼륨과 다양한 무기·해금 요소를 호평하는 의견이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#풍부한해금요소"
+        ],
+        "negative": [
+          "#후반스트레스",
+          "#재료수집과다"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2240,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 2,
+        "negative_count": 29,
+        "evaluated_count": 53,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 14,
+          "evaluated_count": 19,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 18,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 16,
+          "info_count": 4
+        }
+      ],
+      "summary": "죽음을 통해 강해지며 서사와 해금 요소가 유기적으로 이어진다는 호평과, 반복적인 보스 토벌 및 까다로운 재료·퀘스트 노가다로 진행이 더디다는 불만이 팽팽하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#유기적성장구조",
+          "#영구강화"
+        ],
+        "negative": [
+          "#반복노가다",
+          "#해금조건까다로움"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2432,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "지하에 더해 지상 무대가 추가되어 탐험의 재미가 넓어졌다는 긍정적 의견과, 일부 스테이지가 지나치게 넓고 길 찾기와 지형 구분이 불편하다는 부정적 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#지상지하무대",
+          "#맵볼륨"
+        ],
+        "negative": [
+          "#길찾기불편",
+          "#지형구분모호"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 3689,
+      "overall": {
+        "positive_count": 87,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 108,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 20,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 31,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 40,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 38,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 48,
+          "info_count": 2
+        }
+      ],
+      "summary": "그리스 신화를 재해석한 방대한 서사와 개성 있는 캐릭터들을 호평하는 반응이 주를 이루지만, 급전개되는 후반부 엔딩과 일부 인물 묘사를 아쉬워하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#그리스신화재해석",
+          "#매력적인캐릭터"
+        ],
+        "negative": [
+          "#급전개엔딩",
+          "#일부캐릭터불호"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2046,
+      "overall": {
+        "positive_count": 50,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 55,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 19,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 21,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 19,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "한층 발전한 일러스트와 화려한 이펙트, 캐릭터 디자인 등 특유의 아트 스타일에 대한 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#수려한일러스트",
+          "#화려한이펙트"
+        ],
+        "negative": [
+          "#어두운색감",
+          "#캐릭터디자인호불호"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3201,
+      "overall": {
+        "positive_count": 24,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 24,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "모든 대사를 아우르는 풀 더빙 성우 연기와 몰입감을 높이는 배경음악·보스전 사운드트랙을 극찬하는 리뷰만 있어요.",
+      "tags": {
+        "positive": [
+          "#전대사풀더빙",
+          "#뛰어난배경음악"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 2827,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 9,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "스팀덱에서도 쾌적하게 돌아가는 뛰어난 최적화와 완성도를 칭찬하는 의견이 있는 반면, 간헐적인 튕김 현상과 버그를 겪었다는 제보도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 3107,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 17,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "매끄러운 한국어 번역과 깔끔해진 UI를 칭찬하는 의견도 있으나, 튜토리얼과 사이드 퀘스트 안내 부족, 비직관적인 공격 범위와 시스템 설명을 지적하는 불만이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#매끄러운번역",
+          "#깔끔한UI"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#비직관적설명"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 6065,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 6,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "빠른 피드백 반영과 엔딩 보강 패치를 긍정적으로 본 리뷰가 있는 한편, 얼리 액세스 대비 정식 출시의 변화가 적다고 느낀 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 3657,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 22,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 콘텐츠와 완성도 대비 정가로 구매해도 전혀 아깝지 않은 뛰어난 가성비를 갖췄다는 호평이 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#정가구매만족"
+        ],
+        "negative": [
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

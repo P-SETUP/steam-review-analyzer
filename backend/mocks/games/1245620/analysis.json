@@ -1,0 +1,701 @@
+{
+  "app_id": 1245620,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 6050,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 3909,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 3909,
+      "max_minutes_exclusive": 9424,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 9424,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 5776,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 2,
+        "negative_count": 46,
+        "evaluated_count": 76,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 25,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 21,
+          "evaluated_count": 31,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 20,
+          "info_count": 2
+        }
+      ],
+      "summary": "점프가 더해진 입체적인 액션과 보스 공략의 손맛을 호평하는 반면, 카메라 시점이나 락온 기능의 불편함과 엇박 패턴을 지적하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#보스전손맛",
+          "#액션자유도"
+        ],
+        "negative": [
+          "#카메라락온",
+          "#엇박패턴"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 6487,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 13,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        }
+      ],
+      "summary": "다양한 무기와 장비 조합, 영체 시스템 등 플레이 스타일에 따라 공략법을 선택할 수 있는 높은 자유도를 긍정적으로 평가해요.",
+      "tags": {
+        "positive": [
+          "#다양한빌드",
+          "#영체시스템"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 6600,
+      "overall": {
+        "positive_count": 25,
+        "neutral_count": 1,
+        "negative_count": 13,
+        "evaluated_count": 39,
+        "info_count": 76
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 37
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 20
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 19
+        }
+      ],
+      "summary": "극복했을 때의 높은 성취감과 영체·마술 등을 활용한 자체적인 난이도 조절을 좋게 보지만, 초반 진입 장벽과 후반부 및 DLC의 매운맛 난이도에 피로감을 느끼는 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#클리어성취감",
+          "#유연한난이도"
+        ],
+        "negative": [
+          "#높은진입장벽",
+          "#후반부난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 11910,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 8,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "무기나 원거리·근거리 전투 방식 및 영체 사용 여부에 따라 체감 난이도가 크게 갈려 밸런스가 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 13320,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 27,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 1
+        }
+      ],
+      "summary": "방대한 플레이 볼륨과 다채로운 보스, 무기, 탐험 요소를 만족스러워하는 한편, DLC의 완성도나 반복되는 던전 구성을 아쉬워하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#다채로운장비"
+        ],
+        "negative": [
+          "#DLC호불호",
+          "#던전반복성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1751,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 6,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 3
+        }
+      ],
+      "summary": "후반부 진행을 위한 룬 노가다의 부담과 빈약한 보상, 사망 시 재화 손실에 대해 아쉬움을 표하는 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 4725,
+      "overall": {
+        "positive_count": 36,
+        "neutral_count": 2,
+        "negative_count": 23,
+        "evaluated_count": 61,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 15,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 26,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 19,
+          "info_count": 0
+        }
+      ],
+      "summary": "압도적인 규모의 오픈 월드와 치밀한 레벨 디자인, 탐험의 재미를 크게 호평하지만, 불친절한 길 찾기와 잦은 낙사, 후반부 맵 구성을 불편해하는 의견도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#오픈월드탐험",
+          "#레벨디자인"
+        ],
+        "negative": [
+          "#길찾기난해",
+          "#낙사위험"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 5688,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 22,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "깊이 있고 장엄한 다크 판타지 세계관과 매력적인 캐릭터를 좋게 평가하지만, 파편화된 서사 구조 탓에 내용을 이해하기 어렵다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한세계관",
+          "#매력적인서사"
+        ],
+        "negative": [
+          "#파편화된스토리"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 7098,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 24,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 0
+        }
+      ],
+      "summary": "웅장하고 아름다운 배경 풍경과 개성 넘치는 보스·맵 아트를 크게 칭찬해요.",
+      "tags": {
+        "positive": [
+          "#아름다운풍경",
+          "#개성있는디자인"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 4000,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 10,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "웅장한 OST와 몰입감 있는 특유의 분위기를 호평하는 의견과 어둡고 음침한 분위기가 무섭거나 우울하게 느껴진다는 의견이 함께 있어요.",
+      "tags": {
+        "positive": [
+          "#특유의분위기"
+        ],
+        "negative": [
+          "#음침한공포감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1887,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 2
+        }
+      ],
+      "summary": "준수한 구동을 언급하는 리뷰도 있으나, 프리징과 튕김 현상, 세이브 파일 손상 및 울트라와이드·고주사율 미지원 등 기술적 결함을 지적하는 반응이 많아요.",
+      "tags": {
+        "positive": [
+          "#원활한구동"
+        ],
+        "negative": [
+          "#튕김프리징",
+          "#세이브손상"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 3291,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 28,
+        "evaluated_count": 31,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 15,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "퀘스트 진행 방향이나 시스템 설명이 매우 불친절해 공략 없이는 진행이 어렵다는 불만이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#한국어화"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#공략의존도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 5392,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "지인과의 협동 플레이나 핏자국 등 비동기 요소는 재미있지만, 빈번한 암령 침입과 보스 처치 후 세션이 끊기는 매칭 시스템을 아쉬워하는 의견이 갈려요.",
+      "tags": {
+        "positive": [
+          "#협동플레이"
+        ],
+        "negative": [
+          "#강제침입",
+          "#멀티연결제한"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 18481,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "핵 유저 대처 미흡과 울트라와이드 해상도 미지원 등 사후 지원에 아쉬움을 드러내는 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 8487,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 0,
+        "evaluated_count": 9,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 2
+        }
+      ],
+      "summary": "방대한 분량과 재미 덕분에 정가가 아깝지 않은 만족스러운 가격이라는 의견이 있어요.",
+      "tags": null
+    }
+  ]
+}

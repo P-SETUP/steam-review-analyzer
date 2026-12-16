@@ -1,0 +1,1849 @@
+{
+  "app_id": 1245620,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241647433",
+          "text": "역시 대단한 작품",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-11-25T19:01:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239695452",
+          "text": "존나 어렵다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-11-08T20:19:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "존나 어렵다",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235998735",
+          "text": "계속 쳐 튕김;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 103,
+          "created_at": "2026-09-24T12:53:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "계속 쳐 튕김;",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234617513",
+          "text": "첫보스 슈발...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 40,
+          "created_at": "2026-09-06T21:56:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234158478",
+          "text": "소울류 입문 갓겜 ㅅㅅ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-08-31T21:39:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231954575",
+          "text": "어렵다. 도전한다. 어렵다. 도전한다. 어렵다. 도전한다.\n이정도면 한번쯤은 상냥해도 되자나?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 64,
+          "created_at": "2026-08-03T17:08:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어렵다.",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228892650",
+          "text": "흰가면을 죽이고 트리가드에게 도전했다.\n내 기억은 거기까지다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2026-06-27T03:02:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227927457",
+          "text": "엘든 링 오늘 시작 한 뉴비입니다. 걍 존잼이에요. 돈 전혀 안 아까움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 27,
+          "created_at": "2026-06-14T15:32:58+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "돈 전혀 안 아까움",
+                  "start": 29,
+                  "end": 39
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226755027",
+          "text": "아 2시간 넘었네\n일단 좀만 더 해보겠음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-05-30T15:20:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225287026",
+          "text": "환불 괜히 했네😢😢😢😢😢😢😢😢😢😢😢😢😢👶👶👶😢",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-05-12T02:22:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225108550",
+          "text": "나는 트리가드한테 죽었다. 어느날 나는\n유투브로 대리만족을 하면서 게임 삭제를 진행했다 -_-",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2026-05-09T21:31:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "222666937",
+          "text": "데굴데굴구르다디짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-04-06T22:37:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221918820",
+          "text": "이거 옛날에 1060으로 하려다가 못해서 환불받았음 아 환불하지말걸",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-03-28T22:36:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221905452",
+          "text": "개노잼 하신이 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2026-03-28T19:16:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221644712",
+          "text": "30분 했는데 트리가드만 잡아도 재밌음 ㄹㅇ 트리가드 잡으셈 ㅈㄴ 재미씀",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-03-25T17:19:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "30분 했는데 트리가드만 잡아도 재밌음 ㄹㅇ 트리가드 잡으셈",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221461608",
+          "text": "정말.. 계속 하고 싶었고... 기대했고.. 열심히 하려 했는데... 호수 밑 어딘가에 갇혀 진퇴양난에 결국 꺾였습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2026-03-23T14:28:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "호수 밑 어딘가에 갇혀 진퇴양난에 결국 꺾였습니다",
+                  "start": 39,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220209767",
+          "text": "첫 입문 다크소울 초반부터 ㅈㄴ 어렵다 시발.. 뭐가 뭔지 모르겟구나..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-03-09T03:43:38+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "첫 입문 다크소울 초반부터 ㅈㄴ 어렵다",
+                  "start": 0,
+                  "end": 21
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218078322",
+          "text": "아; 아머드코어는 멀미 안 났는데 엘든링은 멀미 나네;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-02-11T23:28:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217891819",
+          "text": "처음플래이하는데 왜이래 어렵냐;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2026-02-09T05:06:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "처음플래이하는데 왜이래 어렵냐;;",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217618802",
+          "text": "ㅈㄴ 어렵네 진짜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-02-05T20:04:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "ㅈㄴ 어렵네 진짜",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216557808",
+          "text": "운동 많이 될 거야, 스트레스 많이 받을 거야, 꿈에 나올 거야.\n도움 많이 된다. 큰 경험이다. 이런 내가 부럽다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2026-01-23T03:08:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215803823",
+          "text": "죄송합니다 서버 오픈하고 이제야 혜택을 드려서... 죄송합니다... VIP777을 입려력하시면 SS급 고급탈것과 신화펫인 \n양지율을 분노를 드리겠습니다.. 죄송합니다 또한 VIP888 VIP999를 입력하시면 1000회 연속 뽑기와 양지율을 X액을\n드립니다. 지금 다운로드 하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-01-12T14:38:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215281770",
+          "text": "Npc 죽이면 안되는거였네 하",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-01-06T12:04:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214198226",
+          "text": "그래픽적인 분위기는 매우 좋다.\n소울류 게임이 취향에 맞지 않는다면 개빡쳐서 환불할 것이고, 난 이미 했다.\n나중에 다시 시도해볼까도 하지만 세상엔 게임이 많으니까.\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2025-12-26T09:29:26+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽적인 분위기는 매우 좋다.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214129027",
+          "text": "아니가면쓴새끼 시발 그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려그만때려",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2025-12-25T15:36:14+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213371940",
+          "text": "이게임 정말 재밌습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2025-12-16T04:09:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207518032",
+          "text": "넘 어려워요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 106,
+          "created_at": "2025-10-25T13:52:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "넘 어려워요",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201621653",
+          "text": "그래서 어디로 가야해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2025-08-07T17:15:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191678584",
+          "text": "재미있네요 굿!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2025-04-01T06:30:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185464354",
+          "text": "개씨발 트리가드",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2025-01-13T04:48:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": 50160,
+      "top_aspects": [
+        {
+          "aspect_id": "difficulty",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243204368",
+          "text": "개구리들아 미안해",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61262,
+          "created_at": "2026-12-07T00:08:05+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "241695272",
+          "text": "500시간 쯤 하고나니까 이제 좀 구르는 타이밍 알거같습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51649,
+          "created_at": "2026-11-25T22:00:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "239996153",
+          "text": "어렵지만 그만큼 성취감이 있음.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63075,
+          "created_at": "2026-11-12T16:05:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "어렵지만 그만큼 성취감이 있음.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236782354",
+          "text": "할게없네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92437,
+          "created_at": "2026-10-03T22:04:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할게없네",
+                  "start": 0,
+                  "end": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236526932",
+          "text": "다른 소울라이크보다 깔끔해지고 오픈월드다보니 탐험의 맛이 있어서 그런지 오픈 후 4년이 지난 지금도 곧잘 찾는 마약 게임.\n\n그니까 큰 DLC좀 더 내서 스토리 더 풀어줘... 다크소울3도 그렇게 완성시켰는데 왜 얘는...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 54395,
+          "created_at": "2026-09-30T15:38:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "다른 소울라이크보다 깔끔해지고 오픈월드다보니 탐험의 맛이 있어서 그런지 오픈 후 4년이 지난 지금도 곧잘 찾는 마약 게임.",
+                  "start": 0,
+                  "end": 68
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235524413",
+          "text": "인생게임 top3\r\n1. 엘든링\r\n2. 발더스3\r\n3. 위쳐3",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59550,
+          "created_at": "2026-09-18T19:31:46+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234266369",
+          "text": "엘든 링 오오 엘든 링",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61601,
+          "created_at": "2026-09-02T07:18:06+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233804102",
+          "text": "난 아직 뉴비에요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93665,
+          "created_at": "2026-08-27T17:08:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228465706",
+          "text": "할거 없는데도 개재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 211926,
+          "created_at": "2026-06-21T14:22:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할거 없는데도 개재밌음",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "227846400",
+          "text": "GOAT.\r\n\r\n게임계에 다시 없을 역작.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56771,
+          "created_at": "2026-06-13T15:36:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227756402",
+          "text": "진짜 재밌었음ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101364,
+          "created_at": "2026-06-12T10:08:41+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227409498",
+          "text": "그냥 압도적이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70258,
+          "created_at": "2026-06-07T23:16:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226894018",
+          "text": "그림자 버그만 어떻게 하면 갓겜갓겜갓겜갓겜갓겜갓겜..인데",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60002,
+          "created_at": "2026-06-01T04:59:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "그림자 버그만 어떻게 하면 갓겜갓겜갓겜갓겜갓겜갓겜..인데",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "225717639",
+          "text": "태어나서 플레이 해본 게임 중 기억에 오래 남는 게임 이다. 와우,리니지,디아블로2,패스오브엑자일, 그 중 하나라고 생각한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53762,
+          "created_at": "2026-05-17T10:30:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224415158",
+          "text": "이것은 태양이 높게 평가",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63386,
+          "created_at": "2026-04-30T18:39:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223918774",
+          "text": "이거 하기 전에 다크소울 3 하고 오면 좋아오.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 63512,
+          "created_at": "2026-04-24T00:58:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223794968",
+          "text": "내 스팀 게임플레이 시간 압도적인 1등 그만큼 많이 해서 이제는 하고 싶은 마음은 없음\n하얗게 불태웠다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52165,
+          "created_at": "2026-04-22T03:55:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223316203",
+          "text": "내 인생 최고의 게임이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91767,
+          "created_at": "2026-04-16T01:10:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223172172",
+          "text": "소울라이크 게임임을 고려할 때 전투 스타일의 자유도가 굉징하다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70516,
+          "created_at": "2026-04-13T20:31:44+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "소울라이크 게임임을 고려할 때 전투 스타일의 자유도가 굉징하다.",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220911857",
+          "text": "역대급 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61824,
+          "created_at": "2026-03-18T02:47:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219788337",
+          "text": "46세에 소울류 게임에 입문하게 만든 명작게임입니다! 처음 시작했을 땐 너무나도 어렵고 막막했지만, 그 고통을 인내하면 얻게 되는 성취감은 가히 최고입니다 고통을 즐기면서 성장하는 자신을 발견하게 될 것입니다 최고!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 155620,
+          "created_at": "2026-03-04T20:51:58+09:00",
+          "helpful_votes": 27,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음 시작했을 땐 너무나도 어렵고 막막했지만, 그 고통을 인내하면 얻게 되는 성취감은 가히 최고입니다",
+                  "start": 30,
+                  "end": 86
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216222431",
+          "text": "말이 필요한가? 그냥 갓겜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56343,
+          "created_at": "2026-01-18T13:40:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215892043",
+          "text": "소울류라서 어려울까봐 걱정돼서 구매를 망설이시는 분들! 주관적인 의견이긴 하지만 이전 다크소울3보다 훨씬 깨는 방법도 많고 그래서 그런지 생각보다 쉽고 재밌어요! \n\n어려워보이는 보스들도 많지만 이 넓은 오픈월드 게임에서 주는 거 다 쓰고 레벨 올릴 거 다 올리고 조합 잘 맞춰서 깨시면 크게 어렵진 않을거에요.\n\n**게임 전체를 돈 주고 샀으니 게임 전체를 다 이용 하는 데에 아무런 문제가 없다고 봅니다. 틈새의 땅에 존재하는 온갖 더럽고 추악하고 비겁한 방법 모두를 동원해서 적들을 쓰러뜨리세요. 머리채 쥐고 살아남은 놈이 이긴 거임. 순수 실력으로 깨는 것도 좋지만 그건 일단 다 깨놓고 나중에 부캐 만들어서 해보는 것도 좋다고 생각함.**\n\n즐거운 엘든링 되시길!\n================================================\n추가) 다른 분들 협동을 위한 레벨 138을 유지하면서 솔로로 NG+7 DLC까지 다 깨고 난 후 적는 추가 리뷰입니다. \n\n이제 막 게임을 시작하시는 분들을 위해 짤막한 팁을 하나 남기고 싶어서 리뷰를 새로 달아요. 솔직히 저 스스로가 이 게임을 처음 할 때 알았으면 좋았을 걸~ 하는 게 많아요.\n\n저도 아직 잘하는 건 아니지만 협동을 천 몇백시간 하면서 많은 뉴비분들이 공통적으로 하는 실수를 몇가지 발견했어요.\n\n첫째: 보스나 일반 적들과 상성이 맞지 않는 무기나 상태이상을 사용하려고 하는 것이었어요! 본인이 찍는 스탯의 스케일링을 받는 다른 종류의 무기를 하나나 두개쯤 구비해두세요! (예시: 현재 사용 무기가 참격계라면 타격계를 하나 들고 다니는 것이 매우 도움이 될 거에요.) 여러번 죽어가면서 하는 게 이 게임의 묘미니 다른 무기들을 들고 때려보면서 테스트 해보는 재미가 쏠쏠하실거에요.\n\n둘째: 탈리스만을 사용하는 장비와 적의 특성에 맞춰서 바꿔서 쓰시는 것이 좋아요! 가끔 탈리스만 칸에 아무거나 넣고 다니시는 분들이 계시더라구요. \n\n셋째: 같은 황금나무의맹세코 버프 및 다른 버프들에도 성능의 위 아래가 있어요! 설명엔 잘 안 나와있지만 성능과 지속시간이 달라요. 또 중첩이 되는 버프, 안 되는 버프가 따로 있어요. 구글에 \"엘든링 버프 중첩\" 이걸 이미지 검색해보시고 잘 이용해보세요. 그래서 버프를 거는 순서가 중요해지는 경우가 꽤 많습니다. 잘못하면 2번 버프가 1번 버프를 지워버려요.\n\n위의 세가지만 알아도 3시간 쓸 보스 1시간 안에도 깨고 하실거에요. 특히 저는 첫번째 사항을 몰랐어서 부캐 키울 때도 젓가락으로 국 떠먹는 식으로 어거지로 깨려고 했던 기억이 나네요. ㅠㅠ \n\n==================================================\n해봤던 RPG 중에 제일 재밌음. 소울류라곤 하지만 소울류에 익숙하지 않은 사람들도 쉽게 깰 수 있게 해둔 점도 아주 마음에 든다. 몇몇 특출나게 어려운 보스들을 제외하고는 그닥 스트레스 받을 것도 없고 좋다. 본인 꺼 다 깨고 사람들이 소환하면 최대한 도와주는데 이것도 너무 보람차고 재밌다. \n\n어쩔 수 없는 부분이지만 아쉬운 점은 협동을 하면 스탯이 대강 맞춰지는 기능이 있는 걸로 아는데 그럼에도 매칭 되는 레벨 구간이 있어서 맘 놓고 레벨업을 못 한다는 점. 이것 때문에 레벨업 대충 막 하는 계정이랑 사람들 도와주는 계정을 따로 키우게 됨.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 88550,
+          "created_at": "2026-01-13T22:31:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "첫째: 보스나 일반 적들과 상성이 맞지 않는 무기나 상태이상을 사용하려고 하는 것이었어요!",
+                  "start": 661,
+                  "end": 711
+                },
+                {
+                  "text": "둘째: 탈리스만을 사용하는 장비와 적의 특성에 맞춰서 바꿔서 쓰시는 것이 좋아요!",
+                  "start": 877,
+                  "end": 922
+                },
+                {
+                  "text": "그래서 버프를 거는 순서가 중요해지는 경우가 꽤 많습니다.",
+                  "start": 1105,
+                  "end": 1137
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "주관적인 의견이긴 하지만 이전 다크소울3보다 훨씬 깨는 방법도 많고 그래서 그런지 생각보다 쉽고 재밌어요!",
+                  "start": 31,
+                  "end": 90
+                },
+                {
+                  "text": "소울류라곤 하지만 소울류에 익숙하지 않은 사람들도 쉽게 깰 수 있게 해둔 점도 아주 마음에 든다.",
+                  "start": 1344,
+                  "end": 1398
+                },
+                {
+                  "text": "몇몇 특출나게 어려운 보스들을 제외하고는 그닥 스트레스 받을 것도 없고 좋다.",
+                  "start": 1399,
+                  "end": 1442
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "본인 꺼 다 깨고 사람들이 소환하면 최대한 도와주는데 이것도 너무 보람차고 재밌다.",
+                  "start": 1443,
+                  "end": 1489
+                },
+                {
+                  "text": "그럼에도 매칭 되는 레벨 구간이 있어서 맘 놓고 레벨업을 못 한다는 점.",
+                  "start": 1546,
+                  "end": 1586
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214398538",
+          "text": "조금 해봤는데 재밌네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52241,
+          "created_at": "2025-12-28T11:00:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213913425",
+          "text": "재밌따! 이겜으로 소울류 입문함. 영체시스템 사용법만 알면 뉴비친화적인듯\n아직도 할게 많은 겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52979,
+          "created_at": "2025-12-22T22:36:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "영체시스템 사용법만 알면 뉴비친화적인듯",
+                  "start": 19,
+                  "end": 40
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아직도 할게 많은 겜",
+                  "start": 41,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208920143",
+          "text": "콘텐츠 잘 우려먹으면 1000시간도 쌉가능",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68618,
+          "created_at": "2025-11-11T08:56:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "콘텐츠 잘 우려먹으면 1000시간도 쌉가능",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201053761",
+          "text": "게임을 별로 안해봤지만 별로인것 같습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 126421,
+          "created_at": "2025-07-30T18:05:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194527009",
+          "text": "이 험한 세상 믿을 건 오직 마리카님 뿐이다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99530,
+          "created_at": "2025-05-09T18:53:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191458251",
+          "text": "프롬의 소울 게임 제작 노하우가 가장 잘 반영된 웰메이드 게임이라 생각함.\r\n본작의 합리적인 전투 난이도, 유저의 다양한 이동 동선을 예측한 듯한 잘 짜여진 맵 구성 (물론 설원 제외), 수많은 캐릭터 육성방법 등 다회차 즐기기 최고의 조건을 갖추었다.\r\n-------------------------------------------------------------------------------------------------------------------\r\n근데 DLC에서는 개발 과정에서 힘 빠진듯한 느낌이 좀 듬...(말아먹은 수준은 아니고 좀 아쉬운 정도)\r\n수직적인 맵 구성 방식 및 부족한 탐험요소, 악랄해진 이기적인 몬스터 공격패턴 등을 제외하고는 잘 즐겼음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83537,
+          "created_at": "2025-03-29T19:32:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "수직적인 맵 구성 방식 및 부족한 탐험요소, 악랄해진 이기적인 몬스터 공격패턴 등을 제외하고는 잘 즐겼음",
+                  "start": 320,
+                  "end": 378
+                }
+              ]
+            },
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "수많은 캐릭터 육성방법 등 다회차 즐기기 최고의 조건을 갖추었다.",
+                  "start": 105,
+                  "end": 141
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "본작의 합리적인 전투 난이도, 유저의 다양한 이동 동선을 예측한 듯한 잘 짜여진 맵 구성 (물론 설원 제외),",
+                  "start": 43,
+                  "end": 104
+                }
+              ]
+            },
+            {
+              "aspect_id": "world",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "본작의 합리적인 전투 난이도, 유저의 다양한 이동 동선을 예측한 듯한 잘 짜여진 맵 구성 (물론 설원 제외),",
+                  "start": 43,
+                  "end": 104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187070437",
+          "text": "할거 없다 싶으면 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77510,
+          "created_at": "2025-02-03T21:40:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "234158478",
+          "text": "소울류 입문 갓겜 ㅅㅅ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-08-31T21:39:24+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225287026",
+          "text": "환불 괜히 했네😢😢😢😢😢😢😢😢😢😢😢😢😢👶👶👶😢",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-05-12T02:22:58+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221918820",
+          "text": "이거 옛날에 1060으로 하려다가 못해서 환불받았음 아 환불하지말걸",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2026-03-28T22:36:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221905452",
+          "text": "개노잼 하신이 게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2026-03-28T19:16:31+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "221644712",
+          "text": "30분 했는데 트리가드만 잡아도 재밌음 ㄹㅇ 트리가드 잡으셈 ㅈㄴ 재미씀",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-03-25T17:19:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "30분 했는데 트리가드만 잡아도 재밌음 ㄹㅇ 트리가드 잡으셈",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221461608",
+          "text": "정말.. 계속 하고 싶었고... 기대했고.. 열심히 하려 했는데... 호수 밑 어딘가에 갇혀 진퇴양난에 결국 꺾였습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2026-03-23T14:28:08+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "호수 밑 어딘가에 갇혀 진퇴양난에 결국 꺾였습니다",
+                  "start": 39,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217891819",
+          "text": "처음플래이하는데 왜이래 어렵냐;;",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2026-02-09T05:06:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "처음플래이하는데 왜이래 어렵냐;;",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217618802",
+          "text": "ㅈㄴ 어렵네 진짜",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 20,
+          "created_at": "2026-02-05T20:04:04+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "ㅈㄴ 어렵네 진짜",
+                  "start": 0,
+                  "end": 9
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215803823",
+          "text": "죄송합니다 서버 오픈하고 이제야 혜택을 드려서... 죄송합니다... VIP777을 입려력하시면 SS급 고급탈것과 신화펫인 \n양지율을 분노를 드리겠습니다.. 죄송합니다 또한 VIP888 VIP999를 입력하시면 1000회 연속 뽑기와 양지율을 X액을\n드립니다. 지금 다운로드 하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-01-12T14:38:00+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214198226",
+          "text": "그래픽적인 분위기는 매우 좋다.\n소울류 게임이 취향에 맞지 않는다면 개빡쳐서 환불할 것이고, 난 이미 했다.\n나중에 다시 시도해볼까도 하지만 세상엔 게임이 많으니까.\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2025-12-26T09:29:26+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽적인 분위기는 매우 좋다.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213420663",
+          "text": "아니 1060 3g에 i5 8500 cpu에 16g렘으로 다 낮음으로 설정해도 렉이 처걸리는데 ㅅㅂ 개같아서 환불했지만\n컴 바꿔서 다시 샀다 시발려ㅑㄴ ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2864,
+          "created_at": "2025-12-16T22:49:45+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 1060 3g에 i5 8500 cpu에 16g렘으로 다 낮음으로 설정해도 렉이 처걸리는데 ㅅㅂ 개같아서 환불했지만",
+                  "start": 0,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213371940",
+          "text": "이게임 정말 재밌습니다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2025-12-16T04:09:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "212842929",
+          "text": "할인좀 해주세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 145,
+          "created_at": "2025-12-08T20:47:17+09:00",
+          "helpful_votes": 27,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "할인좀 해주세요",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "209321973",
+          "text": "난이도 빡셈,저사양 최적화 매우 잘해놧음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2025-11-16T05:30:40+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "난이도 빡셈,저사양 최적화 매우 잘해놧음",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "난이도 빡셈,저사양 최적화 매우 잘해놧음",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "207279732",
+          "text": "프롬소프트웨어만의 불쾌감과 극도록 적은 정보들, 어떠한 목적과 방향성조차 제시하지 않는, 어쩌면 게이머로써 가장 불평할만한 '엘든링의 단점'이라 인식되는 부분들은 모두 치밀히 의도된 장치들입니다.\n\n다른 철학을 말하고자하는 작품들은 작품안에서 캐릭터를 사용하여 질문을 던져 플레이어를 하여금 '생각'하게 유도합니다.\n\n하지만 엘든링은 오히려 플레이어에게 아무런 질문도, 정보도 주지 않고 정말 순수하게 '스스로' 사유를 할 수 있는 환경을 제공합니다.\n\n플레이어는 한떄 신이었던 '허무'의 잔재들을 랜드비투인에서 파괴해나가며 자연스럽게 '왜 내가 이것을 하고 있고 무엇을 위해 행동 하는지' 자연스레 고민해볼법합니다.\n\n이는 생각이라는 발화점 자체가 다른 작품들처럼 작품안에서 시작된것이 아니라 플레이어에서 나왔다는 점이 중요합니다.\n\n프롬소프트웨어는 정보를 제공하지 않음으로써 플레이어에게 세계관을 자연스레 해석하고 생각하게 만들면서 결론적으로 의미를 '창조'하는 영역에 이를 수 있게 되는겁니다.\n\n이렇게 정교하게 '존재론적 허무'에서 시작되는 '사유'를 자연스럽게 접근시키게하는 작품은 다크소율 시리즈가 유일합니다. 이런식으로 철학을 표현할 수 있다는것에 놀람과 감탄을 금치 못하겠지만...\n\n니체의 사상을 매일 같이 영접하는 저에겐 너무나도 진부한 사상이기에 전혀 신선함을 느끼지 못하여 그만두지 아니 할 수 없겠군요. 찌찌녀가 안나오는것도 크고말입니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2025-10-22T10:24:40+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "하지만 엘든링은 오히려 플레이어에게 아무런 질문도, 정보도 주지 않고 정말 순수하게 '스스로' 사유를 할 수 있는 환경을 제공합니다.",
+                  "start": 178,
+                  "end": 252
+                },
+                {
+                  "text": "프롬소프트웨어는 정보를 제공하지 않음으로써 플레이어에게 세계관을 자연스레 해석하고 생각하게 만들면서",
+                  "start": 412,
+                  "end": 467
+                },
+                {
+                  "text": "이렇게 정교하게 '존재론적 허무'에서 시작되는 '사유'를 자연스럽게 접근시키게하는 작품은 다크소율 시리즈가 유일합니다.",
+                  "start": 505,
+                  "end": 571
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199591280",
+          "text": "커마하는데 2시간 남은 1시간으로 찍먹 했는데 재밌어서 플스에서 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 186,
+          "created_at": "2025-07-12T13:38:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "198371577",
+          "text": "이앞 명작 있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10675,
+          "created_at": "2025-06-29T00:35:01+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197463007",
+          "text": "와 또 산지 얼마나 됬다고 할인박노 ㅡㅡ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 1690,
+          "created_at": "2025-06-17T23:57:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "와 또 산지 얼마나 됬다고 할인박노 ㅡㅡ",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197194670",
+          "text": "백면 씨발련",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 164,
+          "created_at": "2025-06-14T16:15:36+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196969786",
+          "text": "이런 ㅇㅁ ㄷㅈ 게임을 64800원주고 판다고? 이딴게임은 1만원 이라도 안 사는 게임 입니다 만약 내가 오픈월드. RPG이런게 질려서 엘든링 하겠다고 이겜을 사면 님은 화병 나서 뒤질수 있습니다 진짜 뭔 게임이 이렇게 불친절 하고 뭔 퀘스트라도 줘야 뭘 하지 걍 조오오오오오오 나게 강한 적을 걍 싸우라고요? 꼬우면 공략 보라고요? 내가 게임을 샀지 유튜브 볼려고 산거도 아니고 이게임을 하면서 초반 뺴고는 유튜브를 보면서 공략을 안 찾아 본적이 없습니다 이게 뭔 내가 게임을 샀는데 유튜브공략만 뒤지게 본 게임 입니다 진짜 오픈월드가 질려서 이게임을 시도 할려고 하면 진짜 하지 마십쇼 사도 빠르게 환불 하세요 이 게임 하도 근들갑 근들갑 오바 쌈바 떨면서 갓겜 이라고 하는데 뭔 ㅅㅂ 업대이트 전 사펑 보다 ㅄ 같은 겜을 추천해? 아무튼 진짜 게임 하면서 어렇게 화난적은 처음 이네요 소울라이크 게임 못하시면 걍 안 하시는게 좋을꺼 같습니다 걍 킹덤컴2 하십쇼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 584,
+          "created_at": "2025-06-11T23:23:41+09:00",
+          "helpful_votes": 3,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 뭔 게임이 이렇게 불친절 하고 뭔 퀘스트라도 줘야 뭘 하지 걍 조오오오오오오 나게 강한 적을 걍 싸우라고요?",
+                  "start": 110,
+                  "end": 173
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "진짜 뭔 게임이 이렇게 불친절 하고 뭔 퀘스트라도 줘야 뭘 하지 걍 조오오오오오오 나게 강한 적을 걍 싸우라고요?",
+                  "start": 110,
+                  "end": 173
+                },
+                {
+                  "text": "내가 게임을 샀지 유튜브 볼려고 산거도 아니고 이게임을 하면서 초반 뺴고는 유튜브를 보면서 공략을 안 찾아 본적이 없습니다",
+                  "start": 187,
+                  "end": 255
+                },
+                {
+                  "text": "이게 뭔 내가 게임을 샀는데 유튜브공략만 뒤지게 본 게임 입니다",
+                  "start": 256,
+                  "end": 291
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이런 ㅇㅁ ㄷㅈ 게임을 64800원주고 판다고?",
+                  "start": 0,
+                  "end": 26
+                },
+                {
+                  "text": "이딴게임은 1만원 이라도 안 사는 게임 입니다",
+                  "start": 27,
+                  "end": 52
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196469798",
+          "text": "118분동안 뺑뺑이 돌리다 환불 받음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118,
+          "created_at": "2025-06-06T02:01:23+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194390826",
+          "text": "정말 재밌어요..!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-05-07T13:19:15+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187807719",
+          "text": "갓겜이 분명함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-02-13T20:30:53+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187755616",
+          "text": "하지마라\n멀티 ㅈ같다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2025-02-13T00:11:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지마라\n멀티 ㅈ같다",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187744555",
+          "text": "응 존나 별로 ㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85,
+          "created_at": "2025-02-12T15:50:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183626067",
+          "text": "너무 어렵다. 난 소울류는 아닌가보다...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2024-12-25T15:29:19+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어렵다.",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183253884",
+          "text": "최적화좀 해라 시팔년아",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 66,
+          "created_at": "2024-12-21T14:14:02+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최적화좀 해라 시팔년아",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "169787440",
+          "text": "이름 없는 용사따위가 트리가드님을 이길리가!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2024-07-14T03:05:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "164806366",
+          "text": "호기심에 해봤다가... 트리가드에 포기하고 갑니다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 175,
+          "created_at": "2024-05-07T14:49:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156781148",
+          "text": "재밌어보여서 할인할 대 사서 했는데 많이 죽었지만 재밌었읍니다.하지만 짱깨한테 해킹당해서 환불이 되어서 얼마 못했습니다.심지어 2시간 플레이를 넘겼는데 환불이 되었어요.진짜 해킹한 짱깨놈 죽여버리고 싶네요.그래도 짧지만 재밌는 게임이였습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 187,
+          "created_at": "2024-01-25T22:26:50+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "app_id": 646570,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1441,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 825,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 825,
+      "max_minutes_exclusive": 2798,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 2798,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1507,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 12,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "간편한 마우스 조작과 여유로운 턴제 전투를 선호하는 반응과 단조로운 전투 양상이나 특정 적 패턴에 피로감을 느끼는 의견이 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#간편한조작",
+          "#턴제전투"
+        ],
+        "negative": [
+          "#단조로운전투",
+          "#특정적패턴"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2069,
+      "overall": {
+        "positive_count": 54,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 58,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 15,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 19,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 24,
+          "info_count": 4
+        }
+      ],
+      "summary": "직관적인 규칙 속에서 카드와 유물의 시너지를 조합해 덱을 완성하는 전략적 깊이를 호평하는 반응이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#덱빌딩시너지",
+          "#전략적깊이"
+        ],
+        "negative": [
+          "#원하는빌드제한"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1784,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 2,
+        "negative_count": 9,
+        "evaluated_count": 27,
+        "info_count": 36
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 12
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 13
+        }
+      ],
+      "summary": "적절한 긴장감과 클리어의 성취감을 주는 난이도 설계를 좋게 보지만, 초반 진입 장벽과 급격한 난이도 상승이 버겁다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#적절한긴장감",
+          "#성취감"
+        ],
+        "negative": [
+          "#높은진입장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2643,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 3,
+        "negative_count": 39,
+        "evaluated_count": 50,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 9,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 3,
+          "negative_count": 18,
+          "evaluated_count": 24,
+          "info_count": 1
+        }
+      ],
+      "summary": "카드와 유물 등장의 무작위성으로 인해 원하는 덱을 맞추기 어렵고 운에 좌우되는 상황이 잦아 불쾌감을 느낀다는 부정적 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#카드유물시너지"
+        ],
+        "negative": [
+          "#무작위성",
+          "#운의존도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3570,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 25,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "개성 있는 캐릭터들과 승천 모드, 다양한 창작마당 모드 덕분에 매 판 새로운 양상으로 오랫동안 즐길 수 있다는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#창작마당모드",
+          "#다회차콘텐츠"
+        ],
+        "negative": [
+          "#짧은플레이타임"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1225,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 2,
+        "negative_count": 10,
+        "evaluated_count": 19,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 3
+        }
+      ],
+      "summary": "짧은 호흡으로 가볍게 즐기기 좋다는 의견과 영구 성장 요소가 없고 해금을 위한 반복 플레이가 지루하다는 아쉬움이 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#짧은플레이호흡"
+        ],
+        "negative": [
+          "#영구성장부재",
+          "#반복해금"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 1916,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1629,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1802,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 9,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "투박하고 촌스러운 기본 그래픽이 아쉽지만 창작마당 모드를 적용해 만족도를 높일 수 있다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1127,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1139,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양 PC나 스팀덱에서도 원활하게 실행되는 최적화는 긍정적이지만, 튕김 현상과 도전과제·승천 관련 버그가 아쉽다는 의견도 나와요.",
+      "tags": {
+        "positive": [
+          "#저사양최적화"
+        ],
+        "negative": [
+          "#튕김버그",
+          "#실행오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1563,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 9,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 2
+        }
+      ],
+      "summary": "카드 효과 설명과 툴팁이 직관적이어서 이해하기 쉽다는 긍정적인 평가와 조작 실수를 되돌리기 어렵거나 불친절하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 35731,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 1346,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1218,
+      "overall": {
+        "positive_count": 26,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 28,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 10,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 11,
+          "info_count": 2
+        }
+      ],
+      "summary": "정가로 구매해도 아깝지 않을 만큼 플레이 가치가 높고 잦은 할인을 통해 매우 저렴하게 즐길 수 있어 가성비가 뛰어나다는 호평이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#할인혜택"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

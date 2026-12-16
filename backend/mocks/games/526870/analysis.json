@@ -1,0 +1,689 @@
+{
+  "app_id": 526870,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 5772,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 3052,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 3052,
+      "max_minutes_exclusive": 9679,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 9679,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 3904,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 22,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 4
+        }
+      ],
+      "summary": "슬라이딩 점프나 하이퍼튜브 등 쾌적한 이동 수단과 건물이 파괴되지 않는 점을 호평하는 의견과, 3D 멀미 및 반복적인 외계 생물과의 전투 피로도를 아쉬워하는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#이동수단",
+          "#건물무적"
+        ],
+        "negative": [
+          "#3D멀미",
+          "#전투피로도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 7564,
+      "overall": {
+        "positive_count": 66,
+        "neutral_count": 5,
+        "negative_count": 15,
+        "evaluated_count": 86,
+        "info_count": 22
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 21,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 24,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 30,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 29,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 35,
+          "info_count": 7
+        }
+      ],
+      "summary": "자원 고갈 걱정 없이 자유롭게 공장 라인을 설계하고 효율을 최적화하며 성취감을 느끼는 점을 높게 평가하지만, 후반부 유체 시스템과 복잡한 생산 계산에 피로감을 토로하는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#무한자원",
+          "#공장설계"
+        ],
+        "negative": [
+          "#유체시스템",
+          "#복잡한계산"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 6882,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 7,
+        "info_count": 33
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 11
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 11
+        }
+      ],
+      "summary": "공장 효율 최적화와 고테크 설계 과정에서 많은 계산과 두뇌 회전이 필요해 어렵고 진입장벽이 있다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2589,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "컨베이어 벨트에 비해 트럭이나 열차, 드론 등 다른 운송 수단의 활용 메리트가 적고 지형 운이 작용한다는 지적이 있는 반면, 공학적 밸런스와 석탄 발전 효율을 긍정적으로 본 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 8489,
+      "overall": {
+        "positive_count": 20,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 29,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 11,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 13,
+          "info_count": 4
+        }
+      ],
+      "summary": "오랜 시간 즐길 수 있는 방대한 볼륨과 다채로운 자원 활용, 탐험 및 수집 요소를 만족스러워하는 반응이 주를 이루지만, 할 일이 너무 많아 막막하거나 엔드게임 목표가 부족하다는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#탐험과수집"
+        ],
+        "negative": [
+          "#엔드게임부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 5717,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 3,
+        "negative_count": 21,
+        "evaluated_count": 38,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 7,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 10,
+          "info_count": 5
+        }
+      ],
+      "summary": "마일스톤과 우주 엘리베이터를 통한 명확한 목표 제시와 설비 해금의 성취감을 좋아하지만, 테크가 오를수록 기존 공장을 갈아엎어야 하는 피로도와 후반부의 긴 제작·노가다 시간을 부담스러워하는 의견이 조금 더 많아요.",
+      "tags": {
+        "positive": [
+          "#명확한목표",
+          "#설비해금"
+        ],
+        "negative": [
+          "#공장재설계",
+          "#후반노가다"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 7355,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 2,
+        "negative_count": 15,
+        "evaluated_count": 32,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 11,
+          "info_count": 4
+        }
+      ],
+      "summary": "로딩 없는 방대한 오픈월드를 탐험하고 수집하는 재미를 호평하는 의견과, 자원 간 거리가 멀어 장거리 이동이 지루하고 지형이나 공장 부지 찾기가 불편하다는 의견이 팽팽하게 갈려요.",
+      "tags": {
+        "positive": [
+          "#심리스오픈월드",
+          "#탐험수집"
+        ],
+        "negative": [
+          "#장거리이동",
+          "#부지선정불편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 8846,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 7,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "ADA의 시니컬한 나레이션과 유머 감각, 엔딩의 여운을 긍정적으로 본 리뷰가 있는 반면, 전반적인 스토리 비중이 적고 엔딩 연출이 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 7717,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 33,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 10,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 14,
+          "info_count": 0
+        }
+      ],
+      "summary": "1인칭으로 바라보는 웅장한 공장 스케일과 아름답고 쾌적한 행성 풍경 등 뛰어난 그래픽 퀄리티를 호평하는 반응이 압도적이지만, 거미류 몬스터의 징그러운 외형을 기피하는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#공장스케일",
+          "#행성풍경"
+        ],
+        "negative": [
+          "#거미몬스터"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 3541,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 5,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "적대 몬스터가 주는 긴장감을 긍정적으로 본 의견과, 거미 몬스터가 공포 게임처럼 무섭다거나 반대로 긴장감이 부족하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 5784,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 23,
+        "evaluated_count": 30,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 12,
+          "info_count": 3
+        }
+      ],
+      "summary": "준수한 최적화를 체감한 유저도 일부 있으나, 후반부 대규모 건설이나 멀티플레이 시 발생하는 심각한 프레임 드랍과 튕김, 물류 버그 등을 지적하는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#최적화만족"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#크래시버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 7313,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 19,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 1
+        }
+      ],
+      "summary": "친절한 튜토리얼과 내장 계산기, 청사진 등 편의 기능을 긍정적으로 보는 의견과, 탑뷰 시점이나 대량 삭제·이동 기능 부재 등 건설 툴의 불편함을 지적하는 의견이 비슷해요.",
+      "tags": {
+        "positive": [
+          "#친절한튜토리얼",
+          "#내장편의기능"
+        ],
+        "negative": [
+          "#건설툴불편",
+          "#탑뷰부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 7865,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 3,
+        "negative_count": 0,
+        "evaluated_count": 20,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 3,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "혼자 플레이할 때보다 친구들과 함께 역할을 나누어 공장을 짓고 탐험할 때 재미와 효율이 배가된다며 멀티플레이를 적극 추천하는 의견이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#협동플레이",
+          "#역할분담"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 11183,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "지속적인 업데이트를 통해 편의성 개선과 신규 설비 추가가 이루어지고 있다는 긍정적인 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 7313,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 9,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": "플레이 타임과 재미를 고려할 때 정가를 주고 사도 아깝지 않은 뛰어난 가성비를 지녔다고 평가하는 리뷰가 있어요.",
+      "tags": null
+    }
+  ]
+}

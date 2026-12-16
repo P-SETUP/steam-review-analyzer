@@ -1,0 +1,142 @@
+{
+  "app_id": 1778820,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "철권 8",
+  "name_en": "TEKKEN 8",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/bb40124a525d6146a7c1ee4848bf3a14aa716224/header.jpg?t=1794438159",
+  "genres": [
+    "액션"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 49800,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 64-Bit / Intel Core i5-6600K/AMD Ryzen 5 1600 / 8 GB RAM / Nvidia GeForce GTX 1050Ti/AMD Radeon R9 380X / 100 GB 사용 가능 공간",
+    "recommended": "Windows 10 64-Bit / Intel Core i7-7700K/AMD Ryzen 5 2600 / 16 GB RAM / Nvidia GeForce RTX 2070/AMD Radeon RX 5700 XT / 100 GB 사용 가능 공간"
+  },
+  "headline": "32명 이상의 캐릭터가 격돌하는 3D 대전 격투 게임 『철권』 시리즈의 넘버링 최신작",
+  "description": "전 세계 플레이어와 교류하는 온라인 비주얼 로비, 아바타와 함께 각지의 아케이드를 도는 모드, 메인 스토리와 캐릭터 에피소드 등 다채로운 모드를 즐기며 32명 이상의 개성 넘치는 캐릭터로 대전하는 게임이에요. 히트 시스템과 초필살기 레이지 아츠, 원 버튼 조작이 가능한 스페셜 스타일을 활용해 공방을 펼치고, AI 고스트 대전이나 리플레이 기능, 캐릭터 커스터마이즈로 배틀을 이어가요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1190,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-15T09:40:05+09:00",
+    "newest_review_at": "2026-12-14T01:10:46+09:00",
+    "collected_at": "2026-12-15T02:13:33+09:00"
+  },
+  "reference_update": {
+    "date": null,
+    "title": null,
+    "before_count": null,
+    "after_count": null,
+    "display": false,
+    "hidden_reason": "no_major_update"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 4065,
+      "negative_count": 6706,
+      "total_count": 10771,
+      "label": "Mostly Negative"
+    },
+    "all": {
+      "positive_count": 42811,
+      "negative_count": 33775,
+      "total_count": 76586,
+      "label": "Mixed"
+    }
+  },
+  "strengths": [],
+  "cautions": [
+    {
+      "aspect_id": "ops",
+      "negative_count": 94,
+      "evaluated_count": 96,
+      "playtime_median_minutes": 15942,
+      "summary": "개발진의 소통 부재와 방향성 잃은 밸런스 패치, 시즌 업데이트의 모션 재탕 및 방치된 버그 등 운영 전반에 대한 강한 비판이 지배적이에요.",
+      "representative_review": {
+        "review_id": "220867767",
+        "text": "시즌3 패치보고 접음 \n니네 진짜 게임 안하고 밸패 하는구나\n강원기시절 메이플 운영진보다 더 겜안분이네 그냥",
+        "evidence": [
+          {
+            "text": "시즌3 패치보고 접음 \n니네 진짜 게임 안하고 밸패 하는구나",
+            "start": 0,
+            "end": 33
+          },
+          {
+            "text": "강원기시절 메이플 운영진보다 더 겜안분이네 그냥",
+            "start": 34,
+            "end": 60
+          }
+        ],
+        "playtime_at_review_minutes": 18844,
+        "helpful_votes": 88
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "negative_count": 64,
+      "evaluated_count": 67,
+      "playtime_median_minutes": 11953,
+      "summary": "전반적으로 캐릭터 간 성능 격차가 심하고, 일부 사기 캐릭터나 신캐릭터가 압도적이어서 실력보다 성능에 승패가 좌우된다는 비판이 압도적이에요.",
+      "representative_review": {
+        "review_id": "220045873",
+        "text": "철권 6부터 8까지 플스,pc로 2000시간 넘게 한 유저입니다. 왠만하면 리뷰에 욕 안쓰는데 그냥 이 겜은 격투겜이 아니라 누가누가 더 사기캐 고르고 이득기 잘쓰나 게임이라서 나중에 좀 높은 티어 가보시면 나는 개졸라 열심히 콤보랑 기술 연습해서 올라갔는데 씹사기캐 고른 상대한테 날먹 기술 몇번 처맞으면 그냥 집니다. 밸런스 개씹창 ㅈ망겜이니까 \n오래오래 화병 안나고 건강하게 살기 위해서 그냥 안하시는걸 추천해요\n\n\n\n\n(게임 ㅈ같아서 그냥 욕만 더 적을게요 헤헤\n밑에는 리뷰 아니고 그냥 개빡치는데 내가 할 수 있는게 스팀 리뷰에 욕박는거밖에 없어서 이걸로라도 풀려고요)\n이 ㅂㅅ개버러지 모든 정신병의 근원지같은 ㅈ밸런스 ㅈ망겜 진짜 방금 조이스틱에 샷건 30번 졸라 풀파워로 갈기려던거 비싼거라 참았다ㅋㅋ 개빡세게 승급전 올라갔더니 상대씹새들은 지들 처질거같으니까 5꽉판에서 탈주해버리고 ㅆ\n이러다가 강등전 가면 존나 개잘하는 미친 고인물들 매칭 처시키고 ㅅㅂ 이정도면 그냥 빡치라고 만들어논거 아닌가 ㅋㅋㅋㅋ\n이럴거면 격겜을 만들지말고 차라리 항아리 게임 개발자랑 협업해서 사람 빡치게 하는 게임이나 처만드세요 제발\n\n++ 진짜 개병신게임 (8.07)\n\n++ 마샬로우 ㄱㅅㄲ(8.07)\n\n++ 날먹 ㄱㅅㄲ(8.09)\n\n++ 마샬 로우 진짜 ㄱㅅㄲ(8.12)\n\n++ 지금 보니까 헤이하치가 더 ㄳㄲ네(9.26)\n\n++ 키 졸라 씹히네ㅎㅎㅎ 기술이 처안나감(10.24)",
+        "evidence": [
+          {
+            "text": "밸런스 개씹창 ㅈ망겜이니까",
+            "start": 180,
+            "end": 194
+          },
+          {
+            "text": "올라갔는데 씹사기캐 고른 상대한테 날먹 기술 몇번 처맞으면 그냥 집니다.",
+            "start": 139,
+            "end": 179
+          },
+          {
+            "text": "이 ㅂㅅ개버러지 모든 정신병의 근원지같은 ㅈ밸런스 ㅈ망겜 진짜 방금 조이스틱에 샷건 30번 졸라 풀파워로 갈기려던거 비싼거라 참았다ㅋㅋ",
+            "start": 324,
+            "end": 399
+          }
+        ],
+        "playtime_at_review_minutes": 8851,
+        "helpful_votes": 34
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "negative_count": 76,
+      "evaluated_count": 90,
+      "playtime_median_minutes": 9907,
+      "summary": "화끈한 타격감과 콤보를 익히는 재미를 좋게 본 리뷰도 있지만, 지나치게 공격적인 시스템으로 인해 심리가 단순해지고 찍기 위주의 가위바위보 싸움이 되었다는 불만이 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "220911681",
+        "text": "패치속도 개느림\n\n유저랑 기싸움\n\n개발자들의 패치방향과 유저가 원하는 패치방향성이 다름\n\n기본으로 돌아간다면서 불쾌감goat 자세이지만 추가\n\n아무의미 없는 신기술 추가(대부분 모션 우려먹기)\n\n갈수록 유저도 줄어들어서 1대1격겜주제에 매칭도 안잡힘(유럽까지 잡힘)\n\n막고 피하고 때리기보단 그냥 먼저 사기기술로 이지걸고 때리는놈이 이김(철7보다 횡도 잘 안치게 된듯)\n\n시즌3기대 많이했는데 그냥 성의도 없고 재미도 없음\n놓아주어야할듯",
+        "evidence": [
+          {
+            "text": "막고 피하고 때리기보단 그냥 먼저 사기기술로 이지걸고 때리는놈이 이김(철7보다 횡도 잘 안치게 된듯)",
+            "start": 150,
+            "end": 206
+          },
+          {
+            "text": "기본으로 돌아간다면서 불쾌감goat 자세이지만 추가",
+            "start": 50,
+            "end": 78
+          }
+        ],
+        "playtime_at_review_minutes": 76378,
+        "helpful_votes": 62
+      }
+    }
+  ]
+}

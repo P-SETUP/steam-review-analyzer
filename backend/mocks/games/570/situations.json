@@ -1,0 +1,1170 @@
+{
+  "app_id": 570,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241054280",
+          "text": "시간 가는줄 모를 정도로 압도적으로\n재미",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6,
+          "created_at": "2026-11-24T09:10:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223256270",
+          "text": "힘든 히오스",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-04-15T02:29:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216709145",
+          "text": "케릭터들이 왜캐 다들 못생김,, 할맛 안나네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-01-25T04:03:28+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "케릭터들이 왜캐 다들 못생김,, 할맛 안나네",
+                  "start": 0,
+                  "end": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216461237",
+          "text": "재밌습니다\n\n타도 리그오브레전드",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2026-01-21T18:10:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "207071374",
+          "text": "너무 잼ㅆ어요 ㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2025-10-19T16:43:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "204854856",
+          "text": "참... 잘될 수 있었던 게임인데...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2025-09-21T18:41:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191964476",
+          "text": "너무 어려워요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2025-04-05T00:04:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 어려워요",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190634365",
+          "text": "튜토리얼중에 자꾸 튕겨요.. ㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2025-03-20T00:31:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튜토리얼중에 자꾸 튕겨요.. ㅠㅠ",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185367237",
+          "text": "롤이 더 재미있어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2025-01-12T02:32:16+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "180113948",
+          "text": "리그 오브 레전드와 비견되는 최고의 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2024-11-28T07:36:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "177150973",
+          "text": "최근 중국인이 스팀 아이디를 해킹해서 그 아이디가 보유하고 있던 트레이딩 카드를 모조리 팔아서 돈을 번 뒤, '도타 2'  장터에 싼 값으로 올라온 아이템을 비싸게 주고 받아 돈을 바꿔치기 했다. 이를 통해 그 중국인은 대략 80만원의 이득을 취함. 이런 피해가 종종 일어나는 것으로 보아, 이에 대한 조치가 필요하다고 생각이 듦.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 19,
+          "created_at": "2024-10-16T21:36:14+09:00",
+          "helpful_votes": 9,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "최근 중국인이 스팀 아이디를 해킹해서 그 아이디가 보유하고 있던 트레이딩 카드를 모조리 팔아서",
+                  "start": 0,
+                  "end": 52
+                },
+                {
+                  "text": "이런 피해가 종종 일어나는 것으로 보아, 이에 대한 조치가 필요하다고 생각이 듦.",
+                  "start": 140,
+                  "end": 185
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "176221137",
+          "text": "도타 역시 레전드 게임\n실력이 없어서 맨날 컴퓨터랑 하지만 그래도 꿀잼\n추천합니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2024-10-02T23:03:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "168164258",
+          "text": "너무 나도 어려운 히오스\n\n사람들은 착한편",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2024-06-25T22:03:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "너무 나도 어려운 히오스\n\n사람들은 착한편",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "166988559",
+          "text": "조작이 이상함 차라리 롤한다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2024-06-09T13:49:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작이 이상함",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163741064",
+          "text": "해볼려고 했는데 안깔리네요\n라이브러리에도 안뜨고 다운도 안뜨고",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2024-04-28T10:35:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해볼려고 했는데 안깔리네요",
+                  "start": 0,
+                  "end": 14
+                },
+                {
+                  "text": "라이브러리에도 안뜨고 다운도 안뜨고",
+                  "start": 15,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "163205496",
+          "text": "개병신 짱깨가 내계정으로 이거해요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 7,
+          "created_at": "2024-04-20T11:10:40+09:00",
+          "helpful_votes": 59,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "160259741",
+          "text": "학생떄 pc방에서 흥보차한번 왔던거같은데 한판하고 블츠같은 누더기 나와서 끄는데 아군도끌리고 그냥 노잼이였음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2024-03-10T21:59:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "학생떄 pc방에서 흥보차한번 왔던거같은데 한판하고 블츠같은 누더기 나와서 끄는데 아군도끌리고 그냥 노잼이였음",
+                  "start": 0,
+                  "end": 60
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160117021",
+          "text": "인보커 전나 어렵네;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2024-03-09T02:11:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "인보커 전나 어렵네;;",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159799932",
+          "text": "중국인들 해킹좀 그만해라 시진핑핑이같은 새끼들아좀",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2024-03-04T05:42:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "중국인들 해킹좀 그만해라 시진핑핑이같은 새끼들아좀",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157263110",
+          "text": "아니 진짜 어떻게 해야하는건지 1도 모르겠음 게임이 너무복잡함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2024-02-01T00:05:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 너무복잡함",
+                  "start": 25,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153851593",
+          "text": "이건 못참찌~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2023-12-18T20:38:10+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "151820266",
+          "text": "맨날 해킹당하면 도타야 ㅡㅡ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2023-11-25T22:06:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "맨날 해킹당하면 도타야 ㅡㅡ",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "151030016",
+          "text": "국내 인식은 오토체스 발사대 같은 게임이지만 해외에서의 인기는 상당히 높은 게임 서양겜 특유의 쌈마이함이 있어서 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2023-11-22T23:37:45+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "국내 인식은 오토체스 발사대 같은 게임이지만 해외에서의 인기는 상당히 높은 게임 서양겜 특유의 쌈마이함이 있어서 좋음",
+                  "start": 0,
+                  "end": 65
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146528936",
+          "text": "걍 롤 짭임 개노잼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2023-09-18T21:12:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "146040943",
+          "text": "패드립이 난무하는 롤보다는 훨배 나은 것 같아요\n튕기는 문제점이 있는데 그 점 빼고는 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2023-09-10T18:03:18+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "튕기는 문제점이 있는데 그 점 빼고는 재밌네요",
+                  "start": 27,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "패드립이 난무하는 롤보다는 훨배 나은 것 같아요",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "136596992",
+          "text": "오토체스 발.사.대",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75,
+          "created_at": "2023-04-13T06:50:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "133102632",
+          "text": "그나라가 내 아이디 해킹해서 0.5시간 한 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 30,
+          "created_at": "2023-02-18T23:10:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "133033074",
+          "text": "아직도 생각난다 갑자기 어떤 중국인이 친추 걸더니 도타 20개 주고 사라진거... 그이후 얼마 안가서 바로 무료화 됨...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2023-02-17T23:13:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "130668570",
+          "text": "얼마나 재밌길래 해킹범이 도타를 하나 궁금해서 도타를 시작하려고 합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2023-01-12T09:49:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "129158474",
+          "text": "개 노잼 내 취향 아님 근데 왜 라이브러리에 못 지움?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2022-12-24T18:18:16+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 13,
+      "is_short": false,
+      "threshold_minutes": 513840,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "progression",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "232773337",
+          "text": "행동점수 시스템이 너무 불합리해요. 억울하게 신고 당해 점수가 떨어지면 매치 대기 시간이 30분 이상으로 길어지고, 저점 유저끼리만 매치되면서 게임 환경이 더욱 악화됩니다.\r\n고의로 게임 망치는 트롤 유저에 대한 제재도 느리고, 신고 기능이 실효성이 낮아서 멘탈이 자꾸 깨집니다. 게임 자체는 재미있지만 매치 시스템이 발목을 잡고 있어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 514689,
+          "created_at": "2026-08-14T10:28:39+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "억울하게 신고 당해 점수가 떨어지면 매치 대기 시간이 30분 이상으로 길어지고, 저점 유저끼리만 매치되면서 게임 환경이 더욱 악화됩니다.",
+                  "start": 20,
+                  "end": 96
+                },
+                {
+                  "text": "게임 자체는 재미있지만 매치 시스템이 발목을 잡고 있어요.",
+                  "start": 157,
+                  "end": 189
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "행동점수 시스템이 너무 불합리해요.",
+                  "start": 0,
+                  "end": 19
+                },
+                {
+                  "text": "고의로 게임 망치는 트롤 유저에 대한 제재도 느리고, 신고 기능이 실효성이 낮아서 멘탈이 자꾸 깨집니다.",
+                  "start": 98,
+                  "end": 156
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "208622424",
+          "text": "도타2를 진짜 오래한게임인데 매칭시스템때문에 게임이 재미없어졌네요\n내가 아무리 잘해도 팀운 병신이면 겜 절대 못이김 내가 캐리해서 이기면 되잖아요 ?팀병신이 그걸 찢어놓음\n매칭 시스템 부터 바꿔야됨 \n롤도 매칭시스템으로 말 많은데 더 병신임 연승하면 못하는사람 같은팀으로 매치 시켜서 게임 하는데 스트레스 받음\n심지어 코어2명이병신일때도 있고 운안좋으면 서포터포함3명이 병신일때도 있음\n일반게임,랭겜 10판이기면 못하는사람 10판 같이 하게 만들어서 점수 올려놓은거 다시 제자리로 만들고 이짓을 반복함\n게임이 내가캐리해서 이기거나 팀원이랑 같이 협동해서 이겨서 재밌는데,내팀에 트롤이 있어서 지거나 적팀이 못하는 사람 있으면 이기고 진짜 시간 낭비 한다는 생각을 들게 만든다\n병신같은 50:50 매칭시스템부터 고쳐야됨\n시간을 아끼고 다른 게임을 하기 추천함",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 710029,
+          "created_at": "2025-11-07T20:13:54+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "도타2를 진짜 오래한게임인데 매칭시스템때문에 게임이 재미없어졌네요",
+                  "start": 0,
+                  "end": 36
+                },
+                {
+                  "text": "?팀병신이 그걸 찢어놓음\n매칭 시스템 부터 바꿔야됨",
+                  "start": 82,
+                  "end": 110
+                },
+                {
+                  "text": "병신같은 50:50 매칭시스템부터 고쳐야됨",
+                  "start": 378,
+                  "end": 401
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201899652",
+          "text": "몇판 해봤는데 그렇게 재밌진 않아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 518388,
+          "created_at": "2025-08-11T18:33:51+09:00",
+          "helpful_votes": 4,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "156852409",
+          "text": "아직 배우는 중이라 잘 모르겠지만\n재미는 있는거 같아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 1085179,
+          "created_at": "2024-01-26T18:21:22+09:00",
+          "helpful_votes": 78,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "155457758",
+          "text": "만이천시간햇다 시발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 734617,
+          "created_at": "2024-01-07T16:37:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "131454388",
+          "text": "사회부적응자들이나 하는게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 842370,
+          "created_at": "2023-01-24T19:31:45+09:00",
+          "helpful_votes": 69,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "116954360",
+          "text": "요즘은 거의 커스텀게임만 하니까 그것에 대해 장단점을 적어본다.\n주로하는건 12vs12 인데 장점은 많은 유저와 정말 다양한 트롤을 만날수있다.\n트롤을 만나는건 단점에도 포함이 되는데 재미있게 트롤링하는 사람이있는반면 재미없게 트롤링하는얘들이있다. 캐바캐 , 그리고 서버가 정상이아니다. 또하나의단점 간혹 페이투윈이라고 커스텀게임을 만드는 사람들을 후원하는 게있는데 이건 말그대로 돈내고 이기는 것이라고봐도된다. 일정액수를 서포팅하면 3단계버프를 시작하면서 선택할수있는데 초반부터 중반이후에나 쓸수있는 아이탬을 구매할수있다...ㅋㅋㅋ 이건 정말 유령자객같은애들이 6랩만 찍으면 적들을 학살하고다닐수있다는것이다. 서포터들만 안만난다면 재미있다... 정말로. 기다리는 시간이 조금 걸려서 문제고 요즘은 서버상태가 정상이아니라 할맛이 떨어져서 안하고있지만 정상적인 게임 한판하고나면 매력에서 헤어 나올수없을정도로 재미있다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 951489,
+          "created_at": "2022-06-14T12:25:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "캐바캐 , 그리고 서버가 정상이아니다.",
+                  "start": 139,
+                  "end": 160
+                },
+                {
+                  "text": "기다리는 시간이 조금 걸려서 문제고 요즘은 서버상태가 정상이아니라 할맛이 떨어져서 안하고있지만",
+                  "start": 367,
+                  "end": 419
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "주로하는건 12vs12 인데 장점은 많은 유저와 정말 다양한 트롤을 만날수있다.",
+                  "start": 36,
+                  "end": 80
+                },
+                {
+                  "text": "트롤을 만나는건 단점에도 포함이 되는데 재미있게 트롤링하는 사람이있는반면 재미없게 트롤링하는얘들이있다.",
+                  "start": 81,
+                  "end": 138
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "또하나의단점 간혹 페이투윈이라고 커스텀게임을 만드는 사람들을 후원하는 게있는데 이건 말그대로 돈내고 이기는 것이라고봐도된다.",
+                  "start": 161,
+                  "end": 230
+                },
+                {
+                  "text": "이건 정말 유령자객같은애들이 6랩만 찍으면 적들을 학살하고다닐수있다는것이다.",
+                  "start": 299,
+                  "end": 341
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "96562199",
+          "text": "just play 그냥해 도타자나",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 578649,
+          "created_at": "2021-07-29T17:19:19+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "96501516",
+          "text": "재미 보단 어느순간 스트레스를 더 받는 순간이 올겁니다 롤하러 가세요 제발 똑같이 스트레스 받는 게임이라면 플레이 시간이 적은 롤을 추천합니다 이왕이면 다홍치마 라고 이왕이면 롤하세요 ..진입장벽 더럽게 높아요 내가 게임에 재능이 있다. 살면서 게임을 못해본적이 없다 이런사람들만 하시는걸 추천합니다 빠지면 시간낭비 돈낭비 인생낭비 그시간에 술먹는게 나요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 603524,
+          "created_at": "2021-07-28T15:49:03+09:00",
+          "helpful_votes": 30,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "..진입장벽 더럽게 높아요",
+                  "start": 103,
+                  "end": 117
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "제발 똑같이 스트레스 받는 게임이라면 플레이 시간이 적은 롤을 추천합니다",
+                  "start": 39,
+                  "end": 79
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "86379234",
+          "text": "고인물",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 525144,
+          "created_at": "2021-02-11T14:41:35+09:00",
+          "helpful_votes": 17,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "71253572",
+          "text": "카나 좋타 카나안카나\n카나 아르카나 나오면 좋타 카나안카나",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 571227,
+          "created_at": "2020-06-24T11:50:49+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "63521439",
+          "text": "이 게임은 대한민국 육군의 현역 복무중인 일병 황리뉴가 평가했을 때 매우 훌륭한 게임이라고 할 수 있다. \n\n외출나왔는데 피시방에서 안깔려있을 가능성이 매우 높은 게임이니 주의해야한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 789551,
+          "created_at": "2020-02-15T12:45:00+09:00",
+          "helpful_votes": 22,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "62644817",
+          "text": "쓰레기게임 데드락하러감 삭제 ㅅㄱ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 596832,
+          "created_at": "2020-01-30T06:18:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "62317800",
+          "text": "롤은 못하겠지만 도타2는 한다 나는",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 626239,
+          "created_at": "2020-01-24T19:12:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "59208034",
+          "text": "좀해봤는데 별로임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 536012,
+          "created_at": "2019-12-04T20:01:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "57684045",
+          "text": "븅신같은게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 560406,
+          "created_at": "2019-11-23T17:34:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "56043351",
+          "text": "이 게임 재밌는데 왜 안하지?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 872431,
+          "created_at": "2019-11-01T03:09:05+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "47933716",
+          "text": "어. 갓겜. 내 10년.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 593388,
+          "created_at": "2018-12-30T03:56:14+09:00",
+          "helpful_votes": 83,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "46174241",
+          "text": "11000시간.. 삭제횟수 100회 이상\n여기서 벗어나기 위한 나의 처절한 몸부림을 비웃기라도 하듯\n무언가 알 수 없는 힘이 나를 이 게임에 묶어두고 있다.\n\n나의 모든 청춘을 바치고 얻은 것이라곤 의미없는 숫자 놀음뿐\n그럼에도 불구하고 다시금 매치를 돌린다.\n마치 자신의 몸이 타들어가도 불길 속으로 날아드는 나방처럼...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 659997,
+          "created_at": "2018-11-22T14:53:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "33433130",
+          "text": "결국 깨달았습니다. 내가 부족해서 올라가고 있지 못했다는걸. 못하는 팀원을 캐리해서 승리하는게 도타의 재미인것 같습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 583894,
+          "created_at": "2017-07-11T00:05:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "못하는 팀원을 캐리해서 승리하는게 도타의 재미인것 같습니다.",
+                  "start": 34,
+                  "end": 67
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "29844784",
+          "text": "쓰레기게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 830920,
+          "created_at": "2017-02-11T20:08:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "28986997",
+          "text": "어우 많이해서 질리기시작함 근데 못끊고있음asd",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 554518,
+          "created_at": "2017-01-04T05:33:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "21067775",
+          "text": "시간 아까움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 568187,
+          "created_at": "2016-02-09T12:44:57+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "20168466",
+          "text": "노잼이라 별로 안할듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 513887,
+          "created_at": "2016-01-01T13:02:15+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "17696164",
+          "text": "2026.11 1만2천 시간 돌파\n\n한국인이라면 롤 이나 합시다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 738154,
+          "created_at": "2015-08-25T01:46:02+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "17316763",
+          "text": "님들아 이겜 시작하지 마세요 진짜 인생 좆됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 759509,
+          "created_at": "2015-07-31T23:50:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "15985308",
+          "text": "쉽고 재미있는 간단한 캐쥬얼 멀티 게임입니다.\n한 번 해보세요.\n\n\n...안속네?!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 698285,
+          "created_at": "2015-05-25T01:10:14+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "15391563",
+          "text": "일주일에 두세판만해야 재밌는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 779198,
+          "created_at": "2015-04-16T05:51:17+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "14380792",
+          "text": "2020/10/31 생존신고\n\n2026/8/22 10000시간 돌파함!!\n\n\n나의 인생 최고의 게임\n\n연패 엄청해서 쳐다도 안볼때도 있었고 연승 계속해서 날밤 새고 도타하던떄도 있었다\n\n요즘은 나이가 들어서인지 기력이 딸려서 오래는 못하지만\n\n그치만 불멸의 갓겜인건 변함없다 평생가자 도타야!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 600123,
+          "created_at": "2015-02-08T12:58:01+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "9692551",
+          "text": "별로 재미없네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 938375,
+          "created_at": "2014-04-01T16:42:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 0,
+      "years_used": 1,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [],
+      "reviews": []
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "app_id": 1091500,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-13T11:00:00+09:00",
+  "name_ko": "사이버펑크 2077",
+  "name_en": "Cyberpunk 2077",
+  "image_url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg",
+  "genres": [
+    "RPG"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 66000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 64비트 / Core i7-6700, Ryzen 5 1600 / 12GB RAM / GTX 1060 6GB, RX 580 8GB / SSD 70GB",
+    "recommended": "Windows 10 64비트 / Core i7-12700, Ryzen 7 7800X3D / 16GB RAM / RTX 2060 SUPER, RX 5700 XT / SSD 70GB"
+  },
+  "headline": "거대 도시 나이트 시티에서 펼쳐지는 사이버펑크 오픈 월드 액션 어드벤처 RPG",
+  "description": "권력과 돈, 끝없는 신체 개조에 집착하는 어두운 미래의 위험천만한 메갈로폴리스 '나이트 시티'가 배경이에요. 플레이어는 V가 되어 도시를 누비며 메인 스토리와 여러 퀘스트를 진행해요. 사이버웨어와 다양한 무기로 빌드를 짜서 자신만의 방식으로 싸워요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 2160,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-13T12:45:52+09:00",
+    "newest_review_at": "2026-12-12T21:08:34+09:00",
+    "collected_at": "2026-12-13T01:10:14+09:00"
+  },
+  "reference_update": {
+    "date": "2026-10-22T19:06:54+09:00",
+    "title": "Cyberpunk 2077's Edgerunners 2 Update (2.5) is out now!",
+    "before_count": 477,
+    "after_count": 123,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 20823,
+      "negative_count": 5576,
+      "total_count": 26399,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 892042,
+      "negative_count": 135000,
+      "total_count": 1027042,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "price",
+      "positive_count": 35,
+      "evaluated_count": 41,
+      "playtime_median_minutes": 4663,
+      "summary": "할인할 때 사면 값어치가 충분하다고 좋게 보지만, 정가는 부담스럽다는 의견도 있어요.",
+      "representative_review": {
+        "review_id": "219659115",
+        "text": "출시 초기에는 말도 많고 탈도 많았지만,\r\n\r\n그 시절에 풀 프라이스로 스팀, 플스 둘 다 구매하고도 후회가 없었던 게임.\r\n\r\n100시간 넘게 플레이하고 다시 접속해서 처음부터 플레이 해도 재미있는 게임.",
+        "evidence": [
+          {
+            "text": "그 시절에 풀 프라이스로 스팀, 플스 둘 다 구매하고도 후회가 없었던 게임.",
+            "start": 26,
+            "end": 68
+          }
+        ],
+        "playtime_at_review_minutes": 12969,
+        "helpful_votes": 7
+      }
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 115,
+      "evaluated_count": 136,
+      "playtime_median_minutes": 4788,
+      "summary": "몰입감 있는 메인과 사이드 스토리, 매력적인 인물과 세계관을 크게 좋아하지만, 씁쓸하거나 허무한 엔딩은 아쉽다는 반응도 있어요.",
+      "representative_review": {
+        "review_id": "238423518",
+        "text": "나이 먹은 뒤로 이렇게 재밌게 빠져서 한 게임은 오랜만임\n근데 진짜 늘 엔딩을 못 보겠음\n레데리2와 함께 엔딩에 가까워질 수록 슬퍼서 엔딩 근처만 맴돌다 끄는 게임임 ㅠㅠ\n\n나의 V에게도 해피엔딩이 필요해",
+        "evidence": [
+          {
+            "text": "레데리2와 함께 엔딩에 가까워질 수록 슬퍼서 엔딩 근처만 맴돌다",
+            "start": 50,
+            "end": 85
+          }
+        ],
+        "playtime_at_review_minutes": 13666,
+        "helpful_votes": 27
+      }
+    },
+    {
+      "aspect_id": "art",
+      "positive_count": 41,
+      "evaluated_count": 51,
+      "playtime_median_minutes": 3183,
+      "summary": "화려한 그래픽과 나이트 시티의 비주얼을 좋아하지만, 인물 외형과 모델링은 아쉽다는 반응도 있어요.",
+      "representative_review": {
+        "review_id": "242928475",
+        "text": "2026년 2.5 업데이트와 함께 이 게임을 시작한 내가 승자다.\n\n세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?\n\n게임 이해하려고 총 5시간 동안 세계관 설명 봤다, 알고 하니까 훨씬 재밌더라\n\n9.5/10",
+        "evidence": [
+          {
+            "text": "세계관 탄탄하고, 쏘고 썰고 터뜨리는 맛 좋고, 더빙 찰지고, 스토리 재밌고, 그래픽 괜찮고, 뭘 더 원하십니까?",
+            "start": 38,
+            "end": 101
+          }
+        ],
+        "playtime_at_review_minutes": 3153,
+        "helpful_votes": 8
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 91,
+      "evaluated_count": 120,
+      "playtime_median_minutes": 3758,
+      "summary": "출시 초기보다 버그와 최적화가 나아졌다는 평가도 있지만, 여전한 잔버그와 크래시, 실행 문제, 프레임 저하를 아쉬워하는 반응이 더 많아요.",
+      "representative_review": {
+        "review_id": "240490064",
+        "text": "갓 나왔을때 해보고 봉인해뒀다 갓겜됬네 뭐네 해서 복귀했더니 뭔 사이드 퀘스트 진행 불가 버그가 이렇게 많냐?",
+        "evidence": [
+          {
+            "text": "갓겜됬네 뭐네 해서 복귀했더니 뭔 사이드 퀘스트 진행 불가 버그가 이렇게 많냐?",
+            "start": 17,
+            "end": 61
+          }
+        ],
+        "playtime_at_review_minutes": 8488,
+        "helpful_votes": 9
+      }
+    }
+  ]
+}

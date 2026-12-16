@@ -1,0 +1,2021 @@
+{
+  "app_id": 728880,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "238470286",
+          "text": "접시 좀 내놔!!!!!!!!!!!!!!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 108,
+          "created_at": "2026-10-25T01:33:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236872436",
+          "text": "친구들이랑하면 되게 재밌는 게임임. 난이도도 그냥 음식 만드는 것 자체가 복잡해지는 것보다 협동의 요소를 난이도로 설정한 것에 매우 잘 만들어졌다고 생각함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2026-10-04T20:43:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "난이도도 그냥 음식 만드는 것 자체가 복잡해지는 것보다 협동의 요소를 난이도로 설정한 것에 매우 잘 만들어졌다고 생각함",
+                  "start": 20,
+                  "end": 86
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들이랑하면 되게 재밌는 게임임.",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236382051",
+          "text": "친구들이 똘추새끼들이면 존나 화가 나지만 재밌습니다. 고이면 또 그거대로 재밌는듯 지금 할인할때 사면 가성비 좋은듯 강추 드림 야르",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2026-09-28T15:01:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들이 똘추새끼들이면 존나 화가 나지만 재밌습니다.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "지금 할인할때 사면 가성비 좋은듯",
+                  "start": 46,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "236230663",
+          "text": "2인 플레이시, 초대받는 사람이 갑자기 튕기는 현상이 발생합니다(컴퓨터가 뻑나서 꺼짐). 다른 데스크탑으로도 시도했을 때도 동일한 문제가 발생하는데, 저만 해당하는 오류일까요?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2026-09-26T20:57:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "2인 플레이시, 초대받는 사람이 갑자기 튕기는 현상이 발생합니다(컴퓨터가 뻑나서 꺼짐).",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235696708",
+          "text": "재밌는데 어려워요,,,",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91,
+          "created_at": "2026-09-21T00:14:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "재밌는데 어려워요,,,",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "235683847",
+          "text": "씨발요리사가요리만잘하면됐지왜불도끄고바람도버텨야하고던지기도잘해야하고달리기도잘해야하는건가요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2026-09-20T21:04:33+09:00",
+          "helpful_votes": 7,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235549158",
+          "text": "조윤호 개새끼때문에 환불한다  재미는 존나있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 101,
+          "created_at": "2026-09-19T02:42:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235540247",
+          "text": "플레이어에게 부하는 거는 게임들은 대부분 모 아니면 도 식의 극저차가 분명한 게임이 많음\n\n물론 이 게임은 튀는 핑과 개같은 물리엔진 직관적이지 않은 조작법과 UI로 인해 \n\n모 아니면 도에서 '도'를 맞고 있다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 70,
+          "created_at": "2026-09-19T00:25:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "물론 이 게임은 튀는 핑과 개같은 물리엔진 직관적이지 않은 조작법과 UI로 인해",
+                  "start": 51,
+                  "end": 95
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "물론 이 게임은 튀는 핑과 개같은 물리엔진 직관적이지 않은 조작법과 UI로 인해",
+                  "start": 51,
+                  "end": 95
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "물론 이 게임은 튀는 핑과 개같은 물리엔진 직관적이지 않은 조작법과 UI로 인해",
+                  "start": 51,
+                  "end": 95
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232572633",
+          "text": "내가 개에게 음식 만들어 줄 짬이냐?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2026-08-11T20:10:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232340433",
+          "text": "너무어려워요ㅜ 치매예방게임...\r\n컨트롤러 있으면 할만할듯? 근데 키보드로는 넘 빡셈 ㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2026-08-08T20:40:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 키보드로는 넘 빡셈 ㅠㅠ",
+                  "start": 34,
+                  "end": 50
+                },
+                {
+                  "text": "너무어려워요ㅜ 치매예방게임...",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232314936",
+          "text": "친구들이랑 게임하기로 했는데, 마땅히 할게 없을 경우 무조건 거론되는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2026-08-08T11:36:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들이랑 게임하기로 했는데, 마땅히 할게 없을 경우 무조건 거론되는 게임",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "229328076",
+          "text": "놀라울정도로 나는 차라리 플레이트업을 하라고 하고 싶음.\r\n...",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-07-01T22:22:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229226244",
+          "text": "오정민 개고수 ㅋㅋ..",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2026-06-30T18:29:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227332373",
+          "text": "실시간으로 정신분열이 오는걸 느낄 수 있음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2026-06-07T01:42:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "224370284",
+          "text": "둘이서 했는데 몇 분 맛보기하고 바로 환불 때림 개똥멍청이들은 게임 못 합니다 설거지밖에 못 하겠어...!!!! 미안해 친구야",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-04-30T02:19:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "둘이서 했는데 몇 분 맛보기하고 바로 환불 때림 개똥멍청이들은 게임 못 합니다",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224267599",
+          "text": "ㅈㄴ 개웃기고 재밋음 ㅋㅋㅋㅋㅋㅋㅋ그대신 친한사람이랑 하셈 브리핑 중요함 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-04-28T18:02:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "ㅈㄴ 개웃기고 재밋음 ㅋㅋㅋㅋㅋㅋㅋ그대신 친한사람이랑 하셈",
+                  "start": 0,
+                  "end": 32
+                },
+                {
+                  "text": "브리핑 중요함 ㅋㅋ",
+                  "start": 33,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "223176468",
+          "text": "2명에서하기 너무 빡세요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-04-13T22:04:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2명에서하기 너무 빡세요..",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222570657",
+          "text": "\n추천\n기록상 2.1시간\n게시 일시: 3월 21일\n왕바쁜 식당 총주방장들은 왜 화가 많고 목소리가 큰지 알수있는게임 여자친구나 친구들이랑 하기 좋은게임 단점은 친구가 못하면 회초리질하게됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 93,
+          "created_at": "2026-04-05T19:40:59+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "왕바쁜 식당 총주방장들은 왜 화가 많고 목소리가 큰지 알수있는게임 여자친구나 친구들이랑 하기 좋은게임 단점은 친구가 못하면 회초리질하게됨",
+                  "start": 28,
+                  "end": 104
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "218126248",
+          "text": "분노가 재미보다 앞선 감정이라는 걸 알려주는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 46,
+          "created_at": "2026-02-12T14:13:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218082999",
+          "text": "님 : 재료설고 요리하고 설거지하고 서빙함\n나 : 좃뺑이치는님앞에서길막",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 99,
+          "created_at": "2026-02-12T00:45:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216672481",
+          "text": "냉장고를 부탁해 제작진분들 저 섭외해주세요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-01-24T18:36:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216524278",
+          "text": "친구랑 같이 했다가 연 끊길 뻔",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2026-01-22T15:35:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216183544",
+          "text": "아직 환불할 수 있는데 안하고 있음\n\n저혈압일때 이 겜 하면 치료될거 같아서 비상약 느낌으로 남겨둔 상태",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2026-01-18T03:14:44+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214946745",
+          "text": "친구랑 가끔 생각날때 하면 재밌는데 혼자서는 절대 안하는게임.\n(친구랑도 가끔 생각난다는게 중요)",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2026-01-03T04:24:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 가끔 생각날때 하면 재밌는데 혼자서는 절대 안하는게임.",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213735092",
+          "text": "진짜 개싫다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2025-12-21T00:12:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213495835",
+          "text": "ㅎㅅ아 잘지내니",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2025-12-17T21:23:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199858703",
+          "text": "수진아 미안해 다음 명절 땐 꼭 하자",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2025-07-15T22:48:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199766247",
+          "text": "5/10\n이제서야 하기엔 단조로운",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2025-07-14T16:01:32+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193767442",
+          "text": "친구들과 식당하면 안 되는 이유",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2025-04-28T19:15:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "189134315",
+          "text": "친구없음 노잼인 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29,
+          "created_at": "2025-03-02T13:55:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "친구없음",
+                  "start": 0,
+                  "end": 4
+                },
+                {
+                  "text": "노잼인 게임",
+                  "start": 5,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 7,
+      "is_short": false,
+      "threshold_minutes": 11040,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 11
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "228142041",
+          "text": "각자의 자리를 존중해야 하는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12691,
+          "created_at": "2026-06-17T09:22:04+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "각자의 자리를 존중해야 하는 게임",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224965273",
+          "text": "대전 개꿀잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17473,
+          "created_at": "2026-05-07T23:38:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "대전 개꿀잼",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "214804600",
+          "text": "마누라가 집에서도 설거지하고 오버쿡드에서도 설거지한다고 서럽다고함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 18532,
+          "created_at": "2026-01-01T18:41:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201871445",
+          "text": "오버쿡 존잼~!!! 비밀 스테이지(?) 케빈도 다 클리어 했습니당~!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20434,
+          "created_at": "2025-08-11T06:29:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201635260",
+          "text": "개갓겜 오버쿡 300시간함\n근데 하는 사람이 너무 없어서 이제 못함\n제발 한 판만 하자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13917,
+          "created_at": "2025-08-07T22:23:51+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "근데 하는 사람이 너무 없어서 이제 못함",
+                  "start": 15,
+                  "end": 37
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "196610395",
+          "text": "마음 맞는 친구들과 함께 하면 500시간도 거뜬하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 20385,
+          "created_at": "2025-06-07T19:15:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "마음 맞는 친구들과 함께 하면 500시간도 거뜬하다",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "195252666",
+          "text": "반박불가 레전드 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12886,
+          "created_at": "2025-05-20T12:58:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162991631",
+          "text": "팀워크가 중요한 게임 \r\n너무잘만듦 ㅎㅎㅎ 재밋어여",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13452,
+          "created_at": "2024-04-17T00:25:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "팀워크가 중요한 게임 \r\n너무잘만듦 ㅎㅎㅎ",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157655559",
+          "text": "이만한 게임이 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 33037,
+          "created_at": "2024-02-06T00:34:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157388769",
+          "text": "친구랑 하기 좋움!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32222,
+          "created_at": "2024-02-02T15:44:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 하기 좋움!!!!",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "157382748",
+          "text": "개꿀잼\n하다가 종종화나긴하는데\n이거만한 협동겜이없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32568,
+          "created_at": "2024-02-02T13:24:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이거만한 협동겜이없다",
+                  "start": 17,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153804883",
+          "text": "올유캔잇때려치고2업뎃이나해라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12125,
+          "created_at": "2023-12-18T02:36:09+09:00",
+          "helpful_votes": 8,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "올유캔잇때려치고2업뎃이나해라",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "148777686",
+          "text": "거의 매판마다 열심히 하는 뉴비들을 고인물들이 좀 답답하다 싶으면 바로 욕하는 감정표현 날리는데 그거 때문에 짜증나는거 빼고는 게임 자체는 재미따. \n\n뉴비들좀 그만 욕하세오 다 님들 같지 않습니다.. 그럴 거면 혼자하든가 고인물들은 고인물들 끼리 하던가 공개방에서 짜증난다고 욕하고 괴롭히는 사람이 되지 맙시다 매너 게임해요 ㅎㅎ \n그 손가락 반으로 접어버리기전에.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13229,
+          "created_at": "2023-10-24T19:14:19+09:00",
+          "helpful_votes": 10,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "거의 매판마다 열심히 하는 뉴비들을 고인물들이 좀 답답하다 싶으면 바로 욕하는 감정표현 날리는데",
+                  "start": 0,
+                  "end": 53
+                },
+                {
+                  "text": "그거 때문에 짜증나는거 빼고는 게임 자체는 재미따.",
+                  "start": 54,
+                  "end": 82
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "146466395",
+          "text": "개재밋써요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22073,
+          "created_at": "2023-09-17T20:49:00+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "146266119",
+          "text": "1700시간 가까이 했는데두 진짜 재미따\n470시간 하고 달았던 내후기 보고 귀여워서 웃었슨ㅋㅋㅋ\n-------------------------------\n왜 해도해도 안질릴까요...?\n그리고 친구들이랑 하면 싸워서 손절하는 게임이라고 하는데 단한번도 그런적 없음 \n이거 하다가 싸우는거면 그냥 그 사람 인성이 문제인듯함\n재밌으니까 세일할때 꼭 사세요~!!!\n\n*단품말고 풀팩(고메에디션) 구매하시는걸 추천합니다.\n게임이 잘맞으신다면... 100% 풀팩안산걸 후회하실겁니다.\n만약 안맞으신다면 환불하면 되니까용~!!!!!!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100732,
+          "created_at": "2023-09-14T15:53:10+09:00",
+          "helpful_votes": 13,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "*단품말고 풀팩(고메에디션) 구매하시는걸 추천합니다.",
+                  "start": 202,
+                  "end": 231
+                },
+                {
+                  "text": "100% 풀팩안산걸 후회하실겁니다.",
+                  "start": 246,
+                  "end": 265
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "135451642",
+          "text": "아싸라 혼자 아케이드 돌리는데 가끔 매칭 안됨..그래도 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12680,
+          "created_at": "2023-03-26T14:51:04+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아싸라 혼자 아케이드 돌리는데 가끔 매칭 안됨..그래도 갓겜",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "131505600",
+          "text": "친구랑 하지는 않을게요. ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12480,
+          "created_at": "2023-01-25T14:32:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "128843074",
+          "text": "이것만한 요리게임이 없음\n만약 올유캔잇과 고민중이라면\n유저수도, 조작감도 월등히 2가 나으니까 사지 않는걸 추천함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 91464,
+          "created_at": "2022-12-19T18:35:56+09:00",
+          "helpful_votes": 6,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "유저수도, 조작감도 월등히 2가 나으니까 사지 않는걸 추천함",
+                  "start": 30,
+                  "end": 63
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "유저수도, 조작감도 월등히 2가 나으니까 사지 않는걸 추천함",
+                  "start": 30,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "122841918",
+          "text": "캐릭터도 귀엽고, 처음엔 조작법만 익히면 누구나 쉽게 플레이 할 수 있어요! 하지만, 협동 게임이라서 위에 주문 순서대로 요리를 만들어야 되는 점! 순서대로 서빙하지 않으면 팁이 깨져서 높은 점수를 못 받아요ㅠㅠ 팁이 깨지면 다른 사람과 플레이 할 시.. 욕을 듣거나.. 상대방이 갑자기 RUN 할지도...   눈치도 좀 필요한 게임이에요!! 친구랑 하면 싸운다는데 .. 얼추 맞는 것 같기도..\n그래도 추천합니당^0^",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 25064,
+          "created_at": "2022-09-26T09:02:18+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "하지만, 협동 게임이라서 위에 주문 순서대로 요리를 만들어야 되는 점!",
+                  "start": 43,
+                  "end": 82
+                },
+                {
+                  "text": "순서대로 서빙하지 않으면 팁이 깨져서 높은 점수를 못 받아요ㅠㅠ",
+                  "start": 83,
+                  "end": 118
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터도 귀엽고, 처음엔 조작법만 익히면 누구나 쉽게 플레이 할 수 있어요!",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "캐릭터도 귀엽고, 처음엔 조작법만 익히면 누구나 쉽게 플레이 할 수 있어요!",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "팁이 깨지면 다른 사람과 플레이 할 시..",
+                  "start": 119,
+                  "end": 142
+                },
+                {
+                  "text": "눈치도 좀 필요한 게임이에요!!",
+                  "start": 174,
+                  "end": 191
+                },
+                {
+                  "text": "친구랑 하면 싸운다는데 ..",
+                  "start": 192,
+                  "end": 207
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "121675313",
+          "text": "온라인이 안 잡히네요.......................ㅠ간만에 해보려헀더니만...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14428,
+          "created_at": "2022-09-03T21:53:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "온라인이 안 잡히네요.......................ㅠ간만에 해보려헀더니만...",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "120432327",
+          "text": "350시간 한 보람이 있어요 아직도 여전히 재밌어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 21258,
+          "created_at": "2022-08-11T17:12:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "113082912",
+          "text": "이게임 하고 화가 많아짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14249,
+          "created_at": "2022-03-31T04:10:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "112585313",
+          "text": "버스 태워주는 사람의 인내심이 좋다면 즐거운 게임\n아니라면 지옥의 게임입니다\n손이 정신없고 바쁜 게임을 좋아하신다면 바로 구매해주세요\n솔플이나 멀티플레이나 정신없고 바쁜 점이 좋습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13862,
+          "created_at": "2022-03-21T18:21:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "솔플이나 멀티플레이나 정신없고 바쁜 점이 좋습니다",
+                  "start": 75,
+                  "end": 102
+                },
+                {
+                  "text": "손이 정신없고 바쁜 게임을 좋아하신다면 바로 구매해주세요",
+                  "start": 43,
+                  "end": 74
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "버스 태워주는 사람의 인내심이 좋다면 즐거운 게임",
+                  "start": 0,
+                  "end": 27
+                },
+                {
+                  "text": "아니라면 지옥의 게임입니다",
+                  "start": 28,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "106569343",
+          "text": "접시 던지시는 분들.. 대체 어떻게 던지시는건가요?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14297,
+          "created_at": "2021-12-26T20:50:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "105036812",
+          "text": "최고의게임추천합니다!!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13043,
+          "created_at": "2021-12-02T08:24:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "104975028",
+          "text": "넘모넘모 재밌다 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 29399,
+          "created_at": "2021-12-01T20:49:34+09:00",
+          "helpful_votes": 5,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "102814790",
+          "text": "인생게임이에요<3",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16263,
+          "created_at": "2021-11-15T17:43:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "102591939",
+          "text": "재밌어여! 꿀잼이에여!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13652,
+          "created_at": "2021-11-11T23:28:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "84854674",
+          "text": "'친구' 'friends' 가 있으면 더 꿀잼인 게임\n이거슨 쿠킹게임이지만 전략게임이기도 하다\n자려고 누워도 자꾸 생각난다 가슴이 두근 세근 해진다\n오버쿡 업데이트 자주해줬으면 좋겟다 더 즐기고싶다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13970,
+          "created_at": "2021-01-17T23:37:54+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "이거슨 쿠킹게임이지만 전략게임이기도 하다",
+                  "start": 30,
+                  "end": 52
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "'친구' 'friends' 가 있으면 더 꿀잼인 게임",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "82412220",
+          "text": "요리를 배우고 싶나요? 이겜을하세요 ㅋ\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 135849,
+          "created_at": "2020-12-15T17:18:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 29,
+      "years_used": 9,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 2
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "224370284",
+          "text": "둘이서 했는데 몇 분 맛보기하고 바로 환불 때림 개똥멍청이들은 게임 못 합니다 설거지밖에 못 하겠어...!!!! 미안해 친구야",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 26,
+          "created_at": "2026-04-30T02:19:22+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "둘이서 했는데 몇 분 맛보기하고 바로 환불 때림 개똥멍청이들은 게임 못 합니다",
+                  "start": 0,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "224267599",
+          "text": "ㅈㄴ 개웃기고 재밋음 ㅋㅋㅋㅋㅋㅋㅋ그대신 친한사람이랑 하셈 브리핑 중요함 ㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 35,
+          "created_at": "2026-04-28T18:02:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "ㅈㄴ 개웃기고 재밋음 ㅋㅋㅋㅋㅋㅋㅋ그대신 친한사람이랑 하셈",
+                  "start": 0,
+                  "end": 32
+                },
+                {
+                  "text": "브리핑 중요함 ㅋㅋ",
+                  "start": 33,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "198998505",
+          "text": "건우랑 했는데 욕을 바가지로 먹었어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2025-07-05T17:32:44+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183551905",
+          "text": "환불 빨리해주세요 다시 다운받게\n돈이 안들어와요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 161,
+          "created_at": "2024-12-24T18:31:49+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181663270",
+          "text": "세명이서하니까 죽을맛임 바로 환불햇음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2024-12-03T22:07:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "세명이서하니까 죽을맛임",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "170247018",
+          "text": "던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 싸우고던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 아니 왜 거기다 던져 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 아니 뭐하냐고 만들었잖아 서빙해 뭐해던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고 던지고 잡고 자르고 굽고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2024-07-19T23:46:44+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "158872391",
+          "text": "내인생최악의게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2024-02-21T16:31:15+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "158347829",
+          "text": "분노유발미친겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2024-02-15T12:29:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157832416",
+          "text": "아 개쉽네 ㅋㅋ ( 환불 )",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2024-02-08T16:45:39+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "아 개쉽네 ㅋㅋ",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "137534872",
+          "text": "협동겜 최강",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 53,
+          "created_at": "2023-04-30T16:13:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "협동겜 최강",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "128332725",
+          "text": "어떤 중국인 ㅉㄱㅅㄲ가 제가 산 이 소중한 오버쿡드 게임을 제 스팀계정을 해킨ㅇ해서 환불하고 이상한 그 돈으로 이상한 겜 아이템을 사게 했는데여. 제발 저의 겜 다시 돌려주세ㅕㅕㅕㅕ여ㅕㅕㅕㅕㅕ\n넘 ㅜ재밋어여ㅣ....\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 141,
+          "created_at": "2022-12-11T11:22:16+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "123879893",
+          "text": "두명에서 같이해보는데 한명이 못하면 답이 없습니다. 그만큼 협동이 중요하단거기도 하고 게임성도 독특해서 재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2022-10-16T02:28:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그만큼 협동이 중요하단거기도 하고 게임성도 독특해서 재밌어요",
+                  "start": 29,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그만큼 협동이 중요하단거기도 하고 게임성도 독특해서 재밌어요",
+                  "start": 29,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "116955907",
+          "text": "친구들이랑 멀티하기 재밌는 겜이네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 136,
+          "created_at": "2022-06-14T13:20:42+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구들이랑 멀티하기 재밌는 겜이네요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "112778761",
+          "text": "같이 하자며 이수현 황진우 박진천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 146,
+          "created_at": "2022-03-25T11:37:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "112043285",
+          "text": "제품을 환불한 적이 없는데 환불했다고 뜨네요ㅜㅜㅠㅠㅠㅠ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2022-03-12T23:53:16+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110577325",
+          "text": "저 이거 삿는데 또 사라고 나오네요 뭐죠;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 180,
+          "created_at": "2022-02-20T03:22:15+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "107044960",
+          "text": "혼자서 하면 두명의 캐릭터를 움직여 플레이 해야 되지만, 친구들과 같이 하기 좋은 게임. 친구 없으면 머리 터지겠네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2022-01-01T19:12:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "혼자서 하면 두명의 캐릭터를 움직여 플레이 해야 되지만, 친구들과 같이 하기 좋은 게임.",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "혼자서 하면 두명의 캐릭터를 움직여 플레이 해야 되지만, 친구들과 같이 하기 좋은 게임.",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "102003073",
+          "text": "킬링타임용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2021-11-01T10:46:53+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "100990071",
+          "text": "저번에 할인할대 샀었는데 갑자기 환불되어있어요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2021-10-13T23:04:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "72147673",
+          "text": "패드로 했을 때 요리재료를 바로 줍지 못하는 버그가 엄청 불편해서 환불했습니다. 1인플레이 시 문제가 발생하지 않지만 2인플레이시 키보드, 패드 둘다 버튼인식이 제대로 되지 않아 게임하기 어려웠습니다. 이런 점 참고하고 구입하세요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 33,
+          "created_at": "2020-07-06T17:20:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "패드로 했을 때 요리재료를 바로 줍지 못하는 버그가 엄청 불편해서 환불했습니다.",
+                  "start": 0,
+                  "end": 44
+                },
+                {
+                  "text": "버튼인식이 제대로 되지 않아 게임하기 어려웠습니다.",
+                  "start": 84,
+                  "end": 112
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "60807999",
+          "text": "튜토 깨고서 존나 쉽다고 생각하고 온라인 공개 들어가서 겜하는데 처음부터 끝까지 가만히 있다가 나왔습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 16,
+          "created_at": "2019-12-29T14:17:33+09:00",
+          "helpful_votes": 7,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "53972770",
+          "text": ". . . . . 주방에서 뛰지마세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2019-07-09T05:55:03+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "53490864",
+          "text": "1. 친구랑 같이할려고 삼\n2. 서로 세션에 연결이 안됨\n3. 검색해봐도 마땅한 해결책 없음\n4. 환불",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2019-07-04T18:39:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "1. 친구랑 같이할려고 삼\n2. 서로 세션에 연결이 안됨",
+                  "start": 0,
+                  "end": 31
+                },
+                {
+                  "text": "3. 검색해봐도 마땅한 해결책 없음",
+                  "start": 32,
+                  "end": 51
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "53295085",
+          "text": "귀여운 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2019-07-03T14:10:28+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "귀여운 게임",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "50581974",
+          "text": "와.... 게임이 시행이 안됩니다. 배그 중옵정도 돌아가는 사양 컴 가지고 있는 두 명이서 같이 해보려고 구매했는데 게임이 실행이 안됩니다. 진짜로 프롤로그만 계속 돌리고 돌리고 돌리고 환장할 노릇이네요. 서버가 문젠건지 모르겠지만... 여하튼 게임이 실행이 안되는건 심각한 문제입니다.\n\n 유튜브 보고 재밌어서 구매하신다면 구매하신 당일날 멀티 플레이로 꼭 실행 해보시고 안된다면 환불 바로 하시는 것 추천합니다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 123,
+          "created_at": "2019-05-11T09:52:11+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "게임이 시행이 안됩니다.",
+                  "start": 6,
+                  "end": 19
+                },
+                {
+                  "text": "배그 중옵정도 돌아가는 사양 컴 가지고 있는 두 명이서 같이 해보려고 구매했는데 게임이 실행이 안됩니다.",
+                  "start": 20,
+                  "end": 78
+                },
+                {
+                  "text": "여하튼 게임이 실행이 안되는건 심각한 문제입니다.",
+                  "start": 133,
+                  "end": 160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "50268246",
+          "text": "멀티가 끔찍합니다.\n잘되는사람도 있겠지만, 방장만 멀쩡하고 순간이동하고, 세션오류떠서 초대도 안되고. 안되는 사람은 계속 안돼요.\n개발자가 말한대로 해봤지만 문제가 해결되지않습니다. 멀티때문에 샀는데 멀티가 안되네요.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 187,
+          "created_at": "2019-04-22T23:41:33+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "잘되는사람도 있겠지만, 방장만 멀쩡하고 순간이동하고, 세션오류떠서 초대도 안되고.",
+                  "start": 11,
+                  "end": 56
+                },
+                {
+                  "text": "멀티때문에 샀는데 멀티가 안되네요.",
+                  "start": 102,
+                  "end": 121
+                },
+                {
+                  "text": "멀티가 끔찍합니다.",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "48072481",
+          "text": "서버 제대로 만들어주세요 뭔 한판 할 때마다 한 사람이 무조건 튕겨 겜은 재밌ㄲ는데 온라인 넣은 이유가 뭐에요 정말,,,,,,,.,.,.,.,.,.,.,.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2019-01-04T00:34:49+09:00",
+          "helpful_votes": 2,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "서버 제대로 만들어주세요",
+                  "start": 0,
+                  "end": 13
+                },
+                {
+                  "text": "뭔 한판 할 때마다 한 사람이 무조건 튕겨 겜은 재밌ㄲ는데 온라인 넣은 이유가 뭐에요",
+                  "start": 14,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "46142049",
+          "text": "튜토리얼은 그리 쉽고 버튼도 몇개 없는데 왜 같이하면 혼돈의 카오스가 될까?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2018-11-22T12:35:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "튜토리얼은 그리 쉽고 버튼도 몇개 없는데 왜 같이하면 혼돈의 카오스가 될까?",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "튜토리얼은 그리 쉽고 버튼도 몇개 없는데 왜 같이하면 혼돈의 카오스가 될까?",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "44013484",
+          "text": "한판당 시간이 너무 짧고 ,\n인원이 맞아야하는점\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 147,
+          "created_at": "2018-08-09T15:10:38+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한판당 시간이 너무 짧고 ,\n인원이 맞아야하는점",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "한판당 시간이 너무 짧고 ,\n인원이 맞아야하는점",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

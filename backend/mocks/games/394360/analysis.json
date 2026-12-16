@@ -1,0 +1,668 @@
+{
+  "app_id": 394360,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 11191,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 4015,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 4015,
+      "max_minutes_exclusive": 27490,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 27490,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 11552,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 7,
+        "evaluated_count": 9,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "전쟁을 세밀하게 지휘하는 맛을 긍정적으로 본 리뷰도 있지만, 공군·육군 운용과 전선 시스템의 전투 방식이 복잡하고 매끄럽지 못하며 AI 수준이 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 11722,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 24,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 8,
+          "info_count": 2
+        }
+      ],
+      "summary": "역사적 또는 비역사적 루트로 국가를 운영하며 자유롭게 전략을 펼치는 재미를 호평하는 반면, 시스템이 지나치게 복잡하고 잦은 개편으로 인한 해군·상륙 작전 및 석탄 시스템의 변화와 불합리한 평화협정·AI에 대한 불만도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#대체역사",
+          "#국가운영"
+        ],
+        "negative": [
+          "#평화협정",
+          "#해군개편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 559,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 15,
+        "info_count": 96
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 11,
+          "info_count": 42
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 36
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 18
+        }
+      ],
+      "summary": "전반적으로 입문 장벽과 난이도가 지나치게 높아 초반 적응에 큰 어려움을 겪는다는 부정적인 반응이 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#높은입문장벽",
+          "#과도한난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 39603,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "DLC 출시와 석탄 자원 도입 이후 국가 간 자원 격차나 병종 비용, 현실 고증과 어긋나는 소련군의 방어력 등 게임 균형이 무너졌다는 지적이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 27192,
+      "overall": {
+        "positive_count": 19,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 27,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 13,
+          "info_count": 1
+        }
+      ],
+      "summary": "다양한 국가의 중점 루트와 대체 역사, 그리고 창작마당의 다채로운 모드를 통해 즐길 거리가 풍부하다는 긍정적인 평가가 많지만, DLC 없이는 본편 콘텐츠가 부족하다는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#창작마당모드",
+          "#대체역사루트"
+        ],
+        "negative": [
+          "#본편콘텐츠부족",
+          "#DLC의존도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 15229,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 9731,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 9,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "게임을 통해 세계사와 지리를 배우고 치밀한 역사 구현을 체험할 수 있다는 긍정적인 의견이 있는 반면, DLC 위주의 방향으로 역사 고증이 무너졌다는 지적도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 10247,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 73408,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 10813,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 2,
+        "negative_count": 43,
+        "evaluated_count": 49,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 17,
+          "evaluated_count": 18,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 17,
+          "info_count": 0
+        }
+      ],
+      "summary": "중후반 연도에 진입하거나 전선이 확대될 때 발생하는 극심한 렉과 프레임 드랍, 잦은 크래시 및 런처 오류 등 최적화와 버그 문제를 지적하는 부정적인 리뷰가 매우 많아요.",
+      "tags": {
+        "positive": [
+          "#저사양구동"
+        ],
+        "negative": [
+          "#후반렉",
+          "#크래시버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1993,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 2,
+        "negative_count": 29,
+        "evaluated_count": 36,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 17,
+          "evaluated_count": 20,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "완전 한글화 지원은 긍정적으로 평가받지만, 기초조차 제대로 알려주지 않는 부실한 튜토리얼과 비직관적이고 복잡한 UI 때문에 외부 공략 없이는 입문이 어렵다는 불만이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#한글화지원"
+        ],
+        "negative": [
+          "#부실한튜토리얼",
+          "#비직관적UI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 29838,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구와 함께 즐기면 시간 가는 줄 모른다는 의견이 있는 한편, 숙련자 위주의 폐쇄적인 분위기와 유저 환경이 아쉽다는 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 29799,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 14,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        }
+      ],
+      "summary": "고질적인 평화협정 버그와 기존 강대국·해군 업데이트 방치, 기존 모드를 망가뜨리는 업데이트 방식 등 개발사의 운영과 패치 방향에 대한 비판이 일색이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#버그방치",
+          "#모드호환성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 27192,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 58,
+        "evaluated_count": 65,
+        "info_count": 10
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 15,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 18,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 31,
+          "evaluated_count": 32,
+          "info_count": 5
+        }
+      ],
+      "summary": "구독제를 활용하거나 할인을 노려 구매하면 괜찮다는 의견도 일부 있으나, 본편에 있어야 할 기능을 수십만 원대 DLC로 지나치게 쪼개어 파는 과금 정책에 대한 불만이 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#구독제추천"
+        ],
+        "negative": [
+          "#DLC쪼개기",
+          "#과도한DLC가격"
+        ]
+      }
+    }
+  ]
+}

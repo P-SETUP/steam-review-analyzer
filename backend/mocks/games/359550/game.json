@@ -1,0 +1,138 @@
+{
+  "app_id": 359550,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "톰 클랜시의 레인보우식스 시즈",
+  "name_en": "Tom Clancy's Rainbow Six Siege",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598",
+  "genres": [
+    "액션",
+    "무료 플레이"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": true,
+    "amount": 0,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10, Windows 11 (64-bit versions) / AMD Ryzen 3 3100 / Intel i3-8100 / 8 GB RAM / Nvidia GTX 1650 4GB / AMD RX 5500XT 4GB / Intel ARC A380 6GB / 65 GB 사용 가능 공간",
+    "recommended": "Windows 11 (64-bit versions) / AMD Ryzen5 3600 / Intel i5-10400 / 8 GB RAM / NVIDIA RTX 2060 6GB / AMD RX 6600 8GB / 65 GB 사용 가능 공간"
+  },
+  "headline": "탁월한 계획과 정예 대원들의 고유 도구를 활용해 5대5로 격돌하는 전술 팀 기반 슈팅 게임",
+  "description": "공격팀과 방어팀으로 나뉘어 지형지물을 파괴하거나 요새화하며 폭탄전을 치르는 게임이에요. 방어팀은 벽 강화와 함정, 감시 도구로 거점을 사수하고, 공격팀은 관측 드론과 레펠 등 수직적 기동으로 방어선을 돌파해요. 프리 액세스로 기본 모드를 즐길 수 있으며 시즌 업데이트를 통해 새로운 전술과 콘텐츠가 더해져요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 737,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-15T04:21:07+09:00",
+    "newest_review_at": "2026-12-14T13:07:52+09:00",
+    "collected_at": "2026-12-15T02:03:03+09:00"
+  },
+  "reference_update": {
+    "date": "2026-10-15T00:00:36+09:00",
+    "title": "Doktor's Curse Is Back: Hide, Hunt, and Survive",
+    "before_count": 519,
+    "after_count": 81,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 41855,
+      "negative_count": 10754,
+      "total_count": 52609,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 1295271,
+      "negative_count": 284395,
+      "total_count": 1579666,
+      "label": "Very Positive"
+    }
+  },
+  "strengths": [],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 78,
+      "evaluated_count": 78,
+      "playtime_median_minutes": 23979,
+      "summary": "잦은 서버 불안정과 동기화 오류, 크래시 및 실행 불가 등 심각한 기술적 문제에 대한 불만이 지배적이에요.",
+      "representative_review": {
+        "review_id": "233347033",
+        "text": "레식키면 컴꺼지고 모니터 죽는데 나만그러나 다른게임 옵치,발로,롤,팰월드 다이상없는데 얘만 키면 컴퓨터에 문제가 생기네",
+        "evidence": [
+          {
+            "text": "레식키면 컴꺼지고 모니터 죽는데 나만그러나 다른게임 옵치,발로,롤,팰월드 다이상없는데 얘만 키면 컴퓨터에 문제가 생기네",
+            "start": 0,
+            "end": 66
+          }
+        ],
+        "playtime_at_review_minutes": 38438,
+        "helpful_votes": 5
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "negative_count": 62,
+      "evaluated_count": 64,
+      "playtime_median_minutes": 17804,
+      "summary": "핵 유저 방치와 억울한 영구 정지 처리, 개선되지 않는 버그 등 개발사의 안일한 운영과 패치 방향을 비판하는 목소리가 대부분이에요.",
+      "representative_review": {
+        "review_id": "225970470",
+        "text": "시발 핵을 내가 안썼는데 왜 영정을 처먹이냐? 존나 억울해서 문의 해봤는데 본인들 실수인거 인정 해놓고 안풀어줌 환불이라도 해주던가 애미 뒤진새끼들아",
+        "evidence": [
+          {
+            "text": "시발 핵을 내가 안썼는데 왜 영정을 처먹이냐?",
+            "start": 0,
+            "end": 25
+          },
+          {
+            "text": "존나 억울해서 문의 해봤는데 본인들 실수인거 인정 해놓고 안풀어줌 환불이라도 해주던가 애미 뒤진새끼들아",
+            "start": 26,
+            "end": 83
+          }
+        ],
+        "playtime_at_review_minutes": 5048,
+        "helpful_votes": 19
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "negative_count": 82,
+      "evaluated_count": 91,
+      "playtime_median_minutes": 12425,
+      "summary": "친구들과 다인큐로 즐길 때의 재미는 크지만, 느린 매칭 속도와 고인물 위주의 불균형한 매칭, 핵 유저와 트롤링 문제에 대한 불만이 많아요.",
+      "representative_review": {
+        "review_id": "221648319",
+        "text": "맨날 나만 진심인 게임. 씨발 자꾸 벽 준비시간에 안막고 쳐 상대가 공격 시작하면 쳐 막다가 헤드 맞고 남탓하는 애들, 귀를 달고 태어난건지 정말 모르겠는 사플 못하는 애들, 그냥 무지성 아마루. 애쉬. 블리츠 하다가 죽고 커버 안해줬다고 남탓하는 애들, 그냥 이 게임은 joat 임",
+        "evidence": [
+          {
+            "text": "씨발 자꾸 벽 준비시간에 안막고 쳐 상대가 공격 시작하면 쳐 막다가",
+            "start": 14,
+            "end": 51
+          },
+          {
+            "text": "헤드 맞고 남탓하는 애들, 귀를 달고 태어난건지 정말 모르겠는 사플 못하는 애들, 그냥 무지성 아마루. 애쉬.",
+            "start": 52,
+            "end": 113
+          },
+          {
+            "text": "블리츠 하다가 죽고 커버 안해줬다고 남탓하는 애들, 그냥 이 게임은 joat 임",
+            "start": 114,
+            "end": 158
+          }
+        ],
+        "playtime_at_review_minutes": 31957,
+        "helpful_votes": 13
+      }
+    }
+  ]
+}

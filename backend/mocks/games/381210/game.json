@@ -1,0 +1,136 @@
+{
+  "app_id": 381210,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "name_ko": "Dead by Daylight",
+  "name_en": "Dead by Daylight",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
+  "genres": [
+    "액션"
+  ],
+  "play_modes": [
+    "온라인 멀티",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 21500,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 64-bit Operating System / Intel Core i3-4170 or AMD FX-8120 / 8 GB RAM / DX11 Compatible GeForce GTX 460 1GB or AMD HD 6850 1GB / 50 GB 사용 가능 공간",
+    "recommended": "Windows 10 64-bit Operating System / Intel Core i3-4170 or AMD FX-8300 or higher / 8 GB RAM / DX11 Compatible GeForce 760 or AMD HD 8800 or higher with 4GB of RAM / 50 GB 사용 가능 공간"
+  },
+  "headline": "살인마 한 명과 생존자 네 명이 맞서는 비대칭 멀티플레이어 공포 액션 게임",
+  "description": "악의 영역에 갇힌 네 명의 생존자가 3인칭 시야로 협력하거나 홀로 움직이며 살인마를 피해 도살장에서 탈출하는 게임이에요. 반대로 1인칭 시야의 살인마가 되어 각자의 독특한 능력으로 생존자를 사냥할 수도 있어요. 매 판 무작위로 생성되는 환경과 차별화된 캐릭터 능력을 활용해 긴장감 넘치는 수싸움을 벌여요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1278,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-14T01:34:54+09:00",
+    "newest_review_at": "2026-12-11T23:58:52+09:00",
+    "collected_at": "2026-12-14T00:09:19+09:00"
+  },
+  "reference_update": {
+    "date": "2026-11-25T02:01:39+09:00",
+    "title": "10.3.0 | Terrifier Patch Notes",
+    "before_count": 578,
+    "after_count": 22,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 17934,
+      "negative_count": 6610,
+      "total_count": 24544,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 748235,
+      "negative_count": 211868,
+      "total_count": 960103,
+      "label": "Mostly Positive"
+    }
+  },
+  "strengths": [],
+  "cautions": [
+    {
+      "aspect_id": "tech",
+      "negative_count": 43,
+      "evaluated_count": 44,
+      "playtime_median_minutes": 12218,
+      "summary": "패치마다 발생하는 각종 버그와 게임 튕김, 높은 핑과 불안정한 서버 상태에 대한 불만이 매우 많아요.",
+      "representative_review": {
+        "review_id": "236682547",
+        "text": "지가 ㅏ튕기ㅏ게 ㅎㅐ놓고 나한테 게임 도중 쳐 나갓다고 패널티 거는데 진짜 화가 납니다 15분 패널티 이러네 내 피시방 비 니가 줄거냐",
+        "evidence": [
+          {
+            "text": "지가 ㅏ튕기ㅏ게 ㅎㅐ놓고 나한테 게임 도중 쳐 나갓다고 패널티 거는데 진짜 화가 납니다",
+            "start": 0,
+            "end": 48
+          }
+        ],
+        "playtime_at_review_minutes": 15833,
+        "helpful_votes": 14
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "negative_count": 81,
+      "evaluated_count": 83,
+      "playtime_median_minutes": 14004,
+      "summary": "특정 살인마의 과도한 성능과 너프 요구, 생존자 편향 및 솔큐와 다인큐 간 격차 등 밸런스가 무너졌다는 불만이 지배적이에요.",
+      "representative_review": {
+        "review_id": "238436781",
+        "text": "이 ㅆ새끼는 진짜로 대체제가 없어서 할뿐이지 대체제 나오는 순간 바로 관짝행임 개발자 새끼들은 게임 ㅈ도 안해보고 밸런스 딸깍 딸깍 눌러서 조절하는데 진짜 이 겜만큼 무너진 밸런스의 게임이 없음 살인마에게는 한없이 불리한 게임에 생존자들에게는 한없이 유리한 게임 다인큐에 온갖 개사기 퍽들 잡을 생각은 안하고 게임 이해도는 개딸리는 북미 애들 징징거리는 거에만 맞춰주니 게임이 이 꼬라지지 그와중에 대표 개발자라는 새끼는 살인마 하기 힘들다는 말에 님 살인마 하기 싫어하는 듯 걍 딴겜 하셈 예를 들면 문명 5? ㅇㅈㄹ 하는데 넌 진짜 어디 행사 나갈때 방검복 방탄복 다 껴입고 나가라 진짜 배 갈라버릴테니까",
+        "evidence": [
+          {
+            "text": "개발자 새끼들은 게임 ㅈ도 안해보고 밸런스 딸깍 딸깍 눌러서 조절하는데 진짜 이 겜만큼 무너진 밸런스의 게임이 없음",
+            "start": 44,
+            "end": 108
+          },
+          {
+            "text": "살인마에게는 한없이 불리한 게임에 생존자들에게는 한없이 유리한 게임 다인큐에 온갖 개사기 퍽들 잡을 생각은 안하고 게임 이해도는 개딸리는 북미 애들 징징거리는 거에만 맞춰주니 게임이 이 꼬라지지 그와중에 대표 개발자라는 새끼는 살인마 하기 힘들다는 말에 님 살인마 하기 싫어하는 듯 걍 딴겜 하셈",
+            "start": 109,
+            "end": 274
+          }
+        ],
+        "playtime_at_review_minutes": 6624,
+        "helpful_votes": 53
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "negative_count": 54,
+      "evaluated_count": 58,
+      "playtime_median_minutes": 17540,
+      "summary": "꾸준한 업데이트를 긍정적으로 보는 시각도 일부 있으나, 핵·버그 방치와 유저 피드백을 외면하는 운영진의 패치 방향에 대한 비판이 압도적이에요.",
+      "representative_review": {
+        "review_id": "238436781",
+        "text": "이 ㅆ새끼는 진짜로 대체제가 없어서 할뿐이지 대체제 나오는 순간 바로 관짝행임 개발자 새끼들은 게임 ㅈ도 안해보고 밸런스 딸깍 딸깍 눌러서 조절하는데 진짜 이 겜만큼 무너진 밸런스의 게임이 없음 살인마에게는 한없이 불리한 게임에 생존자들에게는 한없이 유리한 게임 다인큐에 온갖 개사기 퍽들 잡을 생각은 안하고 게임 이해도는 개딸리는 북미 애들 징징거리는 거에만 맞춰주니 게임이 이 꼬라지지 그와중에 대표 개발자라는 새끼는 살인마 하기 힘들다는 말에 님 살인마 하기 싫어하는 듯 걍 딴겜 하셈 예를 들면 문명 5? ㅇㅈㄹ 하는데 넌 진짜 어디 행사 나갈때 방검복 방탄복 다 껴입고 나가라 진짜 배 갈라버릴테니까",
+        "evidence": [
+          {
+            "text": "개발자 새끼들은 게임 ㅈ도 안해보고 밸런스 딸깍 딸깍 눌러서 조절하는데 진짜 이 겜만큼 무너진 밸런스의 게임이 없음",
+            "start": 44,
+            "end": 108
+          },
+          {
+            "text": "살인마에게는 한없이 불리한 게임에 생존자들에게는 한없이 유리한 게임 다인큐에 온갖 개사기 퍽들 잡을 생각은 안하고 게임 이해도는 개딸리는 북미 애들 징징거리는 거에만 맞춰주니 게임이 이 꼬라지지 그와중에 대표 개발자라는 새끼는 살인마 하기 힘들다는 말에 님 살인마 하기 싫어하는 듯 걍 딴겜 하셈",
+            "start": 109,
+            "end": 274
+          },
+          {
+            "text": "ㅇㅈㄹ 하는데 넌 진짜 어디 행사 나갈때 방검복 방탄복 다 껴입고 나가라 진짜 배 갈라버릴테니까",
+            "start": 287,
+            "end": 340
+          }
+        ],
+        "playtime_at_review_minutes": 6624,
+        "helpful_votes": 53
+      }
+    }
+  ]
+}

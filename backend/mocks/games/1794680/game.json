@@ -1,0 +1,124 @@
+{
+  "app_id": 1794680,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "Vampire Survivors",
+  "name_en": "Vampire Survivors",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/2ca07b690dde645771125ed9d9206c4c5fde4dd4/header.jpg?t=1794307910",
+  "genres": [
+    "액션",
+    "캐주얼",
+    "인디",
+    "RPG"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 협동"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 5000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 64bit / x64 architecture with SSE2 instruction set support / 1 GB RAM / DX11, DX12 capable / 2500 MB 사용 가능 공간",
+    "recommended": null
+  },
+  "headline": "몰려오는 어둠의 피조물들을 쓰러뜨리며 새벽까지 버텨내는 로그라이트 고딕 호러 캐주얼 게임",
+  "description": "숨거나 도망칠 곳 없는 환경에서 수백 마리의 악마와 탄막에 맞서 죽음이 오기 전까지 최대한 오래 생존해야 해요. 매번 골드를 모아 파워업과 업그레이드를 구매하며 다음 생존자를 돕고, 다양한 공격용 무기를 선택하고 레벨을 올려 불어나는 괴물들을 상대해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 646,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-14T22:47:32+09:00",
+    "newest_review_at": "2026-12-13T12:37:15+09:00",
+    "collected_at": "2026-12-14T03:18:10+09:00"
+  },
+  "reference_update": {
+    "date": "2026-08-28T21:50:49+09:00",
+    "title": "Legacy of the Bloodmoon is out now!",
+    "before_count": 505,
+    "after_count": 95,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 15815,
+      "negative_count": 290,
+      "total_count": 16105,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 264541,
+      "negative_count": 4558,
+      "total_count": 269099,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "price",
+      "positive_count": 61,
+      "evaluated_count": 62,
+      "playtime_median_minutes": 2669,
+      "summary": "저렴한 가격 대비 압도적인 플레이 타임과 볼륨을 갖춘 최고의 가성비 게임이라고 입을 모아 호평해요.",
+      "representative_review": {
+        "review_id": "205918599",
+        "text": "뱀서라이크 원조맛집\n\n가격도 착하고 처음 별 생각없이 하다가 10시간넘게 붙잡고 있었음 중독성 존나 강함 \n\n업데이트가 계속되면서 단순한 게임에서 어느정도 복잡해졌고 컨텐츠 추가될 때마다 업적해금하는 재미가 있음\n\nDLC나오기 시작하면서 접은듯 이젠 먼가 너무 많아 업적해금도 크게 어렵지않아서 계속 붙잡을 동기부여가 약한듯\n\nco-op은 지원하고 멀티는 테스트중인걸로 아는데 온라인모드 나오면 그때 오래 할듯함",
+        "evidence": [
+          {
+            "text": "뱀서라이크 원조맛집\n\n가격도 착하고 처음 별 생각없이 하다가 10시간넘게 붙잡고 있었음",
+            "start": 0,
+            "end": 48
+          }
+        ],
+        "playtime_at_review_minutes": 11280,
+        "helpful_votes": 5
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 53,
+      "evaluated_count": 63,
+      "playtime_median_minutes": 2335,
+      "summary": "방대한 볼륨과 다양한 캐릭터, 무기, 도전과제, DLC 등 풍부한 즐길 거리를 크게 호평하지만, 추가 요소가 너무 많아 진입장벽이 되거나 해금이 막막하다는 반응도 있어요.",
+      "representative_review": {
+        "review_id": "205918599",
+        "text": "뱀서라이크 원조맛집\n\n가격도 착하고 처음 별 생각없이 하다가 10시간넘게 붙잡고 있었음 중독성 존나 강함 \n\n업데이트가 계속되면서 단순한 게임에서 어느정도 복잡해졌고 컨텐츠 추가될 때마다 업적해금하는 재미가 있음\n\nDLC나오기 시작하면서 접은듯 이젠 먼가 너무 많아 업적해금도 크게 어렵지않아서 계속 붙잡을 동기부여가 약한듯\n\nco-op은 지원하고 멀티는 테스트중인걸로 아는데 온라인모드 나오면 그때 오래 할듯함",
+        "evidence": [
+          {
+            "text": "업데이트가 계속되면서 단순한 게임에서 어느정도 복잡해졌고 컨텐츠 추가될 때마다 업적해금하는 재미가 있음",
+            "start": 61,
+            "end": 118
+          }
+        ],
+        "playtime_at_review_minutes": 11280,
+        "helpful_votes": 5
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "positive_count": 25,
+      "evaluated_count": 35,
+      "playtime_median_minutes": 1386,
+      "summary": "다양한 무기와 아이템을 조합해 빌드를 만드는 전략적 재미를 높게 평가하지만, 단순한 플레이 루프가 반복되어 금방 질리거나 목표가 부족하다는 아쉬움도 있어요.",
+      "representative_review": {
+        "review_id": "233890475",
+        "text": "이 겜이 뜬 이유가 있음 일단 무기 모아서 하는 재미가 있고 개인적인 의견으로는 친구들이랑 하는 것 보다는 혼자하는게 더 재밌었던 것 같음",
+        "evidence": [
+          {
+            "text": "일단 무기 모아서 하는 재미가 있고 개인적인 의견으로는 친구들이랑 하는 것 보다는 혼자하는게 더 재밌었던 것 같음",
+            "start": 14,
+            "end": 77
+          }
+        ],
+        "playtime_at_review_minutes": 1287,
+        "helpful_votes": 1
+      }
+    }
+  ],
+  "cautions": []
+}

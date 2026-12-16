@@ -1,0 +1,128 @@
+{
+  "app_id": 1449850,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "name_ko": "Yu-Gi-Oh! Master Duel",
+  "name_en": "Yu-Gi-Oh! Master Duel",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
+  "genres": [
+    "시뮬레이션",
+    "전략",
+    "무료 플레이"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티"
+  ],
+  "price": {
+    "is_free": true,
+    "amount": 0,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": false,
+  "requirements": {
+    "minimum": "Windows 11 Home (64bit) latest revision / Intel Core i5-9400F / 8 GB RAM / NVIDIA GeForce GTX 1650 / 64 GB 사용 가능 공간",
+    "recommended": "Windows 11 Home (64bit) latest revision / Intel Core i5-11400F / 16 GB RAM / NVIDIA GeForce RTX 3060 / 128 GB 사용 가능 공간"
+  },
+  "headline": "인기 트레이딩 카드 게임 「유희왕OCG」를 온라인으로 즐길 수 있는 전략 디지털 카드 게임",
+  "description": "10,000종류가 넘는 수록 카드로 나만의 덱을 구성해 전 세계 듀얼리스트들과 대전을 펼치는 게임이에요. 카드에 얽힌 이야기를 따라가는 솔로 모드와 다양한 규칙의 이벤트·대회에 참여하며 듀얼 실력을 키울 수 있어요. 모바일 앱 「Yu-Gi-Oh! Neuron」 연동과 시험 드로우 기능 등 덱 구축을 돕는 편의 시스템도 제공해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1012,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-17T21:48:34+09:00",
+    "newest_review_at": "2026-12-14T11:26:23+09:00",
+    "collected_at": "2026-12-15T02:31:30+09:00"
+  },
+  "reference_update": {
+    "date": "2026-08-28T08:47:11+09:00",
+    "title": "The Yu-Gi-Oh! WORLD CHAMPIONSHIP 2026 Is Here!​",
+    "before_count": 500,
+    "after_count": 100,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 6298,
+      "negative_count": 2181,
+      "total_count": 8479,
+      "label": "Mostly Positive"
+    },
+    "all": {
+      "positive_count": 73842,
+      "negative_count": 30289,
+      "total_count": 104131,
+      "label": "Mostly Positive"
+    }
+  },
+  "strengths": [],
+  "cautions": [
+    {
+      "aspect_id": "balance",
+      "negative_count": 169,
+      "evaluated_count": 173,
+      "playtime_median_minutes": 17852,
+      "summary": "코인 토스로 결정되는 선공 유리 구도와 특정 티어덱 위주의 메타, 덱 간 위력 격차가 심하다는 비판이 압도적이에요.",
+      "representative_review": {
+        "review_id": "196450919",
+        "text": "상대가 딸치려할때\n당장 야추잡고 꺾어버리지 못하면 서렌쳐야하는 게임\n인플레가 올라가면서\n야추가 3개에다 재생을하며 분출력이 올라가고\n남이 쓰던 팔잘라와 지한테 달고 딸치면서 내 야추를 조지고있음",
+        "evidence": [
+          {
+            "text": "인플레가 올라가면서\n야추가 3개에다",
+            "start": 38,
+            "end": 57
+          },
+          {
+            "text": "재생을하며 분출력이 올라가고",
+            "start": 58,
+            "end": 73
+          }
+        ],
+        "playtime_at_review_minutes": 43338,
+        "helpful_votes": 15
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "negative_count": 46,
+      "evaluated_count": 49,
+      "playtime_median_minutes": 24856,
+      "summary": "편향된 금지·제한 조치와 과도한 파워 인플레 카드 출시, 사전 공지 없는 긴급 점검과 미흡한 소통 등 운영 전반에 대한 비판이 압도적이에요.",
+      "representative_review": {
+        "review_id": "233651267",
+        "text": "밸런스를 맞출 생각이 없는 게임, 지원 받는 소수의  테마만 살아남고 나머지 테마들은 신규 카드 신규 지원에 밀려 사용이 거의 불가능한 쓰레기 게임",
+        "evidence": [
+          {
+            "text": "밸런스를 맞출 생각이 없는 게임, 지원 받는 소수의  테마만 살아남고 나머지 테마들은 신규 카드 신규 지원에 밀려 사용이 거의 불가능한 쓰레기 게임",
+            "start": 0,
+            "end": 82
+          }
+        ],
+        "playtime_at_review_minutes": 3205,
+        "helpful_votes": 13
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "negative_count": 45,
+      "evaluated_count": 51,
+      "playtime_median_minutes": 7390,
+      "summary": "자신만의 덱을 짜고 상대의 수를 예측해 돌파하는 전략적 재미를 좋게 보기도 하지만, 한 턴에 너무 길게 이어지는 전개와 복잡한 효과 텍스트, 행동을 막는 무효화 위주의 진행에 불만을 느끼는 의견이 지배적이에요.",
+      "representative_review": {
+        "review_id": "196450919",
+        "text": "상대가 딸치려할때\n당장 야추잡고 꺾어버리지 못하면 서렌쳐야하는 게임\n인플레가 올라가면서\n야추가 3개에다 재생을하며 분출력이 올라가고\n남이 쓰던 팔잘라와 지한테 달고 딸치면서 내 야추를 조지고있음",
+        "evidence": [
+          {
+            "text": "상대가 딸치려할때\n당장 야추잡고 꺾어버리지 못하면 서렌쳐야하는 게임",
+            "start": 0,
+            "end": 37
+          }
+        ],
+        "playtime_at_review_minutes": 43338,
+        "helpful_votes": 15
+      }
+    }
+  ]
+}

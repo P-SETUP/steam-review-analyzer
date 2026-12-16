@@ -1,0 +1,1832 @@
+{
+  "app_id": 1426210,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 2,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 4
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243140214",
+          "text": "부모님 이혼 과정을 애들 시선에서 이해할 수 있게 도와주는 듯하는 게임 노잼",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2026-12-06T03:35:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "242616376",
+          "text": "개씹핵꿀좆잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-11-30T00:30:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "234956110",
+          "text": "자극적인 게임을 좋아한다면 비추\n너무 유치해요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2026-09-11T05:39:57+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233253369",
+          "text": "친구가 없어서 못 했어요\n재밌어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 36,
+          "created_at": "2026-08-20T17:57:36+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232508073",
+          "text": "게임은 샀는데 친구가 없어서 엔딩은 유튜브로 봤던 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2026-08-10T23:24:11+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "231595856",
+          "text": "너무 재밌어요\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-07-30T00:16:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227481217",
+          "text": "아 이혼 취소할때까지 가둬두고 패는게임 재밌읍니다 ^_^b 집에있는 청소기와 공구함에게 잘해줘야겠다는 생각이 드네요 추천드립니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-06-08T20:55:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225505647",
+          "text": "같이 할 단짝을 구합니다\n재밌는데 재미를 못느꼈어요 아직",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2026-05-15T05:48:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219206836",
+          "text": "황경원 븅신 ㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 54,
+          "created_at": "2026-02-26T01:26:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218305983",
+          "text": "바보랑 하면 싸움나는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-02-15T00:40:32+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217421751",
+          "text": "ea play 구독하고 실행하려는데 자꾸 트라이얼로 실행됩니다. 도움 부탁드립니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2026-02-02T22:26:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ea play 구독하고 실행하려는데 자꾸 트라이얼로 실행됩니다.",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217170583",
+          "text": "하킴 박사는 잘 모르겠고 친구를 막 찢고 싶으면 개추",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2026-01-31T00:28:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216664166",
+          "text": "재밋는데...나 이거 산적없는데 왜 라이브러리에 있냐;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62,
+          "created_at": "2026-01-24T15:21:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215637955",
+          "text": "플탐 이 너무김",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 109,
+          "created_at": "2026-01-10T20:02:11+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "플탐 이 너무김",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "209983196",
+          "text": "멀티 친구랑 2인용이 안되네요 ㅠㅠEA도 가입해 보고 친구초대도 해보고 가족도 등록해 보고 해도 다안되네요 ㅠㅠ",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 25,
+          "created_at": "2025-11-24T11:23:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멀티 친구랑 2인용이 안되네요",
+                  "start": 0,
+                  "end": 16
+                },
+                {
+                  "text": "ㅠㅠEA도 가입해 보고 친구초대도 해보고 가족도 등록해 보고 해도 다안되네요 ㅠㅠ",
+                  "start": 17,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205587522",
+          "text": "최고의 코옵게임입니다\n\n\n2인 코옵으로 무조건 해야 게임이 됩니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2025-10-01T11:21:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "2인 코옵으로 무조건 해야 게임이 됩니다",
+                  "start": 14,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "201374999",
+          "text": "이거 안사면 벌거숭이두더지쥐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-08-04T01:51:24+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "201327762",
+          "text": "고티는 니미\n1챕터 끝나면 튕기는거 아직도 안고쳤네",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2025-08-03T10:50:08+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "고티는 니미\n1챕터 끝나면 튕기는거 아직도 안고쳤네",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200826653",
+          "text": "각종 커뮤니티에서 요구사항이 가장 높은 게임이라며 우스개소리가 오가는 걸 보고 호기심이 생겨 관심을 가지게 된 게임\n\n플레이하면서 굉장히 많은 고민을 하고 만들어진 게임이라고 생각이 여러번 들었다. 두 사람이 같이 플레이하는 코옵 게임의 특성을 속속히 파악하고 그에따른 애로사항은 없에고 재미는 극대화하려 한 노력이 돋보였다.\n\n연출이 훌륭해 감탄을 하게 되는 부분들이 있었고 긴박한 상황이나 액션성이 강한 장면에서 나오는 적절한 배경음악도 몰입감을 잘 더해주었다.\n\n물론 게임플레이 면도 굉장히 인상깊었다. 기본적인 큰 틀로는 플래포밍을 주로 하게되지만 슈팅, 핵앤슬래시 등의 다른 장르의 플레이스타일도 간간히 나타나 색다른 느낌을 주었다. 둘이서 퍼즐을 풀며 플래포밍을 통해 진행하는 방식은 [포탈 2]의 코옵모드와 꽤 닮아있다고 느꼈는데 매 챕터마다 이전의 능력은 잃고 새로운 능력을 얻어서 식상해지지 않고 즐겁게 플레이할 수 있었다.\n\n게임 진행에는 사실 관계없는 이스터에그나 주변 환경과의 상호작용, 그리고 같이 플레이하는 상대방과 할 수 있는 미니게임들이 게임 속속들이 채워져있어 그것들을 발견하고 가지고 노는 데만에도 한참을 보낸 것 같다. 새로운 마을이나 광장같은 곳에 이르면 진행할 생각보다 저기엔 뭐가 있을까 하고 뛰어가보면 항상 나를 실망시키지 않고 무언가 나를 반겨주었다.\n\n이 게임은 플레이 하고자 하는 본인과 비슷한 수준의 경험을 가진 분과 하여야 한다고 생각한다. 전체적으로 어려운 게임은 아니라고 생각하지만 특정 구역들은 준수한 수준의 컨트롤을 요구하기 때문이다. 최근들어 여유시간이 부족해 게임을 몰아하면서도 재미를 못 느꼈었는데 이 게임을 하면서는 정말 즐거웠었기에 관심이 있다면 꼭 해보길 추천한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2025-07-27T19:29:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "전체적으로 어려운 게임은 아니라고 생각하지만 특정 구역들은 준수한 수준의 컨트롤을 요구하기 때문이다.",
+                  "start": 723,
+                  "end": 779
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "기본적인 큰 틀로는 플래포밍을 주로 하게되지만 슈팅, 핵앤슬래시 등의 다른 장르의 플레이스타일도 간간히 나타나 색다른 느낌을 주었다.",
+                  "start": 285,
+                  "end": 359
+                },
+                {
+                  "text": "매 챕터마다 이전의 능력은 잃고 새로운 능력을 얻어서 식상해지지 않고 즐겁게 플레이할 수 있었다.",
+                  "start": 416,
+                  "end": 470
+                },
+                {
+                  "text": "그리고 같이 플레이하는 상대방과 할 수 있는 미니게임들이 게임 속속들이 채워져있어 그것들을 발견하고 가지고 노는 데만에도 한참을 보낸 것 같다.",
+                  "start": 509,
+                  "end": 589
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "연출이 훌륭해 감탄을 하게 되는 부분들이 있었고 긴박한 상황이나 액션성이 강한 장면에서 나오는 적절한 배경음악도 몰입감을 잘 더해주었다.",
+                  "start": 184,
+                  "end": 260
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "연출이 훌륭해 감탄을 하게 되는 부분들이 있었고 긴박한 상황이나 액션성이 강한 장면에서 나오는 적절한 배경음악도 몰입감을 잘 더해주었다.",
+                  "start": 184,
+                  "end": 260
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "두 사람이 같이 플레이하는 코옵 게임의 특성을 속속히 파악하고 그에따른 애로사항은 없에고 재미는 극대화하려 한 노력이 돋보였다.",
+                  "start": 111,
+                  "end": 182
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199838904",
+          "text": "이 게임을 구매한후에 이름을 확인하였다.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2025-07-15T16:07:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197891903",
+          "text": "연인이랑 쉽고 재미있게 즐길 수 있는 게임!!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-06-23T01:14:13+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "연인이랑 쉽고 재미있게 즐길 수 있는 게임!!!",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "연인이랑 쉽고 재미있게 즐길 수 있는 게임!!!",
+                  "start": 0,
+                  "end": 26
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "194212217",
+          "text": "그래픽도 좋고 사운드도 좋고 전체적으로 마음에 들어요 혼자서도 하고싶은데 친구있을때만 할수있다는게 아쉽네요ㅠㅠㅠ 아 계속하고싶다 맨날 해줘라~~~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2025-05-04T23:04:25+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 좋고 사운드도 좋고 전체적으로 마음에 들어요",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 좋고 사운드도 좋고 전체적으로 마음에 들어요",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "혼자서도 하고싶은데 친구있을때만 할수있다는게 아쉽네요ㅠㅠㅠ",
+                  "start": 30,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192856947",
+          "text": "ㅅㅣ발 친구가 필요해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2025-04-16T19:09:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190851578",
+          "text": "게임이 재밌는데 그래픽도 상당히 좋아서 즐기기 좋은것 같습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 41,
+          "created_at": "2025-03-22T10:50:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임이 재밌는데 그래픽도 상당히 좋아서 즐기기 좋은것 같습니다",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "188483280",
+          "text": "와이프랑 하려고 샀다가 친구랑 끝내게 되는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96,
+          "created_at": "2025-02-22T19:30:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188456479",
+          "text": "현피 조장게임.  중간중간 지루한 면이 많음 \n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2025-02-22T10:18:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187528776",
+          "text": "친구랑 같이 게임을 할려고 EA로그인을 했는데 아무리 PASS 인증을 하고 공식 EA 앱에 들어가서 게정을 만들고 시도를 해봐도 전혀 안됩니다 이거 쓰레기에요 걍 한 2시간동안 해봤는데 전혀 안되고 계속 계정 로그인을 해도 오류 났다고 뜨고 게임이 실행이 안됩니다 이거 절대로 플레이 하지 마세요 진짜 이게임 할려고 로그인 하다가 혈압올라 죽을것 같아요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2025-02-09T15:21:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "걍 한 2시간동안 해봤는데 전혀 안되고 계속 계정 로그인을 해도 오류 났다고 뜨고 게임이 실행이 안됩니다",
+                  "start": 89,
+                  "end": 147
+                },
+                {
+                  "text": "친구랑 같이 게임을 할려고 EA로그인을 했는데 아무리 PASS 인증을 하고 공식 EA 앱에 들어가서 게정을 만들고 시도를 해봐도 전혀 안됩니다",
+                  "start": 0,
+                  "end": 79
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186995721",
+          "text": "친구랑 하니까 재밌네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2025-02-02T23:03:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 하니까 재밌네요",
+                  "start": 0,
+                  "end": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "184471838",
+          "text": "함께 게임할 수 있는 사람과 협동하는 것이 재미있다.\n3D 게임 재미있어요 :)\n\n아주 재미나요 \n게임도 재미있는데 누구랑 하느냐가 더 중요 한거 같아용 수고링",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-01-02T07:10:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "함께 게임할 수 있는 사람과 협동하는 것이 재미있다.",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183636836",
+          "text": "로컬플레이로 하려는데 인트로부터 입구컷당함 인트로부터 튕길 정도면 겜 못할 것 같아서 환불",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 24,
+          "created_at": "2024-12-25T18:38:44+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "로컬플레이로 하려는데 인트로부터 입구컷당함",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "인트로부터 튕길 정도면 겜 못할 것 같아서 환불",
+                  "start": 24,
+                  "end": 50
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": 2460,
+      "top_aspects": [
+        {
+          "aspect_id": "multiplayer",
+          "review_count": 9
+        },
+        {
+          "aspect_id": "story",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 4
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "240560442",
+          "text": "친구랑 하기 좋은 게임입니다 재밌어요~!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2663,
+          "created_at": "2026-11-19T18:34:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 하기 좋은 게임입니다",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237460477",
+          "text": "영화같은 게임 .. 이 게임 덕분에 협동게임을 더 하고 싶어졌는데 이 게임 때문에 다른 게임은 만족이 안돼요\n최고 최고",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2556,
+          "created_at": "2026-10-11T21:48:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "영화같은 게임 ..",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "237367274",
+          "text": "이건 마스터피스임 스플릿보다 나음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3850,
+          "created_at": "2026-10-10T21:44:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "235188488",
+          "text": "최고의 추억 겜이다. 아버지와 하던게 너무나도 재미있었다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2485,
+          "created_at": "2026-09-13T22:54:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아버지와 하던게 너무나도 재미있었다.",
+                  "start": 12,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234153747",
+          "text": "잇 테이크 투 안한 뇌 삽니다..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3522,
+          "created_at": "2026-08-31T20:10:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "232418930",
+          "text": "3명이랑 했는데 또 해도 전혀 지겹지 않았음. 사양이 높은 겜이지만(+친구) 사얌만 된다면 이거만 한 갓겜이 있을까..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2476,
+          "created_at": "2026-08-09T20:03:42+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "사양이 높은 겜이지만(+친구) 사얌만 된다면 이거만 한 갓겜이 있을까..",
+                  "start": 26,
+                  "end": 66
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "226936199",
+          "text": "챕터마다 기믹이 바뀌는게 정말 신선하고 재밌어요! 그런데도 헷갈리지 않고 직관적이에요. 판정도 후한 편이라서 친구들이랑 같이 하기가 무척 좋았습니다. 처음엔 플스로 했고, 다른 친구들이랑 또 하고 싶어서 스팀으로 다시 샀는데 후회 안해요.\n유일한 단점은 닥터 하킴(그 책-_-)을 죽일 수 없다는 거예요. 마지막 보스가 분명히 그 책-_-일거라고 생각했는데 아니더라고요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5322,
+          "created_at": "2026-06-01T20:42:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "판정도 후한 편이라서 친구들이랑 같이 하기가 무척 좋았습니다.",
+                  "start": 49,
+                  "end": 83
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "챕터마다 기믹이 바뀌는게 정말 신선하고 재밌어요!",
+                  "start": 0,
+                  "end": 27
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그런데도 헷갈리지 않고 직관적이에요.",
+                  "start": 28,
+                  "end": 48
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221821024",
+          "text": "친구랑 신간과 우정이 깨지기 좋은 게임\r\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5774,
+          "created_at": "2026-03-27T21:04:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218942639",
+          "text": "자녀와 함께 하기 좋아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 5985,
+          "created_at": "2026-02-22T19:33:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "자녀와 함께 하기 좋아요",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216921743",
+          "text": "진짜 잘 만든 게임 가격 땜에 못 하고 있던 친구들 여러 명 납치해서 4회차 정도 즐긴 거 같은데 항상 재미있었음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2977,
+          "created_at": "2026-01-27T15:43:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "206689621",
+          "text": "커플용 게임으로는 이거만한 게 없다. 쉬운 난이도와 그럼에도 빵빵한 분량, 좋은 서사 랑 이쁜 배경까지 돈이 아깝지 않은 갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2492,
+          "created_at": "2025-10-14T14:43:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉬운 난이도와 그럼에도 빵빵한 분량, 좋은 서사 랑 이쁜 배경까지 돈이 아깝지 않은 갓겜",
+                  "start": 21,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉬운 난이도와 그럼에도 빵빵한 분량, 좋은 서사 랑 이쁜 배경까지 돈이 아깝지 않은 갓겜",
+                  "start": 21,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉬운 난이도와 그럼에도 빵빵한 분량, 좋은 서사 랑 이쁜 배경까지 돈이 아깝지 않은 갓겜",
+                  "start": 21,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉬운 난이도와 그럼에도 빵빵한 분량, 좋은 서사 랑 이쁜 배경까지 돈이 아깝지 않은 갓겜",
+                  "start": 21,
+                  "end": 70
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "커플용 게임으로는 이거만한 게 없다.",
+                  "start": 0,
+                  "end": 20
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "쉬운 난이도와 그럼에도 빵빵한 분량, 좋은 서사 랑 이쁜 배경까지 돈이 아깝지 않은 갓겜",
+                  "start": 21,
+                  "end": 70
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "205753922",
+          "text": "내용도 너무 좋고 재미있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6712,
+          "created_at": "2025-10-03T17:20:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "내용도 너무 좋고 재미있다",
+                  "start": 0,
+                  "end": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200303694",
+          "text": "너무 재미있었어요. 친구 바꿔가면서 계속 하는 중인데, 할 때 마다 너무 재미있네요. 게임 처음 하는 친구 꼬셔서 하기에도 딱 좋은 게임인 것 같아요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3701,
+          "created_at": "2025-07-21T23:01:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 처음 하는 친구 꼬셔서 하기에도 딱 좋은 게임인 것 같아요!",
+                  "start": 48,
+                  "end": 84
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200254908",
+          "text": "그래픽 진짜 너무 예쁘고 힐링됨. 근데 무작정 너무 쉬운것도 아니고 은근 이것저것 해야할거 많아서 시간 가는줄 모르게 할 수 있는 게임인듯. 진짜 정신없이 하게되고 중간중간 미니게임도 있고 캐릭터 능력도 계속 바뀌니까 자꾸 새로운 게임 하는것 같아서 질리지않고 오래 할 수 있음. 게임 한번하는데 너무 비싼거 아닌가 싶었는데 한번이 아니라 두세번 해도 안질렸어요. 팀워크가 중요한 게임이라 가끔 심술나면 분탕질하는것도 재밌음ㅋㅋㅋㅋ 이런게임 많이 나오면 좋겠네요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2844,
+          "created_at": "2025-07-21T04:45:00+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "근데 무작정 너무 쉬운것도 아니고 은근 이것저것 해야할거 많아서 시간 가는줄 모르게 할 수 있는 게임인듯.",
+                  "start": 19,
+                  "end": 78
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 정신없이 하게되고 중간중간 미니게임도 있고 캐릭터 능력도 계속 바뀌니까 자꾸 새로운 게임 하는것 같아서 질리지않고 오래 할 수 있음.",
+                  "start": 79,
+                  "end": 156
+                },
+                {
+                  "text": "근데 무작정 너무 쉬운것도 아니고 은근 이것저것 해야할거 많아서 시간 가는줄 모르게 할 수 있는 게임인듯.",
+                  "start": 19,
+                  "end": 78
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽 진짜 너무 예쁘고 힐링됨.",
+                  "start": 0,
+                  "end": 18
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "팀워크가 중요한 게임이라 가끔 심술나면 분탕질하는것도 재밌음ㅋㅋㅋㅋ",
+                  "start": 204,
+                  "end": 241
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "게임 한번하는데 너무 비싼거 아닌가 싶었는데 한번이 아니라 두세번 해도 안질렸어요.",
+                  "start": 157,
+                  "end": 203
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "199022139",
+          "text": "와이프: 스토리 전개가 좋습니다\r\n남편: 굿 개쩔",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3239,
+          "created_at": "2025-07-05T23:40:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "와이프: 스토리 전개가 좋습니다",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197680047",
+          "text": "쌉추천~ 너무 재밌어서 3번째 하는중",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2635,
+          "created_at": "2025-06-20T16:20:27+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "195603183",
+          "text": "재미있어여",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3015,
+          "created_at": "2025-05-25T15:51:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193476491",
+          "text": "단점이라곤 찾아볼 수 없는 초-갓겜\n엔딩 세 번 봤는데 할 때마다 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2602,
+          "created_at": "2025-04-24T21:51:37+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "193456458",
+          "text": "현시점 최고 아웃풋\n그래픽 연출 스토리 거를 타선이 없음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3006,
+          "created_at": "2025-04-24T13:54:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "현시점 최고 아웃풋\n그래픽 연출 스토리 거를 타선이 없음",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "현시점 최고 아웃풋\n그래픽 연출 스토리 거를 타선이 없음",
+                  "start": 0,
+                  "end": 31
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "193183589",
+          "text": "[h1[b]명불허전 몰입감, 작품성 최고인 게임[/b][/h1]\n[h2][b]🏆도전과제 100% 달성 완료[/b][/h2]\n필요한 건 함께 플레이할 수 있는 친구. (ㅜㅜ)\n하고 싶다 해서 하고 싶을 때 마다 할 수 없는 게임이기 때문에\n더 유니크한 게임일지도.\n\n게임 안 좋아하는 친구에게 단 하나의 게임을 추천하라 한다면\n단언 It takes two를 추천할 것 같다.\n\n몇 회차를 해도 질리지 않는 명작 중의 명작.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3244,
+          "created_at": "2025-04-20T21:47:10+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "필요한 건 함께 플레이할 수 있는 친구.",
+                  "start": 70,
+                  "end": 92
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190973615",
+          "text": "컴퓨터 게임을 처음해보는 와이프도 정말 재미있다며 잠 안자고 하자던 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2463,
+          "created_at": "2025-03-23T19:29:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190001538",
+          "text": "12살 10살 8살 애들이 좋아해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2466,
+          "created_at": "2025-03-12T16:02:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "188606704",
+          "text": "두명이 함께 푸는 고퀄리티 창의적인 퍼즐들을 만든 제작진에게 경의를 표한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2771,
+          "created_at": "2025-02-24T04:32:26+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "두명이 함께 푸는 고퀄리티 창의적인 퍼즐들을 만든 제작진에게 경의를 표한다.",
+                  "start": 0,
+                  "end": 42
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "187397529",
+          "text": "여태까지 했던 모든 협동게임중 원탑\n매번 다른 사람과 총 4번 스토리 끝까지 다 봤는데도 또 하자고 하는사람 있으면 또할거같음\n친구패스 있어서 한명만사도 되니까 개꿀 내가 사놓으니까 하고싶단사람만 있으면 언제든 같이하기 가능\n할인안할때 제값으로 샀는데 한개도 아깝지가 않아",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2575,
+          "created_at": "2025-02-08T02:37:52+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구패스 있어서 한명만사도 되니까 개꿀 내가 사놓으니까 하고싶단사람만 있으면 언제든 같이하기 가능",
+                  "start": 71,
+                  "end": 125
+                },
+                {
+                  "text": "할인안할때 제값으로 샀는데 한개도 아깝지가 않아",
+                  "start": 126,
+                  "end": 152
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "186598968",
+          "text": "갓겜 여러명이랑 해도 각자 반응도 다르고 소소하게 새로 발견하는 것들도 많아서 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2581,
+          "created_at": "2025-01-28T20:55:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "갓겜 여러명이랑 해도 각자 반응도 다르고 소소하게 새로 발견하는 것들도 많아서 재밌음",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "갓겜 여러명이랑 해도 각자 반응도 다르고 소소하게 새로 발견하는 것들도 많아서 재밌음",
+                  "start": 0,
+                  "end": 47
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "183784308",
+          "text": "3회차 리플레이중 생각 날 때마다 할 듯 미치겠어요 할때마다 새로운 감성임 디테일도 개쩜\r\n유일한 단점이라면 같이할 사람이 필요하다는 것.. 무조건 하세요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 3060,
+          "created_at": "2024-12-27T04:14:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "디테일도 개쩜\r\n유일한 단점이라면 같이할 사람이 필요하다는 것..",
+                  "start": 42,
+                  "end": 78
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182951915",
+          "text": "특이하고 재밌고 귀엽고 같이 게임 하기에 너무 좋은 게임 같아요.\n무해해서 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2779,
+          "created_at": "2024-12-17T20:30:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "특이하고 재밌고 귀엽고 같이 게임 하기에 너무 좋은 게임 같아요.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "특이하고 재밌고 귀엽고 같이 게임 하기에 너무 좋은 게임 같아요.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "179214032",
+          "text": "게임의 만듬새가 아주 좋다.\r\n오랜 시간 다양한 게임을 해 온 경험을 돌이켜 봐도 완성도는 탑 10안에 들 것 같다.\r\n완성도와 재미가 직접 비례할 만큼의 최고의 게임은 아니지만\r\n충분히 시간을 내서 즐길만한 게임이라고 생각한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2843,
+          "created_at": "2024-11-17T16:40:43+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162460411",
+          "text": "네가 뭘 원할지 몰라서 다 준비해봤어.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 2743,
+          "created_at": "2024-04-08T13:29:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154731821",
+          "text": "여친과 이게임을 함께 했는데 이제 전여친이 되었어요!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9017,
+          "created_at": "2023-12-30T02:48:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 14,
+      "years_used": 6,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "difficulty",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "164488648",
+          "text": "한 명만 사도 되는 줄 모르고 같이 사서 저는 환불받았어요. 제가 남자친구보다 조작이 서툴러서 가아끔 눈치 보이는 상황이 있긴 하지만, 스토리도 넘 좋고 기획도 좋고 예쁘고 매 편마다 도구가 바뀌는 것도 신선하고... 솔직히 최고인거 같아요. 존잼. 난이도도 무난해서 스트레스 안받고 행복하게 하고 있어요. 후속편 있으면 다 구매하고 싶은 기분입니다 ㅜㅜ 게임이 끝나가는게 넘 아쉬워요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 444,
+          "created_at": "2024-05-05T21:24:02+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "난이도도 무난해서 스트레스 안받고 행복하게 하고 있어요.",
+                  "start": 140,
+                  "end": 171
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리도 넘 좋고 기획도 좋고 예쁘고 매 편마다 도구가 바뀌는 것도 신선하고...",
+                  "start": 76,
+                  "end": 121
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리도 넘 좋고 기획도 좋고 예쁘고 매 편마다 도구가 바뀌는 것도 신선하고...",
+                  "start": 76,
+                  "end": 121
+                }
+              ]
+            },
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "한 명만 사도 되는 줄 모르고 같이 사서 저는 환불받았어요.",
+                  "start": 0,
+                  "end": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "156850131",
+          "text": "진짜 진짜 지금껏 해봤던 겜 중 탑급으로 갓겜임\n스토리도 흥미진진하고 지겹지 않음\n책 초반엔 ㅈㄴ 싸가지 없는데 마지막엔 도와줘서 훈훈하게 끝남\n(큐티야 미안해 큐티야 미안해 큐티야 미안해 큐티야 미안해 큐티야 미안해 큐티야 미안해 큐티야 미안해)\n괴롭히기 좋은 친구랑 하면 좋을 듯\n꼭 찐친이랑 하셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-01-26T17:29:09+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리도 흥미진진하고 지겹지 않음",
+                  "start": 27,
+                  "end": 45
+                },
+                {
+                  "text": "책 초반엔 ㅈㄴ 싸가지 없는데 마지막엔 도와줘서 훈훈하게 끝남",
+                  "start": 46,
+                  "end": 80
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "139587860",
+          "text": "진짜 갓겜중에 갓겜 할인할때 친구랑 같이사는거 추천",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 49,
+          "created_at": "2023-06-05T21:16:05+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "진짜 갓겜중에 갓겜 할인할때 친구랑 같이사는거 추천",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "122475648",
+          "text": "중국인들  때문에 환불요청되서 세일할때 삿는데 .... 다신 못하겠네 ..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 154,
+          "created_at": "2022-09-19T19:04:51+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "112590143",
+          "text": "진짜 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 179,
+          "created_at": "2022-03-21T21:03:13+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "110140941",
+          "text": "재밌긴함 근데 어웨이아웃보다 재미없는듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 128,
+          "created_at": "2022-02-13T21:39:44+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "108207908",
+          "text": "친구랑 하기 좋네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 117,
+          "created_at": "2022-01-17T23:52:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "multiplayer",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "친구랑 하기 좋네요",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "108004217",
+          "text": "진짜 퀄 좋고 플탐이 좀 길긴 하지만(11.5시간)\n개 띵작이네요\n감사합니다 킹아~~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10,
+          "created_at": "2022-01-15T04:44:34+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "진짜 퀄 좋고 플탐이 좀 길긴 하지만(11.5시간)",
+                  "start": 0,
+                  "end": 28
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "107427446",
+          "text": "아니 게임 구매했는데 왜 또 구매임?",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 74,
+          "created_at": "2022-01-06T14:11:02+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "103824486",
+          "text": "게임 구매 후 오리진 가입. 가입하고 보니 무슨 내 계정을 '친구'만 볼 수 있도록 기본 설정되어 있어서 게임 같이 하려고 했던 사람의 아이디를 찾을 수 없음. 친추 불가. 계정을 전체공개로 돌리려고 했더니 무슨 변경까지는 24시간 이상 소요될 수 있다고ㅋㅋ 아니 이걸... 일일이 사람이 변경해주나??????? 24시간은 개뿔 일주일 후에도 상황은 똑같아서 열받아서 환불함.\n\n결론: 오리진때문에 게임은 하지도 못하고 환불. 게임이 수작이면 뭐해 배포를 거지같이 하는데~",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 9,
+          "created_at": "2021-11-25T23:42:17+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "24시간은 개뿔 일주일 후에도 상황은 똑같아서 열받아서 환불함.",
+                  "start": 175,
+                  "end": 210
+                },
+                {
+                  "text": "가입하고 보니 무슨 내 계정을 '친구'만 볼 수 있도록 기본 설정되어 있어서 게임 같이 하려고 했던 사람의 아이디를 찾을 수 없음.",
+                  "start": 16,
+                  "end": 89
+                },
+                {
+                  "text": "친추 불가.",
+                  "start": 90,
+                  "end": 96
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "103386670",
+          "text": "안 돌아가서 그렇지 진짜 재밋엇어요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2021-11-24T21:54:36+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "안 돌아가서 그렇지 진짜 재밋엇어요",
+                  "start": 0,
+                  "end": 19
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "94851261",
+          "text": "3만3천원인데 친구 패스하면 1명 무료로 가능 2명에서 3만3천이면 양호 그가격보다 훨씬 재밌네요ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 115,
+          "created_at": "2021-07-02T10:41:41+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "3만3천원인데 친구 패스하면 1명 무료로 가능 2명에서 3만3천이면 양호 그가격보다 훨씬 재밌네요ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+                  "start": 0,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "93495630",
+          "text": "응애 나 친구 없져 ai사줘",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 178,
+          "created_at": "2021-06-10T13:02:35+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "90057765",
+          "text": "아... 부랄친구랑 하는데 마지막 너무 힘들었다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 95,
+          "created_at": "2021-04-10T19:27:07+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "부랄친구랑 하는데 마지막 너무 힘들었다...",
+                  "start": 5,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

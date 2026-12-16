@@ -1,0 +1,1243 @@
+{
+  "app_id": 646570,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "rules",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "price",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "234957143",
+          "text": "잠깐키고 재밌어서 2사고 휴대폰으로도 사서 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 65,
+          "created_at": "2026-09-11T05:48:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233124309",
+          "text": "명작은 명작이다.\n\n그런데 역시 재미있다고 입소문 타는 게임들은 출시됐을때 바로 했어야 한다는 교훈만 얻고 나는 여기까지만.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 87,
+          "created_at": "2026-08-18T22:54:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229234325",
+          "text": "머리 나빠서 못 깨겠다. 죄송.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 43,
+          "created_at": "2026-06-30T20:54:19+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "머리 나빠서 못 깨겠다. 죄송.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "228853548",
+          "text": "키자마자 2시간빨리고 새벽까지할것같아서 잠깐 끄고 씁니다 존나재밌네용ㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2026-06-26T17:07:23+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "228611220",
+          "text": "엄청재밌네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 23,
+          "created_at": "2026-06-23T10:48:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "227909318",
+          "text": "오.. 재밌네.. 오...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2026-06-14T08:51:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "225089800",
+          "text": "세일하길래 사서해본 겜 처음 하자마자 1시간이 삭제됨 겜 흡입력이 엄청난 겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2026-05-09T15:04:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "223830781",
+          "text": "개노잼인데 어떻게 긍정적 평가인지 모르겠다\n지루하고 그냥카드로 공격방어 하는거뿐인데\n간간히 더해보면 달라질지도",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 37,
+          "created_at": "2026-04-22T17:35:31+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "지루하고 그냥카드로 공격방어 하는거뿐인데",
+                  "start": 24,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "222737022",
+          "text": "너무나도 정적인 카드게임",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2026-04-07T21:53:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "너무나도 정적인 카드게임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221760118",
+          "text": "신선한 자극",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2026-03-27T02:12:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220819271",
+          "text": "개인적으로 카드게임이랑 저랑 좀 안 맞아요\n포커 같은 데에 쓰는 카드를 전혀 몰라서 발라트로라는 게임 자체를 전혀 이해를 못 하겠고 압긍인 이유도 잘 모르겠어요(화투도 모름... 할 줄 아는 보드게임이 바둑, 장기 정도......)\nGOTY 후보에 올랐었던 게임이니까 걍 추천하겠습니다만 솔직히 노잼입니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2026-03-16T22:04:15+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220492432",
+          "text": "졸라 어렵네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 77,
+          "created_at": "2026-03-12T22:49:55+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "졸라 어렵네",
+                  "start": 0,
+                  "end": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "220418902",
+          "text": "슬더스2가 나오긴 했는데 돈이 없어서 그냥 이거 샀다\n확실히 근본 덱빌딩 갓겜은 다르긴하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 71,
+          "created_at": "2026-03-11T21:54:16+09:00",
+          "helpful_votes": 11,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220076240",
+          "text": "와 시간 가는줄 모르고 함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2026-03-07T21:27:44+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "216312497",
+          "text": "간지나는 카드게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2026-01-19T16:18:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "215467197",
+          "text": "까마귀 컷! 이지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 112,
+          "created_at": "2026-01-08T18:10:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "214219112",
+          "text": "tlqkf포션이있었네;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 51,
+          "created_at": "2025-12-26T16:19:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "213931679",
+          "text": "로그라이크덱빌딩 시초겜 2700원은 못참지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 22,
+          "created_at": "2025-12-23T02:44:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "로그라이크덱빌딩 시초겜 2700원은 못참지",
+                  "start": 0,
+                  "end": 23
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "213425928",
+          "text": "아니 드럽게 재밌네..미치것네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69,
+          "created_at": "2025-12-17T00:14:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "205764604",
+          "text": "잘 만든 게임. 매우 재밌다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 113,
+          "created_at": "2025-10-03T20:48:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199118351",
+          "text": "카드 선택지를 본 후에 카드 선택이 강제되지 않아서 좋은듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2025-07-07T00:18:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "카드 선택지를 본 후에 카드 선택이 강제되지 않아서 좋은듯",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197302890",
+          "text": "어렵다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 84,
+          "created_at": "2025-06-15T22:58:14+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어렵다",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189776465",
+          "text": "내가 야겜으로 로그라이크 덱빌딩을 접해가지고 빨리 씬 볼려는 것에 집중되다 보니 로그라이크 덱빌딩을 지루하다 느꼈는데 여기서 다른 점을 못느낌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-03-09T20:39:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186898805",
+          "text": "친구들이 하기 싫데용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-02-01T20:54:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186612801",
+          "text": "첫트만에 승천모드 해금 완 했다. \n나는 천잰가?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83,
+          "created_at": "2025-01-29T01:15:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186018290",
+          "text": "노잼 환불",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2025-01-20T23:27:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185269097",
+          "text": "할 거 없을 때 켜서 잠깐 즐기기 좋은 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81,
+          "created_at": "2025-01-11T01:12:13+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "184535146",
+          "text": "재밌는 로그라이크 카드게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 111,
+          "created_at": "2025-01-02T23:39:02+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "166010669",
+          "text": "1트 만에 첫번째 해금 ㄴㅇㅅ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 110,
+          "created_at": "2024-05-25T13:43:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162641300",
+          "text": "환불할게요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 59,
+          "created_at": "2024-04-11T12:18:33+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 4,
+      "is_short": false,
+      "threshold_minutes": 60540,
+      "top_aspects": [
+        {
+          "aspect_id": "difficulty",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "balance",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241351436",
+          "text": "말이 필요 없지",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 83579,
+          "created_at": "2026-11-24T23:36:09+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237742591",
+          "text": "진짜 똥나오게 재밌네",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 271457,
+          "created_at": "2026-10-15T10:36:26+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "237417213",
+          "text": "그동안 감사했습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 75791,
+          "created_at": "2026-10-11T08:24:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "233732610",
+          "text": "옆에 영상틀어놓고 하기 좋아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68676,
+          "created_at": "2026-08-26T19:16:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "219964336",
+          "text": "할만함 이제 2하러 갈꺼임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 205576,
+          "created_at": "2026-03-06T18:22:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217259280",
+          "text": "사일런트랑 디펙트 며칠 박다가 이 캐릭들은 개노답인거만 느껴짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 118635,
+          "created_at": "2026-02-01T00:15:21+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "사일런트랑 디펙트 며칠 박다가 이 캐릭들은 개노답인거만 느껴짐",
+                  "start": 0,
+                  "end": 34
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "217141730",
+          "text": "그냥 해보면 알수있음 그저갓겜",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 70146,
+          "created_at": "2026-01-30T13:38:21+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217032084",
+          "text": "어려움",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62989,
+          "created_at": "2026-01-29T01:38:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려움",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "211576361",
+          "text": "가성비 갑",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 90269,
+          "created_at": "2025-11-29T15:06:07+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가성비 갑",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203041522",
+          "text": "로그라이크에서 중요하게 보는건 '~하면 될거같은데?'라는 생각을 만들어주는 시스템이랑 아직 갈증이 남았을 때 끝내게해서 다음판을 돌리게하는 동력을 만들어주는게 중요하다고 생각하는데 이게임은 두개를 충족시킨 좋은 게임이라고 생각한다. 와쳐가 무식하게 센 캐릭터이긴 해도 나처럼 머리 덜돌아가는 사람한테는 도전과제 밀어주는 불도저라서  쉽게 100% 완료해서 좋았음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61964,
+          "created_at": "2025-08-28T20:47:30+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "로그라이크에서 중요하게 보는건 '~하면 될거같은데?'라는 생각을 만들어주는 시스템이랑 아직 갈증이 남았을 때 끝내게해서",
+                  "start": 0,
+                  "end": 66
+                },
+                {
+                  "text": "다음판을 돌리게하는 동력을 만들어주는게 중요하다고 생각하는데",
+                  "start": 67,
+                  "end": 100
+                },
+                {
+                  "text": "이게임은 두개를 충족시킨 좋은 게임이라고 생각한다.",
+                  "start": 101,
+                  "end": 129
+                }
+              ]
+            },
+            {
+              "aspect_id": "balance",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "와쳐가 무식하게 센 캐릭터이긴 해도 나처럼 머리 덜돌아가는 사람한테는 도전과제 밀어주는 불도저라서  쉽게 100% 완료해서 좋았음",
+                  "start": 130,
+                  "end": 202
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "200504334",
+          "text": "뉴비라서 아직 잘 모르겠는데 재미있긴 한듯 ㅇㅇ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 135641,
+          "created_at": "2025-07-24T17:28:30+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199258341",
+          "text": "잠깐 즐겨본 뉴비인데 재밌네요. 추천합니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 114479,
+          "created_at": "2025-07-08T13:33:42+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "196933383",
+          "text": "시간 녹이기 적당히 괜찮아요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60862,
+          "created_at": "2025-06-11T10:33:21+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "194469722",
+          "text": "머리가 나빠서 도전과제 100퍼센트 달성하는데 꽤 걸렸네요 흑흑",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78341,
+          "created_at": "2025-05-08T21:37:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "187453168",
+          "text": "조금 해봤는데 할만해요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 66120,
+          "created_at": "2025-02-08T19:16:58+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183206264",
+          "text": "잠깐 맛만봤는데 시간은 잘가네요..",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 72491,
+          "created_at": "2024-12-21T01:22:47+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "183181589",
+          "text": "그렇게 깊이있게 하지는 않았는데 켜두고 딴 거 할 때가 많아서 그런지 플레이타임이 생각보다 많네요.\n재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 81537,
+          "created_at": "2024-12-20T19:20:55+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "181505675",
+          "text": "죽을 때마다 그만 하고 싶다 \n\n\n그만 할 수가 없다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 73240,
+          "created_at": "2024-12-02T22:33:22+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "176697351",
+          "text": "덱빌딩 로그라이크 갑",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 68079,
+          "created_at": "2024-10-09T23:21:28+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "175477753",
+          "text": "롤 매칭 기다리면서 하면 됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 96900,
+          "created_at": "2024-09-22T03:24:10+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "174442767",
+          "text": "가볍게 시간때우기용으로 좋음. 몰입도 좋고 난이도 적당함.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 85923,
+          "created_at": "2024-09-07T23:04:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "몰입도 좋고 난이도 적당함.",
+                  "start": 17,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168748408",
+          "text": "가볍게 할만한 게임입니다.\n아직도 재밌어요.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 445929,
+          "created_at": "2024-07-02T13:04:42+09:00",
+          "helpful_votes": 18,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "167628906",
+          "text": "굳이 설명이 필요한가? 1157시간 동안 플레이함 : 이 게임을 다른 플레이어들에게 추천하시겠어요? 라는 질문박스를 보고 음 그럼 해야지 하고 함\r\n\r\n과연 속편에서 본편을 뛰어넘을 수 있을 것인지 아닌지만 궁금함",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 69474,
+          "created_at": "2024-06-18T22:52:17+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "164773788",
+          "text": "말해무엇하랴 당연 로그라이크 덱빌딩 게임중 최고!\r\n하지만 20승천 플레이를 하는 당신에겐 극한의 똥맛을 선사한다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61470,
+          "created_at": "2024-05-07T07:41:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 20승천 플레이를 하는 당신에겐 극한의 똥맛을 선사한다",
+                  "start": 29,
+                  "end": 63
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "160635713",
+          "text": "솔직히 처음 너를 만났을 때, 이렇게 많은 시간을 함께하게 될 줄은 몰랐어. 근데 난 후회 안한다... 너는?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 62253,
+          "created_at": "2024-03-16T12:47:45+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "157407903",
+          "text": "나의 스팀 입문작. 내가 카드게임을 좋아한다고 생각해본적 없는데, 무심코 했다가 미친듯이 빠졌었던 게임. 모든연령대의 모든사람들에게 추천함~! 새로운 캐릭나오기전까지 했어서 그런가? 도전과제 올클이었다고 생각했는데 2개가 모자라게 변경되었냉 ㅎㅎ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 78002,
+          "created_at": "2024-02-02T22:24:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "154892516",
+          "text": "병신겜임 하지마셈 특히 창과 방패가 너무 못 만듦",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 159737,
+          "created_at": "2023-12-31T21:42:35+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "특히 창과 방패가 너무 못 만듦",
+                  "start": 10,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "143541437",
+          "text": "슬더슬 사일런스 디펙터 위쳐. 일단 타격을 지워라",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61077,
+          "created_at": "2023-08-07T03:57:25+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "rules",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "일단 타격을 지워라",
+                  "start": 17,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141865325",
+          "text": "중독성은 별로 없네요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 104346,
+          "created_at": "2023-07-12T07:33:54+09:00",
+          "helpful_votes": 83,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "138502482",
+          "text": "업데이트좀 해줘...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60945,
+          "created_at": "2023-05-19T03:24:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "업데이트좀 해줘...",
+                  "start": 0,
+                  "end": 11
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 10,
+      "years_used": 9,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "balance",
+          "review_count": 1
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "186898805",
+          "text": "친구들이 하기 싫데용",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 38,
+          "created_at": "2025-02-01T20:54:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186577196",
+          "text": "명성에 비해 재미가 없다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 144,
+          "created_at": "2025-01-28T11:33:15+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "153262245",
+          "text": "어려워",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 52,
+          "created_at": "2023-12-10T11:40:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "어려워",
+                  "start": 0,
+                  "end": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "130093176",
+          "text": "개인적으로 그냥 순수하게 재미없었다\n\n로그라이크 장르인데도 게임이 중독성이 별로 없고 \n카드게임인데도 운 요소 때문에 전략짜는 맛은 거의 없어서 지루했음\n\n애초에 운의 요소를 다회차 컨트롤로 플레이하는 로그라이크랑 \n전략적으로 운영해서 플레이하는 카드게임 장르가 조화가 안되는듯\n\n취향에 잘 맞아야 재밌게 즐길 것 같다",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 78,
+          "created_at": "2023-01-04T17:49:44+09:00",
+          "helpful_votes": 5,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "balance",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "카드게임인데도 운 요소 때문에 전략짜는 맛은 거의 없어서 지루했음",
+                  "start": 49,
+                  "end": 85
+                },
+                {
+                  "text": "애초에 운의 요소를 다회차 컨트롤로 플레이하는 로그라이크랑",
+                  "start": 87,
+                  "end": 119
+                },
+                {
+                  "text": "전략적으로 운영해서 플레이하는 카드게임 장르가 조화가 안되는듯",
+                  "start": 121,
+                  "end": 155
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "115199268",
+          "text": "그냥 특별히 할것이 없으면 사는것도 좋음 시간 순삭",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 56,
+          "created_at": "2022-05-09T19:20:15+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "94378189",
+          "text": "ㅈ망겜\n실행이 안됨",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8,
+          "created_at": "2021-06-26T11:18:59+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "ㅈ망겜\n실행이 안됨",
+                  "start": 0,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "72218950",
+          "text": "압도적 긍정적이길래 한번 해볼까 했는데 생각보다 내 취향이 아니네...\n역시 자기 취향에 맞는 겜만 하는 것이 맞는 것 같다.\n\n로그라이크 장르 자체가 나랑 안맞는 거 같고\n카드겜도 나랑 안맞아서 노잼인듯",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 72,
+          "created_at": "2020-07-07T18:39:03+09:00",
+          "helpful_votes": 4,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "52810299",
+          "text": "오랜만에 하니까 나쁘지 않네여",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 215,
+          "created_at": "2019-07-01T20:00:14+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "43527746",
+          "text": "수준이 딱 핸드폰보다 못함.",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 61,
+          "created_at": "2018-07-15T01:12:29+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "41531268",
+          "text": "중독성이 강합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 105,
+          "created_at": "2018-04-17T09:22:52+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        }
+      ]
+    }
+  ]
+}

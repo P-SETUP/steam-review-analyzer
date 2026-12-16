@@ -1,0 +1,128 @@
+{
+  "app_id": 2379780,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T03:19:03+09:00",
+  "name_ko": "Balatro",
+  "name_en": "Balatro",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1790693638",
+  "genres": [
+    "캐주얼",
+    "인디",
+    "전략"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 16500,
+    "currency": "KRW"
+  },
+  "korean_supported": false,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Intel Core i3 / 1 GB RAM / OpenGL 2.1 compatible graphics card, integrated graphics / 150 MB 사용 가능 공간",
+    "recommended": null
+  },
+  "headline": "포커 패에 특별한 조커 카드를 결합해 강력한 시너지를 만드는 로그라이크 덱 빌딩 게임",
+  "description": "사이키델릭한 분위기 속에서 유효한 포커 패와 다양한 조커, 타로, 행성 카드를 조합해 칩을 획득하는 게임이에요. 블라인드를 돌파하며 최종 앤티에 도달해 승리하는 것을 목표로 다양한 빌드와 챌린지를 즐길 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 982,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-14T08:26:06+09:00",
+    "newest_review_at": "2026-12-12T00:38:19+09:00",
+    "collected_at": "2026-12-13T23:16:53+09:00"
+  },
+  "reference_update": {
+    "date": "2025-02-25T03:27:40+09:00",
+    "title": "Welcoming Friends of Jimbo 4!",
+    "before_count": 148,
+    "after_count": 452,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 2377,
+      "negative_count": 61,
+      "total_count": 2438,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 198368,
+      "negative_count": 4420,
+      "total_count": 202788,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "rules",
+      "positive_count": 77,
+      "evaluated_count": 86,
+      "playtime_median_minutes": 1143,
+      "summary": "포커 룰을 기반으로 조커 시너지와 덱 빌딩을 조합해 점수를 터뜨리는 직관적이고 참신한 규칙이 큰 호평을 받고 있어요.",
+      "representative_review": {
+        "review_id": "218754457",
+        "text": "포커랑 로그라이크를 잘 조합해서 뇌가 아파오는 갓겜",
+        "evidence": [
+          {
+            "text": "포커랑 로그라이크를 잘 조합해서 뇌가 아파오는 갓겜",
+            "start": 0,
+            "end": 28
+          }
+        ],
+        "playtime_at_review_minutes": 198,
+        "helpful_votes": 11
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "ui",
+      "negative_count": 35,
+      "evaluated_count": 45,
+      "playtime_median_minutes": 610,
+      "summary": "족보 안내와 깔끔한 UI 덕분에 포커 초보자도 쉽게 익힐 수 있지만, 어색한 한국어 번역과 실제 효과와 다른 오역 때문에 불편을 겪는 리뷰가 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "187301038",
+        "text": "도파민에 올인한 듯한 게임. 잘 풀릴 때의 쾌감은 정말 짜릿하고, 조합도 무궁무진 하지만, 로그라이크인 거 감안해도 운빨 너무 타는 것 같음. 초반 빌드업이 잘 되면 후반에 갑자기 터지는 경우는 많지 않은 듯 한데, 초반 넘기기 ㅈ같음\n\n게임 자체는 슬더스보다 훨씬 직관적이고 중독성 높으며, 가벼운 마음으로 하기 좋아서 누구에게나 추천할 만 하지만, 남들 후기처럼 밤새 할만한 게임인지는 모르겠음\n\n참고로 번역 질이 좋지 않다고 하니 한글패치 따로 받아서 하시기 바랍니다",
+        "evidence": [
+          {
+            "text": "참고로 번역 질이 좋지 않다고 하니 한글패치 따로 받아서 하시기 바랍니다",
+            "start": 224,
+            "end": 264
+          }
+        ],
+        "playtime_at_review_minutes": 706,
+        "helpful_votes": 5
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "negative_count": 45,
+      "evaluated_count": 59,
+      "playtime_median_minutes": 1818,
+      "summary": "카드 뽑기 운과 전략적 운영이 어우러진 맛도 있지만, 특정 덱과 족보로의 쏠림이나 원하는 조커가 나오지 않는 지나친 운 요소에 불만을 표하는 리뷰가 많아요.",
+      "representative_review": {
+        "review_id": "237991705",
+        "text": "스팀게임에 쓸 돈을 엄청 절약해준 게임.. 왜냐면 딴겜안하고 이겜만 하게됨..\n아쉬운 점은 극도의 운빨ㅈ망겜이라\n운이 좋으면 도파민 터지는거고 안좋으면 돈을 아무리써도 원하는 조커 못먹어서 게임 터지는 스트레스",
+        "evidence": [
+          {
+            "text": "아쉬운 점은 극도의 운빨ㅈ망겜이라",
+            "start": 44,
+            "end": 62
+          },
+          {
+            "text": "운이 좋으면 도파민 터지는거고 안좋으면 돈을 아무리써도 원하는 조커 못먹어서 게임 터지는 스트레스",
+            "start": 63,
+            "end": 117
+          }
+        ],
+        "playtime_at_review_minutes": 7318,
+        "helpful_votes": 6
+      }
+    }
+  ]
+}

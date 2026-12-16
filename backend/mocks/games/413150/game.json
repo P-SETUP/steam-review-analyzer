@@ -1,0 +1,109 @@
+{
+  "app_id": 413150,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "name_ko": "Stardew Valley",
+  "name_en": "Stardew Valley",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+  "genres": [
+    "인디",
+    "RPG",
+    "시뮬레이션"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 16000,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "2 Ghz / 2 GB RAM / 256 mb video memory, shader model 3.0+ / 500 MB 사용 가능 공간",
+    "recommended": null
+  },
+  "headline": "할아버지에게 물려받은 낡은 농장을 일구며 마을과 함께 살아가는 시골 생활 RPG",
+  "description": "스타듀 밸리에서 낡은 도구와 약간의 돈을 쥐고 황무지가 된 농장을 가꾸며 새로운 삶을 시작해요. 작물을 기르고 가축을 돌보며 낚시, 채광, 전투 등 다양한 생활 기술을 익히고 주민들과 교류해 쇠퇴한 마을 회관을 재건할 수 있어요. 온라인 협동 모드를 통해 최대 8명의 플레이어가 함께 농장을 운영할 수도 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 2254,
+    "years_used": 1,
+    "oldest_review_at": "2025-12-14T22:27:28+09:00",
+    "newest_review_at": "2026-12-14T14:28:39+09:00",
+    "collected_at": "2026-12-14T16:42:08+09:00"
+  },
+  "reference_update": {
+    "date": "2024-03-20T03:50:50+09:00",
+    "title": "Stardew Valley 1.6 Update Available now!",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 35640,
+      "negative_count": 694,
+      "total_count": 36334,
+      "label": "Overwhelmingly Positive"
+    },
+    "all": {
+      "positive_count": 1041160,
+      "negative_count": 15976,
+      "total_count": 1057136,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "multiplayer",
+      "positive_count": 29,
+      "evaluated_count": 34,
+      "playtime_median_minutes": 4309,
+      "summary": "친구 또는 연인과 역할을 나누어 함께 플레이할 때 재미가 배가 된다는 호평이 압도적이지만, 공략 위주 플레이 시 자유도가 떨어진다는 지적도 있어요.",
+      "representative_review": {
+        "review_id": "235692212",
+        "text": "이 게임 출시했을 때 사촌이랑 같이 사서\n학교 끝나고 집에 올 때마다 스카이프로 통화하면서 했었는데\n그게 내 인생 도파민 최고조였던 몇 안되는 추억 중 하나였음",
+        "evidence": [
+          {
+            "text": "학교 끝나고 집에 올 때마다 스카이프로 통화하면서 했었는데",
+            "start": 23,
+            "end": 55
+          },
+          {
+            "text": "그게 내 인생 도파민 최고조였던 몇 안되는 추억 중 하나였음",
+            "start": 56,
+            "end": 89
+          }
+        ],
+        "playtime_at_review_minutes": 10559,
+        "helpful_votes": 10
+      }
+    },
+    {
+      "aspect_id": "content",
+      "positive_count": 59,
+      "evaluated_count": 72,
+      "playtime_median_minutes": 9839,
+      "summary": "농사, 낚시, 연애, 모드 등 즐길 거리가 매우 방대해 만족스럽다는 평가가 많지만, 후반부나 스토리 분량이 부족하다는 의견도 일부 있어요.",
+      "representative_review": {
+        "review_id": "236747448",
+        "text": "다른 게임에 스듀 좋아하면 이게임도 해볼만 하다 는 식의 리뷰가 달리는데 그걸 보고 한번 해볼까 하다가 결국은 연어마냥 돌아오게 되는듯 \r\n게임을 빡세게 하는 사람들도 할게 많고 라이트하게 한다고 해도 문제될게 없다는 게 제일 큰 장점인듯 \r\n정가주고 구매할정도는 아니다 라는 말이 있긴한데 그건 워낙 할인할때가 많으니 하는 말 같고 정가로 구매한다고 해서 그 값을 못한다 라고 하기엔 게임 자체는 재밌음",
+        "evidence": [
+          {
+            "text": "게임을 빡세게 하는 사람들도 할게 많고 라이트하게 한다고 해도 문제될게 없다는 게 제일 큰 장점인듯",
+            "start": 78,
+            "end": 133
+          }
+        ],
+        "playtime_at_review_minutes": 16330,
+        "helpful_votes": 6
+      }
+    }
+  ],
+  "cautions": []
+}

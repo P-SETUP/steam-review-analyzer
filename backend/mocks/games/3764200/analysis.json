@@ -1,0 +1,717 @@
+{
+  "app_id": 3764200,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 945,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 788,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 788,
+      "max_minutes_exclusive": 1173,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1173,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 958,
+      "overall": {
+        "positive_count": 113,
+        "neutral_count": 6,
+        "negative_count": 23,
+        "evaluated_count": 142,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 31,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 42,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 45,
+          "neutral_count": 3,
+          "negative_count": 5,
+          "evaluated_count": 53,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 37,
+          "neutral_count": 2,
+          "negative_count": 8,
+          "evaluated_count": 47,
+          "info_count": 3
+        }
+      ],
+      "summary": "레온 파트의 시원한 총기·도끼 액션과 패링·처형 연출을 호평하는 의견이 많지만, 그레이스의 느린 이동 속도와 일부 보스전·체술 활용에는 아쉬움을 표해요.",
+      "tags": {
+        "positive": [
+          "#레온액션",
+          "#패링처형"
+        ],
+        "negative": [
+          "#느린달리기",
+          "#아쉬운보스전"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 902,
+      "overall": {
+        "positive_count": 44,
+        "neutral_count": 1,
+        "negative_count": 14,
+        "evaluated_count": 59,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 26,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 17,
+          "info_count": 1
+        }
+      ],
+      "summary": "그레이스의 공포와 레온의 액션을 번갈아 배치한 구성과 고전적인 퍼즐·자원 관리 방식을 높게 평가하지만, 제한된 인벤토리와 반복적인 열쇠·부품 찾기 기믹은 답답하다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#공포액션교차",
+          "#고전퍼즐"
+        ],
+        "negative": [
+          "#인벤토리압박",
+          "#반복적인수집"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 956,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 12,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 5
+        }
+      ],
+      "summary": "전반적으로 긴장감을 유지하면서도 무리 없이 클리어할 수 있는 적당한 퍼즐과 전투 난이도라는 의견이 주를 이루며, 일부 후반 구간의 높은 피격 피해와 물량 배치가 까다롭다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도",
+          "#도전과제수월"
+        ],
+        "negative": [
+          "#후반물량압박"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 1752,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 2,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 995,
+      "overall": {
+        "positive_count": 34,
+        "neutral_count": 6,
+        "negative_count": 44,
+        "evaluated_count": 84,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 19,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 16,
+          "neutral_count": 3,
+          "negative_count": 14,
+          "evaluated_count": 33,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 2,
+          "negative_count": 21,
+          "evaluated_count": 32,
+          "info_count": 3
+        }
+      ],
+      "summary": "두 주인공의 상반된 플레이와 알찬 초회차 구성에 만족하는 평가와, 짧은 플레이타임과 다회차·부가 모드의 부재를 아쉬워하는 의견이 팽팽하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#알찬초회차",
+          "#팬서비스요소"
+        ],
+        "negative": [
+          "#짧은플레이타임",
+          "#다회차부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1333,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 27,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 16,
+          "info_count": 5
+        }
+      ],
+      "summary": "공포로 긴장을 조이다 액션으로 해소하는 두 파트의 완급 조절을 좋게 보는 시각이 많으나, 구간별 분량 편차나 회차 계승 요소가 부족해 흐름이 끊긴다는 지적도 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#완급조절",
+          "#파트교차시너지"
+        ],
+        "negative": [
+          "#분량불균형",
+          "#회차초기화"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 965,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 24,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "폐허가 된 라쿤 시티 경찰서 등 전작의 추억을 자극하는 공간 연출은 반갑지만, 복잡하게 꼬인 동선과 길찾기, 텅 빈 듯한 중반부 맵 구성은 아쉽다는 반응이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#라쿤시티재현",
+          "#레벨디자인"
+        ],
+        "negative": [
+          "#복잡한길찾기",
+          "#허전한맵구성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 923,
+      "overall": {
+        "positive_count": 79,
+        "neutral_count": 10,
+        "negative_count": 29,
+        "evaluated_count": 118,
+        "info_count": 14
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 25,
+          "neutral_count": 2,
+          "negative_count": 5,
+          "evaluated_count": 32,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 32,
+          "neutral_count": 6,
+          "negative_count": 11,
+          "evaluated_count": 49,
+          "info_count": 6
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 22,
+          "neutral_count": 2,
+          "negative_count": 13,
+          "evaluated_count": 37,
+          "info_count": 6
+        }
+      ],
+      "summary": "전작의 오마주와 캐릭터들을 엮어낸 라쿤 시티 서사에 몰입했다는 호평이 우세하지만, 개연성이 떨어지는 후반부 전개와 일부 인물의 행동에는 아쉬움을 나타내요.",
+      "tags": {
+        "positive": [
+          "#전작오마주",
+          "#라쿤시티서사"
+        ],
+        "negative": [
+          "#개연성부족",
+          "#후반부전개"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 866,
+      "overall": {
+        "positive_count": 84,
+        "neutral_count": 4,
+        "negative_count": 3,
+        "evaluated_count": 91,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 35,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 35,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 32,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 35,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 3,
+          "negative_count": 1,
+          "evaluated_count": 21,
+          "info_count": 1
+        }
+      ],
+      "summary": "패스 트레이싱을 활용한 사실적인 그래픽과 기괴한 몬스터 디자인, 캐릭터 외형에 대한 만족도가 매우 높아요.",
+      "tags": {
+        "positive": [
+          "#패스트레이싱",
+          "#캐릭터비주얼"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 959,
+      "overall": {
+        "positive_count": 118,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 128,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 37,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 44,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 49,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 37,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 39,
+          "info_count": 6
+        }
+      ],
+      "summary": "1인칭 시점과 어우러진 음향 효과와 그레이스 파트의 압도적인 공포 분위기를 극찬하는 반응이 대다수이며, 공포감이 기대보다 약하거나 일부 배경음악이 아쉽다는 소수 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#공포분위기",
+          "#사운드연출"
+        ],
+        "negative": [
+          "#공포감부족",
+          "#배경음악"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 786,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 53,
+        "info_count": 9
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 27,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 16,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 3
+        }
+      ],
+      "summary": "고해상도와 레이 트레이싱 환경에서도 쾌적하게 구동되는 최적화를 호평하는 리뷰가 많지만, 특정 구간 프레임 드랍과 프리징·튕김 버그를 겪었다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#준수한최적화",
+          "#프레임방어"
+        ],
+        "negative": [
+          "#프레임드랍",
+          "#튕김버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1090,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 23,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 1
+        }
+      ],
+      "summary": "1인칭과 3인칭 시점을 자유롭게 전환할 수 있는 편의성과 문서 열람 개선에 만족하는 반응과, 좁은 기본 시야각(FOV) 조절 불가와 불친절한 길 안내·세이브 구조를 불편해하는 의견이 비슷하게 갈려요.",
+      "tags": {
+        "positive": [
+          "#시점자유전환",
+          "#퍼즐편의성"
+        ],
+        "negative": [
+          "#FOV조절불가",
+          "#불친절한안내"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 383,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 978,
+      "overall": {
+        "positive_count": 41,
+        "neutral_count": 2,
+        "negative_count": 9,
+        "evaluated_count": 52,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 23,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 18,
+          "info_count": 1
+        }
+      ],
+      "summary": "높은 그래픽과 게임성 덕분에 정가를 주고 구매해도 돈이 아깝지 않다는 긍정적 평가가 압도적으로 많으며, 분량 대비 가격이 다소 비싸 할인을 권하는 의견도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#정가가치충분",
+          "#풀프라이스만족"
+        ],
+        "negative": [
+          "#분량대비가격"
+        ]
+      }
+    }
+  ]
+}

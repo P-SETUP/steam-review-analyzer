@@ -1,0 +1,668 @@
+{
+  "app_id": 1222670,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 4458,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 2094,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 2094,
+      "max_minutes_exclusive": 9388,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 9388,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 2667,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 10,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "조작이 쉽고 끊김이 없다는 의견도 있지만, 심들이 명령을 듣지 않고 제멋대로 행동하거나 반응이 느려 답답하다는 평가가 우세해요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#심AI",
+          "#명령씹힘"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 4766,
+      "overall": {
+        "positive_count": 57,
+        "neutral_count": 1,
+        "negative_count": 7,
+        "evaluated_count": 65,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 19,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 21,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 22,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 27,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 16,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 17,
+          "info_count": 0
+        }
+      ],
+      "summary": "높은 자유도를 바탕으로 심과 집을 꾸미며 원하는 인생을 살아보는 재미에 대한 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#높은자유도",
+          "#커스터마이징"
+        ],
+        "negative": [
+          "#단조로운진행",
+          "#가구고장"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 58072,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 5867,
+      "overall": {
+        "positive_count": 49,
+        "neutral_count": 4,
+        "negative_count": 45,
+        "evaluated_count": 98,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 11,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 20,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 20,
+          "neutral_count": 2,
+          "negative_count": 19,
+          "evaluated_count": 41,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 18,
+          "neutral_count": 2,
+          "negative_count": 17,
+          "evaluated_count": 37,
+          "info_count": 2
+        }
+      ],
+      "summary": "건축과 커스터마이징, 풍부한 모드와 CC템 덕분에 즐길 거리가 다양하다는 호평과 확장팩 없이는 기본 콘텐츠가 부족하다는 아쉬움이 비슷하게 나타나요.",
+      "tags": {
+        "positive": [
+          "#모드와CC템",
+          "#건축과꾸미기"
+        ],
+        "negative": [
+          "#기본콘텐츠부족",
+          "#확장팩의존"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 745,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 2910,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "마을 규모가 너무 작고 오픈월드가 아니어서 이동할 때마다 로딩이 발생한다는 아쉬움을 표한 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2881,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 3865,
+      "overall": {
+        "positive_count": 6,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 17,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "귀여운 캐릭터와 경치에 대한 호평도 있지만, 시대 대비 떨어지는 그래픽과 CC템이 없을 때의 아쉬운 심 외모를 지적하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#귀여운연출"
+        ],
+        "negative": [
+          "#낡은그래픽",
+          "#기본외모"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 7983,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 70,
+        "evaluated_count": 74,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 22,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 32,
+          "evaluated_count": 32,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양에서도 쾌적하게 돌아간다는 의견은 극소수이며, 잦은 튕김과 업데이트 후 발생하는 버그, 모드 충돌 문제를 지적하는 목소리가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#저사양구동"
+        ],
+        "negative": [
+          "#잦은버그와튕김",
+          "#업데이트오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2314,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 9,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "직관적인 UI와 편리한 모드 적용을 긍정적으로 본 의견이 있는 반면, EA 계정 연동의 불편함과 업데이트 후 모드 재정리 번거로움을 언급한 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 3892,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "다른 유저와 소통하며 함께 즐기는 멀티플레이 기능이 지원되지 않는 점을 아쉬워하는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 28634,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 19,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 11,
+          "evaluated_count": 12,
+          "info_count": 1
+        }
+      ],
+      "summary": "지속적인 사후 지원과 계정 연동을 긍정적으로 본 의견도 있으나, 버그 수정보다 DLC 출시에만 치중하고 업데이트로 기존 모드나 세이브가 망가진다는 비판이 우세해요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#업데이트모드파손",
+          "#버그방치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 4546,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 3,
+        "negative_count": 126,
+        "evaluated_count": 146,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 37,
+          "evaluated_count": 47,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 1,
+          "negative_count": 45,
+          "evaluated_count": 53,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 44,
+          "evaluated_count": 46,
+          "info_count": 5
+        }
+      ],
+      "summary": "기본 게임이 무료로 전환되어 부담 없이 즐길 수 있다는 호평도 있지만, 비싼 가격의 DLC를 지나치게 쪼개어 판매하는 과금 구조에 대한 불만이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#본편무료화"
+        ],
+        "negative": [
+          "#DLC쪼개팔기",
+          "#비싼DLC가격"
+        ]
+      }
+    }
+  ]
+}

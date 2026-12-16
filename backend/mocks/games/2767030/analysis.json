@@ -1,0 +1,704 @@
+{
+  "app_id": 2767030,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1369,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 679,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 679,
+      "max_minutes_exclusive": 3224,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 3224,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 1180,
+      "overall": {
+        "positive_count": 22,
+        "neutral_count": 3,
+        "negative_count": 23,
+        "evaluated_count": 48,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 13,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 2,
+          "negative_count": 6,
+          "evaluated_count": 16,
+          "info_count": 1
+        }
+      ],
+      "summary": "캐릭터별 개성 있는 스킬과 3인칭 시점을 좋아하는 의견이 있는 반면, 타격감이 부족하고 3인칭 전투가 불편하다는 의견도 팽팽하게 맞서요.",
+      "tags": {
+        "positive": [
+          "#3인칭시점",
+          "#스킬디자인"
+        ],
+        "negative": [
+          "#타격감부족",
+          "#3인칭불편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1532,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 11,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "팀업 시너지와 전략성을 좋게 보는 시각도 있지만, 역할군 고정이 없어 조합이 무너지고 자유픽으로 인해 답답하다는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#팀업시너지",
+          "#전략성"
+        ],
+        "negative": [
+          "#역할고정부재",
+          "#조합불균형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 228,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 16
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 8
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 3
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 2308,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 1,
+        "negative_count": 41,
+        "evaluated_count": 47,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 11,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 17,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 17,
+          "evaluated_count": 19,
+          "info_count": 0
+        }
+      ],
+      "summary": "일부 영웅과 힐러의 과도한 화력 및 사기적인 스킬셋으로 인해 캐릭터 간 밸런스가 크게 무너졌다는 불만이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#캐릭터개성",
+          "#상성시스템"
+        ],
+        "negative": [
+          "#캐릭터밸런스",
+          "#힐러화력"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 2358,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 2,
+        "negative_count": 4,
+        "evaluated_count": 21,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "다양한 마블 영웅과 빌런 캐릭터, 여러 모드와 미니게임이 준비되어 있어 즐길 거리가 풍부하다는 평가가 많아요.",
+      "tags": {
+        "positive": [
+          "#다양한캐릭터",
+          "#다채로운모드"
+        ],
+        "negative": [
+          "#역할군불균형",
+          "#콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 11964,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 5,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "배틀패스 달성이 쉽다는 긍정적 반응도 있지만, 티어 인플레이션과 일일 보상 제한으로 강제적인 시간 투자가 필요하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 364,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "지형 붕괴와 실시간 변화로 맵 활용도가 높다는 호평과 맵 종류가 더 늘어나면 좋겠다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 2333,
+      "overall": {
+        "positive_count": 35,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 35,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 15,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 12,
+          "info_count": 1
+        }
+      ],
+      "summary": "마블 세계관과 다양한 영웅·빌런 캐릭터를 직접 조종하며 영화나 만화 속 상호 대사를 즐기는 원작 구현도가 매우 호평받아요.",
+      "tags": {
+        "positive": [
+          "#마블세계관",
+          "#원작캐릭터구현"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 2525,
+      "overall": {
+        "positive_count": 43,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 48,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 14,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 11,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 20,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 21,
+          "info_count": 1
+        }
+      ],
+      "summary": "캐릭터 디자인과 모델링, 고퀄리티 스킨 등 전반적인 그래픽과 비주얼에 대한 만족도가 매우 높아요.",
+      "tags": {
+        "positive": [
+          "#캐릭터디자인",
+          "#고퀄리티스킨"
+        ],
+        "negative": [
+          "#난잡한이펙트",
+          "#스킨품질"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1408,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "사운드 퀄리티가 괜찮다는 의견과 소리가 정신없고 킬 사운드가 없어 아쉽다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 1100,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 2,
+        "negative_count": 77,
+        "evaluated_count": 81,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 31,
+          "evaluated_count": 31,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 25,
+          "evaluated_count": 27,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 21,
+          "evaluated_count": 23,
+          "info_count": 0
+        }
+      ],
+      "summary": "심각한 프레임 드랍과 튕김 현상, 높은 요구 사양과 큰 용량 등 최적화와 안정성 문제가 심각하다는 지적이 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#최적화문제",
+          "#튕김현상"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 2525,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 2,
+        "negative_count": 15,
+        "evaluated_count": 18,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "조악한 핑 시스템과 직관성 부족, 한국어 더빙 부재 및 연출 스킵 불가 등 인터페이스와 편의성이 불편하다는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#핑시스템",
+          "#직관성부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 3529,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 139,
+        "evaluated_count": 154,
+        "info_count": 7
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 16,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 54,
+          "evaluated_count": 60,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 73,
+          "evaluated_count": 78,
+          "info_count": 2
+        }
+      ],
+      "summary": "빠른 매칭과 친구와 함께하는 재미를 꼽는 리뷰도 있지만, 일방적인 매칭 수준과 봇전, 비매너 유저 등 멀티플레이 환경에 대한 불만이 매우 커요.",
+      "tags": {
+        "positive": [
+          "#빠른매칭",
+          "#친구와함께"
+        ],
+        "negative": [
+          "#불공정매칭",
+          "#비매너유저"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 6861,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 0,
+        "negative_count": 30,
+        "evaluated_count": 41,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 19,
+          "evaluated_count": 26,
+          "info_count": 0
+        }
+      ],
+      "summary": "신규 캐릭터와 업데이트가 빠르다는 긍정적 평가도 있으나, 밸런스 패치와 핵·트롤 제재, 서버 운영이 미흡하다는 비판이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#빠른업데이트",
+          "#신규캐릭터출시"
+        ],
+        "negative": [
+          "#제재미흡",
+          "#밸런스패치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 799,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 17,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "모든 플레이어블 캐릭터가 무료로 열려 있고 기본 무료 플레이가 가능해 과금 부담 없이 즐길 수 있다는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#무료플레이",
+          "#전캐릭터무료"
+        ],
+        "negative": [
+          "#배틀패스스킨",
+          "#복각주기"
+        ]
+      }
+    }
+  ]
+}

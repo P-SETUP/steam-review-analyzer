@@ -1,0 +1,192 @@
+{
+  "app_id": 264710,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T09:31:12+09:00",
+  "name_ko": "서브노티카",
+  "name_en": "Subnautica",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/header.jpg?t=1777456112",
+  "genres": [
+    "어드벤처",
+    "인디"
+  ],
+  "play_modes": [
+    "싱글플레이"
+  ],
+  "price": {
+    "is_free": false,
+    "amount": 33700,
+    "currency": "KRW"
+  },
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Intel Haswell 2 cores / 4 threads @ 2.5Ghz or equivalent / 4 GB RAM / Intel HD 4600 or equivalent - This includes most GPUs scoring greater than 950 points in the 3DMark Fire Strike benchmark / 20 GB 사용 가능 공간",
+    "recommended": "Intel Haswell 4 cores / 4 threads @ 3.2Ghz or equivalent / 8 GB RAM / Nvidia GTX 550 Ti or equivalent, 2GB VRAM / 20 GB 사용 가능 공간"
+  },
+  "headline": "외계 대양 행성의 심해를 탐험하며 살아남는 오픈월드 해저 어드벤처 게임",
+  "description": "외계 대양 행성에 불시착한 뒤 얕은 산호초부터 위험한 심해 해구와 용암 지대까지 내려가며 행성의 수수께끼를 밝혀내는 게임이에요. 자원을 수집해 장비와 잠수함, PRAWN 수트를 제작하고 해저 기지를 건설하며 배회하는 포식자들 사이에서 생존해요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 886,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-15T22:53:35+09:00",
+    "newest_review_at": "2026-12-14T01:11:04+09:00",
+    "collected_at": "2026-12-14T03:01:17+09:00"
+  },
+  "reference_update": {
+    "date": "2022-12-14T08:15:11+09:00",
+    "title": "Subnautica Living Large Update",
+    "before_count": 0,
+    "after_count": 600,
+    "display": false,
+    "hidden_reason": "before_sample_period"
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 5589,
+      "negative_count": 356,
+      "total_count": 5945,
+      "label": "Very Positive"
+    },
+    "all": {
+      "positive_count": 373766,
+      "negative_count": 11173,
+      "total_count": 384939,
+      "label": "Overwhelmingly Positive"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "sound",
+      "positive_count": 72,
+      "evaluated_count": 76,
+      "playtime_median_minutes": 1919,
+      "summary": "어두운 심해와 괴수의 울음소리 등이 자아내는 극한의 심해 공포와 몰입감을 호평하는 의견이 대부분이지만, 지나치게 무서워 진행이 어렵다는 반응도 일부 있어요.",
+      "representative_review": {
+        "review_id": "225755859",
+        "text": "본인 심해공포증 조금 있고 게임 하는 내내 심장이 말랑해진 상태와 등뒤가 서늘하고 오싹해진 상태로 게임을 진행했습니다...심해공포증이 있는데 어떻게 이 게임을 했느냐\n하고 물으신다면 이 게임은 역설적이게도 현실적인 바닷속 시야 구현을 했지만 존재하는 모든 해양생물체가 비현실적인 외모를 하고있어서 저는 '게임'이라는 인식을 받을수 있어서 견딜수 있었던거 같습니다.\n만약 게임 내에서 등장한 생물체가 실제 존재하는 물고기들이고 레비아탄 대신 실제 상어와 똑같은 외모의 초대형 메갈로돈이었으면 저는 게임을 바로 끄고 쳐다도 안봤을겁니다...최대한 무섭게 꾸며놓은거 같은데 저같은 사람은 오히려 실존하는 해양생물체들이 더 공포스럽게 생겼거든요..",
+        "evidence": [
+          {
+            "text": "본인 심해공포증 조금 있고 게임 하는 내내 심장이 말랑해진 상태와 등뒤가 서늘하고 오싹해진 상태로 게임을 진행했습니다...심해공포증이 있는데 어떻게 이 게임을 했느냐",
+            "start": 0,
+            "end": 92
+          }
+        ],
+        "playtime_at_review_minutes": 1605,
+        "helpful_votes": 28
+      }
+    },
+    {
+      "aspect_id": "art",
+      "positive_count": 36,
+      "evaluated_count": 39,
+      "playtime_median_minutes": 1611,
+      "summary": "아름답고 신비로운 바닷속 풍경과 다채로운 해양 생물 표현을 칭찬하는 리뷰가 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "225755859",
+        "text": "본인 심해공포증 조금 있고 게임 하는 내내 심장이 말랑해진 상태와 등뒤가 서늘하고 오싹해진 상태로 게임을 진행했습니다...심해공포증이 있는데 어떻게 이 게임을 했느냐\n하고 물으신다면 이 게임은 역설적이게도 현실적인 바닷속 시야 구현을 했지만 존재하는 모든 해양생물체가 비현실적인 외모를 하고있어서 저는 '게임'이라는 인식을 받을수 있어서 견딜수 있었던거 같습니다.\n만약 게임 내에서 등장한 생물체가 실제 존재하는 물고기들이고 레비아탄 대신 실제 상어와 똑같은 외모의 초대형 메갈로돈이었으면 저는 게임을 바로 끄고 쳐다도 안봤을겁니다...최대한 무섭게 꾸며놓은거 같은데 저같은 사람은 오히려 실존하는 해양생물체들이 더 공포스럽게 생겼거든요..",
+        "evidence": [
+          {
+            "text": "하고 물으신다면 이 게임은 역설적이게도 현실적인 바닷속 시야 구현을 했지만",
+            "start": 93,
+            "end": 134
+          },
+          {
+            "text": "존재하는 모든 해양생물체가 비현실적인 외모를 하고있어서 저는 '게임'이라는 인식을 받을수 있어서",
+            "start": 135,
+            "end": 188
+          }
+        ],
+        "playtime_at_review_minutes": 1605,
+        "helpful_votes": 28
+      }
+    },
+    {
+      "aspect_id": "story",
+      "positive_count": 32,
+      "evaluated_count": 35,
+      "playtime_median_minutes": 2292,
+      "summary": "단서를 모으며 행성의 비밀을 파헤치는 몰입감 있는 서사와 웅장한 엔딩에 만족하는 반응이 지배적이에요.",
+      "representative_review": {
+        "review_id": "226123219",
+        "text": "\n 정말 너무 재미있는 게임이에요\n 생존, 건설, 힐링, 공포가 다 담긴  게임입니다\n 에메랄드빛 바다에서 물고기를 보며 즐기는 힐링 탐험\n 자원을 모아 멋진 해저 기지와 잠수함을 만드는 기지 건설\n 빛없는 심해 속 괴수의 울음소리와 산소 압박에 심장이 멎을 것 같은 생존 공포\n 그리고 행성의 비밀을 파헤치며 탈출하는 SF 미스터리 \n 이 모든 장르가 외계 바다에 완벽하게 녹아있어요!!\n 망설이지 말고 입수하세요~",
+        "evidence": [
+          {
+            "text": "그리고 행성의 비밀을 파헤치며 탈출하는 SF 미스터리",
+            "start": 157,
+            "end": 186
+          }
+        ],
+        "playtime_at_review_minutes": 1556,
+        "helpful_votes": 10
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "ui",
+      "negative_count": 60,
+      "evaluated_count": 64,
+      "playtime_median_minutes": 2015,
+      "summary": "지도가 없고 목표나 제작법을 알려주지 않는 불친절한 안내와 인벤토리·자동저장 부재 등 편의성 부족을 불편해하는 리뷰가 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "225561379",
+        "text": "목표가 뭔지를 모르겠음, 뭘 하란건지, 왜 해야 하는지 가이드가 하나도 없음.  그냥 갑자기 바다에 떨어져서 갑자기 왜 하는지도 모르고 심해 탐사하고 있음. 이런 목표도 없고 방향성도 안주어지고 스토리도 없는 게임 진짜 싫어함. 집도 어떻게 짓는지 몰라서 인터넷에 쳐 봄. 음식이나 광물도 여러개 동시에 안만들어지고 편의성도 진짜 별로임",
+        "evidence": [
+          {
+            "text": "목표가 뭔지를 모르겠음, 뭘 하란건지, 왜 해야 하는지 가이드가 하나도 없음.",
+            "start": 0,
+            "end": 43
+          },
+          {
+            "text": "음식이나 광물도 여러개 동시에 안만들어지고 편의성도 진짜 별로임",
+            "start": 153,
+            "end": 188
+          }
+        ],
+        "playtime_at_review_minutes": 460,
+        "helpful_votes": 6
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "negative_count": 23,
+      "evaluated_count": 30,
+      "playtime_median_minutes": 1768,
+      "summary": "저사양에서도 원활한 최적화를 칭찬하는 의견이 일부 있지만, 진행 불가나 저장 데이터 손실, 탈것 끼임 등 각종 버그와 튕김 현상을 호소하는 리뷰가 훨씬 많아요.",
+      "representative_review": {
+        "review_id": "236612035",
+        "text": "심해에서 멋진 괴물들을 관람하면서 행성을 탈출하는 생존 게임. 공략을 안 보고 클리어 하기 매우 힘들며. 나도 매우 힘들었다. 파밍 노가다는 심한 편이고 로봇이랑 사이클롭스가 벽에 낑겨 터져 다시 만드는 데 애를 먹었다. 이 힘든 과정을 거쳐내고 엔딩을 보니 매우 기뻤다. 도전과제 하나 빼고는 스토리만 따라가면 모든 업적 달성이 가능하다.",
+        "evidence": [
+          {
+            "text": "파밍 노가다는 심한 편이고 로봇이랑 사이클롭스가 벽에 낑겨 터져 다시 만드는 데 애를 먹었다.",
+            "start": 71,
+            "end": 123
+          }
+        ],
+        "playtime_at_review_minutes": 2315,
+        "helpful_votes": 12
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "negative_count": 30,
+      "evaluated_count": 55,
+      "playtime_median_minutes": 2118,
+      "summary": "새로운 지역을 해금하고 장비와 탈것을 업그레이드하는 성취감을 좋아하는 유저가 많지만, 반복적인 재료 파밍과 흩어진 설계도 조각을 찾는 과정이 지루하다는 지적도 많아요.",
+      "representative_review": {
+        "review_id": "236612035",
+        "text": "심해에서 멋진 괴물들을 관람하면서 행성을 탈출하는 생존 게임. 공략을 안 보고 클리어 하기 매우 힘들며. 나도 매우 힘들었다. 파밍 노가다는 심한 편이고 로봇이랑 사이클롭스가 벽에 낑겨 터져 다시 만드는 데 애를 먹었다. 이 힘든 과정을 거쳐내고 엔딩을 보니 매우 기뻤다. 도전과제 하나 빼고는 스토리만 따라가면 모든 업적 달성이 가능하다.",
+        "evidence": [
+          {
+            "text": "파밍 노가다는 심한 편이고 로봇이랑 사이클롭스가 벽에 낑겨 터져 다시 만드는 데 애를 먹었다.",
+            "start": 71,
+            "end": 123
+          }
+        ],
+        "playtime_at_review_minutes": 2315,
+        "helpful_votes": 12
+      }
+    }
+  ]
+}

@@ -1,0 +1,695 @@
+{
+  "app_id": 739630,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1870,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 806,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 806,
+      "max_minutes_exclusive": 3987,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 3987,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 5266,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 14,
+        "evaluated_count": 15,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 2
+        }
+      ],
+      "summary": "패치 이후 추가된 모션으로 인한 아이템 전환 및 상호작용 딜레이, 3D 멀미, 느린 달리기 속도에 대한 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#아이템전환딜레이",
+          "#멀미"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 1331,
+      "overall": {
+        "positive_count": 29,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 38,
+        "info_count": 18
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 13,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 5
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 10,
+          "info_count": 4
+        }
+      ],
+      "summary": "다양한 장비를 활용해 단서를 모으고 유령의 종류를 추리하는 과정이 재미있다는 호평이 많지만, 반복될수록 단순한 소거법이나 노가다처럼 느껴진다는 아쉬움도 있어요.",
+      "tags": {
+        "positive": [
+          "#유령추리",
+          "#증거수집"
+        ],
+        "negative": [
+          "#반복적인플레이",
+          "#단순한추리"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 1334,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 11,
+        "evaluated_count": 14,
+        "info_count": 26
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 12
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 7
+        }
+      ],
+      "summary": "가볍게 즐길 수 있다는 의견도 일부 있지만, 익혀야 할 유령 특징과 장비 정보가 많아 초보자 진입 장벽이 높고 어렵다는 평가가 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#높은진입장벽",
+          "#유령특징암기"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 720,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 5,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "무작위 요소나 불합리한 상황에서 운에 따라 결과가 갈린다는 불만 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1581,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 14,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "다양한 맵과 장비, 꾸준한 콘텐츠 추가를 긍정적으로 보는 시각이 있지만, 반복 플레이 시 패턴이 익숙해져 지루해진다는 의견도 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#다양한맵과장비",
+          "#콘텐츠추가"
+        ],
+        "negative": [
+          "#반복루틴",
+          "#콘텐츠부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2947,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 12,
+        "evaluated_count": 15,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 9,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "돈을 모아 장비를 해금하고 사용하는 재미를 언급하는 리뷰도 있으나, 레벨 업 속도가 느리고 사망 시 장비를 잃어 반복 노가다가 심하다는 불만이 많아요.",
+      "tags": {
+        "positive": [
+          "#장비해금"
+        ],
+        "negative": [
+          "#느린레벨업",
+          "#장비손실"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 8029,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 2,
+        "evaluated_count": 6,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "집 같은 소규모 맵을 탐험하는 재미가 있다는 의견과 함께 맵이 더 다양했으면 좋겠다거나 리메이크가 아쉽다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 5372,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 12,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 7,
+          "info_count": 0
+        }
+      ],
+      "summary": "귀신 외형이 귀엽다는 소수 의견도 있지만, 업데이트 이후 캐릭터 외형과 불필요한 동작 모션이 조악해지고 집중을 방해한다는 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#조악한모션",
+          "#캐릭터외형"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1098,
+      "overall": {
+        "positive_count": 81,
+        "neutral_count": 2,
+        "negative_count": 20,
+        "evaluated_count": 103,
+        "info_count": 43
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 35,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 44,
+          "info_count": 20
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 29,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 36,
+          "info_count": 13
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 5,
+          "evaluated_count": 23,
+          "info_count": 10
+        }
+      ],
+      "summary": "점프 스케어 없이도 마이크 음성 인식과 정적, 음향 효과로 현실적인 공포와 긴장감을 잘 살렸다는 호평이 많지만, 익숙해지면 무섭지 않다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#현실적인공포분위기",
+          "#음성인식"
+        ],
+        "negative": [
+          "#숙련후긴장감하락"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 5498,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 53,
+        "evaluated_count": 54,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 10,
+          "evaluated_count": 10,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 31,
+          "evaluated_count": 32,
+          "info_count": 1
+        }
+      ],
+      "summary": "로비 마이크 오류, 화면 멈춤, 유령 판정 오류 등 각종 버그와 최적화 문제에 대한 불만이 매우 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#각종버그",
+          "#마이크오류"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 3583,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 20,
+        "evaluated_count": 22,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 8,
+          "evaluated_count": 10,
+          "info_count": 0
+        }
+      ],
+      "summary": "일지 펼치기 지연과 작은 글씨 등 업데이트 후 불편해진 인터페이스와 불친절한 튜토리얼·안내에 대한 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불친절한안내",
+          "#불편한일지UI"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 1767,
+      "overall": {
+        "positive_count": 74,
+        "neutral_count": 3,
+        "negative_count": 6,
+        "evaluated_count": 83,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 23,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 26,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 25,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 29,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 26,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 28,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구들과 함께 공포를 나누며 협동할 때 가장 재미있다는 호평이 압도적으로 많지만, 한국어 공방 부족이나 소통 문제는 일부 아쉬움으로 꼽혀요.",
+      "tags": {
+        "positive": [
+          "#친구와협동",
+          "#함께하는공포"
+        ],
+        "negative": [
+          "#한국방부족",
+          "#소통문제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 8140,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 1,
+        "negative_count": 31,
+        "evaluated_count": 40,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 23,
+          "evaluated_count": 28,
+          "info_count": 0
+        }
+      ],
+      "summary": "꾸준한 패치와 업데이트를 긍정적으로 보는 의견도 일부 있지만, 업데이트 주기가 느리고 패치 후 오히려 완성도가 떨어졌다며 롤백을 원하는 불만이 많아요.",
+      "tags": {
+        "positive": [
+          "#꾸준한지원"
+        ],
+        "negative": [
+          "#느린업데이트",
+          "#패치품질불만"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 2947,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 9,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "정가나 할인 가격 모두 만족스럽다는 의견과 가격이 애매해 할인할 때 구매하는 것을 추천한다는 의견이 함께 있어요.",
+      "tags": null
+    }
+  ]
+}

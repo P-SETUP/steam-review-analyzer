@@ -1,0 +1,673 @@
+{
+  "app_id": 289070,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T23:34:18+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 6490,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 3162,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 3162,
+      "max_minutes_exclusive": 13131,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 13131,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 10844,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 9,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "핵 사용이나 초반 야만족과의 전투를 재미있게 본 의견이 있는 반면, AI의 어설픈 전투 능력과 후반 조작의 번거로움을 지적하는 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 6404,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 2,
+        "negative_count": 14,
+        "evaluated_count": 26,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 4,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 9,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 10,
+          "info_count": 4
+        }
+      ],
+      "summary": "특수지구 인접 보너스와 쾌적도 시스템을 활용한 도시 계획의 전략적 깊이를 호평하는 한편, 후반부의 반복적인 작업과 충성도·외교·승리 방식의 피로감을 아쉽게 보는 의견도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#도시계획",
+          "#전략적깊이"
+        ],
+        "negative": [
+          "#후반피로도",
+          "#외교승리"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 8983,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 1,
+        "negative_count": 8,
+        "evaluated_count": 12,
+        "info_count": 33
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 9
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 13
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 11
+        }
+      ],
+      "summary": "난이도 밸런스가 적절하다는 평가도 있지만, 지나치게 강한 야만인과 높은 진입장벽, 시스템을 따라가지 못하는 AI의 한계를 단점으로 꼽는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#난이도밸런스"
+        ],
+        "negative": [
+          "#야만인난이도",
+          "#높은진입장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 10927,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 9,
+        "evaluated_count": 10,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "운과 실력의 조화를 긍정적으로 본 의견도 있으나, 불리한 초기 스타팅 지형과 특정 문명·병종의 과도한 성능 등 밸런스 불균형을 지적하는 리뷰가 주를 이뤄요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#스타팅운",
+          "#문명밸런스"
+        ]
+      }
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 16935,
+      "overall": {
+        "positive_count": 15,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 16,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 1
+        }
+      ],
+      "summary": "개성 있는 지도자들과 다양한 시나리오, 완성도를 높여주는 DLC와 창작마당 모드 덕분에 다회차 즐길 거리가 풍부하다는 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#창작마당모드",
+          "#DLC콘텐츠"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 11742,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 1,
+        "negative_count": 6,
+        "evaluated_count": 11,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "도시를 성장시키며 스노우볼을 굴리는 재미를 좋아하는 리뷰도 있지만, 지나치게 빠른 과학 발전 속도와 한 판당 플레이 시간이 너무 길어 후반에 늘어지는 점을 아쉬워하는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#성장체감"
+        ],
+        "negative": [
+          "#긴플레이타임",
+          "#후반루즈함"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 491,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 6472,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 6,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "실존 인물과 역사적 요소를 바탕으로 대체역사의 재미와 역사 학습 효과를 긍정적으로 평가하는 리뷰들이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 12144,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "전작과 달라진 카툰풍 그래픽에 호불호가 갈리면서도 볼수록 매력적이고 발전했다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 7607,
+      "overall": {
+        "positive_count": 4,
+        "neutral_count": 0,
+        "negative_count": 13,
+        "evaluated_count": 17,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "노트북이나 맥 환경에서도 원활히 구동된다는 의견이 일부 있으나, 잦은 튕김 현상과 발열, 후반부 턴 로딩 지연 등 최적화와 버그 문제를 지적하는 리뷰가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#맥지원"
+        ],
+        "negative": [
+          "#튕김버그",
+          "#후반턴렉"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 4604,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 13,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 0
+        }
+      ],
+      "summary": "모드를 통해 편의성을 보완할 수 있다는 평가도 있지만, 직관성이 떨어지는 인터페이스와 작은 글씨, 자동화 기능 부재 및 불친절한 안내를 불편해하는 의견이 압도적이에요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#불편한UI",
+          "#직관성부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 2243,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구들과 함께할 때 재미있다는 의견과 플레이어 간 비난 등으로 멀티플레이 환경이 아쉽다는 의견이 모두 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 5614,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 7,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "과거 패치를 통해 개선된 점을 긍정적으로 본 의견도 있으나, 버그 방치와 패드 미지원, 맥 OS 호환성 등 사후 지원 부재를 비판하는 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 5263,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 2,
+        "negative_count": 11,
+        "evaluated_count": 18,
+        "info_count": 12
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 6,
+          "evaluated_count": 9,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 6,
+          "info_count": 6
+        }
+      ],
+      "summary": "할인가 기준 뛰어난 가성비로 돈값을 한다는 평가도 있지만, 정가가 비싸고 본편만으로는 부족해 사실상 필수인 DLC 구매 비용과 번들 구매 제한이 부담스럽다는 비판이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#할인가성비"
+        ],
+        "negative": [
+          "#높은DLC의존도",
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

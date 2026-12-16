@@ -1,0 +1,670 @@
+{
+  "app_id": 391540,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 829,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 619,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 619,
+      "max_minutes_exclusive": 1219,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 1219,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 812,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 18,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 9,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "탄막 회피와 자비 요소가 어우러진 턴제 전투와 샌즈전 등 보스전을 재밌게 본 리뷰가 많지만, 일부 패턴과 전투 방식이 지루하거나 짜증 난다는 반응도 있어요.",
+      "tags": {
+        "positive": [
+          "#보스전",
+          "#탄막전투"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 628,
+      "overall": {
+        "positive_count": 17,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 17,
+        "info_count": 6
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 8,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 4
+        }
+      ],
+      "summary": "플레이어의 선택과 행동에 따라 대사와 엔딩이 달라지고 이전 행동을 기억하는 메타 시스템과 퍼즐이 신선하다는 호평이 많아요.",
+      "tags": {
+        "positive": [
+          "#선택지변화",
+          "#메타시스템"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 597,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 11,
+        "info_count": 52
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 13
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 20
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 19
+        }
+      ],
+      "summary": "적절한 난이도와 도전 욕구를 부른다는 의견도 있지만, 몰살 루트나 언다인·샌즈전 등의 높은 난이도가 너무 어렵고 힘들다는 불만이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#몰살루트",
+          "#보스난이도"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 1045,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 16,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 7,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "노말·불살·몰살 등 다양한 멀티 엔딩과 방대한 이스터에그, 모드 덕분에 분량과 파고들 거리가 풍부하다는 평이 많아요.",
+      "tags": {
+        "positive": [
+          "#멀티엔딩",
+          "#이스터에그"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 1405,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 2,
+          "info_count": 0
+        }
+      ],
+      "summary": "몰살 루트 진행 시 몬스터가 잘 나오지 않아 킬 카운트를 채우는 과정이 지루한 노가다라는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 359,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 879,
+      "overall": {
+        "positive_count": 86,
+        "neutral_count": 3,
+        "negative_count": 7,
+        "evaluated_count": 96,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 28,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 34,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 36,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 28,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 32,
+          "info_count": 0
+        }
+      ],
+      "summary": "유머와 감동, 개성 있는 캐릭터와 메타 연출이 어우러진 탄탄한 서사를 극찬하는 리뷰가 압도적이지만, 일부는 전개가 지루하거나 기대에 못 미친다고 느껴요.",
+      "tags": {
+        "positive": [
+          "#감동스토리",
+          "#개성있는캐릭터"
+        ],
+        "negative": [
+          "#지루한전개"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 855,
+      "overall": {
+        "positive_count": 10,
+        "neutral_count": 1,
+        "negative_count": 0,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "아기자기한 도트 그래픽과 귀여운 캐릭터, 인상적인 배경 연출이 눈을 즐겁게 한다는 긍정적인 평가가 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#도트그래픽",
+          "#배경연출"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 788,
+      "overall": {
+        "positive_count": 30,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 31,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 16,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 9,
+          "info_count": 0
+        }
+      ],
+      "summary": "각 캐릭터의 개성을 살린 OST와 몰입감을 높이는 BGM이 매우 뛰어나다는 호평이 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#개성있는OST",
+          "#몰입감있는BGM"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 343,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 6,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "저사양 컴퓨터에서도 잘 돌아간다는 의견도 있으나, 튕김 현상이나 렉, 인풋렉, 실행 오류 등을 겪었다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 614,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 12,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 1
+        }
+      ],
+      "summary": "공식 한국어 미지원으로 유저 한글 패치를 설치해야 하는 번거로움과 세로 대사 가독성, 보스전 재도전 동선이 불편하다는 의견이 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#공식한글화미지원",
+          "#한글패치불편"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 1009,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 13,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 1
+        }
+      ],
+      "summary": "정가와 할인 가격 모두 대비 볼륨과 재미가 뛰어나 가성비가 훌륭하다는 호평이 주를 이뤄요.",
+      "tags": {
+        "positive": [
+          "#뛰어난가성비",
+          "#할인추천"
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

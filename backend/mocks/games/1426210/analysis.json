@@ -1,0 +1,689 @@
+{
+  "app_id": 1426210,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 739,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 639,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 639,
+      "max_minutes_exclusive": 843,
+      "review_count": 198
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 843,
+      "max_minutes_exclusive": null,
+      "review_count": 202
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 705,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 11,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 3
+        }
+      ],
+      "summary": "간단한 조작과 후한 판정, 개성 있는 보스전이 좋다는 의견이 많지만 일부 구간의 조작감과 시점 전환이 불편하다는 지적도 있어요.",
+      "tags": {
+        "positive": [
+          "#후한판정",
+          "#쉬운조작"
+        ],
+        "negative": [
+          "#일부구간조작감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 839,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 9,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "두 플레이어가 서로 다른 역할과 능력을 조합해 퍼즐과 기믹을 풀어나가는 협동 방식이 참신하다는 평가가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 783,
+      "overall": {
+        "positive_count": 28,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 33,
+        "info_count": 18
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 7,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 14,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 15,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 11,
+          "info_count": 10
+        }
+      ],
+      "summary": "입문자나 컨트롤이 서툰 사람도 즐길 만큼 전반적으로 적당한 난이도를 갖췄지만 특정 챕터는 어렵거나 반대로 너무 쉬워 지루하다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#적당한난이도",
+          "#입문추천"
+        ],
+        "negative": [
+          "#난이도편차"
+        ]
+      }
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 2
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 797,
+      "overall": {
+        "positive_count": 53,
+        "neutral_count": 1,
+        "negative_count": 4,
+        "evaluated_count": 58,
+        "info_count": 11
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 13,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 20,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 23,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 25,
+          "info_count": 4
+        }
+      ],
+      "summary": "챕터마다 달라지는 플레이 방식과 다채로운 미니게임, 넉넉한 분량이 큰 호평을 받지만 플레이타임이 너무 길게 느껴진다는 반응도 일부 있어요.",
+      "tags": {
+        "positive": [
+          "#풍부한분량",
+          "#미니게임"
+        ],
+        "negative": [
+          "#긴플레이타임"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 925,
+      "overall": {
+        "positive_count": 9,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 10,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "다채로운 테마의 넓은 맵과 곳곳에 숨겨진 상호작용 요소, 직관적인 레벨 디자인을 긍정적으로 평가하는 의견이 많아요.",
+      "tags": {
+        "positive": [
+          "#레벨디자인",
+          "#상호작용요소"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 766,
+      "overall": {
+        "positive_count": 75,
+        "neutral_count": 6,
+        "negative_count": 17,
+        "evaluated_count": 98,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 12,
+          "neutral_count": 1,
+          "negative_count": 9,
+          "evaluated_count": 22,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 34,
+          "neutral_count": 3,
+          "negative_count": 4,
+          "evaluated_count": 41,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 29,
+          "neutral_count": 2,
+          "negative_count": 4,
+          "evaluated_count": 35,
+          "info_count": 2
+        }
+      ],
+      "summary": "관계와 가족을 다룬 이야기가 영화처럼 깊은 감동과 여운을 준다는 호평이 많지만 주인공 부부의 행동이나 특정 잔인한 장면에 반감을 표하는 의견도 적지 않아요.",
+      "tags": {
+        "positive": [
+          "#감동적인스토리",
+          "#긴여운"
+        ],
+        "negative": [
+          "#비호감주인공",
+          "#잔인한장면"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 804,
+      "overall": {
+        "positive_count": 43,
+        "neutral_count": 0,
+        "negative_count": 2,
+        "evaluated_count": 45,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 18,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 20,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 19,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 19,
+          "info_count": 1
+        }
+      ],
+      "summary": "아기자기한 캐릭터와 시계탑·스노우볼 같은 화려하고 아름다운 배경 그래픽, 세심한 디테일이 매우 뛰어나다는 평가가 지배적이에요.",
+      "tags": {
+        "positive": [
+          "#아름다운배경",
+          "#세심한디테일"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 844,
+      "overall": {
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 8,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 4,
+          "info_count": 0
+        }
+      ],
+      "summary": "장르와 분위기에 맞춰 변하는 BGM과 엔딩 노래, 직접 음악을 만드는 요소 등 사운드 연출이 훌륭하다는 의견이 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 556,
+      "overall": {
+        "positive_count": 2,
+        "neutral_count": 0,
+        "negative_count": 15,
+        "evaluated_count": 17,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 9,
+          "evaluated_count": 10,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
+          "info_count": 1
+        }
+      ],
+      "summary": "최적화가 잘 되어 있다는 칭찬도 일부 있지만 클라우드 동기화와 저장 오류, 진행 불가 버그, 실행 및 연동 문제를 겪었다는 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#저장동기화오류",
+          "#진행불가버그"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 841,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 4,
+        "evaluated_count": 11,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 5,
+          "info_count": 0
+        }
+      ],
+      "summary": "직관적인 동선 안내와 촘촘한 체크포인트, 상대방 화면 공유 덕분에 진행이 편하지만 스토리 스킵이나 미니게임 선택 기능이 없어 아쉽다는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#체크포인트",
+          "#직관적안내"
+        ],
+        "negative": [
+          "#스킵기능부재"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 761,
+      "overall": {
+        "positive_count": 147,
+        "neutral_count": 2,
+        "negative_count": 8,
+        "evaluated_count": 157,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 46,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 50,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 48,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 51,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 53,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 56,
+          "info_count": 2
+        }
+      ],
+      "summary": "연인이나 친구, 가족과 함께 대화하며 유대감을 쌓기에 최고의 2인 협동 게임이라는 찬사가 압도적이지만 같이 할 사람이 필수라는 점이 진입장벽으로 꼽혀요.",
+      "tags": {
+        "positive": [
+          "#커플친구추천",
+          "#2인협동"
+        ],
+        "negative": [
+          "#2인필수진입장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 942,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 1,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 799,
+      "overall": {
+        "positive_count": 30,
+        "neutral_count": 4,
+        "negative_count": 3,
+        "evaluated_count": 37,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 18,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 2,
+          "negative_count": 2,
+          "evaluated_count": 15,
+          "info_count": 1
+        }
+      ],
+      "summary": "한 명만 구매해도 둘이 함께할 수 있고 할인 시 가성비가 매우 뛰어나 돈이 아깝지 않다는 평가가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#1명구매2인플레이",
+          "#할인가성비"
+        ],
+        "negative": [
+          "#정가부담"
+        ]
+      }
+    }
+  ]
+}

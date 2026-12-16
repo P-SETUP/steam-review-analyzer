@@ -1,0 +1,151 @@
+{
+  "app_id": 2669320,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:23:10+09:00",
+  "name_ko": "EA SPORTS FC™ 25",
+  "name_en": "EA SPORTS FC™ 25",
+  "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2669320/ec3fb7747fd8080ef53d7686e0d98c5abe1f51f1/header.jpg?t=1788548615",
+  "genres": [
+    "시뮬레이션",
+    "스포츠"
+  ],
+  "play_modes": [
+    "싱글플레이",
+    "온라인 멀티",
+    "온라인 협동",
+    "로컬 멀티"
+  ],
+  "price": null,
+  "korean_supported": true,
+  "gamepad_support": true,
+  "requirements": {
+    "minimum": "Windows 10 - 64-Bit (Latest Update) / AMD Ryzen 5 1600 or Intel Core i5 6600k / 8 GB RAM / AMD RX 570 or Nvidia GTX 1050 Ti / 100 GB 사용 가능 공간",
+    "recommended": "Windows 10 - 64-Bit (Latest Update). / AMD Ryzen 7 2700X or Intel Core i7 6700 / 12 GB RAM / AMD RX 5600 XT or Nvidia GTX 1660 / 100 GB 사용 가능 공간"
+  },
+  "headline": "5v5 Rush 모드와 FC IQ 전술 컨트롤을 도입해 클럽을 승리로 이끄는 스포츠 시뮬레이션 게임",
+  "description": "EA SPORTS FC™ 25는 다양한 방식으로 클럽을 운영하며 승리를 향해 나아가는 축구 게임이에요. 새롭게 추가된 5v5 Rush로 친구들과 팀을 구성하고, FC IQ가 제공하는 전술 컨트롤로 경기를 조율해요. 게임 내 가상 화폐를 사용해 확률형 아이템을 포함한 다양한 가상 아이템도 구매할 수 있어요.",
+  "stats_sample": {
+    "review_count": 600,
+    "population_count": 1050,
+    "years_used": 2,
+    "oldest_review_at": "2024-12-15T14:40:36+09:00",
+    "newest_review_at": "2026-12-13T12:38:32+09:00",
+    "collected_at": "2026-12-15T02:16:44+09:00"
+  },
+  "reference_update": {
+    "date": "2025-06-07T00:13:00+09:00",
+    "title": "EA SPORTS FC™ 25 | Season Finale Update",
+    "before_count": 270,
+    "after_count": 330,
+    "display": true,
+    "hidden_reason": null
+  },
+  "steam_score": {
+    "korean": {
+      "positive_count": 828,
+      "negative_count": 1128,
+      "total_count": 1956,
+      "label": "Mixed"
+    },
+    "all": {
+      "positive_count": 57185,
+      "negative_count": 50278,
+      "total_count": 107463,
+      "label": "Mixed"
+    }
+  },
+  "strengths": [
+    {
+      "aspect_id": "content",
+      "positive_count": 31,
+      "evaluated_count": 59,
+      "playtime_median_minutes": 2083,
+      "summary": "감독·선수 커리어와 5v5 Rush 모드가 재밌다는 호평과 전작과 달라진 점 없는 반복적인 구성 및 남녀 혼성 선수 도입에 대한 불만이 함께 나타나요.",
+      "representative_review": {
+        "review_id": "190154912",
+        "text": "감독,선수 커리어 모드: 10/9 (초보 난이도로 하지마셈 처음엔 개재밌는데 갈수록 질림 너무 쉬워서 잘 안뚫리면 추천)\r\n나머지 10/1\r\n결론 커리어모드가 곧 FC25고 FC25가 커리어모드다\r\n\r\n8만원에 사지말고 할인할때 사셈 그것도 많이 할때",
+        "evidence": [
+          {
+            "text": "감독,선수 커리어 모드: 10/9 (초보 난이도로 하지마셈",
+            "start": 0,
+            "end": 32
+          },
+          {
+            "text": "나머지 10/1\r\n결론 커리어모드가 곧 FC25고 FC25가 커리어모드다",
+            "start": 69,
+            "end": 109
+          }
+        ],
+        "playtime_at_review_minutes": 1548,
+        "helpful_votes": 5
+      }
+    }
+  ],
+  "cautions": [
+    {
+      "aspect_id": "ops",
+      "negative_count": 72,
+      "evaluated_count": 72,
+      "playtime_median_minutes": 4508,
+      "summary": "후속작 홍보 화면으로 본게임 진입을 막고 고질적인 버그와 서버 문제를 방치하는 운영 태도에 대한 비판이 지배적이에요.",
+      "representative_review": {
+        "review_id": "205284493",
+        "text": "스팀에서 게임하면서 처음 써보는데 이 병신같은 게임은 새 게임 광고뜬다고 기존 게임 메인으로 넘어가지도 않게 만드는건 누구 대가리에서 나온 생각인거니 이 개같은 경우는 뭐냐",
+        "evidence": [
+          {
+            "text": "스팀에서 게임하면서 처음 써보는데 이 병신같은 게임은 새 게임 광고뜬다고 기존 게임 메인으로 넘어가지도 않게 만드는건 누구 대가리에서 나온 생각인거니 이 개같은 경우는 뭐냐",
+            "start": 0,
+            "end": 96
+          }
+        ],
+        "playtime_at_review_minutes": 3788,
+        "helpful_votes": 56
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "negative_count": 221,
+      "evaluated_count": 224,
+      "playtime_median_minutes": 2546,
+      "summary": "실행 불가, 잦은 튕김, 프레임 드랍과 각종 인게임 버그 등 최적화 문제를 지적하는 리뷰가 압도적이에요.",
+      "representative_review": {
+        "review_id": "187455501",
+        "text": "커리어모드만 하는데 UEFA 대회 경기때마다 높은확률로 버그 걸려서 게임 진행이 안되는 버그는 지금 내 기억상 거의 3개월이 넘어가는데 언제 쳐 고칠 생각인지 모르겠음 솔직히 체감도 24에 비해 물먹인것마냥 애들 삐걱대서 맘에 안드는데 \n\n게임 진행 자체가 안되는 버그를 방치하고 있으니 이게 뭐하자는 꼴인가 싶고 그냥 매년 넘버링 바꿔서 내도 사람들이 개돼지마냥 사주니까 눈에 뵈는게 없는건지 모르겠음 피파 온라인은 무슨 넥슨 운영진이 지들 멋대로 수치 조정해서 이게 축구인지 야바위인지 구분이 안가는 정도의 게임성으로 쳐만들어놔서 접었는데 이건 게임 자체가 맛탱이가 가있음\n\n지금 사시려는 분들은 그냥 이번 생에 축구게임은 없다고 자기 최면 거시고 사지마세요 그냥",
+        "evidence": [
+          {
+            "text": "커리어모드만 하는데 UEFA 대회 경기때마다 높은확률로 버그 걸려서 게임 진행이 안되는 버그는 지금 내 기억상 거의 3개월이 넘어가는데",
+            "start": 0,
+            "end": 75
+          },
+          {
+            "text": "게임 진행 자체가 안되는 버그를 방치하고 있으니 이게 뭐하자는 꼴인가 싶고 그냥 매년 넘버링 바꿔서 내도 사람들이 개돼지마냥 사주니까",
+            "start": 134,
+            "end": 208
+          }
+        ],
+        "playtime_at_review_minutes": 6124,
+        "helpful_votes": 18
+      }
+    },
+    {
+      "aspect_id": "control_combat",
+      "negative_count": 91,
+      "evaluated_count": 97,
+      "playtime_median_minutes": 2428,
+      "summary": "선수 움직임과 조작감이 뻑뻑하고 아군 AI의 판단력이 답답하다는 불만이 압도적으로 많아요.",
+      "representative_review": {
+        "review_id": "196047364",
+        "text": "아니 ㅅㅂ 내 팀 AI ㅈ같은거는 둘째 치더라도\n무슨 쓸데없이 PC 묻힌다고 쓰잘데기 없이 경기중에 여자선수 이적소식 띄우질 않나\n타구단 PK소식이랍시도 여자 아나운서 끼워넣질 않나 메인화면 여자선수가 볼트래핑 하는거 주구장창 띄우질 않나\n극혐PC게임",
+        "evidence": [
+          {
+            "text": "아니 ㅅㅂ 내 팀 AI ㅈ같은거는 둘째 치더라도",
+            "start": 0,
+            "end": 26
+          }
+        ],
+        "playtime_at_review_minutes": 2937,
+        "helpful_votes": 62
+      }
+    }
+  ]
+}

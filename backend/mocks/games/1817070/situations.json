@@ -1,0 +1,1898 @@
+{
+  "app_id": 1817070,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-15T20:12:52+09:00",
+  "groups": [
+    {
+      "situation_id": "beginner",
+      "review_count": 30,
+      "years_used": 3,
+      "is_short": false,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "control_combat",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "art",
+          "review_count": 3
+        },
+        {
+          "aspect_id": "tech",
+          "review_count": 3
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243797161",
+          "text": "조작키 좆같아서 바로 지웠음 내겐 통곡의 벽임 ㅇㅅㅇ;;",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2026-12-14T23:48:01+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "조작키 좆같아서 바로 지웠음",
+                  "start": 0,
+                  "end": 15
+                },
+                {
+                  "text": "내겐 통곡의 벽임",
+                  "start": 16,
+                  "end": 25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234514534",
+          "text": "PS5로 본편, DLC 엔딩 봄\n\n장점: 메인 스토리 재밌음, 연출도 좋음, 초반엔 웹스윙만 하고 돌아다녀도 재밌음\n단점: 사이드 스토리 노잼, 기지전투&오브젝트 너무 플탐 늘리기 식임\n\n사이드가 노잼이라 DLC는 스토리 위주로 빠르게 넘김, 어차피 본편 진행했으면 거의 다 열려있어서 무리없이 밀림",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-09-05T17:30:39+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점: 메인 스토리 재밌음, 연출도 좋음, 초반엔 웹스윙만 하고 돌아다녀도 재밌음",
+                  "start": 19,
+                  "end": 64
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "단점: 사이드 스토리 노잼, 기지전투&오브젝트 너무 플탐 늘리기 식임",
+                  "start": 65,
+                  "end": 103
+                }
+              ]
+            },
+            {
+              "aspect_id": "progression",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "사이드가 노잼이라 DLC는 스토리 위주로 빠르게 넘김, 어차피 본편 진행했으면 거의 다 열려있어서 무리없이 밀림",
+                  "start": 105,
+                  "end": 167
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "neutral",
+              "evidence": [
+                {
+                  "text": "장점: 메인 스토리 재밌음, 연출도 좋음, 초반엔 웹스윙만 하고 돌아다녀도 재밌음",
+                  "start": 19,
+                  "end": 64
+                },
+                {
+                  "text": "단점: 사이드 스토리 노잼, 기지전투&오브젝트 너무 플탐 늘리기 식임",
+                  "start": 65,
+                  "end": 103
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "장점: 메인 스토리 재밌음, 연출도 좋음, 초반엔 웹스윙만 하고 돌아다녀도 재밌음",
+                  "start": 19,
+                  "end": 64
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "234494936",
+          "text": "컨트롤러로 안하면 손해보는 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 107,
+          "created_at": "2026-09-05T10:43:34+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "컨트롤러로 안하면 손해보는 게임",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "232128637",
+          "text": "영화 보고 뽕차서 할인하는 김에 예전에 플스4로 재밌게 했던 기억도 떠오르고 해서 샀음. 당연히 게임 딱 켰을 땐 세자리 넘어가는 프레임에 막 설레고 했는데 자꾸 화면 전환 순간마다 프레임 드랍, 패드 키 씹힘, 잡버그 이거 세개 때문에 팍 식네 스팀판이 문제인가 내 컴퓨터 세팅이 문제인가 모르겟네 게임 자체는 재밋음.. 스토리도 스파이더맨 영화 애니 뭐 이런거 다 따져도 안밀림 조음ㅇㅇ 일단 안해봤으면 사서 해보셈",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2026-08-06T01:27:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리도 스파이더맨 영화 애니 뭐 이런거 다 따져도 안밀림 조음ㅇㅇ 일단 안해봤으면 사서 해보셈",
+                  "start": 181,
+                  "end": 234
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "드랍, 패드 키 씹힘, 잡버그 이거 세개 때문에 팍 식네 스팀판이 문제인가 내 컴퓨터 세팅이 문제인가 모르겟네 게임 자체는 재밋음..",
+                  "start": 106,
+                  "end": 180
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231811864",
+          "text": "플탐 2시간도 못 채웠지만 재밋어요 참고로 저는 스파이더맨 관련 영화 한번도 본 적 없고 스파이더맨 팬도 아닌데 재밌음 웹스윙으로 돌아다니기만해도 좋고 전투가 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 100,
+          "created_at": "2026-08-01T20:43:54+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "참고로 저는 스파이더맨 관련 영화 한번도 본 적 없고 스파이더맨 팬도 아닌데 재밌음 웹스윙으로 돌아다니기만해도 좋고 전투가 재밌음",
+                  "start": 20,
+                  "end": 92
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231811287",
+          "text": "플스로 하고 pc로 또 사서 하는 데도 역시 재밌다. 스파이더맨 좋아 청년.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 102,
+          "created_at": "2026-08-01T20:32:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "229058709",
+          "text": "아무리 좋은 평가를 받는 게임이더라도 나와 맞지 않으면 그걸로 끝이다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 97,
+          "created_at": "2026-06-28T22:25:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "226774281",
+          "text": "개재밌어요 돈값해요",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2026-05-30T21:23:53+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "돈값해요",
+                  "start": 6,
+                  "end": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "221930707",
+          "text": "나름 재밌음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 34,
+          "created_at": "2026-03-29T00:57:46+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220408008",
+          "text": "초반에 재미를 못 느낌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-03-11T17:35:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "218264704",
+          "text": "화려한 그래픽으로 포장된 유비식 오픈월드",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 104,
+          "created_at": "2026-02-14T11:29:21+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "화려한 그래픽으로 포장된 유비식 오픈월드",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "화려한 그래픽으로 포장된 유비식 오픈월드",
+                  "start": 0,
+                  "end": 22
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "215130633",
+          "text": "재밌고 퀄리티 좋당",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 79,
+          "created_at": "2026-01-05T00:08:38+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210926558",
+          "text": "1시간 정도 하고 느낀점 \n내일은 오토김밥 먹는다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 60,
+          "created_at": "2025-11-27T01:58:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "210012516",
+          "text": "존나재밌다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2025-11-24T23:29:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "209381007",
+          "text": "옆에서 구경하던 아들이 이거 하는걸 보고 게임패드를 뺐어갔다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2025-11-16T21:24:59+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "202711523",
+          "text": "맞는 사람이나 할만한.. 그런 액션 게임. 퍼즐요소도 있고 타격감도 그럭저럭? 내 취향은 아닌듯.. 웹스윙은 꽤 재밌는 것 같기도 하다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 55,
+          "created_at": "2025-08-23T21:08:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "웹스윙은 꽤 재밌는 것 같기도 하다",
+                  "start": 56,
+                  "end": 75
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "퍼즐요소도 있고 타격감도 그럭저럭?",
+                  "start": 24,
+                  "end": 43
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "197803759",
+          "text": "스파이더맨이잖아~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11,
+          "created_at": "2025-06-22T01:33:25+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "197148832",
+          "text": "시간 가는줄 모르고 했네요 해봐야지만 압니다 강추드립니다!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 94,
+          "created_at": "2025-06-14T02:39:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "195532089",
+          "text": "아니 뭔짓을 해도 이렇게 튕기면 게임을 어떻게 하라고 하는거냐 ㅅㅂ PS야",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 86,
+          "created_at": "2025-05-24T18:40:55+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "아니 뭔짓을 해도 이렇게 튕기면 게임을 어떻게 하라고 하는거냐 ㅅㅂ PS야",
+                  "start": 0,
+                  "end": 41
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192138114",
+          "text": "취향에 안 맞아서 하차",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 48,
+          "created_at": "2025-04-06T22:44:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "191813471",
+          "text": "플스로 엔딩 봤던 게임인데 스팀에 나왔길래 또 삼 ㅎㅎ\r\n웹스윙만 해도 재밌는겜임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 92,
+          "created_at": "2025-04-03T01:49:09+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "웹스윙만 해도 재밌는겜임",
+                  "start": 32,
+                  "end": 45
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "190622109",
+          "text": "최적화 진짜 최고 입니다!!\n제가 플스로 스파이더맨2 엔딩 봤는데\n이게 그래픽도 그렇고 더 최신 게임 같다능.. ㅡ.ㅡㅋㅋㅋ",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2025-03-19T21:28:54+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이게 그래픽도 그렇고 더 최신 게임 같다능..",
+                  "start": 37,
+                  "end": 62
+                }
+              ]
+            },
+            {
+              "aspect_id": "tech",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "최적화 진짜 최고 입니다!!",
+                  "start": 0,
+                  "end": 15
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "185854725",
+          "text": "레전드 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 50,
+          "created_at": "2025-01-18T21:41:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185004508",
+          "text": "https://youtu.be/ApXoWvfEYVU?si=4oSIiLvR4yVFYVPy <- 이거 들으면서 안할거면 환불하셈 걍",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 82,
+          "created_at": "2025-01-07T17:55:18+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "179716310",
+          "text": "아주 잠깐 했지만 아무것도 안하고 웹슈터 타기만 해도 꿀잼",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 13,
+          "created_at": "2024-11-24T20:41:48+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "아주 잠깐 했지만 아무것도 안하고 웹슈터 타기만 해도 꿀잼",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175855030",
+          "text": "[h1] 할거면 꼭!! 컨트롤러로 하세요 [/h1]\n[h3] \"웹 스윙\" 기술을 통한 이동 자체는 매우 신박하고 재밌고 좋았으나...  [/h3]\n\n...엑스박스 컨트롤러 입력이 닌텐도 입력과 정확히 반대라서 안그래도 헷갈리는데 튜토리얼 미션 중에 뭐가 정말 많이 나와서... 스트레스만 받고 플레이 14분 만에 게임 환불 받음... 물론, 웹 스윙 자체는 튜토리얼 제일 처음에 가르쳐주는 것이고 해서 정말 재밌게 했고 유일하게 발동 방법을 기억하는(오른쪽 트리거 + A 버튼) 기술.. 아무튼 ABXY 버튼을 엑박 패드와 반대로 가르쳐주고 그걸 1n년 동안 머리 속에 심어버린 닌텐도 규탄한다,,!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-09-27T14:00:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "[/h1]\n[h3] \"웹 스윙\" 기술을 통한 이동 자체는 매우 신박하고 재밌고 좋았으나...",
+                  "start": 23,
+                  "end": 74
+                },
+                {
+                  "text": "정말 재밌게 했고 유일하게 발동 방법을 기억하는(오른쪽 트리거 + A 버튼) 기술..",
+                  "start": 225,
+                  "end": 272
+                }
+              ]
+            },
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "[h1] 할거면 꼭!!",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "text": "컨트롤러로 하세요",
+                  "start": 13,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "[/h3]\n\n...엑스박스 컨트롤러 입력이 닌텐도 입력과 정확히 반대라서 안그래도 헷갈리는데 튜토리얼 미션 중에 뭐가 정말 많이 나와서...",
+                  "start": 76,
+                  "end": 154
+                },
+                {
+                  "text": "스트레스만 받고 플레이 14분 만에 게임 환불 받음...",
+                  "start": 155,
+                  "end": 186
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "168953345",
+          "text": "친절한 이웃 스파이더맨~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 58,
+          "created_at": "2024-07-04T17:05:37+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161696170",
+          "text": "그것은 매우 재밌는.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 32,
+          "created_at": "2024-03-29T12:03:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "161072029",
+          "text": "원래 게임하다가  ALT TAB 눌러서 다른거하면 팅기나요??",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 42,
+          "created_at": "2024-03-22T00:04:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "158230172",
+          "text": "스윙이 가장 재밌는 게임\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 47,
+          "created_at": "2024-02-13T22:55:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "beginner"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스윙이 가장 재밌는 게임",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "situation_id": "top_playtime",
+      "review_count": 30,
+      "years_used": 5,
+      "is_short": false,
+      "threshold_minutes": 6060,
+      "top_aspects": [
+        {
+          "aspect_id": "story",
+          "review_count": 8
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 6
+        },
+        {
+          "aspect_id": "content",
+          "review_count": 5
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "243322496",
+          "text": "시간이 사라짐",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 12571,
+          "created_at": "2026-12-08T20:02:16+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236878366",
+          "text": "울버린의 심각한 콩코드화로 추락하기전 전성기의 인섬니악 작품이라 재미있습니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7402,
+          "created_at": "2026-10-04T22:03:20+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "236244981",
+          "text": "스토리 연출 뭐하나 빠지는것이 없는 어지간한 마블 영화보다 좋음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7190,
+          "created_at": "2026-09-27T00:17:51+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리 연출 뭐하나 빠지는것이 없는 어지간한 마블 영화보다 좋음",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "233379411",
+          "text": "도전 과제 올클\r\n근데 이런 거 다 필요 없이 도시에서 웹 슈팅만 해도 게임 값어치를 함 \r\n매우 재밌게 즐긴 듯 \r\n스토리도 탄탄해서 보는 맛도 있었고 부가 임무나 지역 범죄 때문에 지루하지도 않았음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7592,
+          "created_at": "2026-08-22T07:56:28+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "도전 과제 올클\r\n근데 이런 거 다 필요 없이 도시에서 웹 슈팅만 해도 게임 값어치를 함",
+                  "start": 0,
+                  "end": 49
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매우 재밌게 즐긴 듯 \r\n스토리도 탄탄해서 보는 맛도 있었고 부가 임무나 지역 범죄 때문에 지루하지도 않았음",
+                  "start": 52,
+                  "end": 112
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "매우 재밌게 즐긴 듯 \r\n스토리도 탄탄해서 보는 맛도 있었고 부가 임무나 지역 범죄 때문에 지루하지도 않았음",
+                  "start": 52,
+                  "end": 112
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "231711432",
+          "text": "역시 갓겜의 처음은 적응하는데에 시간이 걸린다고 했나... 어렵다 하고 중간에 그만둔 게임들=갓겜일 확률 높음",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9822,
+          "created_at": "2026-07-31T11:08:59+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "역시 갓겜의 처음은 적응하는데에 시간이 걸린다고 했나...",
+                  "start": 0,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "216544925",
+          "text": "[h1] 도전과제 100% 완료 [/h1]\r\n\r\n안녕 허-접들!! 헌터짱이야!!\r\n\r\n후... 드디어 이 게임을 도전과제 100%를 완료 했어!!! 하루종일 이거 켜둔 거 봤지?! 봤지!?\r\n\r\n아니이이ㅣ 진짜 진짜 후반에 도전과제를 포기하고 싶다는 생각이 든 게임 중 하나야..\r\n\r\n일단 얼티밋 도전과제도 그렇지만 스크류볼인가 스크램블인가 진짜 으아앙가어강강ㄱㄱㄱㄱ 다 부셔버리고 싶었어!!\r\n\r\n그래도 게임은 전체적으로 나쁘지 않았어 첫 1회차를 일반적인 모드로 했는데 진짜 너무 재밌었어\r\n실시간으로 난이도도 변경 가능해서 언제든 난이도 조절을 할 수 있다는 점도 좋았어!!\r\n\r\n처음으로 이런 오픈월드?? 라는 게임을 접해 봤는데 정말 첫 시작하고 거미줄 타고 날아다니는 그 쾌감은 아직까지 짜릿 할 정도야 (물론 뒤에가서 2회차부터는 좀 많이 루즈하긴 했어\r\n\r\n그래도 도전과제를 노리지 않는 일반 허-접들 에게는 꽤 재밌는 게임일 거라고 생각해!!\r\n\r\n허-접도 추천 받아서 해봤는데 처음 시작하고 10시간은 진짜 너무 너무너무너무너무 재밌게 했었거든!!\r\n후반에 할 게 너무 많아서 루즈해지는 점 말고는 아쉬웠던 점도 크게 없어, (도전과제가 짜증난다는 것 뺴고\r\n\r\n아무튼 재밌게 잘 즐겼다!! 후회 없이!!\r\n\r\n- 선물해준 \"kylayne\" 에게 정말 고마워!! 덕분에 재밌게 오래 했다요 으하핳",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6077,
+          "created_at": "2026-01-22T23:38:06+09:00",
+          "helpful_votes": 15,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음으로 이런 오픈월드?? 라는 게임을 접해 봤는데 정말 첫 시작하고 거미줄 타고 날아다니는 그 쾌감은 아직까지 짜릿 할 정도야 (물론 뒤에가서 2회차부터는 좀 많이 루즈하긴 했어",
+                  "start": 329,
+                  "end": 429
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "실시간으로 난이도도 변경 가능해서 언제든 난이도 조절을 할 수 있다는 점도 좋았어!!",
+                  "start": 278,
+                  "end": 325
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "일단 얼티밋 도전과제도 그렇지만 스크류볼인가 스크램블인가 진짜 으아앙가어강강ㄱㄱㄱㄱ 다 부셔버리고 싶었어!!",
+                  "start": 160,
+                  "end": 220
+                },
+                {
+                  "text": "후반에 할 게 너무 많아서 루즈해지는 점 말고는 아쉬웠던 점도 크게 없어, (도전과제가 짜증난다는 것 뺴고",
+                  "start": 543,
+                  "end": 602
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "203938120",
+          "text": "아 잠깐 해볼까",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 61889,
+          "created_at": "2025-09-09T20:18:50+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "199941601",
+          "text": "[h1][b] 역시 스파이더맨은 인섬니악이 만들어야 한다. [/b][/h1]\n[h2][b]🏆도전과제 100% 달성 완료[/b][/h2]\n\n스파이더맨 게임 시리즈의 전설의 첫 시작.\n스파이더맨이란 소재를 게임으로 이보다 더 잘 구현할 수 있을까 ?\n\n처음 웹스윙을 하며 뉴욕을 활공하면서 결심했다. \n다음 날 중고로 그래픽카드 업그레이드를 하고 새 QHD 모니터를 샀다.\n이 센세이셔널한 작품을 100% 제대로 즐기기 위해서!!\n\n긴 말 필요가 없다.\n\n날고 기는 갓겜들이 무수하지만 이 게임은 의미가 깊다.\n생각날 때마다 New Game + 로 처음부터 돌리곤 하는데\n쉽게 안질리고 근본은 역시 근본이다. \n스파이더맨 20년째 골수팬심 100% 로써 나에게 최고의 선물.\n인섬니악에 진심으로 감사를.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9665,
+          "created_at": "2025-07-16T23:46:29+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "처음 웹스윙을 하며 뉴욕을 활공하면서 결심했다.",
+                  "start": 140,
+                  "end": 166
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "192944190",
+          "text": "대머리를 조심하자",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6603,
+          "created_at": "2025-04-17T23:25:48+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190918027",
+          "text": "씨1발 메이숙모.....안돼.....................................",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 9631,
+          "created_at": "2025-03-23T03:57:32+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "190796663",
+          "text": "정말 재밌는 갓겜. 그래픽도 좋고 거미줄 액션이 끝내준다. 한편의 영화를 보는 느낌",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10104,
+          "created_at": "2025-03-21T21:28:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 좋고 거미줄 액션이 끝내준다.",
+                  "start": 11,
+                  "end": 32
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽도 좋고 거미줄 액션이 끝내준다.",
+                  "start": 11,
+                  "end": 32
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "189996715",
+          "text": "시간 가는 줄 모름 그만큼 재밌음!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7195,
+          "created_at": "2025-03-12T13:41:03+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "186828297",
+          "text": "2나오고보니 1이 진짜 재미있다는걸 깨달았습니다...",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6485,
+          "created_at": "2025-02-01T00:07:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "185913351",
+          "text": "진짜 할게 너무 많은 게임이다 스크류볼은 쪼금 재미없긴한데 그래도 업적 다 깨면 만족감이 쩔어서 할거 없으면 업적 깨는것도 쉬우니깐 해보는게 좋을듯",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6214,
+          "created_at": "2025-01-19T13:34:35+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "진짜 할게 너무 많은 게임이다",
+                  "start": 0,
+                  "end": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "180740796",
+          "text": "계속해도 재밌는게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10538,
+          "created_at": "2024-11-29T20:26:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "178726202",
+          "text": "가성비 굳",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8626,
+          "created_at": "2024-11-10T10:40:41+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "price",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "가성비 굳",
+                  "start": 0,
+                  "end": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "173765742",
+          "text": "개발진이 큰 책임감을 갖고 큰 힘을 주게 만든 게임.\n\n말 더 안할게요.\n저는 엔딩 본 뒤에 다시 플레이를 거의 안하는 사람입니다.\n근데 이 게임은 세 번 째 플레이 중입니다. 그래도 재밌습니다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7383,
+          "created_at": "2024-08-30T10:50:58+09:00",
+          "helpful_votes": 1,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "162305550",
+          "text": "그냥 인생 게임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6162,
+          "created_at": "2024-04-06T12:05:31+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "158049788",
+          "text": "스토리, 성우, 연출, 전투, 뭐 하나 부족한 부분이 없는 명작.\n\n굳이 꼽는 단점이라면.. dlc 파트쯤 갔을땐 반복퀘스트가 좀 지겨워질 수 있다는것?",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8124,
+          "created_at": "2024-02-11T13:04:56+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리, 성우, 연출, 전투, 뭐 하나 부족한 부분이 없는 명작.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "dlc 파트쯤 갔을땐 반복퀘스트가 좀 지겨워질 수 있다는것?",
+                  "start": 52,
+                  "end": 85
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리, 성우, 연출, 전투, 뭐 하나 부족한 부분이 없는 명작.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리, 성우, 연출, 전투, 뭐 하나 부족한 부분이 없는 명작.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            },
+            {
+              "aspect_id": "sound",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리, 성우, 연출, 전투, 뭐 하나 부족한 부분이 없는 명작.",
+                  "start": 0,
+                  "end": 36
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "153426441",
+          "text": "스토리 미쳐따",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10298,
+          "created_at": "2023-12-12T15:51:18+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리 미쳐따",
+                  "start": 0,
+                  "end": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "151958908",
+          "text": "결말보고 울었습니다.. 요즘은 다 줘패는 다크히어로가 유행인데도 정통히어로 스파이더맨 존경합니다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7336,
+          "created_at": "2023-11-26T12:18:39+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "결말보고 울었습니다..",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "text": "요즘은 다 줘패는 다크히어로가 유행인데도 정통히어로 스파이더맨 존경합니다",
+                  "start": 13,
+                  "end": 53
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149585550",
+          "text": "전반적으로 상당히 재밌는 게임이었다. 스파이더맨이라는 캐릭터 자체를 좋아하긴 하지만, 영화를 꾸준히 챙겨보는 편은 아니라 스토리에 대해 완전히 빠삭하진 않다. 그럼에도 불구하고 게임 속 전개는 대략 영화에서 봤던 구조와 크게 다르지 않아 무난하게 따라갈 수 있었다. 너드 분위기의 주인공과 그의 (전)여친, 그리고 고모와 교수님 사이에서 벌어지는 이야기는 워낙 유명한 구도라, 전체적인 흐름이 낯설지 않고 스무스하게 흘러간다. 복잡한 설정을 몰라도 자연스럽게 몰입할 수 있는 점은 이 게임의 확실한 장점이다.\n\n액션은 전반적으로 무난하게 잘 빠진 편이다. 기본적으로 패드 중심으로 설계된 게임이라 키보드·마우스 조작이 100% 완벽하게 맞아떨어지진 않지만, 실제로 플레이해보면 크게 불편한 수준은 아니다. 조작감이 구리다기보다 “패드 감성”이 남아있는 스타일이라고 보는 게 더 정확하다. 그럼에도 액션 자체는 꽤 호쾌하고 속도감이 좋아서, 콤보를 그다지 좋아하지 않는 입장에서도 가볍게 즐기기 좋았다. 다만 적들이 다구리 방식으로 몰려오고, 주인공이 생각보다 물몸이다 보니 보통 난이도에서도 체력이 너무 쉽게 깎이는 점은 조금 아쉬웠다.\n\n이 게임에서 개인적으로 가장 좋았던 부분은 캐릭터 조작과 모션 퀄리티다. NPC들의 움직임이 자연스러운 건 물론이고, 주인공의 모션 자체가 굉장히 경쾌하다. 빠릿한 동작들이 액션성과 잘 어울리고, 기술 하나하나가 끊기지 않고 물 흐르듯 이어지는 느낌이 들었다. 특히 웹 스윙은 예상보다 훨씬 재미있다. 그냥 거미줄 쏴서 뉴욕 도시 사이를 그네 타듯 돌아다니기만 해도 시간이 잘 갈 정도다. 명확히 어디에 거미줄이 걸리는지 신경 쓰지 않아도 자연스럽게 이어지도록 설계돼 있어서 편하긴 하지만, 그래도 이동하면서 최대한 자연스러운 타이밍과 관성을 맞춰보는 맛이 있었다.\n\n전체적으로 정리하면, 스파이더맨 시리즈를 좋아하는 사람이라면 당연히 만족할 것이고, 평소에 크게 관심이 없던 사람이라도 충분히 재밌게 즐길 수 있는 게임이다. 액션, 조작감, 그래픽, 웹 스윙의 손맛까지 어느 부분 하나 크게 실망스럽지 않다. 가볍게 오픈월드 액션 게임을 즐기고 싶은 사람에게도 충분히 추천할 만한 작품. 강추한다.",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8061,
+          "created_at": "2023-11-05T22:04:47+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그럼에도 액션 자체는 꽤 호쾌하고 속도감이 좋아서, 콤보를 그다지 좋아하지 않는 입장에서도 가볍게 즐기기 좋았다.",
+                  "start": 441,
+                  "end": 504
+                },
+                {
+                  "text": "특히 웹 스윙은 예상보다 훨씬 재미있다.",
+                  "start": 728,
+                  "end": 750
+                },
+                {
+                  "text": "이 게임에서 개인적으로 가장 좋았던 부분은 캐릭터 조작과 모션 퀄리티다.",
+                  "start": 582,
+                  "end": 622
+                }
+              ]
+            },
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "기본적으로 패드 중심으로 설계된 게임이라 키보드·마우스 조작이 100% 완벽하게 맞아떨어지진 않지만,",
+                  "start": 311,
+                  "end": 367
+                }
+              ]
+            },
+            {
+              "aspect_id": "difficulty",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "다만 적들이 다구리 방식으로 몰려오고, 주인공이 생각보다 물몸이다",
+                  "start": 505,
+                  "end": 541
+                },
+                {
+                  "text": "보니 보통 난이도에서도 체력이 너무 쉽게 깎이는 점은 조금 아쉬웠다.",
+                  "start": 542,
+                  "end": 580
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "복잡한 설정을 몰라도 자연스럽게 몰입할 수 있는 점은 이 게임의 확실한 장점이다.",
+                  "start": 239,
+                  "end": 284
+                }
+              ]
+            },
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "이 게임에서 개인적으로 가장 좋았던 부분은 캐릭터 조작과 모션 퀄리티다.",
+                  "start": 582,
+                  "end": 622
+                },
+                {
+                  "text": "NPC들의 움직임이 자연스러운 건 물론이고, 주인공의 모션 자체가 굉장히 경쾌하다.",
+                  "start": 623,
+                  "end": 669
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "143701408",
+          "text": "쇼커 만난 이후부터는 내가 스파이더맨이고 스파이더맨이 나임",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 11471,
+          "created_at": "2023-08-09T16:19:12+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "142513792",
+          "text": "명작이 왜 명작인지 알게해주는 게임. 스토리도 재밌고 스파이더맨과 스파이더맨 팬에 대한 제작진의 존중이 담겨있는 내인생 가장 소중한 게임 중 하나. \n플탐은 12시간 정도. DLC 분량을 한다면 그것보다 찔끔 더 늘어나지만 DLC 스토리는 그냥 그저 그렇다. \n왜 이 게임 평가가 압도적 긍정적이고 이것보다 진보한 스파2가 대체적으로 긍정적인지는 두 게임을 해보면 확연히 드러난다. \n[spoiler]최소한 이게임에선 내 피터가 개좆밥 멘헤라 우울증 병신이 되진 않으니까.[/spoiler]",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6669,
+          "created_at": "2023-07-21T17:37:40+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "플탐은 12시간 정도.",
+                  "start": 84,
+                  "end": 96
+                },
+                {
+                  "text": "DLC 분량을 한다면 그것보다 찔끔 더 늘어나지만 DLC 스토리는 그냥 그저 그렇다.",
+                  "start": 97,
+                  "end": 144
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "스토리도 재밌고 스파이더맨과 스파이더맨 팬에 대한 제작진의 존중이 담겨있는 내인생 가장 소중한 게임 중 하나.",
+                  "start": 21,
+                  "end": 82
+                },
+                {
+                  "text": "[spoiler]최소한 이게임에선 내 피터가 개좆밥 멘헤라 우울증 병신이 되진 않으니까.[/spoiler]",
+                  "start": 215,
+                  "end": 274
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "141841263",
+          "text": "원치않게 힘이 생겼지만, 그 힘을 숨기고 살 수도 있었지만,\n그럼에도 남을 위해 살아가는 친절한 이웃 스파이더맨의 이야기\n수많은 사람들을 위해서 자신을 희생해야하는 기구한 운명을 타고난 영웅\n그럼에도 멈출 수 없다 바쁘다 바빠 스파이더맨 생활\n스파이더맨을 진심으로 이해하고 사랑하는 사람들이 만들어 낸 명작\n하지만 가끔 사이드 퀘스트가 의아해지긴 한다\n예를 들어서 도시 전체에 흩뿌려져있는 피터의 가방이라던지.\n사이드 퀘스트만 현실성 있었다면 좋았을 텐데\n8.5/10",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 10324,
+          "created_at": "2023-07-12T00:57:08+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "content",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "하지만 가끔 사이드 퀘스트가 의아해지긴 한다",
+                  "start": 172,
+                  "end": 196
+                },
+                {
+                  "text": "예를 들어서 도시 전체에 흩뿌려져있는 피터의 가방이라던지.",
+                  "start": 197,
+                  "end": 229
+                },
+                {
+                  "text": "사이드 퀘스트만 현실성 있었다면 좋았을 텐데",
+                  "start": 230,
+                  "end": 254
+                }
+              ]
+            },
+            {
+              "aspect_id": "story",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "바빠 스파이더맨 생활\n스파이더맨을 진심으로 이해하고 사랑하는 사람들이 만들어 낸 명작",
+                  "start": 124,
+                  "end": 171
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "139143986",
+          "text": "블랙캣을 정실으로",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 8623,
+          "created_at": "2023-05-28T18:39:11+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "126219412",
+          "text": "스파이더맨 날 가져요 엉엉",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6083,
+          "created_at": "2022-11-23T15:59:18+09:00",
+          "helpful_votes": 2,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "124031609",
+          "text": "후... 새 게임 + 어떻게 만드는지 몰라서 올 도전과제 오래걸렸다.. 개꿀잼~ 마일즈 모랄레스 11월 19일 출시? 딱대",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 7901,
+          "created_at": "2022-10-19T00:49:33+09:00",
+          "helpful_votes": 3,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "122410106",
+          "text": "무조건 사셈\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6330,
+          "created_at": "2022-09-18T12:12:36+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "120635306",
+          "text": "역대 스파이더맨 게임 중에 이번에는 진짜 잘 뽑은 것 같고 플스가 없어서 이 게임 영영 못 하나 했는데 스팀으로 출시되서 너무 좋네요!! 마일즈랑 베놈 시리즈까지 올라왔으면 좋겠네요!! 마블과 스파이더맨 팬이라면 무조권 구매!! ㄹㅇ 이건 못 참제~~~",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 6148,
+          "created_at": "2022-08-15T05:08:05+09:00",
+          "helpful_votes": 0,
+          "refunded": false,
+          "situations": [
+            "top_playtime"
+          ],
+          "aspects": []
+        }
+      ]
+    },
+    {
+      "situation_id": "refunded",
+      "review_count": 13,
+      "years_used": 5,
+      "is_short": true,
+      "threshold_minutes": null,
+      "top_aspects": [
+        {
+          "aspect_id": "tech",
+          "review_count": 5
+        },
+        {
+          "aspect_id": "control_combat",
+          "review_count": 2
+        },
+        {
+          "aspect_id": "world",
+          "review_count": 1
+        }
+      ],
+      "reviews": [
+        {
+          "review_id": "241797803",
+          "text": "이 게임은 저의 인생 게임입니다\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 202,
+          "created_at": "2026-11-26T04:08:47+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "220408008",
+          "text": "초반에 재미를 못 느낌",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 89,
+          "created_at": "2026-03-11T17:35:30+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "217750148",
+          "text": "액션감은 죽여주네요 굿굿\n",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 121,
+          "created_at": "2026-02-07T13:44:32+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "액션감은 죽여주네요 굿굿",
+                  "start": 0,
+                  "end": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "182131666",
+          "text": "재미는 있었는데 솔직히 내 컴으로는 프레임 안나오니까 애매해서 환불받을수밖에 없었다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 39,
+          "created_at": "2024-12-07T19:51:22+09:00",
+          "helpful_votes": 1,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "재미는 있었는데 솔직히 내 컴으로는 프레임",
+                  "start": 0,
+                  "end": 23
+                },
+                {
+                  "text": "안나오니까 애매해서 환불받을수밖에 없었다",
+                  "start": 24,
+                  "end": 46
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "178699074",
+          "text": "?????????? 뭔데 모드 안되에에에ㅔ에에에에\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 12,
+          "created_at": "2024-11-10T02:16:10+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "뭔데 모드 안되에에에ㅔ에에에에",
+                  "start": 11,
+                  "end": 27
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "175855030",
+          "text": "[h1] 할거면 꼭!! 컨트롤러로 하세요 [/h1]\n[h3] \"웹 스윙\" 기술을 통한 이동 자체는 매우 신박하고 재밌고 좋았으나...  [/h3]\n\n...엑스박스 컨트롤러 입력이 닌텐도 입력과 정확히 반대라서 안그래도 헷갈리는데 튜토리얼 미션 중에 뭐가 정말 많이 나와서... 스트레스만 받고 플레이 14분 만에 게임 환불 받음... 물론, 웹 스윙 자체는 튜토리얼 제일 처음에 가르쳐주는 것이고 해서 정말 재밌게 했고 유일하게 발동 방법을 기억하는(오른쪽 트리거 + A 버튼) 기술.. 아무튼 ABXY 버튼을 엑박 패드와 반대로 가르쳐주고 그걸 1n년 동안 머리 속에 심어버린 닌텐도 규탄한다,,!!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 14,
+          "created_at": "2024-09-27T14:00:18+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "beginner",
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "[/h1]\n[h3] \"웹 스윙\" 기술을 통한 이동 자체는 매우 신박하고 재밌고 좋았으나...",
+                  "start": 23,
+                  "end": 74
+                },
+                {
+                  "text": "정말 재밌게 했고 유일하게 발동 방법을 기억하는(오른쪽 트리거 + A 버튼) 기술..",
+                  "start": 225,
+                  "end": 272
+                }
+              ]
+            },
+            {
+              "aspect_id": "control_combat",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "[h1] 할거면 꼭!!",
+                  "start": 0,
+                  "end": 12
+                },
+                {
+                  "text": "컨트롤러로 하세요",
+                  "start": 13,
+                  "end": 22
+                }
+              ]
+            },
+            {
+              "aspect_id": "ui",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "[/h3]\n\n...엑스박스 컨트롤러 입력이 닌텐도 입력과 정확히 반대라서 안그래도 헷갈리는데 튜토리얼 미션 중에 뭐가 정말 많이 나와서...",
+                  "start": 76,
+                  "end": 154
+                },
+                {
+                  "text": "스트레스만 받고 플레이 14분 만에 게임 환불 받음...",
+                  "start": 155,
+                  "end": 186
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "159102124",
+          "text": "권장사양 다 맞는데도 설치안됨. 해결방법 문의를 위해서 별짓을 다해도 해결안내 없음. 대응이 거지같아서 환불받음",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 21,
+          "created_at": "2024-02-24T09:09:53+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "권장사양 다 맞는데도 설치안됨.",
+                  "start": 0,
+                  "end": 17
+                }
+              ]
+            },
+            {
+              "aspect_id": "ops",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "해결방법 문의를 위해서 별짓을 다해도 해결안내 없음.",
+                  "start": 18,
+                  "end": 47
+                },
+                {
+                  "text": "대응이 거지같아서 환불받음",
+                  "start": 48,
+                  "end": 62
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "149042888",
+          "text": "렉이 넘 심해요\n",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 45,
+          "created_at": "2023-10-28T20:34:54+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "렉이 넘 심해요",
+                  "start": 0,
+                  "end": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "143197028",
+          "text": "멋있는 스파이더맨을\n유비식 오픈월드와 함께 드셔보세요",
+          "steam_recommended": false,
+          "playtime_at_review_minutes": 80,
+          "created_at": "2023-08-01T20:03:20+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "world",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "멋있는 스파이더맨을\n유비식 오픈월드와 함께 드셔보세요",
+                  "start": 0,
+                  "end": 29
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "130003759",
+          "text": "그래픽 인좋은거쓰면 질안되지만 하다보면 영화처럼 웹스윙이 멋있다",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 31,
+          "created_at": "2023-01-03T14:52:19+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "art",
+              "sentiment": "positive",
+              "evidence": [
+                {
+                  "text": "그래픽 인좋은거쓰면 질안되지만 하다보면 영화처럼 웹스윙이 멋있다",
+                  "start": 0,
+                  "end": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "126620782",
+          "text": "이런 개썅 존나튕겨 내컴이 개똥컴도아니고\n라이젠7950에 rtx 4090쓰는데 노답이네 왜이럼.........",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 44,
+          "created_at": "2022-11-24T23:44:12+09:00",
+          "helpful_votes": 0,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "negative",
+              "evidence": [
+                {
+                  "text": "이런 개썅 존나튕겨 내컴이 개똥컴도아니고",
+                  "start": 0,
+                  "end": 22
+                },
+                {
+                  "text": "라이젠7950에 rtx 4090쓰는데 노답이네 왜이럼.........",
+                  "start": 23,
+                  "end": 61
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "review_id": "125738110",
+          "text": "컴 사양 안돼서 존나 슬프네 시1 발",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 17,
+          "created_at": "2022-11-19T17:23:46+09:00",
+          "helpful_votes": 60,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": []
+        },
+        {
+          "review_id": "120946988",
+          "text": "미안해, 내 컴퓨터야! 다음부터는 고사양게임으로 널 괴롭게 하지 않을게!",
+          "steam_recommended": true,
+          "playtime_at_review_minutes": 119,
+          "created_at": "2022-08-21T01:07:51+09:00",
+          "helpful_votes": 46,
+          "refunded": true,
+          "situations": [
+            "refunded"
+          ],
+          "aspects": [
+            {
+              "aspect_id": "tech",
+              "sentiment": "info",
+              "evidence": [
+                {
+                  "text": "다음부터는 고사양게임으로 널 괴롭게 하지 않을게!",
+                  "start": 13,
+                  "end": 40
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

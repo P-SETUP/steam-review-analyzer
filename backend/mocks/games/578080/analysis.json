@@ -1,322 +1,103 @@
 {
   "app_id": 578080,
   "analysis_status": "ready",
-  "last_published_at": "2026-12-04T18:15:00+09:00",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 12047,
   "bins": [
     {
       "bin_id": "b1",
       "min_minutes": 0,
-      "max_minutes_exclusive": 61800,
-      "review_count": 421
+      "max_minutes_exclusive": 5292,
+      "review_count": 200
     },
     {
       "bin_id": "b2",
-      "min_minutes": 61800,
-      "max_minutes_exclusive": 123530,
-      "review_count": 42
+      "min_minutes": 5292,
+      "max_minutes_exclusive": 24456,
+      "review_count": 200
     },
     {
       "bin_id": "b3",
-      "min_minutes": 123530,
-      "max_minutes_exclusive": 185260,
-      "review_count": 8
-    },
-    {
-      "bin_id": "b4",
-      "min_minutes": 185260,
+      "min_minutes": 24456,
       "max_minutes_exclusive": null,
-      "review_count": 9
+      "review_count": 200
     }
   ],
   "aspects": [
     {
       "aspect_id": "control_combat",
+      "playtime_median_minutes": 15134,
       "overall": {
-        "positive_count": 6,
-        "neutral_count": 1,
-        "negative_count": 8,
-        "evaluated_count": 15,
-        "info_count": 0
+        "positive_count": 8,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 14,
+        "info_count": 2
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 6,
-          "neutral_count": 1,
-          "negative_count": 7,
-          "evaluated_count": 14,
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 4,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 4,
           "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "rules",
-      "overall": {
-        "positive_count": 6,
-        "neutral_count": 0,
-        "negative_count": 5,
-        "evaluated_count": 11,
-        "info_count": 1
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 6,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 10,
+          "evaluated_count": 5,
           "info_count": 1
         },
         {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
           "bin_id": "b3",
-          "positive_count": 0,
+          "positive_count": 3,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
+          "negative_count": 2,
+          "evaluated_count": 5,
+          "info_count": 1
         }
-      ]
+      ],
+      "summary": "현실적인 총기 반동과 탄낙차를 계산하는 사격 손맛과 긴장감 넘치는 교전을 좋아하는 반응과, 섬광탄 판정, 까다로운 반동과 조작감, 차량 전복 등을 불편해하는 의견이 함께 나와요.",
+      "tags": {
+        "positive": [
+          "#사격손맛",
+          "#현실적교전"
+        ],
+        "negative": [
+          "#총기반동",
+          "#섬광탄판정"
+        ]
+      }
     },
     {
-      "aspect_id": "difficulty",
+      "aspect_id": "rules",
+      "playtime_median_minutes": 11200,
       "overall": {
-        "positive_count": 15,
-        "neutral_count": 2,
-        "negative_count": 17,
-        "evaluated_count": 34,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 15,
-          "neutral_count": 2,
-          "negative_count": 15,
-          "evaluated_count": 32,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "balance",
-      "overall": {
-        "positive_count": 1,
+        "positive_count": 3,
         "neutral_count": 0,
-        "negative_count": 8,
-        "evaluated_count": 9,
-        "info_count": 0
+        "negative_count": 2,
+        "evaluated_count": 5,
+        "info_count": 2
       },
       "bins": [
         {
           "bin_id": "b1",
           "positive_count": 1,
           "neutral_count": 0,
-          "negative_count": 7,
-          "evaluated_count": 8,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
           "negative_count": 1,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "content",
-      "overall": {
-        "positive_count": 2,
-        "neutral_count": 0,
-        "negative_count": 9,
-        "evaluated_count": 11,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 9,
-          "evaluated_count": 10,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 1,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "progression",
-      "overall": {
-        "positive_count": 0,
-        "neutral_count": 0,
-        "negative_count": 0,
-        "evaluated_count": 0,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "world",
-      "overall": {
-        "positive_count": 2,
-        "neutral_count": 0,
-        "negative_count": 0,
-        "evaluated_count": 2,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 0,
           "evaluated_count": 2,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 0,
+          "positive_count": 2,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
@@ -325,111 +106,102 @@
           "neutral_count": 0,
           "negative_count": 0,
           "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
+          "info_count": 2
         }
-      ]
+      ],
+      "summary": "블루존을 활용한 생존 규칙과 자유도 높은 전략적 선택을 좋게 본 리뷰와 자기장 속도, 경쟁전 시간 제한에 불만을 표한 의견이 있어요.",
+      "tags": null
     },
     {
-      "aspect_id": "story",
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 15999,
       "overall": {
-        "positive_count": 0,
-        "neutral_count": 0,
-        "negative_count": 0,
-        "evaluated_count": 0,
-        "info_count": 0
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "art",
-      "overall": {
-        "positive_count": 12,
+        "positive_count": 3,
         "neutral_count": 0,
         "negative_count": 4,
-        "evaluated_count": 16,
+        "evaluated_count": 7,
+        "info_count": 13
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 7
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 3,
+          "info_count": 2
+        }
+      ],
+      "summary": "초반 진입 장벽이 높고 반동 제어나 근접 교전이 어려워 초보자가 적응하기 힘들다는 반응이 있는 반면, 쉽게 입문할 수 있다는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 44349,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 10,
+        "evaluated_count": 10,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 12,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 16,
+          "negative_count": 1,
+          "evaluated_count": 1,
           "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
           "info_count": 0
         },
         {
           "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 6,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "시즌별 총기 상·하향 조정과 무기 밸런스 붕괴, 파밍과 아이템 획득에 따르는 지나친 운 요소를 비판하는 의견이 주를 이뤄요.",
+      "tags": {
+        "positive": [],
+        "negative": [
+          "#총기밸런스",
+          "#파밍운"
+        ]
+      }
     },
     {
-      "aspect_id": "sound",
+      "aspect_id": "content",
+      "playtime_median_minutes": 31705,
       "overall": {
-        "positive_count": 0,
-        "neutral_count": 2,
+        "positive_count": 2,
+        "neutral_count": 0,
         "negative_count": 2,
         "evaluated_count": 4,
         "info_count": 0
@@ -437,10 +209,10 @@
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 0,
-          "neutral_count": 2,
-          "negative_count": 2,
-          "evaluated_count": 4,
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 2,
           "info_count": 0
         },
         {
@@ -453,90 +225,41 @@
         },
         {
           "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "tech",
-      "overall": {
-        "positive_count": 6,
-        "neutral_count": 0,
-        "negative_count": 71,
-        "evaluated_count": 77,
-        "info_count": 1
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 5,
-          "neutral_count": 0,
-          "negative_count": 62,
-          "evaluated_count": 67,
-          "info_count": 1
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 7,
-          "evaluated_count": 8,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
           "positive_count": 0,
           "neutral_count": 0,
           "negative_count": 2,
           "evaluated_count": 2,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "다양한 총기 파밍과 캐주얼 모드를 즐겁게 본 리뷰가 있는 한편, 잦은 콜라보레이션과 부족한 즐길 거리를 아쉬워하는 의견도 있어요.",
+      "tags": null
     },
     {
-      "aspect_id": "ui",
+      "aspect_id": "progression",
+      "playtime_median_minutes": null,
       "overall": {
-        "positive_count": 2,
+        "positive_count": 0,
         "neutral_count": 0,
-        "negative_count": 8,
-        "evaluated_count": 10,
+        "negative_count": 0,
+        "evaluated_count": 0,
         "info_count": 1
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 1,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 6,
-          "evaluated_count": 7,
-          "info_count": 1
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
+          "negative_count": 0,
+          "evaluated_count": 0,
           "info_count": 0
         },
         {
@@ -545,130 +268,76 @@
           "neutral_count": 0,
           "negative_count": 0,
           "evaluated_count": 0,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 0,
-          "evaluated_count": 0,
-          "info_count": 0
-        }
-      ]
-    },
-    {
-      "aspect_id": "multiplayer",
-      "overall": {
-        "positive_count": 23,
-        "neutral_count": 5,
-        "negative_count": 87,
-        "evaluated_count": 115,
-        "info_count": 1
-      },
-      "bins": [
-        {
-          "bin_id": "b1",
-          "positive_count": 20,
-          "neutral_count": 5,
-          "negative_count": 72,
-          "evaluated_count": 97,
           "info_count": 1
-        },
-        {
-          "bin_id": "b2",
-          "positive_count": 2,
-          "neutral_count": 0,
-          "negative_count": 9,
-          "evaluated_count": 11,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b3",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 2,
-          "evaluated_count": 3,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 0,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 4,
-          "info_count": 0
         }
-      ]
+      ],
+      "summary": null,
+      "tags": null
     },
     {
-      "aspect_id": "ops",
+      "aspect_id": "world",
+      "playtime_median_minutes": 29742,
       "overall": {
-        "positive_count": 4,
-        "neutral_count": 1,
-        "negative_count": 112,
-        "evaluated_count": 117,
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 5,
+        "evaluated_count": 5,
         "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 2,
-          "neutral_count": 1,
-          "negative_count": 93,
-          "evaluated_count": 96,
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
           "info_count": 0
         },
         {
           "bin_id": "b2",
-          "positive_count": 1,
+          "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 11,
-          "evaluated_count": 12,
+          "negative_count": 1,
+          "evaluated_count": 1,
           "info_count": 0
         },
         {
           "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 4,
-          "info_count": 0
-        },
-        {
-          "bin_id": "b4",
-          "positive_count": 1,
-          "neutral_count": 0,
-          "negative_count": 4,
-          "evaluated_count": 5,
+          "negative_count": 3,
+          "evaluated_count": 3,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "특정 맵의 잦은 매칭과 맵 로테이션 제외, 맵 구성의 불균형에 불만을 표한 리뷰들이 있어요.",
+      "tags": null
     },
     {
-      "aspect_id": "price",
+      "aspect_id": "story",
+      "playtime_median_minutes": null,
       "overall": {
-        "positive_count": 7,
-        "neutral_count": 1,
-        "negative_count": 32,
-        "evaluated_count": 40,
-        "info_count": 3
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
       },
       "bins": [
         {
           "bin_id": "b1",
-          "positive_count": 7,
-          "neutral_count": 1,
-          "negative_count": 26,
-          "evaluated_count": 34,
-          "info_count": 3
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
         },
         {
           "bin_id": "b2",
           "positive_count": 0,
           "neutral_count": 0,
-          "negative_count": 5,
-          "evaluated_count": 5,
+          "negative_count": 0,
+          "evaluated_count": 0,
           "info_count": 0
         },
         {
@@ -678,16 +347,321 @@
           "negative_count": 0,
           "evaluated_count": 0,
           "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 9174,
+      "overall": {
+        "positive_count": 3,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 4,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 1,
+          "info_count": 0
         },
         {
-          "bin_id": "b4",
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": "스킨 디자인과 그래픽 품질을 좋게 평가한 리뷰가 있는 반면, 콜라보레이션 스킨의 분위기를 아쉬워하는 의견도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 6995,
+      "overall": {
+        "positive_count": 13,
+        "neutral_count": 1,
+        "negative_count": 1,
+        "evaluated_count": 15,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 1,
+          "negative_count": 0,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 5,
+          "info_count": 3
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 3,
+          "info_count": 1
+        }
+      ],
+      "summary": "공포 게임을 방불케 하는 극강의 긴장감과 심장이 뛰는 스릴 넘치는 분위기를 호평하는 리뷰가 대부분이에요.",
+      "tags": {
+        "positive": [
+          "#극강의긴장감",
+          "#공포겜분위기"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 14210,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 0,
+        "negative_count": 46,
+        "evaluated_count": 53,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 16,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 15,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 20,
+          "evaluated_count": 22,
+          "info_count": 0
+        }
+      ],
+      "summary": "낮은 사양에서도 원활하게 구동된다는 긍정적 반응도 일부 있지만, 잦은 튕김 현상, 클라이언트 실행 및 접속 오류, 프레임 드랍과 서버 렉 등 불안정한 최적화 문제를 지적하는 리뷰가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#저사양구동"
+        ],
+        "negative": [
+          "#튕김현상",
+          "#최적화불량"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 14230,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 3,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 1,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
           "positive_count": 0,
           "neutral_count": 0,
           "negative_count": 1,
           "evaluated_count": 1,
           "info_count": 0
         }
-      ]
+      ],
+      "summary": "채팅 기능 부재와 사운드 시각화 보조 옵션 부족, 생년월일 입력 절차에 불편함을 느낀 리뷰가 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": 14030,
+      "overall": {
+        "positive_count": 16,
+        "neutral_count": 3,
+        "negative_count": 52,
+        "evaluated_count": 71,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 8,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 24,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 1,
+          "negative_count": 17,
+          "evaluated_count": 21,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 1,
+          "negative_count": 20,
+          "evaluated_count": 26,
+          "info_count": 0
+        }
+      ],
+      "summary": "친구들과 스쿼드를 이루어 소통하며 팀플레이를 즐기는 재미를 긍정적으로 보는 의견도 있으나, 핵 사용자와 고인물 유저의 과도한 비중, 매칭 불균형 및 일부 유저들의 비매너 행위를 비판하는 목소리가 압도적으로 많아요.",
+      "tags": {
+        "positive": [
+          "#친구와스쿼드"
+        ],
+        "negative": [
+          "#핵유저",
+          "#고인물장벽"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 17372,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 113,
+        "evaluated_count": 118,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 30,
+          "evaluated_count": 31,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 32,
+          "evaluated_count": 35,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 51,
+          "evaluated_count": 52,
+          "info_count": 0
+        }
+      ],
+      "summary": "출석 이벤트나 꾸준한 업데이트를 긍정적으로 본 소수의 의견도 있지만, 핵과 방송 화면 유출(방플)에 대한 미흡한 제재, 편파적인 대회 운영 논란, 해킹 계정 정지 문의 대응 등 전반적인 운영 태도를 강하게 비판하는 리뷰가 압도적이에요.",
+      "tags": {
+        "positive": [
+          "#잦은업데이트"
+        ],
+        "negative": [
+          "#핵제재미흡",
+          "#불공정운영"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 10907,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 0,
+        "negative_count": 22,
+        "evaluated_count": 27,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 11,
+          "info_count": 2
+        }
+      ],
+      "summary": "기본 무료 플레이와 무과금으로도 즐길 수 있는 점을 좋게 보는 의견도 있지만, 낮은 확률과 높은 천장, 이중 가챠 시스템 등 과도한 현질 유도를 비판하는 리뷰가 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#무료플레이"
+        ],
+        "negative": [
+          "#이중가챠",
+          "#낮은뽑기확률"
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,722 @@
+{
+  "app_id": 3321460,
+  "analysis_status": "ready",
+  "last_published_at": "2026-12-14T19:13:01+09:00",
+  "review_count": 600,
+  "playtime_median_minutes": 1691,
+  "bins": [
+    {
+      "bin_id": "b1",
+      "min_minutes": 0,
+      "max_minutes_exclusive": 702,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b2",
+      "min_minutes": 702,
+      "max_minutes_exclusive": 3242,
+      "review_count": 200
+    },
+    {
+      "bin_id": "b3",
+      "min_minutes": 3242,
+      "max_minutes_exclusive": null,
+      "review_count": 200
+    }
+  ],
+  "aspects": [
+    {
+      "aspect_id": "control_combat",
+      "playtime_median_minutes": 874,
+      "overall": {
+        "positive_count": 47,
+        "neutral_count": 39,
+        "negative_count": 123,
+        "evaluated_count": 209,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 20,
+          "neutral_count": 18,
+          "negative_count": 58,
+          "evaluated_count": 96,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 11,
+          "negative_count": 41,
+          "evaluated_count": 65,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 14,
+          "neutral_count": 10,
+          "negative_count": 24,
+          "evaluated_count": 48,
+          "info_count": 3
+        }
+      ],
+      "summary": "손맛과 무기·기술 연계 전투는 호평을 받지만, 특유의 조작 체계와 불편한 키 배치·시점 전환을 아쉽게 보는 의견이 더 많아요.",
+      "tags": {
+        "positive": [
+          "#전투손맛",
+          "#연계액션"
+        ],
+        "negative": [
+          "#불편한조작감",
+          "#키배치"
+        ]
+      }
+    },
+    {
+      "aspect_id": "rules",
+      "playtime_median_minutes": 2434,
+      "overall": {
+        "positive_count": 11,
+        "neutral_count": 1,
+        "negative_count": 35,
+        "evaluated_count": 47,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 8,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 8,
+          "neutral_count": 0,
+          "negative_count": 13,
+          "evaluated_count": 21,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 15,
+          "evaluated_count": 18,
+          "info_count": 0
+        }
+      ],
+      "summary": "퍼즐과 사물 상호작용의 재미를 긍정적으로 본 리뷰도 있지만, 힌트 없이 강제되는 난해한 퍼즐과 제한적인 자유도를 비판하는 의견이 우세해요.",
+      "tags": {
+        "positive": [
+          "#퍼즐풀이",
+          "#상호작용"
+        ],
+        "negative": [
+          "#불친절한퍼즐",
+          "#강제진행"
+        ]
+      }
+    },
+    {
+      "aspect_id": "difficulty",
+      "playtime_median_minutes": 3284,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 1,
+        "negative_count": 5,
+        "evaluated_count": 7,
+        "info_count": 8
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 3,
+          "info_count": 2
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 1,
+          "negative_count": 2,
+          "evaluated_count": 4,
+          "info_count": 5
+        }
+      ],
+      "summary": "회복 음식 덕분에 보스전을 수월하게 넘길 수 있다는 의견이 있는 반면, 까다로운 퍼즐 기믹과 특정 챕터·보스의 높은 벽을 지적하는 리뷰도 있어요.",
+      "tags": null
+    },
+    {
+      "aspect_id": "balance",
+      "playtime_median_minutes": 13617,
+      "overall": {
+        "positive_count": 1,
+        "neutral_count": 0,
+        "negative_count": 1,
+        "evaluated_count": 2,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 2,
+          "info_count": 1
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "content",
+      "playtime_median_minutes": 3502,
+      "overall": {
+        "positive_count": 62,
+        "neutral_count": 5,
+        "negative_count": 20,
+        "evaluated_count": 87,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 9,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 12,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 23,
+          "neutral_count": 1,
+          "negative_count": 4,
+          "evaluated_count": 28,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 30,
+          "neutral_count": 4,
+          "negative_count": 13,
+          "evaluated_count": 47,
+          "info_count": 1
+        }
+      ],
+      "summary": "방대한 오픈월드 탐험과 서브 퀘스트, 생활 요소 등 즐길 거리가 매우 풍부하다는 평가가 많지만, 반복적인 심부름 퀘스트와 퍼즐 비중을 아쉬워하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#방대한볼륨",
+          "#탐험요소"
+        ],
+        "negative": [
+          "#반복퀘스트",
+          "#과도한퍼즐"
+        ]
+      }
+    },
+    {
+      "aspect_id": "progression",
+      "playtime_median_minutes": 2703,
+      "overall": {
+        "positive_count": 7,
+        "neutral_count": 1,
+        "negative_count": 9,
+        "evaluated_count": 17,
+        "info_count": 4
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 2,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 5,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 4,
+          "neutral_count": 0,
+          "negative_count": 4,
+          "evaluated_count": 8,
+          "info_count": 4
+        }
+      ],
+      "summary": "노가다 없이도 장비 업그레이드와 기술 해금이 가능하다는 호평과, 아티팩트 수집 위주의 느린 성장과 재료 파밍의 답답함을 지적하는 의견이 비슷하게 나뉘어요.",
+      "tags": {
+        "positive": [
+          "#기술해금",
+          "#장비성장"
+        ],
+        "negative": [
+          "#아티팩트노가다",
+          "#재료파밍"
+        ]
+      }
+    },
+    {
+      "aspect_id": "world",
+      "playtime_median_minutes": 3104,
+      "overall": {
+        "positive_count": 75,
+        "neutral_count": 0,
+        "negative_count": 6,
+        "evaluated_count": 81,
+        "info_count": 1
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 13,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 14,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 24,
+          "neutral_count": 0,
+          "negative_count": 3,
+          "evaluated_count": 27,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 38,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 40,
+          "info_count": 1
+        }
+      ],
+      "summary": "광활한 파이웰 대륙의 풍경을 구경하며 자유롭게 모험하고 탐험하는 오픈월드 설계에 대해 압도적으로 만족하는 리뷰가 많아요.",
+      "tags": {
+        "positive": [
+          "#오픈월드탐험",
+          "#광활한맵"
+        ],
+        "negative": [
+          "#길안내부족",
+          "#반복적맵구성"
+        ]
+      }
+    },
+    {
+      "aspect_id": "story",
+      "playtime_median_minutes": 1392,
+      "overall": {
+        "positive_count": 12,
+        "neutral_count": 7,
+        "negative_count": 103,
+        "evaluated_count": 122,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 2,
+          "negative_count": 44,
+          "evaluated_count": 47,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 2,
+          "negative_count": 27,
+          "evaluated_count": 29,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 11,
+          "neutral_count": 3,
+          "negative_count": 32,
+          "evaluated_count": 46,
+          "info_count": 0
+        }
+      ],
+      "summary": "업데이트 이후 스토리 개선과 설정을 긍정적으로 본 일부 의견도 있으나, 서사의 개연성 부족과 밋밋한 주인공에 대한 아쉬움이 훨씬 커요.",
+      "tags": {
+        "positive": [
+          "#스토리개선",
+          "#세계관설정"
+        ],
+        "negative": [
+          "#개연성부족",
+          "#몰입감저하"
+        ]
+      }
+    },
+    {
+      "aspect_id": "art",
+      "playtime_median_minutes": 1198,
+      "overall": {
+        "positive_count": 88,
+        "neutral_count": 1,
+        "negative_count": 10,
+        "evaluated_count": 99,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 34,
+          "neutral_count": 0,
+          "negative_count": 8,
+          "evaluated_count": 42,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 24,
+          "neutral_count": 1,
+          "negative_count": 1,
+          "evaluated_count": 26,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 30,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 31,
+          "info_count": 0
+        }
+      ],
+      "summary": "광활한 자연 풍경과 디테일 등 수려한 그래픽 퀄리티에 만족하는 반응이 압도적으로 많지만, 물 표현이나 일부 인물 질감을 지적하는 의견도 있어요.",
+      "tags": {
+        "positive": [
+          "#수려한풍경",
+          "#그래픽디테일"
+        ],
+        "negative": [
+          "#물그래픽",
+          "#인물질감"
+        ]
+      }
+    },
+    {
+      "aspect_id": "sound",
+      "playtime_median_minutes": 1476,
+      "overall": {
+        "positive_count": 14,
+        "neutral_count": 0,
+        "negative_count": 3,
+        "evaluated_count": 17,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 6,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 7,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 4,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        }
+      ],
+      "summary": "한국어 풀더빙과 웅장한 배경 음악, 음향 효과가 몰입감을 높여준다는 호평이 많지만, 일부 더빙 톤과 소리 원근감을 아쉽게 본 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#한국어풀더빙",
+          "#웅장한사운드"
+        ],
+        "negative": [
+          "#더빙연기톤",
+          "#원근감부족"
+        ]
+      }
+    },
+    {
+      "aspect_id": "tech",
+      "playtime_median_minutes": 947,
+      "overall": {
+        "positive_count": 32,
+        "neutral_count": 1,
+        "negative_count": 33,
+        "evaluated_count": 66,
+        "info_count": 5
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 17,
+          "neutral_count": 1,
+          "negative_count": 10,
+          "evaluated_count": 28,
+          "info_count": 4
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 11,
+          "evaluated_count": 16,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 10,
+          "neutral_count": 0,
+          "negative_count": 12,
+          "evaluated_count": 22,
+          "info_count": 0
+        }
+      ],
+      "summary": "고품질 그래픽 대비 뛰어난 최적화와 부드러운 프레임은 칭찬받지만, 퀘스트 진행 불가 버그와 게임 튕김 현상을 겪었다는 지적도 비슷하게 많아요.",
+      "tags": {
+        "positive": [
+          "#뛰어난최적화",
+          "#프레임유지"
+        ],
+        "negative": [
+          "#진행버그",
+          "#게임튕김"
+        ]
+      }
+    },
+    {
+      "aspect_id": "ui",
+      "playtime_median_minutes": 1276,
+      "overall": {
+        "positive_count": 5,
+        "neutral_count": 2,
+        "negative_count": 73,
+        "evaluated_count": 80,
+        "info_count": 3
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 31,
+          "evaluated_count": 31,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 3,
+          "neutral_count": 2,
+          "negative_count": 26,
+          "evaluated_count": 31,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 2,
+          "neutral_count": 0,
+          "negative_count": 16,
+          "evaluated_count": 18,
+          "info_count": 2
+        }
+      ],
+      "summary": "창고 추가 등 지속적인 편의성 개선을 반기는 반응도 있으나, 퍼즐 힌트와 미니맵 경로 안내 부재, 컷신 스킵 불가 등 불친절한 시스템에 대한 불만이 훨씬 많아요.",
+      "tags": {
+        "positive": [
+          "#편의성패치",
+          "#창고추가"
+        ],
+        "negative": [
+          "#불친절한안내",
+          "#스킵불가"
+        ]
+      }
+    },
+    {
+      "aspect_id": "multiplayer",
+      "playtime_median_minutes": null,
+      "overall": {
+        "positive_count": 0,
+        "neutral_count": 0,
+        "negative_count": 0,
+        "evaluated_count": 0,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 0,
+          "neutral_count": 0,
+          "negative_count": 0,
+          "evaluated_count": 0,
+          "info_count": 0
+        }
+      ],
+      "summary": null,
+      "tags": null
+    },
+    {
+      "aspect_id": "ops",
+      "playtime_median_minutes": 2947,
+      "overall": {
+        "positive_count": 37,
+        "neutral_count": 1,
+        "negative_count": 16,
+        "evaluated_count": 54,
+        "info_count": 2
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 6,
+          "evaluated_count": 11,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 13,
+          "neutral_count": 1,
+          "negative_count": 3,
+          "evaluated_count": 17,
+          "info_count": 1
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 19,
+          "neutral_count": 0,
+          "negative_count": 7,
+          "evaluated_count": 26,
+          "info_count": 1
+        }
+      ],
+      "summary": "출시 이후 유저 피드백을 반영해 빠르게 진행되는 사후 패치를 긍정적으로 평가하는 리뷰가 많지만, 미완성 출시와 패치 후 모드 호환 문제를 지적하는 목소리도 있어요.",
+      "tags": {
+        "positive": [
+          "#빠른사후패치",
+          "#피드백반영"
+        ],
+        "negative": [
+          "#미완성출시",
+          "#모드호환문제"
+        ]
+      }
+    },
+    {
+      "aspect_id": "price",
+      "playtime_median_minutes": 3981,
+      "overall": {
+        "positive_count": 21,
+        "neutral_count": 0,
+        "negative_count": 8,
+        "evaluated_count": 29,
+        "info_count": 0
+      },
+      "bins": [
+        {
+          "bin_id": "b1",
+          "positive_count": 1,
+          "neutral_count": 0,
+          "negative_count": 5,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b2",
+          "positive_count": 5,
+          "neutral_count": 0,
+          "negative_count": 1,
+          "evaluated_count": 6,
+          "info_count": 0
+        },
+        {
+          "bin_id": "b3",
+          "positive_count": 15,
+          "neutral_count": 0,
+          "negative_count": 2,
+          "evaluated_count": 17,
+          "info_count": 0
+        }
+      ],
+      "summary": "방대한 분량과 한국어 풀더빙을 고려하면 정가가 아깝지 않다는 의견이 많지만, 시스템적 완성도를 이유로 할인을 기다리라는 리뷰도 있어요.",
+      "tags": {
+        "positive": [
+          "#정가가치",
+          "#풍부한분량"
+        ],
+        "negative": [
+          "#할인추천",
+          "#가격대비완성도"
+        ]
+      }
+    }
+  ]
+}
